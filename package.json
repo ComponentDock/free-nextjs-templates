@@ -1,0 +1,43 @@
+{
+  "name": "free-nextjs-templates",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run --coverage.enabled=false",
+    "test:coverage": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "gate": "npm run typecheck && npm run lint && npm run test:coverage && npm run build",
+    "verify:app": "bash scripts/verify-app.sh",
+    "spec:validate": "openspec validate --specs"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@fission-ai/openspec": "^1.7.0",
+    "@testing-library/dom": "latest",
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@testing-library/user-event": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitest/coverage-v8": "latest",
+    "eslint": "latest",
+    "eslint-config-prettier": "latest",
+    "eslint-plugin-react-hooks": "latest",
+    "jsdom": "latest",
+    "prettier": "latest",
+    "typescript": "latest",
+    "typescript-eslint": "latest",
+    "vitest": "latest"
+  }
+}

@@ -1,0 +1,61 @@
+# free-nextjs-templates
+
+A **monorepo** of free, ready-to-use Next.js website templates. Each template is
+a production-ready starting point built with the App Router and static export.
+
+## Stack (always latest)
+
+| Layer        | Technology                                  |
+| ------------ | ------------------------------------------- |
+| **Framework**| Next.js (App Router, `output: 'export'`)    |
+| **UI**       | React                                       |
+| **Styling**  | Tailwind CSS v4                             |
+| **Language** | TypeScript (strict)                         |
+
+## Structure
+
+```
+free-nextjs-templates/
+├── apps/                  # One template per folder (see TEMPLATES.md)
+│   └── expando/           # Reference template: Expanda (dashboard accordion)
+├── packages/
+│   └── ui/                # Shared UI components (Button, ButtonLink, Card, Badge, cn)
+├── docs/                  # replication, conventions, verification
+├── openspec/              # Spec-first workflow: specs/template-<name>/spec.md
+├── TEMPLATES.md           # Full ColorLib backlog as a checklist
+├── PIPELINE.md            # Run state: iteration, current template, gates, backlog
+├── package.json           # npm workspaces root
+└── tsconfig.base.json     # Shared strict TypeScript config
+```
+
+> **One app per template:** every template lives in its own folder under `apps/`,
+> named after the template (e.g. `apps/aurora` for the Aurora template) — a NEW
+> name, never the ColorLib source name.
+
+## Getting started
+
+```bash
+npm install
+npm run dev --workspace @free-nextjs-templates/expando  # start one template
+npm run build        # typecheck + static-export build for every workspace
+npm run typecheck    # tsc --noEmit (repo-wide)
+npm run lint         # eslint .
+npm run test:coverage  # vitest run with 100% coverage thresholds
+```
+
+Per-app gate: `bash scripts/verify-app.sh <app>` (see `docs/verification.md`).
+
+## AI-assisted development
+
+This repo is optimized for AI-driven development. **Start at [`AGENTS.md`](./AGENTS.md)**
+— it is the binding contract for AI agents (read docs first, spec-first, TDD,
+verification gates, self-review). Supporting docs:
+
+1. [`docs/replication.md`](./docs/replication.md) — how to recreate a design faithfully
+2. [`docs/conventions.md`](./docs/conventions.md) — structure, naming, patterns
+3. [`docs/verification.md`](./docs/verification.md) — gates, coverage, FAST_MODE
+
+## Status
+
+- **Templates done:** 1 / 2928 (`expando` — reference port; see `TEMPLATES.md`)
+- No demo deployment target decided yet — see `PIPELINE.md` (open decision).
