@@ -57,5 +57,8 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Templates done:** 1 / 2928 (`expando` — reference port; see `TEMPLATES.md`)
+- **Checklist:** 0 / 2928 marked in `TEMPLATES.md` (bootstrap generates it
+  fully unchecked; status flips start with the next run).
+- **Reference app ported:** `apps/expando` — the working example to copy for
+  every later template (see `PIPELINE.md`).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

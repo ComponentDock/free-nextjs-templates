@@ -8,7 +8,9 @@ run; update this file at the end of every run.
 - **Iteration:** 1 (BOOTSTRAP)
 - **Current template:** none — bootstrap run (scaffold + reference app port)
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05", React
-  reference `/root/free-react-templates/apps/expando`)
+  reference `/root/free-react-templates/apps/expando`) — ported as the working
+  example; its `TEMPLATES.md` line stays `- [ ]` (bootstrap generates the whole
+  checklist unchecked), the first run may flip it to `[x]`.
 - **Last gates (bootstrap):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md` and implement it
   spec-first (the first unchecked entries are the 404 Error category:
@@ -16,7 +18,14 @@ run; update this file at the end of every run.
 
 ## Gate results
 
-(Recorded at end of each run: tsc / eslint / vitest+coverage / build counts.)
+Bootstrap run (2026-12-10), all run for real:
+
+- `npx tsc --noEmit` → exit 0, 0 errors
+- `npx eslint .` → exit 0, 0 errors
+- `npx vitest run` → 8 test files, 48/48 tests passed; coverage 100%
+  statements 27/27, branches 20/20, functions 15/15, lines 27/27
+- `npm run build` → exit 0, Next.js 16.5.1 static export; `apps/expando/out/index.html` produced
+- `npm run spec:validate` → 1 passed, 0 failed
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
