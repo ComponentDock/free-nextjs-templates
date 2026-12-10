@@ -5,18 +5,33 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 3
-- **Current template:** `orbit` — DONE (Colorlib Error 404 10, React reference
-  `/root/free-react-templates/apps/orbit`), spec at
-  `openspec/specs/template-orbit/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 4
+- **Current template:** `vista` — DONE (Colorlib Error 404 11, React reference
+  `/root/free-react-templates/apps/vista`), spec at
+  `openspec/specs/template-vista/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 3):** see below
+- **Last gates (iteration 4):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 11 → `vista`) and implement it spec-first, porting
+  (Colorlib Error 404 12 → `tears`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 4 — `vista` (2026-12-10), all run for real:
+
+- `bash scripts/verify-app.sh vista` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/vista` → 5 test files, 12/12 passed; coverage 100%
+    statements 20/20, branches 2/2, functions 12/12, lines 19/19
+  - `next build` (vista) → exit 0, `apps/vista/out/index.html` produced and
+    linking the Google Fonts stylesheets (verified by grep)
+- Full repo `npx vitest run` → 23 test files, 78/78 passed; coverage 100%
+  statements 79/79, branches 26/26, functions 47/47, lines 76/76
+- Full `npm run build` → exit 0 (expando + drift + orbit + vista static exports)
+- `npm run spec:validate` → 4 passed, 0 failed
+- `grep -ri colorlib apps/` → 0 matches
 
 Iteration 3 — `orbit` (2026-12-10), all run for real:
 
@@ -57,9 +72,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 11 → React name `vista`
-2. Colorlib Error 404 12 → React name `tears`
-3. Colorlib Error 404 13 → React name `blaze`
+1. Colorlib Error 404 12 → React name `tears`
+2. Colorlib Error 404 13 → React name `blaze`
+3. Colorlib Error 404 14 → React name `cloud`
 
 ## Open decisions
 
@@ -77,3 +92,7 @@ Bootstrap run (2026-12-10), all run for real:
   `docs/conventions.md` + `docs/verification.md` + `docs/replication.md` for
   now; create AGENTS.md (mirroring those three docs + README) when a run has
   approval available.
+- Vista loads "Passion One" + "Muli" from Google Fonts via `<link>` tags in
+  the root layout's `<head>` (React 19 hoists them into the head during SSR —
+  verified present in `out/index.html`); `next/font` was avoided because its
+  bundler-only loader does not run under vitest.

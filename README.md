@@ -57,9 +57,10 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 3 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`).
+- **Checklist:** 4 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`,
+  `vista`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
-  `apps/orbit` (iteration 3).
+  `apps/orbit` (iteration 3), `apps/vista` (iteration 4).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
