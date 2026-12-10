@@ -1,0 +1,35 @@
+schema: spec-driven
+
+context: |
+  free-nextjs-templates: a monorepo of free Next.js website templates (npm
+  workspaces: apps/*, packages/*). Each app in apps/ is one standalone template;
+  shared UI lives in packages/ui.
+
+  Tech stack: Next.js (App Router, output: 'export' static export), React 19,
+  Tailwind CSS 4 (class-based dark mode via @custom-variant dark), TypeScript
+  (strict). Tests: Vitest + Testing Library, 100% coverage enforced (root
+  vitest.config.ts thresholds). Lint: ESLint (typescript-eslint + react-hooks).
+  Format: prettier.
+
+  Conventions: conventional commits; push to main only after the four gates
+  pass (tsc, eslint, vitest+coverage, next build). Templates are recreated from
+  colorlib.com designs under different names (see TEMPLATES.md checklist, one
+  spec per template in openspec/specs/template-<name>/).
+
+rules:
+  proposal:
+    - Keep proposals under 500 words
+    - Always include a "Non-goals" section
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Every task must include its test (TDD — tests first)
+
+operations:
+  apply:
+    guidance:
+      - Tests are written first (red), then implementation (green). Keep 100% coverage.
+      - Run `npx tsc --noEmit && npx eslint . && npx vitest run && npm run build` before finishing.
+  archive:
+    guidance:
+      - Update TEMPLATES.md: mark the template's checklist item as done
+      - Summarize the template and its coverage
