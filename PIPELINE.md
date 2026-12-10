@@ -5,18 +5,33 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 4
-- **Current template:** `vista` — DONE (Colorlib Error 404 11, React reference
-  `/root/free-react-templates/apps/vista`), spec at
-  `openspec/specs/template-vista/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 5
+- **Current template:** `tears` — DONE (Colorlib Error 404 12, React reference
+  `/root/free-react-templates/apps/tears`), spec at
+  `openspec/specs/template-tears/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 4):** see below
+- **Last gates (iteration 5):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 12 → `tears`) and implement it spec-first, porting
+  (Colorlib Error 404 13 → `blaze`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 5 — `tears` (2026-12-10), all run for real:
+
+- `bash scripts/verify-app.sh tears` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/tears` → 5 test files, 10/10 passed; coverage 100%
+    statements 16/16, branches 2/2, functions 10/10, lines 15/15
+  - `next build` (tears) → exit 0, `apps/tears/out/index.html` produced
+    (verified `<title>Tears — Error Page Template</title>`)
+- Full repo `npx vitest run` → 28 test files, 88/88 passed; coverage 100%
+  statements 95/95, branches 28/28, functions 57/57, lines 91/91
+- Full `npm run build` → exit 0 (expando + drift + orbit + tears + vista static exports)
+- `npm run spec:validate` → 5 passed, 0 failed
+- `grep -ri colorlib apps/` → 0 matches
 
 Iteration 4 — `vista` (2026-12-10), all run for real:
 
@@ -72,9 +87,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 12 → React name `tears`
-2. Colorlib Error 404 13 → React name `blaze`
-3. Colorlib Error 404 14 → React name `cloud`
+1. Colorlib Error 404 13 → React name `blaze`
+2. Colorlib Error 404 14 → React name `cloud`
+3. Colorlib Error 404 15 → React name `flick`
 
 ## Open decisions
 
