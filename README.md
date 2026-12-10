@@ -57,8 +57,8 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 0 / 2928 marked in `TEMPLATES.md` (bootstrap generates it
-  fully unchecked; status flips start with the next run).
+- **Checklist:** 2 / 2928 marked in `TEMPLATES.md` (`drift`, `expando`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
+- **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

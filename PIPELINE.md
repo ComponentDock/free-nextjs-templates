@@ -5,18 +5,32 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 1 (BOOTSTRAP)
-- **Current template:** none — bootstrap run (scaffold + reference app port)
-- **Reference app ported:** `apps/expando` (ColorLib "Accordion 05", React
-  reference `/root/free-react-templates/apps/expando`) — ported as the working
-  example; its `TEMPLATES.md` line stays `- [ ]` (bootstrap generates the whole
-  checklist unchecked), the first run may flip it to `[x]`.
-- **Last gates (bootstrap):** see below
-- **Next action:** claim the first `- [ ]` in `TEMPLATES.md` and implement it
-  spec-first (the first unchecked entries are the 404 Error category:
-  drift/orbit/vista are React demo names — reuse those names 1:1).
+- **Iteration:** 2
+- **Current template:** `drift` — DONE (Colorlib Error 404 1, React reference
+  `/root/free-react-templates/apps/drift`), spec at
+  `openspec/specs/template-drift/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
+  `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
+- **Last gates (iteration 2):** see below
+- **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
+  (Colorlib Error 404 10 → `orbit`) and implement it spec-first, porting
+  section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 2 — `drift` (2026-12-10), all run for real:
+
+- `bash scripts/verify-app.sh drift` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/drift` → 5 test files, 9/9 passed; coverage 100%
+    statements 16/16, branches 2/2, functions 10/10, lines 15/15
+  - `next build` (drift) → exit 0, `apps/drift/out/index.html` produced
+- Full repo `npx vitest run` → 13 test files, 57/57 passed; coverage 100%
+  statements 43/43, branches 22/22, functions 25/25, lines 42/42
+- Full `npm run build` → exit 0 (expando + drift static exports)
+- `npm run spec:validate` → 2 passed, 0 failed
+- `grep -ri colorlib apps/drift/` → clean
 
 Bootstrap run (2026-12-10), all run for real:
 
@@ -29,9 +43,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 1 → React name `drift`
-2. Colorlib Error 404 10 → React name `orbit`
-3. Colorlib Error 404 11 → React name `vista`
+1. Colorlib Error 404 10 → React name `orbit`
+2. Colorlib Error 404 11 → React name `vista`
+3. Colorlib Error 404 12 → React name `tears`
 
 ## Open decisions
 
