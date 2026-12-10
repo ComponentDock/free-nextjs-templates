@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Flick brand violet — measured from the reference animated-canvas
+     error page (bright, playful, motion-first). */
+  --color-brand: #8b5cf6;
+
+  --color-primary-50: #f5f3ff;
+  --color-primary-100: #ede9fe;
+  --color-primary-200: #ddd6fe;
+  --color-primary-300: #c4b5fd;
+  --color-primary-400: #a78bfa;
+  --color-primary-500: #8b5cf6;
+  --color-primary-600: #7c3aed;
+  --color-primary-700: #6d28d9;
+  --color-primary-800: #5b21b6;
+  --color-primary-900: #4c1d95;
+  --color-primary-950: #2e1065;
+
+  /* Original fonts: "Fredoka" (display) + "Nunito Sans" (body) via Google
+     Fonts (linked in src/app/layout.tsx) — rounded, friendly pairing that
+     matches the playful animated canvas aesthetic. */
+  --font-display: 'Fredoka', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Twinkle/flicker animation for the error-page spark illustration
+   (original recreation of the original's animated canvas motion). */
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+}
+
+.animate-flicker {
+  animation: flicker 2.4s ease-in-out infinite;
+}
