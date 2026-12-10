@@ -5,18 +5,34 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 6
-- **Current template:** `blaze` — DONE (Colorlib Error 404 13, React reference
-  `/root/free-react-templates/apps/blaze`), spec at
-  `openspec/specs/template-blaze/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 7
+- **Current template:** `cloud` — DONE (Colorlib Error 404 14, React reference
+  `/root/free-react-templates/apps/cloud`), spec at
+  `openspec/specs/template-cloud/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 6):** see below
+- **Last gates (iteration 7):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 14 → `cloud`) and implement it spec-first, porting
+  (Colorlib Error 404 15 → `flick`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 7 — `cloud` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh cloud` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/cloud` → 5 test files, 13/13 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (cloud) → exit 0, `apps/cloud/out/index.html` produced and
+    linking the Baloo 2 + Nunito Sans Google Fonts stylesheets (verified by grep)
+- Full repo `npx vitest run` → 38 test files, 112/112 passed; coverage 100%
+  statements 128/128, branches 32/32, functions 78/78, lines 122/122
+  (1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 7 apps static export)
+- `npm run spec:validate` → 7 passed, 0 failed
+- `grep -ri colorlib apps/` → 0 matches
 
 Iteration 6 — `blaze` (2026-12-10), all run for real:
 
@@ -103,9 +119,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 14 → React name `cloud`
-2. Colorlib Error 404 15 → React name `flick`
-3. Colorlib Error 404 16 → React name `scarlet`
+1. Colorlib Error 404 15 → React name `flick`
+2. Colorlib Error 404 16 → React name `scarlet`
+3. Colorlib Error 404 17 → React name `lagoon`
 
 ## Open decisions
 
