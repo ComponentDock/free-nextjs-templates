@@ -5,18 +5,32 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 2
-- **Current template:** `drift` — DONE (Colorlib Error 404 1, React reference
-  `/root/free-react-templates/apps/drift`), spec at
-  `openspec/specs/template-drift/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 3
+- **Current template:** `orbit` — DONE (Colorlib Error 404 10, React reference
+  `/root/free-react-templates/apps/orbit`), spec at
+  `openspec/specs/template-orbit/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 2):** see below
+- **Last gates (iteration 3):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 10 → `orbit`) and implement it spec-first, porting
+  (Colorlib Error 404 11 → `vista`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 3 — `orbit` (2026-12-10), all run for real:
+
+- `bash scripts/verify-app.sh orbit` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/orbit` → 5 test files, 9/9 passed; coverage 100%
+    statements 16/16, branches 2/2, functions 10/10, lines 15/15
+  - `next build` (orbit) → exit 0, `apps/orbit/out/index.html` produced
+- Full repo `npx vitest run` → 18 test files, 66/66 passed; coverage 100%
+  statements 59/59, branches 24/24, functions 35/35, lines 57/57
+- Full `npm run build` → exit 0 (expando + drift + orbit static exports)
+- `npm run spec:validate` → 3 passed, 0 failed
+- `grep -ri colorlib apps/orbit/` → clean
 
 Iteration 2 — `drift` (2026-12-10), all run for real:
 
@@ -43,9 +57,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 10 → React name `orbit`
-2. Colorlib Error 404 11 → React name `vista`
-3. Colorlib Error 404 12 → React name `tears`
+1. Colorlib Error 404 11 → React name `vista`
+2. Colorlib Error 404 12 → React name `tears`
+3. Colorlib Error 404 13 → React name `blaze`
 
 ## Open decisions
 
