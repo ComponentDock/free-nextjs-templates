@@ -5,18 +5,34 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 8
-- **Current template:** `flick` — DONE (Colorlib Error 404 15, React reference
-  `/root/free-react-templates/apps/flick`), spec at
-  `openspec/specs/template-flick/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 9
+- **Current template:** `scarlet` — DONE (Colorlib Error 404 16, React
+  reference `/root/free-react-templates/apps/scarlet`), spec at
+  `openspec/specs/template-scarlet/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 8):** see below
+- **Last gates (iteration 9):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 16 → `scarlet`) and implement it spec-first, porting
+  (Colorlib Error 404 17 → `lagoon`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 9 — `scarlet` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh scarlet` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/scarlet` → 5 test files, 13/13 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (scarlet) → exit 0, `apps/scarlet/out/index.html` produced and
+    linking the Montserrat Google Fonts stylesheet (verified by grep)
+- Full repo `npx vitest run` → 48 test files, 138/138 passed; coverage 100%
+  statements 162/162, branches 36/36, functions 100/100, lines 154/154
+  (1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 9 apps static export)
+- `npm run spec:validate` → 9 passed, 0 failed
+- `grep -ri colorlib apps/` → 0 matches
 
 Iteration 8 — `flick` (2026-12-11), all run for real:
 
@@ -135,9 +151,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 16 → React name `scarlet`
-2. Colorlib Error 404 17 → React name `lagoon`
-3. Colorlib Error 404 18 → React name `cove`
+1. Colorlib Error 404 17 → React name `lagoon`
+2. Colorlib Error 404 18 → React name `cove`
+3. Colorlib Error 404 19 → React name `nova`
 
 ## Open decisions
 
