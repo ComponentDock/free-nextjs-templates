@@ -5,18 +5,35 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 9
-- **Current template:** `scarlet` — DONE (Colorlib Error 404 16, React
-  reference `/root/free-react-templates/apps/scarlet`), spec at
-  `openspec/specs/template-scarlet/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 10
+- **Current template:** `lagoon` — DONE (Colorlib Error 404 17, React
+  reference `/root/free-react-templates/apps/lagoon`), spec at
+  `openspec/specs/template-lagoon/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 9):** see below
+- **Last gates (iteration 10):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 17 → `lagoon`) and implement it spec-first, porting
+  (Colorlib Error 404 18 → `cove`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 10 — `lagoon` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh lagoon` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/lagoon` → 5 test files, 10/10 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (lagoon) → exit 0, `apps/lagoon/out/index.html` produced and
+    linking the Passion One + Raleway Google Fonts stylesheets (verified by grep)
+- Full repo `npx vitest run` (after lagoon) → exit 0: **53 files, 148/148
+  passed**, coverage **100%** (statements 179/179, branches 38/38, functions
+  111/111, lines 170/170; 1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 10 apps static export)
+- `npm run spec:validate` → **10 passed, 0 failed**
+- `grep -ri colorlib apps/lagoon/` → 0 matches (source files; build artifacts
+  under `.next/` and `out/` also 0)
 
 Iteration 9 — `scarlet` (2026-12-11), all run for real:
 
@@ -151,9 +168,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 17 → React name `lagoon`
-2. Colorlib Error 404 18 → React name `cove`
-3. Colorlib Error 404 19 → React name `nova`
+1. Colorlib Error 404 18 → React name `cove`
+2. Colorlib Error 404 19 → React name `nova`
+3. Colorlib Error 404 2 → React name `sky`
 
 ## Open decisions
 
