@@ -5,18 +5,38 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 16
-- **Current template:** `punch` — DONE (Colorlib Error 404 4, React
-  reference `/root/free-react-templates/apps/punch`), spec at
-  `openspec/specs/template-punch/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 17
+- **Current template:** `query` — DONE (Colorlib Error 404 5, React
+  reference `/root/free-react-templates/apps/query`), spec at
+  `openspec/specs/template-query/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 16):** see below
+- **Last gates (iteration 17):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 5 → `query`) and implement it spec-first, porting
+  (Colorlib Error 404 6 → `glitch`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 17 — `query` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh query` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/query` → 5 test files, 10/10 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (query) → exit 0, `apps/query/out/index.html` produced and
+    linking the Poppins 400/700 Google Fonts stylesheet
+    `Poppins:wght@400;700` (verified by grep)
+- Full repo `npx vitest run` (after query) → exit 0: **88 files, 225/225
+  passed**, coverage **100%** (statements 298/298, branches 52/52, functions
+  188/188, lines 282/282; 1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 17 apps static export, 17 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **17 passed, 0 failed**
+- `grep -ril colorlib apps/` (excluding `out/`, `.next/`, `node_modules/`) →
+  0 matches (exit 1)
 
 Iteration 16 — `punch` (2026-12-11), all run for real:
 
@@ -276,9 +296,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 5 → React name `query`
-2. Colorlib Error 404 6 → React name `glitch`
-3. Colorlib Error 404 7 → React name `pop`
+1. Colorlib Error 404 6 → React name `glitch`
+2. Colorlib Error 404 7 → React name `pop`
+3. Colorlib Error 404 8 → React name `glow`
 
 ## Open decisions
 

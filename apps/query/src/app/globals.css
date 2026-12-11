@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Query brand blue — from the reference design: the "Search" button
+     background, the "Go Back" link color, and the input focus border
+     (#57a3f8). */
+  --color-brand: #57a3f8;
+
+  /* Display and text colors from the original stylesheet. */
+  --color-mist: #e3e3e3;
+  --color-ink: #222;
+
+  /* Original font: "Poppins" (weights 400/700) via Google Fonts
+     (linked in src/app/layout.tsx). */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
