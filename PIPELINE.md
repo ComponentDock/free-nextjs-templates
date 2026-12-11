@@ -5,18 +5,37 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 13
-- **Current template:** `sky` — DONE (Colorlib Error 404 2, React
-  reference `/root/free-react-templates/apps/sky`), spec at
-  `openspec/specs/template-sky/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 14
+- **Current template:** `azure` — DONE (Colorlib Error 404 20, React
+  reference `/root/free-react-templates/apps/azure`), spec at
+  `openspec/specs/template-azure/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 13):** see below
+- **Last gates (iteration 14):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 20 → `azure`) and implement it spec-first, porting
+  (Colorlib Error 404 3 → `slice`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 14 — `azure` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh azure` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/azure` → 5 test files, 12/12 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (azure) → exit 0, `apps/azure/out/index.html` produced and
+    linking the Maven Pro Google Fonts stylesheet `Maven+Pro:wght@400;900`
+    (verified by grep)
+- Full repo `npx vitest run` (after azure) → exit 0: **73 files, 193/193
+  passed**, coverage **100%** (statements 247/247, branches 46/46, functions
+  155/155, lines 234/234)
+- Full `npm run build` → exit 0 (all 14 apps static export, 14 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **14 passed, 0 failed**
+- `grep -ri colorlib apps/azure/` (excluding build output) → 0 matches
 
 Iteration 13 — `sky` (2026-12-11), all run for real:
 
@@ -219,9 +238,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 20 → React name `azure`
-2. Colorlib Error 404 3 → React name `slice`
-3. Colorlib Error 404 4 → React name `punch`
+1. Colorlib Error 404 3 → React name `slice`
+2. Colorlib Error 404 4 → React name `punch`
+3. Colorlib Error 404 5 → React name `query`
 
 ## Open decisions
 
