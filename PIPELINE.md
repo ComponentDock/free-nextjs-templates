@@ -5,18 +5,34 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 10
-- **Current template:** `lagoon` — DONE (Colorlib Error 404 17, React
-  reference `/root/free-react-templates/apps/lagoon`), spec at
-  `openspec/specs/template-lagoon/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 11
+- **Current template:** `cove` — DONE (Colorlib Error 404 18, React
+  reference `/root/free-react-templates/apps/cove`), spec at
+  `openspec/specs/template-cove/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 10):** see below
+- **Last gates (iteration 11):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 18 → `cove`) and implement it spec-first, porting
+  (Colorlib Error 404 19 → `nova`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 11 — `cove` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh cove` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/cove` → 5 test files, 10/10 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (cove) → exit 0, `apps/cove/out/index.html` produced and
+    linking the Nunito Google Fonts stylesheet (verified by grep)
+- Full repo `npx vitest run` (after cove) → exit 0: **58 files, 158/158
+  passed**, coverage **100%** (statements 196/196, branches 40/40, functions
+  122/122, lines 186/186)
+- Full `npm run build` → exit 0 (all 11 apps static export)
+- `npm run spec:validate` → **11 passed, 0 failed**
+- `grep -ri colorlib apps/cove/` → 0 matches (exit 1, no matches)
 
 Iteration 10 — `lagoon` (2026-12-11), all run for real:
 
@@ -168,9 +184,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 18 → React name `cove`
-2. Colorlib Error 404 19 → React name `nova`
-3. Colorlib Error 404 2 → React name `sky`
+1. Colorlib Error 404 19 → React name `nova`
+2. Colorlib Error 404 2 → React name `sky`
+3. Colorlib Error 404 20 → React name `azure`
 
 ## Open decisions
 

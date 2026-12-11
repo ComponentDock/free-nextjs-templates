@@ -57,13 +57,13 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 10 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`,
-  `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`).
+- **Checklist:** 11 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`,
+  `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
   `apps/orbit` (iteration 3), `apps/vista` (iteration 4), `apps/tears`
   (iteration 5), `apps/blaze` (iteration 6), `apps/cloud` (iteration 7),
   `apps/flick` (iteration 8), `apps/scarlet` (iteration 9), `apps/lagoon`
-  (iteration 10).
+  (iteration 10), `apps/cove` (iteration 11).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
