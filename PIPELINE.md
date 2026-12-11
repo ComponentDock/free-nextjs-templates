@@ -5,18 +5,37 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 14
-- **Current template:** `azure` — DONE (Colorlib Error 404 20, React
-  reference `/root/free-react-templates/apps/azure`), spec at
-  `openspec/specs/template-azure/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 15
+- **Current template:** `slice` — DONE (Colorlib Error 404 3, React
+  reference `/root/free-react-templates/apps/slice`), spec at
+  `openspec/specs/template-slice/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 14):** see below
+- **Last gates (iteration 15):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 3 → `slice`) and implement it spec-first, porting
+  (Colorlib Error 404 4 → `punch`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 15 — `slice` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh slice` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/slice` → 5 test files, 11/11 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (slice) → exit 0, `apps/slice/out/index.html` produced and
+    linking the Cabin + Montserrat Google Fonts stylesheet `Cabin:wght@400;700&family=Montserrat:wght@900`
+    (verified by grep)
+- Full repo `npx vitest run` (after slice) → exit 0: **78 files, 204/204
+  passed**, coverage **100%** (statements 264/264, branches 48/48, functions
+  166/166, lines 250/250; 1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 15 apps static export, 15 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **15 passed, 0 failed**
+- `grep -ri colorlib apps/slice/` (excluding build output) → 0 matches (exit 1)
 
 Iteration 14 — `azure` (2026-12-11), all run for real:
 
@@ -238,9 +257,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 3 → React name `slice`
-2. Colorlib Error 404 4 → React name `punch`
-3. Colorlib Error 404 5 → React name `query`
+1. Colorlib Error 404 4 → React name `punch`
+2. Colorlib Error 404 5 → React name `query`
+3. Colorlib Error 404 6 → React name `glitch`
 
 ## Open decisions
 
