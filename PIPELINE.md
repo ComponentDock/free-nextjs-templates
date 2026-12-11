@@ -5,20 +5,64 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 28
-- **Current template:** `canter` — DONE (Horse Club, React
-  reference `/root/free-react-templates/apps/canter`), spec at
-  `openspec/specs/template-canter/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (both occurrences — Horse Club is listed in the Animal and Business
+- **Iteration:** 29
+- **Current template:** `snoutly` — DONE (Leopet, React
+  reference `/root/free-react-templates/apps/snoutly`), spec at
+  `openspec/specs/template-snoutly/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (both occurrences — Leopet is listed in the Animal and Bootstrap
   categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 28):** see below
+- **Last gates (iteration 29):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Leopet → `snoutly`) and implement it spec-first, porting
+  (Pawpal → `groomly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 29 — `snoutly` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh snoutly` → exit 0 (`==> OK: snoutly passed the
+  per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/snoutly` (coverage gate) → **9 test files, 11/11
+    passed**; coverage **100%** statements 37/37, branches 2/2,
+    functions 22/22, lines 36/36 (10 files fully covered, 0 with missing
+    coverage)
+  - `next build` (snoutly) → exit 0, `apps/snoutly/out/index.html` produced
+    with the Quicksand Google Fonts stylesheet
+    (`Quicksand:wght@400;500;600;700`, grep-verified), the title "Snoutly —
+    Pet Care Website Template", the "Give your pet Best Care" hero copy, the
+    seeded picsum hero (`snoutly-hero/1600/800`) and the componentdock.com
+    footer credit (all grep-verified); no source-site name in the export
+    (grep → 0 matches)
+- Full repo `npx vitest run` (after snoutly) → exit 0: **204 files,
+  449/449 passed**, coverage **100%** (statements 806/806, branches 120/120,
+  functions 491/491, lines 768/768; 227 files fully covered, 1 pre-existing
+  empty file skipped)
+- Full `npm run build` → exit 0 (29 apps static export, 29 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **29 passed, 0 failed**
+- `grep -ri colorlib apps/snoutly/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/snoutly/out/index.html`
+  → 0
+- Note: `Leopet` appears twice in `TEMPLATES.md` (Animal, Bootstrap) — both
+  lines were claimed `[~]` and flipped `[x]`, so the checklist shows 35
+  checked lines for 29 unique templates (Doglife ×3, Dogger ×2, Farmie ×2,
+  Horse Club ×2, Leopet ×2), 0 `[~]`, 2893 `[ ]`, total 2928.
+- Note: the two stateful components (Navbar, Footer) are `'use client'`;
+  everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+- Note: Quicksand 400–700 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest. No zod in this app — the newsletter form keeps
+  the React app's HTML5 `required` pattern.
+- Note: the `tel:` hrefs keep reference values verbatim
+  (`tel:+02213256365` in Navbar, `tel:+109****3669` masked in the React
+  source) — visible texts "+02 213 - 256 (365)" and "10 983 456 3669".
 
 Iteration 28 — `canter` (2026-12-11), all run for real:
 
@@ -603,9 +647,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Leopet → React name `snoutly`
-2. Pawpal → React name `groomly`
-3. Petcare → React name `pawly`
+1. Pawpal → React name `groomly`
+2. Petcare → React name `pawly`
+3. Petsitting → React name `pawstay`
 
 ## Open decisions
 
