@@ -57,9 +57,10 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 20 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`,
+- **Checklist:** 21 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`,
   `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`,
-  `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`).
+  `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`,
+  `diamond`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -70,5 +71,5 @@ verification gates, self-review). Supporting docs:
   `apps/sky` (iteration 13), `apps/azure` (iteration 14), `apps/slice`
   (iteration 15), `apps/punch` (iteration 16), `apps/query` (iteration 17),
   `apps/glitch` (iteration 18), `apps/pop` (iteration 19), `apps/glow`
-  (iteration 20).
+  (iteration 20), `apps/diamond` (iteration 21).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
