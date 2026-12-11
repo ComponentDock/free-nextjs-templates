@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Wagly brand amber — from the reference design (css/style.css):
+     section sub headings, footer links, navbar brand span (#ffc107). */
+  --color-brand: #ffc107;
+
+  /* Amber hover fill for the primary blog button (#ffce3a). */
+  --color-brand-hover: #ffce3a;
+
+  /* Light section background — team area (bg-light #f8f9fa). */
+  --color-paper: #f8f9fa;
+
+  /* Navbar and footer background (#262626). */
+  --color-night: #262626;
+
+  /* Original font: "Open Sans" via Google Fonts (loaded in layout.tsx). */
+  --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}

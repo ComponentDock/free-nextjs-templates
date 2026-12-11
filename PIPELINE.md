@@ -5,19 +5,44 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 23
-- **Current template:** `pawcare` — DONE (Anipat, React
-  reference `/root/free-react-templates/apps/pawcare`), spec at
-  `openspec/specs/template-pawcare/spec.md`, `TEMPLATES.md` line flipped
+- **Iteration:** 24
+- **Current template:** `wagly` — DONE (Breed, React
+  reference `/root/free-react-templates/apps/wagly`), spec at
+  `openspec/specs/template-wagly/spec.md`, `TEMPLATES.md` line flipped
   `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 23):** see below
+- **Last gates (iteration 24):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Breed → `wagly`) and implement it spec-first, porting
+  (Dogger → `barkly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 24 — `wagly` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh wagly` → exit 0 (tsc + eslint + coverage
+  gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/wagly` → 9 test files, 18/18 passed;
+    coverage 100% statements 41/41, branches 4/4, functions 26/26,
+    lines 39/39 (10 files fully covered)
+  - `next build` (wagly) → exit 0, `apps/wagly/out/index.html`
+    produced with the Open Sans Google Fonts stylesheet
+    (`Open+Sans:wght@300;400;600;700`, grep-verified), the title
+    "Wagly — Dog Breed Template", the "We Love Pets" hero copy and the
+    componentdock.com footer credit (all grep-verified); no
+    source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after wagly) → exit 0: **139 files,
+  316/316 passed**, coverage **100%** (statements 467/467, branches 68/68,
+  functions 299/299, lines 443/443)
+- Full `npm run build` → exit 0 (24 apps static export, 24 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **24 passed, 0 failed**
+- `grep -ri colorlib apps/wagly` (excluding `out/`, `.next/`) →
+  0 matches
 
 Iteration 23 — `pawcare` (2026-12-11), all run for real:
 
@@ -437,9 +462,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Breed → React name `wagly`
-2. Dogger → React name `barkly`
-3. Doglife → React name `houndly`
+1. Dogger → React name `barkly`
+2. Doglife → React name `houndly`
+3. Farmie → React name `harvest`
 
 ## Open decisions
 
