@@ -5,18 +5,39 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 18
-- **Current template:** `glitch` — DONE (Colorlib Error 404 6, React
-  reference `/root/free-react-templates/apps/glitch`), spec at
-  `openspec/specs/template-glitch/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 19
+- **Current template:** `pop` — DONE (Colorlib Error 404 7, React
+  reference `/root/free-react-templates/apps/pop`), spec at
+  `openspec/specs/template-pop/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 18):** see below
+- **Last gates (iteration 19):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 7 → `pop`) and implement it spec-first, porting
+  (Colorlib Error 404 8 → `glow`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 19 — `pop` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh pop` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/pop` → 5 test files, 10/10 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (pop) → exit 0, `apps/pop/out/index.html` produced and
+    linking the Fredoka One + Raleway Google Fonts stylesheet
+    `Fredoka+One&family=Raleway:wght@400;700` (verified by grep); the
+    "Oops, The Page you are looking for can't be found!" copy present
+- Full repo `npx vitest run` (after pop) → exit 0: **98 files, 245/245
+  passed**, coverage **100%** (statements 332/332, branches 56/56, functions
+  210/210, lines 314/314; 1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 19 apps static export, 19 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **19 passed, 0 failed**
+- `grep -ril colorlib apps/` (excluding `out/`, `.next/`, `node_modules/`) →
+  0 matches (exit 1)
 
 Iteration 18 — `glitch` (2026-12-11), all run for real:
 
@@ -316,9 +337,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 7 → React name `pop`
-2. Colorlib Error 404 8 → React name `glow`
-3. Colorlib Error 404 9 → React name `diamond`
+1. Colorlib Error 404 8 → React name `glow`
+2. Colorlib Error 404 9 → React name `diamond`
+3. Animal Shelter → React name `furhaven`
 
 ## Open decisions
 

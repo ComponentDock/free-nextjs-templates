@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Pop brand pink — from the reference design (css/style.css): the "404"
+     display and the "Search" button background (#ff508e). */
+  --color-brand: #ff508e;
+
+  /* Accent teal — the "Return To Homepage" link and arrow (#39b1cb). */
+  --color-accent: #39b1cb;
+
+  /* Text and input colors from the original stylesheet. */
+  --color-ink: #222;
+  --color-frost: #f8fafb;
+
+  /* Original fonts: "Fredoka One" for the display and "Raleway"
+     (weights 400/700) for everything else, via Google Fonts
+     (linked in src/app/layout.tsx). */
+  --font-sans: 'Raleway', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Fredoka One', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
