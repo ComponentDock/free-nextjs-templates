@@ -5,18 +5,36 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 12
-- **Current template:** `nova` — DONE (Colorlib Error 404 19, React
-  reference `/root/free-react-templates/apps/nova`), spec at
-  `openspec/specs/template-nova/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 13
+- **Current template:** `sky` — DONE (Colorlib Error 404 2, React
+  reference `/root/free-react-templates/apps/sky`), spec at
+  `openspec/specs/template-sky/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 12):** see below
+- **Last gates (iteration 13):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 2 → `sky`) and implement it spec-first, porting
+  (Colorlib Error 404 20 → `azure`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 13 — `sky` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh sky` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/sky` → 5 test files, 12/12 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (sky) → exit 0, `apps/sky/out/index.html` produced and
+    linking the Roboto Google Fonts stylesheet (verified by grep)
+- Full repo `npx vitest run` (after sky) → exit 0: **68 files, 181/181
+  passed**, coverage **100%** (statements 230/230, branches 44/44, functions
+  144/144, lines 218/218)
+- Full `npm run build` → exit 0 (all 13 apps static export, 13 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **13 passed, 0 failed**
+- `grep -ri colorlib apps/sky/` (excluding build output) → 0 matches
 
 Iteration 12 — `nova` (2026-12-11), all run for real:
 
@@ -201,9 +219,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 2 → React name `sky`
-2. Colorlib Error 404 20 → React name `azure`
-3. Colorlib Error 404 3 → React name `slice`
+1. Colorlib Error 404 20 → React name `azure`
+2. Colorlib Error 404 3 → React name `slice`
+3. Colorlib Error 404 4 → React name `punch`
 
 ## Open decisions
 
