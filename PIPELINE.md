@@ -5,20 +5,52 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 25
-- **Current template:** `barkly` — DONE (Dogger, React
-  reference `/root/free-react-templates/apps/barkly`), spec at
-  `openspec/specs/template-barkly/spec.md`, `TEMPLATES.md` line flipped
-  `[x]` (both occurrences — Dogger is listed in the Animal and One Page
-  categories, mirroring the React repo's checklist).
+- **Iteration:** 26
+- **Current template:** `houndly` — DONE (Doglife, React
+  reference `/root/free-react-templates/apps/houndly`), spec at
+  `openspec/specs/template-houndly/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (all three occurrences — Doglife is listed in the Animal, Business
+  and One Page categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 25):** see below
+- **Last gates (iteration 26):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Doglife → `houndly`) and implement it spec-first, porting
+  (Farmie → `harvest`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 26 — `houndly` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh houndly` → exit 0 (tsc + eslint + coverage
+  gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/houndly` → 13 test files, 29/29 passed;
+    coverage 100% statements 77/77, branches 12/12, functions 43/43,
+    lines 74/74 (14 files fully covered, 0 with missing coverage)
+  - `next build` (houndly) → exit 0, `apps/houndly/out/index.html` produced
+    with the Open Sans + Vollkorn Google Fonts stylesheet
+    (`Open+Sans:wght@300;400;600;700;800` and `Vollkorn:ital@0;1`,
+    grep-verified), the title "Houndly — Dog Care Website Template",
+    the "We Love / Dogs" hero copy, "Welcome To Our Website", the seeded
+    picsum hero (`houndly-hero/640/520`) and the componentdock.com footer
+    credit (all grep-verified); no source-site name in the export
+    (grep → 0 matches)
+- Full repo `npx vitest run` (after houndly) → exit 0: **167 files,
+  378/378 passed**, coverage **100%** (statements 625/625, branches 94/94,
+  functions 388/388, lines 595/595)
+- Full `npm run build` → exit 0 (26 apps static export, 26 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **26 passed, 0 failed**
+- `grep -ri colorlib apps/` (excluding `out/`, `.next/`, `node_modules/`) →
+  0 matches
+- Note: `Doglife` appears three times in `TEMPLATES.md` (Animal, Business,
+  One Page) — all three lines were claimed `[~]` and flipped `[x]`, so the
+  checklist shows 29 checked lines for 28 unique templates.
+- Note: the four stateful components (Navbar, Faq, Contact, Footer) are
+  `'use client'`; everything else is a server component.
 
 Iteration 25 — `barkly` (2026-12-11), all run for real:
 
@@ -493,9 +525,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Doglife → React name `houndly`
-2. Farmie → React name `harvest`
-3. Horse Club → React name `canter`
+1. Farmie → React name `harvest`
+2. Horse Club → React name `canter`
+3. Leopet → React name `snoutly`
 
 ## Open decisions
 
