@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Nova brand coral — measured from the reference stylesheet
+     (css/style.css): "Return to homepage" link color and gradient end
+     (#ff6f68); gradient start is #ffa34f (orange). */
+  --color-brand: #ff6f68;
+  --color-flame: #ffa34f;
+
+  /* Original font: "Kanit" (weight 200) via Google Fonts (linked in
+     src/app/layout.tsx). */
+  --font-sans: 'Kanit', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
