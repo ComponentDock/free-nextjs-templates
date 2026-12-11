@@ -5,19 +5,49 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 22
-- **Current template:** `furhaven` — DONE (Animal Shelter, React
-  reference `/root/free-react-templates/apps/furhaven`), spec at
-  `openspec/specs/template-furhaven/spec.md`, `TEMPLATES.md` line flipped
+- **Iteration:** 23
+- **Current template:** `pawcare` — DONE (Anipat, React
+  reference `/root/free-react-templates/apps/pawcare`), spec at
+  `openspec/specs/template-pawcare/spec.md`, `TEMPLATES.md` line flipped
   `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 22):** see below
+- **Last gates (iteration 23):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Anipat → `pawcare`) and implement it spec-first, porting
+  (Breed → `wagly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 23 — `pawcare` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh pawcare` → exit 0 (tsc + eslint + coverage
+  gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/pawcare` → 10 test files, 14/14 passed;
+    coverage 100% statements 30/30, branches 2/2, functions 20/20,
+    lines 29/29 (11 files fully covered)
+  - `next build` (pawcare) → exit 0, `apps/pawcare/out/index.html`
+    produced with the Poppins 300/400/500/600/700 Google Fonts stylesheet
+    (`Poppins:wght@300;400;500;600;700`, grep-verified), the title
+    "Pawcare — Pet Care Template", the "We Care Your Pets" hero copy and
+    the componentdock.com footer credit (all grep-verified); no
+    source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after pawcare) → exit 0: **130 files,
+  298/298 passed**, coverage **100%** (statements 426/426, branches 64/64,
+  functions 273/273, lines 404/404)
+- Full `npm run build` → exit 0 (23 apps static export, 23 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **23 passed, 0 failed**
+- `grep -ri colorlib apps/pawcare` (excluding `out/`, `.next/`) →
+  0 matches
+- Note: the React reference's `bg-night` class has no matching theme token
+  (its deployed demo renders the CTA band + footer transparent, white
+  headings on white); the Next spec pins `--color-night: #1e1c27` so those
+  dark bands render as designed — documented in the spec's recreation
+  decisions.
 
 Iteration 22 — `furhaven` (2026-12-11), all run for real:
 
@@ -407,9 +437,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Anipat → React name `pawcare`
-2. Breed → React name `wagly`
-3. Dogger → React name `barkly`
+1. Breed → React name `wagly`
+2. Dogger → React name `barkly`
+3. Doglife → React name `houndly`
 
 ## Open decisions
 

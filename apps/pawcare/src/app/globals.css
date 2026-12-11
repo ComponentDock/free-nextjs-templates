@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Pawcare brand red-orange — from the reference design (css/style.css):
+     the .boxed-btn outline, its hover fill, and accent colors (#ff3500). */
+  --color-brand: #ff3500;
+
+  /* Light section background — services and testimonials areas (#f9f9ff). */
+  --color-paper: #f9f9ff;
+
+  /* Icon chip background — lavender (#f0e9ff). */
+  --color-lavender: #f0e9ff;
+
+  /* Heading / dark text (#222222). */
+  --color-ink: #222222;
+
+  /* Body text gray (#999999). */
+  --color-mist: #999999;
+
+  /* Dark band behind the support CTA and the footer. The reference
+     markup uses a `bg-night` class; this token pins the night surface
+     it names so the white footer/CTA headings sit on a dark band. */
+  --color-night: #1e1c27;
+
+  /* Original font: "Poppins" (weights 300/400/500/600/700) via Google
+     Fonts (linked in src/app/layout.tsx). */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
