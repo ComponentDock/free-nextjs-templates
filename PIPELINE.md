@@ -5,20 +5,57 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 26
-- **Current template:** `houndly` — DONE (Doglife, React
-  reference `/root/free-react-templates/apps/houndly`), spec at
-  `openspec/specs/template-houndly/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (all three occurrences — Doglife is listed in the Animal, Business
-  and One Page categories, mirroring the React repo's checklist).
+- **Iteration:** 27
+- **Current template:** `harvest` — DONE (Farmie, React
+  reference `/root/free-react-templates/apps/harvest`), spec at
+  `openspec/specs/template-harvest/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (both occurrences — Farmie is listed in the Animal and Business
+  categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 26):** see below
+- **Last gates (iteration 27):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Farmie → `harvest`) and implement it spec-first, porting
+  (Horse Club → `canter`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 27 — `harvest` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh harvest` → exit 0 (tsc + eslint + coverage
+  gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/harvest` → 16 test files, 33/33 passed;
+    coverage 100% statements 70/70, branches 6/6, functions 43/43,
+    lines 67/67 (17 files fully covered, 0 with missing coverage)
+  - `next build` (harvest) → exit 0, `apps/harvest/out/index.html` produced
+    with the Karla Google Fonts stylesheet (`Karla:wght@400;500;600;700;800`,
+    grep-verified), the title "Harvest — Farm & Organic Shop Website
+    Template", the "The hearth of the farm" hero copy, the seeded picsum hero
+    (`harvest-hero`) and the componentdock.com footer credit (all
+    grep-verified); no source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after harvest) → exit 0: **183 files,
+  411/411 passed**, coverage **100%** (statements 695/695, branches 100/100,
+  functions 431/431, lines 662/662; 204 files fully covered, 1 pre-existing
+  empty file skipped)
+- Full `npm run build` → exit 0 (27 apps static export, 27 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **27 passed, 0 failed**
+- `grep -ri colorlib apps/harvest/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/harvest/out/index.html`
+  → 0
+- Note: `Farmie` appears twice in `TEMPLATES.md` (Animal, Business) — both
+  lines were claimed `[~]` and flipped `[x]`, so the checklist shows 31
+  checked lines for 27 unique templates (Doglife ×3, Dogger ×2, Farmie ×2),
+  0 `[~]`, 2897 `[ ]`, total 2928.
+- Note: the three stateful components (Navbar, Newsletter, Contact) are
+  `'use client'`; everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+- Note: the `tel:` href in Contact keeps the reference value verbatim
+  (`tel:+842****9000`, masked in the React source) — visible text is
+  "+84 223 9000".
 
 Iteration 26 — `houndly` (2026-12-11), all run for real:
 
@@ -525,9 +562,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Farmie → React name `harvest`
-2. Horse Club → React name `canter`
-3. Leopet → React name `snoutly`
+1. Horse Club → React name `canter`
+2. Leopet → React name `snoutly`
+3. Pawpal → React name `groomly`
 
 ## Open decisions
 
