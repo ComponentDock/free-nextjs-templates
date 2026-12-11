@@ -5,18 +5,40 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 19
-- **Current template:** `pop` — DONE (Colorlib Error 404 7, React
-  reference `/root/free-react-templates/apps/pop`), spec at
-  `openspec/specs/template-pop/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 20
+- **Current template:** `glow` — DONE (Colorlib Error 404 8, React
+  reference `/root/free-react-templates/apps/glow`), spec at
+  `openspec/specs/template-glow/spec.md`, `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 19):** see below
+- **Last gates (iteration 20):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Colorlib Error 404 8 → `glow`) and implement it spec-first, porting
+  (Colorlib Error 404 9 → `diamond`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 20 — `glow` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh glow` → exit 0 (tsc + eslint + coverage gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/glow` → 5 test files, 10/10 passed; coverage 100%
+    statements 17/17, branches 2/2, functions 11/11, lines 16/16
+  - `next build` (glow) → exit 0, `apps/glow/out/index.html` produced and
+    linking the Josefin Sans 400/700 Google Fonts stylesheet
+    `Josefin+Sans:wght@400;700` (verified by grep); the "might have been
+    removed had its name changed" copy and the "Glow — Error Page Template"
+    title present (grep-verified); no "colorlib" in the export
+- Full repo `npx vitest run` (after glow) → exit 0: **103 files, 255/255
+  passed**, coverage **100%** (statements 349/349, branches 58/58, functions
+  221/221, lines 330/330; 1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 20 apps static export, 20 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **20 passed, 0 failed**
+- `grep -ril colorlib apps/` (excluding `out/`, `.next/`, `node_modules/`) →
+  0 matches (exit 1)
 
 Iteration 19 — `pop` (2026-12-11), all run for real:
 
@@ -337,9 +359,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Error 404 8 → React name `glow`
-2. Colorlib Error 404 9 → React name `diamond`
-3. Animal Shelter → React name `furhaven`
+1. Colorlib Error 404 9 → React name `diamond`
+2. Animal Shelter → React name `furhaven`
+3. Anipat → React name `pawcare`
 
 ## Open decisions
 
