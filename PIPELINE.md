@@ -5,20 +5,61 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 27
-- **Current template:** `harvest` — DONE (Farmie, React
-  reference `/root/free-react-templates/apps/harvest`), spec at
-  `openspec/specs/template-harvest/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (both occurrences — Farmie is listed in the Animal and Business
+- **Iteration:** 28
+- **Current template:** `canter` — DONE (Horse Club, React
+  reference `/root/free-react-templates/apps/canter`), spec at
+  `openspec/specs/template-canter/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (both occurrences — Horse Club is listed in the Animal and Business
   categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 27):** see below
+- **Last gates (iteration 28):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Horse Club → `canter`) and implement it spec-first, porting
+  (Leopet → `snoutly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 28 — `canter` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh canter` → exit 0 (`==> OK: canter passed the
+  per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/canter` (coverage gate) → **12 test files, 27/27
+    passed**; coverage **100%** statements 74/74, branches 18/18,
+    functions 38/38, lines 70/70 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (canter) → exit 0, `apps/canter/out/index.html` produced
+    with the Poppins Google Fonts stylesheet (`Poppins:wght@300;400;500;600;700`,
+    grep-verified), the title "Canter — Equestrian Club Website Template",
+    the "Inter relation Between Horse &amp; Rider" hero copy, the seeded
+    picsum hero (`canter-hero`) and the componentdock.com footer credit
+    (all grep-verified); no source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after canter) → exit 0: **195 files,
+  438/438 passed**, coverage **100%** (statements 769/769, branches 118/118,
+  functions 469/469, lines 732/732; 217 files fully covered, 1 pre-existing
+  empty file skipped)
+- Full `npm run build` → exit 0 (28 apps static export, 28 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **28 passed, 0 failed**
+- `grep -ri colorlib apps/canter/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/canter/out/index.html`
+  → 0
+- Note: `Horse Club` appears twice in `TEMPLATES.md` (Animal, Business) —
+  both lines were claimed `[~]` and flipped `[x]`, so the checklist shows
+  33 checked lines for 28 unique templates (Doglife ×3, Dogger ×2,
+  Farmie ×2, Horse Club ×2), 0 `[~]`, 2895 `[ ]`, total 2928.
+- Note: the four stateful components (Navbar, AboutVideo, Booking, Footer)
+  are `'use client'`; everything else is a server component. `Footer`
+  renders `new Date().getFullYear()` (build-time year under static export).
+- Note: `zod` 4.6.7 is the first dependency in this repo to use zod — the
+  Booking form ports the React app's validation verbatim, with zod 4's
+  `z.flattenError()` instead of the v3 `.flatten()` API.
+- Note: the `tel:` href keeps the reference value verbatim
+  (`tel:+880****8439`, masked in the React source) — visible text is
+  "+880 123 12 658 439".
 
 Iteration 27 — `harvest` (2026-12-11), all run for real:
 
@@ -562,9 +603,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Horse Club → React name `canter`
-2. Leopet → React name `snoutly`
-3. Pawpal → React name `groomly`
+1. Leopet → React name `snoutly`
+2. Pawpal → React name `groomly`
+3. Petcare → React name `pawly`
 
 ## Open decisions
 
