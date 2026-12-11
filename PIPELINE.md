@@ -5,19 +5,50 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 24
-- **Current template:** `wagly` — DONE (Breed, React
-  reference `/root/free-react-templates/apps/wagly`), spec at
-  `openspec/specs/template-wagly/spec.md`, `TEMPLATES.md` line flipped
-  `[x]`.
+- **Iteration:** 25
+- **Current template:** `barkly` — DONE (Dogger, React
+  reference `/root/free-react-templates/apps/barkly`), spec at
+  `openspec/specs/template-barkly/spec.md`, `TEMPLATES.md` line flipped
+  `[x]` (both occurrences — Dogger is listed in the Animal and One Page
+  categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 24):** see below
+- **Last gates (iteration 25):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Dogger → `barkly`) and implement it spec-first, porting
+  (Doglife → `houndly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 25 — `barkly` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh barkly` → exit 0 (tsc + eslint + coverage
+  gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/barkly` → 15 test files, 33/33 passed;
+    coverage 100% statements 81/81, branches 14/14, functions 46/46,
+    lines 78/78 (16 files fully covered, 0 with missing coverage)
+  - `next build` (barkly) → exit 0, `apps/barkly/out/index.html` produced
+    with the Open Sans + Vollkorn Google Fonts stylesheet
+    (`Open+Sans:wght@300;400;600;700;800` and `Vollkorn:ital@0;1`,
+    grep-verified), the title "Barkly — Dog Care Template", the
+    "We Care For / Your Dog" hero copy, "Welcome to Barkly Pet Care", the
+    seeded picsum hero image and the componentdock.com footer credit (all
+    grep-verified); no source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after barkly) → exit 0: **154 files,
+  349/349 passed**, coverage **100%** (statements 548/548, branches 82/82,
+  functions 345/345, lines 521/521; 173 files fully covered, 1 pre-existing
+  empty file skipped)
+- Full `npm run build` → exit 0 (25 apps static export, 25 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **25 passed, 0 failed**
+- `grep -ri colorlib apps/` (excluding `out/`, `.next/`, `node_modules/`) →
+  0 matches
+- Note: `Dogger` appears twice in `TEMPLATES.md` (Animal + One Page) —
+  both lines were claimed `[~]` and flipped `[x]`, so the checklist shows
+  26 checked lines for 25 unique templates.
 
 Iteration 24 — `wagly` (2026-12-11), all run for real:
 
@@ -462,9 +493,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Dogger → React name `barkly`
-2. Doglife → React name `houndly`
-3. Farmie → React name `harvest`
+1. Doglife → React name `houndly`
+2. Farmie → React name `harvest`
+3. Horse Club → React name `canter`
 
 ## Open decisions
 

@@ -57,10 +57,11 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 24 / 2928 marked in `TEMPLATES.md` (`drift`, `orbit`, `expando`,
-  `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`,
-  `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`,
-  `diamond`, `furhaven`, `pawcare`, `wagly`).
+- **Checklist:** 25 / 2928 marked in `TEMPLATES.md` (26 checked lines — `Dogger`
+  is listed in both the Animal and One Page categories) (`drift`, `orbit`,
+  `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
+  `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
+  `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -72,5 +73,6 @@ verification gates, self-review). Supporting docs:
   (iteration 15), `apps/punch` (iteration 16), `apps/query` (iteration 17),
   `apps/glitch` (iteration 18), `apps/pop` (iteration 19), `apps/glow`
   (iteration 20), `apps/diamond` (iteration 21), `apps/furhaven`
-  (iteration 22), `apps/pawcare` (iteration 23), `apps/wagly` (iteration 24).
+  (iteration 22), `apps/pawcare` (iteration 23), `apps/wagly` (iteration 24),
+  `apps/barkly` (iteration 25).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
