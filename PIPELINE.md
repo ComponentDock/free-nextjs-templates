@@ -5,18 +5,44 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 21
-- **Current template:** `diamond` — DONE (Colorlib Error 404 9, React
-  reference `/root/free-react-templates/apps/diamond`), spec at
-  `openspec/specs/template-diamond/spec.md`, `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 22
+- **Current template:** `furhaven` — DONE (Animal Shelter, React
+  reference `/root/free-react-templates/apps/furhaven`), spec at
+  `openspec/specs/template-furhaven/spec.md`, `TEMPLATES.md` line flipped
+  `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 21):** see below
+- **Last gates (iteration 22):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Animal Shelter → `furhaven`) and implement it spec-first, porting
+  (Anipat → `pawcare`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 22 — `furhaven` (2026-12-11), all run for real:
+
+- `bash scripts/verify-app.sh furhaven` → exit 0 (tsc + eslint + coverage
+  gate + build)
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/furhaven` → 12 test files, 17/17 passed;
+    coverage 100% statements 30/30, branches 2/2, functions 21/21,
+    lines 29/29 (13 files fully covered)
+  - `next build` (furhaven) → exit 0, `apps/furhaven/out/index.html`
+    produced with the Poppins 300/400/500/600 Google Fonts stylesheet
+    (`Poppins:wght@300;400;500;600`, grep-verified), the title
+    "Furhaven — Pet Adoption Template", the "Adopt Us. We need your help."
+    banner copy and the componentdock.com footer credit (all
+    grep-verified); no source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after furhaven) → exit 0: **120 files,
+  284/284 passed**, coverage **100%** (statements 396/396, branches 62/62,
+  functions 253/253, lines 375/375; 1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (all 22 apps static export, 22 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npm run spec:validate` → **22 passed, 0 failed**
+- `grep -ri colorlib apps/furhaven` (excluding `out/`, `.next/`) →
+  0 matches (exit 1)
 
 Iteration 21 — `diamond` (2026-12-11), all run for real:
 
@@ -381,9 +407,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Animal Shelter → React name `furhaven`
-2. Anipat → React name `pawcare`
-3. Breed → React name `wagly`
+1. Anipat → React name `pawcare`
+2. Breed → React name `wagly`
+3. Dogger → React name `barkly`
 
 ## Open decisions
 
