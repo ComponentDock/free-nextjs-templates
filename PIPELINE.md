@@ -5,19 +5,67 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 43
-- **Current template:** `strive` — DONE (Bold, React
-  reference `/root/free-react-templates/apps/strive`), spec at
-  `openspec/specs/template-strive/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Bold appears twice — App Landing Page, Landing Page).
+- **Iteration:** 44
+- **Current template:** `bundle` — DONE (Bulkapp, React
+  reference `/root/free-react-templates/apps/bundle`), spec at
+  `openspec/specs/template-bundle/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Bulkapp appears three times — App Landing Page, Bootstrap,
+  Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 43):** see below
+- **Last gates (iteration 44):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Bulkapp → `bundle`) and implement it spec-first, porting
+  (Chimper → `craftora`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 44 — `bundle` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh bundle` → exit 0 (`==> OK: bundle passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/bundle` (coverage gate) → **12 test files, 18/18
+    passed**; coverage **100%** statements 47/47, branches 4/4,
+    functions 29/29, lines 46/46 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (bundle) → exit 0, `apps/bundle/out/index.html` produced
+    with the Open Sans + Roboto Google Fonts stylesheet
+    (`Open+Sans:wght@400;600;700` and `Roboto:wght@400;500;700`,
+    grep-verified), the title "Bundle — App Landing Template", the "The
+    Best App in the Universe" hero copy, the seeded picsum image families
+    (`bundle-phone`, `bundle-shot-1`, `bundle-ig-6`, `bundle-news-3`) and
+    the componentdock.com footer credit (all grep-verified); no
+    source-site name in the export (`grep -ci colorlib` → 0)
+- Full repo `npx vitest run` (after bundle) → exit 0: **395 files,
+  772/772 passed**, coverage **100%** (statements 1792/1792, branches
+  397/397, functions 1028/1028, lines 1712/1712; 438 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (44 apps static export, 44 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **44 passed, 0 failed**
+  (`✓ spec/template-bundle`); `npx prettier --check` on `apps/bundle` +
+  spec → clean (after `prettier --write` on the generated
+  `next-env.d.ts` and the spec)
+- `grep -ri -e colorlib apps/bundle` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches (exit 1)
+- Note: TEMPLATES.md shows **65 checked lines / 44 unique templates, 0
+  `[~]`, 2863 `[ ]`, total 2928** (Bulkapp appears three times).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter `onSubmit`); everything else is a server component.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export).
+- Note: Open Sans 400/600/700 + Roboto 400/500/700 load from Google Fonts
+  via `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: no zod — the newsletter form keeps the React app's controlled
+  input + preventDefault-on-submit behaviour verbatim.
+- Note: the React spec's two unchecked checklist items (Footer, Page
+  composition) are checked in the Next spec — both have scenario coverage
+  and passing tests here.
 
 Iteration 43 — `strive` (2026-12-12), all run for real:
 
@@ -1299,9 +1347,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Bulkapp → React name `bundle`
-2. Chimper → React name `craftora`
-3. Colid → React name `pitchly`
+1. Chimper → React name `craftora`
+2. Colid → React name `pitchly`
+3. Commons → React name `veranda`
 
 ## Open decisions
 
