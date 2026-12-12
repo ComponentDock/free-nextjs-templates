@@ -5,19 +5,63 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 42
-- **Current template:** `tandem` — DONE (Appy, React
-  reference `/root/free-react-templates/apps/tandem`), spec at
-  `openspec/specs/template-tandem/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Appy appears three times — App Landing Page, Bootstrap, Business).
+- **Iteration:** 43
+- **Current template:** `strive` — DONE (Bold, React
+  reference `/root/free-react-templates/apps/strive`), spec at
+  `openspec/specs/template-strive/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Bold appears twice — App Landing Page, Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 42):** see below
+- **Last gates (iteration 43):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Bold → `strive`) and implement it spec-first, porting
+  (Bulkapp → `bundle`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 43 — `strive` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh strive` → exit 0 (`==> OK: strive passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/strive` (coverage gate) → **10 test files, 15/15
+    passed**; coverage **100%** statements 46/46, branches 10/10,
+    functions 25/25, lines 44/44 (11 files fully covered, 0 with missing
+    coverage)
+  - `next build` (strive) → exit 0, `apps/strive/out/index.html` produced
+    with the Raleway Google Fonts stylesheet
+    (`Raleway:wght@400;500;600;700;800`, grep-verified), the title
+    "Strive — App Landing Template", the "Another cool free template from
+    Component Dock" hero copy, the seeded picsum image families
+    (`strive-hero`, `strive-feature-1..3`, `strive-customer`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ri colorlib apps/strive` → 0 matches)
+- Full repo `npx vitest run` (after strive) → exit 0: **383 files,
+  754/754 passed**, coverage **100%** (statements 1745/1745, branches
+  393/393, functions 999/999, lines 1666/1666; 425 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (43 apps static export, 43 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **43 passed, 0 failed**
+  (`✓ spec/template-strive`); `npx prettier --check` on `apps/strive` +
+  spec + README + TEMPLATES.md + PIPELINE.md → clean
+- `grep -ri -e colorlib apps/strive` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches (exit 1)
+- Note: TEMPLATES.md shows **62 checked lines / 43 unique templates, 0
+  `[~]`, 2866 `[ ]`, total 2928** (Bold appears twice).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  ContactForm); everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+- Note: Raleway 400–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod — the contact form keeps the React app's controlled input +
+  clear-on-submit behaviour verbatim.
+- Note: `Terms &amp; Conditions` renders as `Terms & Conditions` (JSX
+  entity, matching the React source's `Terms & Conditions` text).
 
 Iteration 42 — `tandem` (2026-12-12), all run for real:
 
@@ -1255,9 +1299,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Bold → React name `strive`
-2. Bulkapp → React name `bundle`
-3. Chimper → React name `craftora`
+1. Bulkapp → React name `bundle`
+2. Chimper → React name `craftora`
+3. Colid → React name `pitchly`
 
 ## Open decisions
 
