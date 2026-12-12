@@ -5,19 +5,59 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 41
-- **Current template:** `takeoff` — DONE (Appson, React
-  reference `/root/free-react-templates/apps/takeoff`), spec at
-  `openspec/specs/template-takeoff/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Appson appears twice — App Landing Page, One Page).
+- **Iteration:** 42
+- **Current template:** `tandem` — DONE (Appy, React
+  reference `/root/free-react-templates/apps/tandem`), spec at
+  `openspec/specs/template-tandem/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Appy appears three times — App Landing Page, Bootstrap, Business).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 41):** see below
+- **Last gates (iteration 42):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Appy → `tandem`) and implement it spec-first, porting
+  (Bold → `strive`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 42 — `tandem` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh tandem` → exit 0 (`==> OK: tandem passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/tandem` (coverage gate) → **15 test files, 21/21
+    passed**; coverage **100%** statements 61/61, branches 10/10,
+    functions 36/36, lines 60/60 (17 files fully covered, 0 with missing
+    coverage)
+  - `next build` (tandem) → exit 0, `apps/tandem/out/index.html` produced
+    with the Open Sans Google Fonts stylesheet
+    (`Open+Sans:wght@400;500;600;700;800`, grep-verified), the title
+    "Tandem — App Landing Template", the "Start your amazing stuff through
+    tandem." hero copy, the seeded picsum image families (`tandem-phone`,
+    `tandem-split-1`, `tandem-screen-1..3`, `tandem-customer`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ci colorlib` → 0)
+- Full repo `npx vitest run` (after tandem) → exit 0: **373 files,
+  739/739 passed**, coverage **100%** (statements 1699/1699, branches
+  383/383, functions 974/974, lines 1622/1622; 414 files fully covered,
+  0 with missing coverage)
+- Full `npm run build` → exit 0 (42 apps static export, 42 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **42 passed, 0 failed**
+  (`✓ spec/template-tandem`); `npx prettier --check apps/tandem` +
+  spec + README + TEMPLATES.md + PIPELINE.md → clean
+- `grep -ri -e colorlib -e appy apps/tandem` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 matches (exit 1)
+- Note: TEMPLATES.md shows **60 checked lines / 42 unique templates, 0
+  `[~]`, 2868 `[ ]`, total 2928** (Appy appears three times).
+- Note: three components are `'use client'` (Navbar dark-mode toggle,
+  FAQ accordion, Footer subscribe form); everything else is a server
+  component. `Footer` renders `new Date().getFullYear()` (build-time
+  year under static export).
+- Note: Open Sans 400–800 loads from Google Fonts via `<link>` tags in
+  the root layout (React 19 hoists them into the head during SSR —
+  verified present in `out/index.html`).
 
 Iteration 41 — `takeoff` (2026-12-12), all run for real:
 
@@ -1215,9 +1255,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Appy → React name `tandem`
-2. Bold → React name `strive`
-3. Bulkapp → React name `bundle`
+1. Bold → React name `strive`
+2. Bulkapp → React name `bundle`
+3. Chimper → React name `craftora`
 
 ## Open decisions
 
