@@ -5,20 +5,67 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 33
-- **Current template:** `vetora` — DONE (Petvet, React
-  reference `/root/free-react-templates/apps/vetora`), spec at
-  `openspec/specs/template-vetora/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (both occurrences — Petvet is listed in the Animal and Business
-  categories, mirroring the React repo's checklist).
+- **Iteration:** 34
+- **Current template:** `vetly` — DONE (Thepetcare, React
+  reference `/root/free-react-templates/apps/vetly`), spec at
+  `openspec/specs/template-vetly/spec.md`, `TEMPLATES.md` line flipped
+  `[x]` (Thepetcare appears once, in the Animal category).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 33):** see below
+- **Last gates (iteration 34):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Thepetcare → `vetly`) and implement it spec-first, porting
+  (Appco → `flowly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 34 — `vetly` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh vetly` → exit 0 (`==> OK: vetly passed the
+  per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/vetly` (coverage gate) → **11 test files, 16/16
+    passed**; coverage **100%** statements 37/37, branches 2/2,
+    functions 23/23, lines 36/36 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (vetly) → exit 0, `apps/vetly/out/index.html` produced
+    with the Fredoka One + DM Sans Google Fonts stylesheet
+    (`Fredoka+One` and `DM+Sans:wght@400;500;700`, grep-verified), the
+    title "Vetly — Animal Care &amp; Donation Website Template", the
+    "Saving Animals Changing Live" hero copy, the "For Emergency care Just
+    Call Us" and "We looking for helping hand" band copy, all five seeded
+    picsum images (`vetly-hero/about/quote/video/volunteer`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after vetly) → exit 0: **262 files,
+  533/533 passed**, coverage **100%** (statements 1054/1054, branches
+  160/160, functions 633/633, lines 1007/1007)
+- Full `npm run build` → exit 0 (34 apps static export, 34 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **34 passed, 0 failed**
+- `grep -ri colorlib apps/vetly/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/vetly/out/index.html`
+  → 0
+- Note: `Thepetcare` appears once in `TEMPLATES.md` — the checklist shows
+  44 checked lines for 34 unique templates (Doglife ×3, Pawpal ×3, Dogger
+  ×2, Farmie ×2, Horse Club ×2, Leopet ×2, Petsitting ×2, Petvet ×2),
+  0 `[~]`, 2884 `[ ]`, total 2928.
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter form); everything else is a server component.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export). No zod — the newsletter keeps the React app's
+  controlled input + clear-on-submit behaviour verbatim.
+- Note: Fredoka One (400) + DM Sans 400/500/700 load from Google Fonts
+  via `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the `tel:` href keeps the reference value verbatim
+  (`tel:+108****3678`, masked in the React source) — visible text is
+  "+10 (89) 837 3678".
+- Note: `--color-sky: #4cd3e3` is defined in `globals.css` for parity
+  with the React stylesheet but unused by any component (same as React).
 
 Iteration 33 — `vetora` (2026-12-12), all run for real:
 
@@ -821,9 +868,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Thepetcare → React name `vetly`
-2. Appco → React name `flowly`
-3. Applab → React name `velocity`
+1. Appco → React name `flowly`
+2. Applab → React name `velocity`
+3. Appli → React name `knotly`
 
 ## Open decisions
 
