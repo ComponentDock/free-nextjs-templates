@@ -5,20 +5,70 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 37
-- **Current template:** `knotly` — DONE (Appli, React
-  reference `/root/free-react-templates/apps/knotly`), spec at
-  `openspec/specs/template-knotly/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Appli appears three times: App Landing Page, Bootstrap, Landing
-  Page).
+- **Iteration:** 38
+- **Current template:** `rocket` — DONE (Appru, React
+  reference `/root/free-react-templates/apps/rocket`), spec at
+  `openspec/specs/template-rocket/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Appru appears three times: App Landing Page, Bootstrap, Startup).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 37):** see below
+- **Last gates (iteration 38):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Appru → `rocket`) and implement it spec-first, porting
+  (Apps → `hatch`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 38 — `rocket` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh rocket` → exit 0 (`==> OK: rocket passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/rocket` (coverage gate) → **13 test files, 17/17
+    passed**; coverage **100%** statements 54/54, branches 4/4,
+    functions 33/33, lines 53/53 (15 files fully covered, 0 with missing
+    coverage)
+  - `next build` (rocket) → exit 0, `apps/rocket/out/index.html` produced
+    with the Poppins + Roboto Google Fonts stylesheet
+    (`Poppins:wght@300;400;500;600;700;800` and `Roboto:wght@400;500;700`,
+    grep-verified), the title "Rocket — App Landing Template", the "App
+    That Suits You Better" hero copy, all seven seeded picsum image
+    families (`rocket-hero`, `rocket-phone`, `rocket-about-1/2`,
+    `rocket-video`, `rocket-screen-1`, `rocket-customer-1`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ci colorlib` → 0, `grep -ci appru` → 0)
+- Full repo `npx vitest run` (after rocket) → exit 0: **313 files,
+  601/601 passed**, coverage **100%** (statements 1250/1250, branches
+  200/200, functions 754/754, lines 1199/1199; 346 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (38 apps static export, 38 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **38 passed, 0 failed**
+  (`✓ spec/template-rocket`); `npx prettier --check apps/rocket` → clean
+  (after `prettier --write` on the generated `next-env.d.ts`)
+- `grep -ri -l -e colorlib -e appru` over `apps/rocket` sources/configs
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files
+- Note: `Appru` appears three times in `TEMPLATES.md` (App Landing Page,
+  Bootstrap, Startup) — all three lines were claimed `[~]` and flipped
+  `[x]`, so the checklist shows 52 checked lines for 38 unique templates
+  (Doglife ×3, Pawpal ×3, Dogger ×2, Farmie ×2, Horse Club ×2, Leopet ×2,
+  Petsitting ×2, Petvet ×2, Appli ×3, Appru ×3), 0 `[~]`, 2876 `[ ]`,
+  total 2928.
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter form); everything else is a server component.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export).
+- Note: Poppins 300–800 + Roboto 400/500/700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them — verified
+  in `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod — the newsletter keeps the React app's controlled input +
+  clear-on-submit behaviour verbatim.
+- Note: the Navbar links `#about` while the about sections are anchored
+  `#about-1`/`#about-2` — kept verbatim from the React reference (its
+  tests only assert the href attribute).
 
 Iteration 37 — `knotly` (2026-12-12), all run for real:
 
@@ -1004,9 +1054,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Appru → React name `rocket`
-2. Apps → React name `hatch`
-3. Circles → React name `closeknit`
+1. Apps → React name `hatch`
+2. Circles → React name `closeknit`
+3. Appson → React name `takeoff`
 
 ## Open decisions
 
