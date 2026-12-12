@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 35 / 2928 marked in `TEMPLATES.md` (45 checked lines — `Dogger`
+- **Checklist:** 36 / 2928 marked in `TEMPLATES.md` (46 checked lines — `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
   Business and One Page categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Leopet` in the Animal and Bootstrap categories,
@@ -69,7 +69,7 @@ verification gates, self-review). Supporting docs:
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
   `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`,
   `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetly`,
-  `flowly`).
+  `flowly`, `velocity`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -86,5 +86,6 @@ verification gates, self-review). Supporting docs:
   (iteration 27), `apps/canter` (iteration 28), `apps/snoutly` (iteration 29),
   `apps/groomly` (iteration 30), `apps/pawly` (iteration 31),
   `apps/pawstay` (iteration 32), `apps/vetora` (iteration 33),
-  `apps/vetly` (iteration 34), `apps/flowly` (iteration 35).
+  `apps/vetly` (iteration 34), `apps/flowly` (iteration 35),
+  `apps/velocity` (iteration 36).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

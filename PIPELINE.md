@@ -5,19 +5,64 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 35
-- **Current template:** `flowly` — DONE (Appco, React
-  reference `/root/free-react-templates/apps/flowly`), spec at
-  `openspec/specs/template-flowly/spec.md`, `TEMPLATES.md` line flipped
-  `[x]` (Appco appears once, in the App Landing Page category).
+- **Iteration:** 36
+- **Current template:** `velocity` — DONE (Applab, React
+  reference `/root/free-react-templates/apps/velocity`), spec at
+  `openspec/specs/template-velocity/spec.md`, `TEMPLATES.md` line flipped
+  `[x]` (Applab appears once, in the App Landing Page category).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 35):** see below
+- **Last gates (iteration 36):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Applab → `velocity`) and implement it spec-first, porting
+  (Appli → `knotly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 36 — `velocity` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh velocity` → exit 0 (`==> OK: velocity passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/velocity` (coverage gate) → **11 test files, 15/15
+    passed**; coverage **100%** statements 44/44, branches 18/18,
+    functions 27/27, lines 43/43 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (velocity) → exit 0, `apps/velocity/out/index.html` produced
+    with the Poppins + Roboto Google Fonts stylesheet
+    (`Poppins:wght@300;400;500;600;700;800` and `Roboto:wght@400;500;700`,
+    grep-verified), the title "Velocity — App & SaaS Landing Page Template",
+    the "Promote your app with Velocity" hero copy, all six seeded picsum
+    images (`velocity-hero`, `velocity-1`…`velocity-5`) and the
+    componentdock.com footer credit (all grep-verified); no source-site name
+    in the export (`grep -ci colorlib` → 0, `grep -ci applab` → 0)
+- Full repo `npx vitest run` (after velocity) → exit 0: **287 files,
+  568/568 passed**, coverage **100%** (statements 1159/1159, branches
+  192/192, functions 696/696, lines 1110/1110)
+- Full `npm run build` → exit 0 (36 apps static export, 36 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **36 passed, 0 failed**
+  (`✓ spec/template-velocity`); `npx prettier --check apps/velocity` → clean
+- `grep -ri -l -e colorlib -e applab apps/velocity/` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files
+- Note: `Applab` appears once in `TEMPLATES.md` — the checklist shows
+  46 checked lines for 36 unique templates (Doglife ×3, Pawpal ×3, Dogger
+  ×2, Farmie ×2, Horse Club ×2, Leopet ×2, Petsitting ×2, Petvet ×2),
+  0 `[~]`, 2882 `[ ]`, total 2928.
+- Note: one component is `'use client'` (Navbar dark-mode toggle);
+  everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+- Note: Poppins 300–800 + Roboto 400/500/700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them — verified
+  in `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: `--color-sky: #0181f5` is used by the HowItWorks step icon
+  (`text-sky`), matching the React app.
+- Note: `npx prettier --check .` (whole repo) reports 67 pre-existing
+  unformatted files (`next-env.d.ts` + older apps/docs/specs) — untouched
+  this run, velocity files are clean.
 
 Iteration 35 — `flowly` (2026-12-12), all run for real:
 
@@ -913,9 +958,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Applab → React name `velocity`
-2. Appli → React name `knotly`
-3. Appru → React name `rocket`
+1. Appli → React name `knotly`
+2. Appru → React name `rocket`
+3. Apps → React name `hatch`
 
 ## Open decisions
 
