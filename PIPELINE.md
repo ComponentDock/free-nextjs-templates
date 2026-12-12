@@ -5,19 +5,63 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 31
-- **Current template:** `pawly` — DONE (Petcare, React
-  reference `/root/free-react-templates/apps/pawly`), spec at
-  `openspec/specs/template-pawly/spec.md`, `TEMPLATES.md` line flipped
-  `[x]` (Petcare is listed once).
+- **Iteration:** 32
+- **Current template:** `pawstay` — DONE (Petsitting, React
+  reference `/root/free-react-templates/apps/pawstay`), spec at
+  `openspec/specs/template-pawstay/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (both occurrences — Petsitting is listed in the Animal and
+  Bootstrap 5 categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 31):** see below
+- **Last gates (iteration 32):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Petsitting → `pawstay`) and implement it spec-first, porting
+  (Petvet → `vetora`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 32 — `pawstay` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh pawstay` → exit 0 (`==> OK: pawstay passed the
+  per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/pawstay` (coverage gate) → **14 test files, 23/23
+    passed**; coverage **100%** statements 86/86, branches 30/30,
+    functions 40/40, lines 81/81 (15 files fully covered, 0 with missing
+    coverage)
+  - `next build` (pawstay) → exit 0, `apps/pawstay/out/index.html` produced
+    with the Montserrat Google Fonts stylesheet
+    (`Montserrat:wght@400;500;600;700;800`, grep-verified), the title
+    "Pawstay — Pet Sitting Services Website Template", the "Highest Quality
+    Care For Pets" hero copy, the seeded picsum hero (`pawstay-hero`) and
+    the componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after pawstay) → exit 0: **240 files,
+  502/502 passed**, coverage **100%** (statements 973/973, branches 156/156,
+  functions 582/582, lines 928/928; 266 files fully covered, 1 pre-existing
+  empty file skipped)
+- Full `npm run build` → exit 0 (32 apps static export, 32 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **32 passed, 0 failed**
+- `grep -ri colorlib apps/pawstay/` (excluding `out/`, `.next/`) → 0 matches;
+  `grep -ci colorlib apps/pawstay/out/index.html` → 0
+- Note: `Petsitting` appears twice in `TEMPLATES.md` (Animal, Bootstrap 5) —
+  both lines were claimed `[~]` and flipped `[x]`, so the checklist shows 41
+  checked lines for 32 unique templates (Doglife ×3, Pawpal ×3, Dogger ×2,
+  Farmie ×2, Horse Club ×2, Leopet ×2, Petsitting ×2), 0 `[~]`, 2887 `[ ]`,
+  total 2928.
+- Note: four components are `'use client'` (Navbar dark-mode toggle, Faq
+  accordion, Pricing billing toggle, Appointment form); the rest are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: Montserrat 400–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod — the consultation form keeps the React app's JS
+  validation (email regex + required fields) verbatim.
 
 Iteration 31 — `pawly` (2026-12-12), all run for real:
 
@@ -731,9 +775,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Petsitting → React name `pawstay`
-2. Petvet → React name `vetora`
-3. Thepetcare → React name `vetly`
+1. Petvet → React name `vetora`
+2. Thepetcare → React name `vetly`
+3. Appco → React name `flowly`
 
 ## Open decisions
 

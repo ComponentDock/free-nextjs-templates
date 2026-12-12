@@ -57,16 +57,17 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 31 / 2928 marked in `TEMPLATES.md` (39 checked lines — `Dogger`
+- **Checklist:** 32 / 2928 marked in `TEMPLATES.md` (41 checked lines — `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
   Business and One Page categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Leopet` in the Animal and Bootstrap categories,
-  `Pawpal` in the Animal, Astro and Tailwind Css categories)
+  `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
+  the Animal and Bootstrap 5 categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
   `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`,
-  `harvest`, `canter`, `snoutly`, `groomly`, `pawly`).
+  `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -81,5 +82,6 @@ verification gates, self-review). Supporting docs:
   (iteration 22), `apps/pawcare` (iteration 23), `apps/wagly` (iteration 24),
   `apps/barkly` (iteration 25), `apps/houndly` (iteration 26), `apps/harvest`
   (iteration 27), `apps/canter` (iteration 28), `apps/snoutly` (iteration 29),
-  `apps/groomly` (iteration 30), `apps/pawly` (iteration 31).
+  `apps/groomly` (iteration 30), `apps/pawly` (iteration 31),
+  `apps/pawstay` (iteration 32).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
