@@ -57,12 +57,13 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 32 / 2928 marked in `TEMPLATES.md` (41 checked lines — `Dogger`
+- **Checklist:** 33 / 2928 marked in `TEMPLATES.md` (43 checked lines — `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
   Business and One Page categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Leopet` in the Animal and Bootstrap categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
-  the Animal and Bootstrap 5 categories)
+  the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
+  categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -83,5 +84,5 @@ verification gates, self-review). Supporting docs:
   `apps/barkly` (iteration 25), `apps/houndly` (iteration 26), `apps/harvest`
   (iteration 27), `apps/canter` (iteration 28), `apps/snoutly` (iteration 29),
   `apps/groomly` (iteration 30), `apps/pawly` (iteration 31),
-  `apps/pawstay` (iteration 32).
+  `apps/pawstay` (iteration 32), `apps/vetora` (iteration 33).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

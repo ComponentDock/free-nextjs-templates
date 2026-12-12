@@ -50,7 +50,7 @@
 - [x] **Pawpal** — [colorlib](https://colorlib.com/wp/template/pawpal/) · [react demo](https://componentdock-demo-groomly.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/pawpal-template-1770211334322.jpg)
 - [x] **Petcare** — [colorlib](https://colorlib.com/wp/template/petcare/) · [react demo](https://componentdock-demo-pawly.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/petcare-free-template.jpg)
 - [x] **Petsitting** — [colorlib](https://colorlib.com/wp/template/petsitting/) · [react demo](https://componentdock-demo-pawstay.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/petsitting-free-template.jpg)
-- [~] **Petvet** — [colorlib](https://colorlib.com/wp/template/petvet/) · [react demo](https://componentdock-demo-vetora.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/petvet-free-template.jpg)
+- [x] **Petvet** — [colorlib](https://colorlib.com/wp/template/petvet/) · [react demo](https://componentdock-demo-vetora.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/petvet-free-template.jpg)
 - [ ] **Thepetcare** — [colorlib](https://colorlib.com/wp/template/thepetcare/) · [react demo](https://componentdock-demo-vetly.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/thepetcare-free-template.jpg)
 
 ## App Landing Page (37)
@@ -1204,7 +1204,7 @@
 - [ ] **Persuit** — [colorlib](https://colorlib.com/wp/template/persuit/) · [react demo](https://componentdock-demo-modista.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/persuit-free-template.jpg)
 - [ ] **Perimeter** — [colorlib](https://colorlib.com/wp/template/perimeter/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/perimeter-template.jpg) · [react demo](https://componentdock-demo-sealwise.surge.sh)
 - [ ] **Pestcontrol** — [colorlib](https://colorlib.com/wp/template/pestcontrol/) · [react demo](https://componentdock-demo-bugguard.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/pestcontrol-colorlib-template.jpg)
-- [~] **Petvet** — [colorlib](https://colorlib.com/wp/template/petvet/) · [react demo](https://componentdock-demo-vetora.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/petvet-free-template.jpg)
+- [x] **Petvet** — [colorlib](https://colorlib.com/wp/template/petvet/) · [react demo](https://componentdock-demo-vetora.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/petvet-free-template.jpg)
 - [ ] **Pexcon** — [colorlib](https://colorlib.com/wp/template/pexcon/) · [react demo](https://componentdock-demo-pexflow.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/pexcon-free-template.jpg)
 - [ ] **Pexman** — [colorlib](https://colorlib.com/wp/template/pexman/) · [react demo](https://componentdock-demo-pipekit.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/pexman-colorlib-template.jpg)
 - [ ] **Pharma** — [colorlib](https://colorlib.com/wp/template/pharma/) · [react demo](https://componentdock-demo-elixir.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/pharma-free-template.jpg)

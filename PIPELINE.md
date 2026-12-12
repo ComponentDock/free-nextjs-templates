@@ -5,20 +5,66 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 32
-- **Current template:** `pawstay` — DONE (Petsitting, React
-  reference `/root/free-react-templates/apps/pawstay`), spec at
-  `openspec/specs/template-pawstay/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (both occurrences — Petsitting is listed in the Animal and
-  Bootstrap 5 categories, mirroring the React repo's checklist).
+- **Iteration:** 33
+- **Current template:** `vetora` — DONE (Petvet, React
+  reference `/root/free-react-templates/apps/vetora`), spec at
+  `openspec/specs/template-vetora/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (both occurrences — Petvet is listed in the Animal and Business
+  categories, mirroring the React repo's checklist).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 32):** see below
+- **Last gates (iteration 33):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Petvet → `vetora`) and implement it spec-first, porting
+  (Thepetcare → `vetly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 33 — `vetora` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh vetora` → exit 0 (`==> OK: vetora passed the
+  per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/vetora` (coverage gate) → **11 test files, 15/15
+    passed**; coverage **100%** statements 44/44, branches 2/2,
+    functions 28/28, lines 43/43 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (vetora) → exit 0, `apps/vetora/out/index.html` produced
+    with the Roboto Google Fonts stylesheet
+    (`Roboto:wght@400;500;700;900`, grep-verified), the title "Vetora —
+    Pet Care &amp; Veterinary Website Template", the "The Kind of Care Your
+    Pets Deserve" hero copy, the "We Are Best Agency For Your Pets"
+    section heading, the seeded picsum hero (`vetora-hero`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after vetora) → exit 0: **251 files,
+  517/517 passed**, coverage **100%** (statements 1017/1017, branches
+  158/158, functions 610/610, lines 971/971; 278 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (33 apps static export, 33 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **33 passed, 0 failed**
+- `grep -rni colorlib apps/vetora/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/vetora/out/index.html`
+  → 0
+- Note: `Petvet` appears twice in `TEMPLATES.md` (Animal, Business) — both
+  lines were claimed `[~]` and flipped `[x]`, so the checklist shows 43
+  checked lines for 33 unique templates (Doglife ×3, Pawpal ×3, Dogger ×2,
+  Farmie ×2, Horse Club ×2, Leopet ×2, Petsitting ×2, Petvet ×2), 0 `[~]`,
+  2885 `[ ]`, total 2928.
+- Note: the Navbar is the only stateful component (`'use client'` — the
+  dark-mode toggle); everything else is a server component. `Footer`
+  renders `new Date().getFullYear()` (build-time year under static export).
+- Note: Roboto 400–900 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod, no forms in this app — the React reference has none
+  either.
+- Note: `bg-night` resolves to `--color-night: #1a1a2e` pinned in
+  `globals.css` (the React app's index.css does the same).
 
 Iteration 32 — `pawstay` (2026-12-12), all run for real:
 
@@ -775,9 +821,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Petvet → React name `vetora`
-2. Thepetcare → React name `vetly`
-3. Appco → React name `flowly`
+1. Thepetcare → React name `vetly`
+2. Appco → React name `flowly`
+3. Applab → React name `velocity`
 
 ## Open decisions
 

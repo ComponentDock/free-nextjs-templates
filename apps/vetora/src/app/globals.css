@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Vetora brand pink/rose — from the reference design:
+     primary buttons, headings accents. */
+  --color-brand: #fd4c82;
+
+  /* Darker rose hover tone derived from the brand. */
+  --color-brand-strong: #e0356b;
+
+  /* Secondary accent green — highlights from the original CSS. */
+  --color-accent: #91c235;
+
+  /* Light section background — #f8f9fa (bg-light). */
+  --color-paper: #f8f9fa;
+
+  /* Dark footer / night background — derived from the original dark footer. */
+  --color-night: #1a1a2e;
+
+  /* Original font: "Roboto" (body + headings) via Google Fonts
+     (loaded in layout.tsx). */
+  --font-sans: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
