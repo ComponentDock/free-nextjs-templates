@@ -5,20 +5,91 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 46
-- **Current template:** `pitchly` — DONE (Colid, React
-  reference `/root/free-react-templates/apps/pitchly`), spec at
-  `openspec/specs/template-pitchly/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Colid appears four times — App Landing Page, Business, Creative,
-  Landing Page).
+- **Iteration:** 47
+- **Current template:** `veranda` — DONE (Commons, React
+  reference `/root/free-react-templates/apps/veranda`), spec at
+  `openspec/specs/template-veranda/spec.md`, `TEMPLATES.md` line flipped
+  `[x]` (`Commons` appears once).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 46):** see below
+- **Last gates (iteration 47):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Commons → `veranda`) and implement it spec-first, porting
+  (Crafted → `makerly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 47 — `veranda` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh veranda` → exit 0 (`==> OK: veranda passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/veranda` (coverage gate) → **25 test files, 75/75
+    passed**; coverage **100%** statements 275/275, branches 116/116,
+    functions 116/116, lines 254/254 (26 files fully covered, 0 with missing
+    coverage)
+  - `next build` (veranda) → exit 0, `apps/veranda/out/index.html` produced
+    with the Outfit Google Fonts stylesheet
+    (`Outfit:wght@300;400;500;600;700;800`, grep-verified), the title
+    "Veranda — Community Website Template", the "Every good idea starts" hero
+    copy, the seeded picsum hero (`veranda-1/1600/900`) and the
+    componentdock.com footer credit (all grep-verified); no source-site name
+    in the export (`grep -ci -e colorlib -e commons apps/veranda/out/index.html`
+    → 0)
+- Full repo `npx vitest run` (after veranda) → exit 0: **446 files,
+  887/887 passed**, coverage **100%** (statements 2218/2218, branches
+  560/560, functions 1236/1236, lines 2103/2103; 492 files fully covered,
+  1 pre-existing empty file skipped). Note: jsdom logs
+  `Not implemented: HTMLFormElement's requestSubmit()` warnings from the
+  newsletter submits — non-fatal, tests pass.
+- Full `npm run build` → exit 0, **47 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **47 passed, 0 failed**
+  (`✓ spec/template-veranda`) · `npx prettier --check` on `apps/veranda` +
+  spec + README + TEMPLATES.md → clean (after `prettier --write` on the
+  generated `next-env.d.ts` and the spec; the spec's Closing-band checklist
+  line was reworded because prettier's wrap of a checklist item splitting an
+  inline code span was not idempotent)
+- `grep -ri -e colorlib -e commons apps/veranda` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 matches; same grep over `out/index.html` →
+  0
+- Note: TEMPLATES.md shows **73 checked lines / 47 unique templates, 0
+  `[~]`, 2855 `[ ]`, total 2928** (`Commons` appears once).
+- Note: thirteen components are `'use client'` (`Chrome` [SkipLink +
+  TopChrome + BottomBars], `ScrollProgress`, `Preloader`, `BackToTop`,
+  `Header`, `Hero`, `VideoModal`, `CounterBand`, `Pricing`, `Testimonials`,
+  `Faq`, `Footer`, `Reveal`); `MobileCta`, `CookieStrip`, `Channels`,
+  `Discussions`, `Members`, `Events`, `ClosingCta`, `SectionHead` and
+  `Wordmark` are server components (server sections pass server-created
+  children through the `Reveal` client boundary).
+- Note: the `App`-level cookie state moved into the client `BottomBars`
+  component (one owner for the consent strip and the phone action bar, so the
+  two fixed bottom surfaces never overlap); `page.tsx` is a server component.
+- Note: the Preloader reads `document.readyState` through
+  `useSyncExternalStore` (server snapshot `true`), so the static export ships
+  no overlay and hydration agrees — the React version's render-time
+  `document` read is not SSR-safe.
+- Note: Outfit 300–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: this repo's jsdom (31.1.0) ships a `matchMedia` that evaluates width
+  queries against its default 1024 px window (the React repo's jsdom 30 had
+  none), so `src/test/setup.ts` pins an unconditional false-by-default
+  baseline (no reduced motion, phone layout) — the component tests assert
+  the phone branch by default, as the React tests do.
+- Note: jsdom 31 serialises `translateX(-0%)` as `translateX(0%)`, so the
+  carousel offset is computed as `translateX(${-page * 100}%)` (page 0 →
+  `0%`); the three affected assertions expect `translateX(0%)`.
+- Note: the carousel's per-view count ships as the single-column prerender
+  value (`1`) and is re-read from the viewport in an effect after mount, so
+  hydration agrees and a resize re-lays-out (the React version read it during
+  the initial state).
+- Note: no zod — the newsletter keeps the React app's
+  preventDefault-on-submit behaviour verbatim (uncontrolled inputs).
+- Note: the counter band ships the settled literal in the markup (the React
+  app's behaviour); the spec's no-JS scenario is worded to match.
 
 Iteration 46 — `pitchly` (2026-12-12), all run for real:
 
@@ -1440,9 +1511,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Commons → React name `veranda`
-2. Crafted → React name `makerly`
-3. Ecobit → React name `nodely`
+1. Crafted → React name `makerly`
+2. Ecobit → React name `nodely`
+3. Favison → React name `upswing`
 
 ## Open decisions
 

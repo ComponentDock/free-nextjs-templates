@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 46 / 2928 marked in `TEMPLATES.md` (72 checked lines — `Appy`
+- **Checklist:** 47 / 2928 marked in `TEMPLATES.md` (73 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -80,7 +80,7 @@ verification gates, self-review). Supporting docs:
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
   `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`,
   `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetly`,
-  `flowly`, `velocity`, `knotly`, `craftora`, `pitchly`).
+  `flowly`, `velocity`, `knotly`, `craftora`, `pitchly`, `veranda`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -103,5 +103,5 @@ verification gates, self-review). Supporting docs:
   `apps/closeknit` (iteration 40), `apps/takeoff` (iteration 41),
   `apps/tandem` (iteration 42), `apps/strive` (iteration 43),
   `apps/bundle` (iteration 44), `apps/craftora` (iteration 45),
-  `apps/pitchly` (iteration 46).
+  `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
