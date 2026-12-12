@@ -5,20 +5,62 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 44
-- **Current template:** `bundle` — DONE (Bulkapp, React
-  reference `/root/free-react-templates/apps/bundle`), spec at
-  `openspec/specs/template-bundle/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Bulkapp appears three times — App Landing Page, Bootstrap,
+- **Iteration:** 45
+- **Current template:** `craftora` — DONE (Chimper, React
+  reference `/root/free-react-templates/apps/craftora`), spec at
+  `openspec/specs/template-craftora/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Chimper appears three times — App Landing Page, Business,
   Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 44):** see below
+- **Last gates (iteration 45):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Chimper → `craftora`) and implement it spec-first, porting
+  (Colid → `pitchly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 45 — `craftora` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh craftora` → exit 0 (`==> OK: craftora passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/craftora` (coverage gate) → **12 test files, 18/18
+    passed**; coverage **100%** statements 66/66, branches 19/19,
+    functions 39/39, lines 60/60 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (craftora) → exit 0, `apps/craftora/out/index.html` produced
+    with the Quicksand Google Fonts stylesheet
+    (`Quicksand:wght@300;400;500;700;900`, grep-verified), the title
+    "Craftora — Web Agency Template", the "We Are Expert in" hero copy, the
+    seeded picsum image families (`craftora-hero`, `craftora-about`,
+    `craftora-work-1..3`, `craftora-avatar-1..4`, `craftora-blog-1..3`) and
+    the componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ri colorlib apps/craftora` → 0 matches)
+- Full repo `npx vitest run` (after craftora) → exit 0: **407 files,
+  790/790 passed**, coverage **100%** (statements 1858/1858, branches
+  416/416, functions 1067/1067, lines 1772/1772)
+- Full `npm run build` → exit 0 (45 apps static export, 45 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **45 passed, 0 failed**
+  (`✓ spec/template-craftora`); `npx prettier --check` on `apps/craftora`
+  - spec → clean (after `prettier --write` on the generated
+    `next-env.d.ts` and the spec)
+- `grep -ri -e colorlib apps/craftora` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ri chimper apps/craftora` → 0
+  matches (source name absent from app files)
+- Note: TEMPLATES.md shows **68 checked lines / 45 unique templates, 0
+  `[~]`, 2860 `[ ]`, total 2928** (Chimper appears three times).
+- Note: four components are `'use client'` (Navbar dark-mode toggle +
+  Services dropdown, Hero word rotation, Testimonials carousel, Footer
+  newsletter `onSubmit`); everything else is a server component. `Footer`
+  renders `new Date().getFullYear()` (build-time year under static export).
+- Note: Quicksand 300–900 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
 
 Iteration 44 — `bundle` (2026-12-12), all run for real:
 
@@ -1347,9 +1389,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Chimper → React name `craftora`
-2. Colid → React name `pitchly`
-3. Commons → React name `veranda`
+1. Colid → React name `pitchly`
+2. Commons → React name `veranda`
+3. Crafted → React name `makerly`
 
 ## Open decisions
 
