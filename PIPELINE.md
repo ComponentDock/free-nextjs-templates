@@ -5,19 +5,71 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 38
-- **Current template:** `rocket` — DONE (Appru, React
-  reference `/root/free-react-templates/apps/rocket`), spec at
-  `openspec/specs/template-rocket/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Appru appears three times: App Landing Page, Bootstrap, Startup).
+- **Iteration:** 39
+- **Current template:** `hatch` — DONE (Apps, React
+  reference `/root/free-react-templates/apps/hatch`), spec at
+  `openspec/specs/template-hatch/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Apps appears twice: App Landing Page, Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 38):** see below
+- **Last gates (iteration 39):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Apps → `hatch`) and implement it spec-first, porting
+  (Circles → `closeknit`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 39 — `hatch` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh hatch` → exit 0 (`==> OK: hatch passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/hatch` (coverage gate) → **13 test files, 18/18
+    passed**; coverage **100%** statements 62/62, branches 10/10,
+    functions 34/34, lines 61/61 (15 files fully covered, 0 with missing
+    coverage)
+  - `next build` (hatch) → exit 0, `apps/hatch/out/index.html` produced
+    with the Poppins Google Fonts stylesheet
+    (`Poppins:wght@300;400;500;600;700;800`, grep-verified), the title
+    "Hatch — App Landing Template", the "The Best App in the Universe"
+    hero copy, all seven seeded picsum image families (`hatch-hero`,
+    `hatch-about`, `hatch-video`, `hatch-ig-1`…`hatch-ig-4`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ci colorlib` → 0)
+- Full repo `npx vitest run` (after hatch) → exit 0: **326 files,
+  619/619 passed**, coverage **100%** (statements 1312/1312, branches
+  210/210, functions 788/788, lines 1260/1260; 361 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (39 apps static export, 39 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **39 passed, 0 failed**
+  (`✓ spec/template-hatch`); `npx prettier --check apps/hatch` → clean
+  (after `prettier --write` on the generated `next-env.d.ts`; the build
+  also regenerated knotly/rocket `next-env.d.ts`, restored to committed
+  state by the same write)
+- `grep -ri -l -e colorlib` over `apps/hatch` sources/configs (excluding
+  `out/`, `.next/`, `node_modules/`) → 0 files
+- Note: `Apps` appears twice in `TEMPLATES.md` (App Landing Page, Landing
+  Page) — both lines were claimed `[~]` and flipped `[x]`, so the
+  checklist shows 54 checked lines for 39 unique templates (Doglife ×3,
+  Pawpal ×3, Dogger ×2, Farmie ×2, Horse Club ×2, Leopet ×2,
+  Petsitting ×2, Petvet ×2, Appli ×3, Appru ×3, Apps ×2), 0 `[~]`,
+  2874 `[ ]`, total 2928.
+- Note: three components are `'use client'` (Navbar dark-mode toggle,
+  Faq accordion, Footer newsletter form); everything else is a server
+  component. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: Poppins 300–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod — the newsletter keeps the React app's controlled input +
+  clear-on-submit behaviour verbatim.
+- Note: the Services and Features sections share the heading "Some
+  Features that Made us Unique" (kept verbatim — the page test asserts
+  exactly two level-2 headings with that name).
 
 Iteration 38 — `rocket` (2026-12-12), all run for real:
 
@@ -1054,9 +1106,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Apps → React name `hatch`
-2. Circles → React name `closeknit`
-3. Appson → React name `takeoff`
+1. Circles → React name `closeknit`
+2. Appson → React name `takeoff`
+3. Appy → React name `tandem`
 
 ## Open decisions
 

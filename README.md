@@ -57,10 +57,10 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 38 / 2928 marked in `TEMPLATES.md` (52 checked lines — `Appli`
+- **Checklist:** 39 / 2928 marked in `TEMPLATES.md` (54 checked lines — `Appli`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
   `Appru` in the App Landing Page, Bootstrap and Startup categories,
-  `Dogger`
+  `Apps` in the App Landing Page and Landing Page categories, `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
   Business and One Page categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Leopet` in the Animal and Bootstrap categories,
@@ -91,5 +91,5 @@ verification gates, self-review). Supporting docs:
   `apps/pawstay` (iteration 32), `apps/vetora` (iteration 33),
   `apps/vetly` (iteration 34), `apps/flowly` (iteration 35),
   `apps/velocity` (iteration 36), `apps/knotly` (iteration 37),
-  `apps/rocket` (iteration 38).
+  `apps/rocket` (iteration 38), `apps/hatch` (iteration 39).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
