@@ -297,19 +297,19 @@ instead.
 
 ## Verification checklist
 
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to the source site (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit
-- [ ] Navigation bar — site name "Flowly" + Features / Services / Pricing / FAQ / Contact links + Download button + dark-mode toggle
-- [ ] Hero section — level-1 heading "Get things done with Flowly"
-- [ ] Features section — heading "Some of the best features Of Our App!" + four cards
-- [ ] Services section — heading "How Can We Help Your with Flowly!" + three blocks
-- [ ] Video/demo section — heading "See Flowly in Action" + play button + screenshots
-- [ ] Pricing section — heading "Choose Your Very Best Pricing Plan." + $9/$29/$99 plans
-- [ ] Testimonials section — heading "What Our Customers Have to Say" + four cards
-- [ ] FAQ section — heading "Frequently Asked Questions" + six expandable items
-- [ ] Download CTA section — heading "Our App Available For Any Device Download now"
-- [ ] Integrations section — heading "Integrates With Your Favorite Tools" + six tools
-- [ ] Metrics section — heading "Say Hello To The Collaboration Hub." + four stats
-- [ ] Footer — site name "Flowly", about blurb, columns, newsletter, socials
-- [ ] Page composition — banner/main/contentinfo landmarks + metadata title "Flowly — App Landing Page Template"
-- [ ] Static export — `out/index.html` contains Poppins + Nunito fonts, title, hero copy, Component Dock credit, 0 source-site matches
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to the source site (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit
+- [x] Navigation bar — site name "Flowly" + Features / Services / Pricing / FAQ / Contact links + Download button + dark-mode toggle
+- [x] Hero section — level-1 heading "Get things done with Flowly"
+- [x] Features section — heading "Some of the best features Of Our App!" + four cards
+- [x] Services section — heading "How Can We Help Your with Flowly!" + three blocks
+- [x] Video/demo section — heading "See Flowly in Action" + play button + screenshots
+- [x] Pricing section — heading "Choose Your Very Best Pricing Plan." + $9/$29/$99 plans
+- [x] Testimonials section — heading "What Our Customers Have to Say" + four cards
+- [x] FAQ section — heading "Frequently Asked Questions" + six expandable items
+- [x] Download CTA section — heading "Our App Available For Any Device Download now"
+- [x] Integrations section — heading "Integrates With Your Favorite Tools" + six tools
+- [x] Metrics section — heading "Say Hello To The Collaboration Hub." + four stats
+- [x] Footer — site name "Flowly", about blurb, columns, newsletter, socials
+- [x] Page composition — banner/main/contentinfo landmarks + metadata title "Flowly — App Landing Page Template"
+- [x] Static export — `out/index.html` contains Poppins + Nunito fonts, title, hero copy, Component Dock credit, 0 source-site matches
