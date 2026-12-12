@@ -5,19 +5,70 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 40
-- **Current template:** `closeknit` — DONE (Circles, React
-  reference `/root/free-react-templates/apps/closeknit`), spec at
-  `openspec/specs/template-closeknit/spec.md`, `TEMPLATES.md` line flipped
-  `[x]` (Circles appears once).
+- **Iteration:** 41
+- **Current template:** `takeoff` — DONE (Appson, React
+  reference `/root/free-react-templates/apps/takeoff`), spec at
+  `openspec/specs/template-takeoff/spec.md`, `TEMPLATES.md` lines flipped
+  `[x]` (Appson appears twice — App Landing Page, One Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 40):** see below
+- **Last gates (iteration 41):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Appson → `takeoff`) and implement it spec-first, porting
+  (Appy → `tandem`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 41 — `takeoff` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh takeoff` → exit 0 (`==> OK: takeoff passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/takeoff` (coverage gate) → **14 test files, 18/18
+    passed**; coverage **100%** statements 54/54, branches 10/10,
+    functions 33/33, lines 53/53 (16 files fully covered, 0 with missing
+    coverage)
+  - `next build` (takeoff) → exit 0, `apps/takeoff/out/index.html` produced
+    with the Montserrat Google Fonts stylesheet
+    (`Montserrat:wght@400;500;600;700;800`, grep-verified), the title
+    "Takeoff — App Landing Template", the "Perfect Landing Page" hero
+    copy, all seven seeded picsum image families (`takeoff-phone`,
+    `takeoff-about`, `takeoff-screen-1..4`, `takeoff-team-1..4`,
+    `takeoff-customer`, `takeoff-blog-1..3`) and the componentdock.com
+    footer credit (all grep-verified); no source-site name in the export
+    (`grep -ci colorlib` → 0)
+- Full repo `npx vitest run` (after takeoff) → exit 0: **358 files,
+  718/718 passed**, coverage **100%** (statements 1638/1638, branches
+  373/373, functions 938/938, lines 1562/1562; 397 files fully covered,
+  0 with missing coverage)
+- Full `npm run build` → exit 0 (41 apps static export, 41 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **41 passed, 0 failed**
+  (`✓ spec/template-takeoff`); `npx prettier --check apps/takeoff` +
+  spec + README + TEMPLATES.md → clean (after `prettier --write` on the
+  generated `next-env.d.ts`, two test files and the spec)
+- `grep -ri -e colorlib -e appson apps/takeoff` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 matches (exit 1)
+- Note: TEMPLATES.md shows **57 checked lines / 41 unique templates, 0
+  `[~]`, 2871 `[ ]`, total 2928** (Appson appears twice).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Contact newsletter form); everything else is a server component.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export).
+- Note: Montserrat 400–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod — the Contact newsletter keeps the React app's controlled
+  input + clear-on-submit behaviour verbatim; the message form has no
+  validation in the React reference either.
+- Note: the spec initially failed `openspec validate` (8 requirements
+  without scenarios) — scenarios were added per requirement, then 41/0.
+- Note: `layout.test.tsx` asserts the description contains "app landing
+  page template" (the Takeoff description wording), not "app
+  template".
 
 Iteration 40 — `closeknit` (2026-12-12), all run for real:
 
@@ -1164,9 +1215,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Appson → React name `takeoff`
-2. Appy → React name `tandem`
-3. Bold → React name `strive`
+1. Appy → React name `tandem`
+2. Bold → React name `strive`
+3. Bulkapp → React name `bundle`
 
 ## Open decisions
 

@@ -57,7 +57,8 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 40 / 2928 marked in `TEMPLATES.md` (55 checked lines — `Appli`
+- **Checklist:** 41 / 2928 marked in `TEMPLATES.md` (57 checked lines — `Appson`
+  is listed in the App Landing Page and One Page categories, `Appli`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
   `Appru` in the App Landing Page, Bootstrap and Startup categories,
   `Apps` in the App Landing Page and Landing Page categories, `Dogger`
@@ -92,5 +93,5 @@ verification gates, self-review). Supporting docs:
   `apps/vetly` (iteration 34), `apps/flowly` (iteration 35),
   `apps/velocity` (iteration 36), `apps/knotly` (iteration 37),
   `apps/rocket` (iteration 38), `apps/hatch` (iteration 39),
-  `apps/closeknit` (iteration 40).
+  `apps/closeknit` (iteration 40), `apps/takeoff` (iteration 41).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
