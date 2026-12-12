@@ -5,20 +5,61 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 30
-- **Current template:** `groomly` — DONE (Pawpal, React
-  reference `/root/free-react-templates/apps/groomly`), spec at
-  `openspec/specs/template-groomly/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (all three occurrences — Pawpal is listed in the Animal, Astro and
-  Tailwind Css categories, mirroring the React repo's checklist).
+- **Iteration:** 31
+- **Current template:** `pawly` — DONE (Petcare, React
+  reference `/root/free-react-templates/apps/pawly`), spec at
+  `openspec/specs/template-pawly/spec.md`, `TEMPLATES.md` line flipped
+  `[x]` (Petcare is listed once).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 30):** see below
+- **Last gates (iteration 31):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Petcare → `pawly`) and implement it spec-first, porting
+  (Petsitting → `pawstay`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 31 — `pawly` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh pawly` → exit 0 (`==> OK: pawly passed the
+  per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/pawly` (coverage gate) → **12 test files, 16/16
+    passed**; coverage **100%** statements 40/40, branches 2/2,
+    functions 26/26, lines 39/39 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (pawly) → exit 0, `apps/pawly/out/index.html` produced
+    with the Muli + Roboto Google Fonts stylesheet
+    (`Muli:wght@300;400;600;700;800` and `Roboto:wght@400;500;700`,
+    grep-verified), the title "Pawly — Pet Care Services Website Template",
+    the "We Care Your Pets." hero copy, the seeded picsum hero
+    (`pawly-hero`) and the componentdock.com footer credit (all
+    grep-verified); no source-site name in the export (grep → 0 matches)
+- Full repo `npx vitest run` (after pawly) → exit 0: **226 files,
+  479/479 passed**, coverage **100%** (statements 887/887, branches 126/126,
+  functions 542/542, lines 847/847; 251 files fully covered, 1 pre-existing
+  empty file skipped)
+- Full `npm run build` → exit 0 (31 apps static export, 31 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **31 passed, 0 failed**
+- `grep -ri colorlib apps/pawly/` (excluding `out/`, `.next/`) → 0 matches;
+  `grep -ci colorlib apps/pawly/out/index.html` → 0
+- Note: `Petcare` appears once in `TEMPLATES.md` — the checklist shows 39
+  checked lines for 31 unique templates (Doglife ×3, Pawpal ×3, Dogger ×2,
+  Farmie ×2, Horse Club ×2, Leopet ×2), 0 `[~]`, 2889 `[ ]`, total 2928.
+- Note: the Navbar is the only stateful component (`'use client'` — the
+  dark-mode toggle); everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+- Note: Muli 300–800 + Roboto 400–700 load from Google Fonts via `<link>`
+  tags in `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: the `tel:` hrefs keep reference values verbatim
+  (`tel:+01654066456` in Navbar/Footer, `tel:+880****4216` masked in the
+  React source) — visible texts "01654.066.456" and "+880 4664 216".
+- Note: no zod, no forms in this app — the React reference has none either.
 
 Iteration 30 — `groomly` (2026-12-12), all run for real:
 
@@ -690,9 +731,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Petcare → React name `pawly`
-2. Petsitting → React name `pawstay`
-3. Petvet → React name `vetora`
+1. Petsitting → React name `pawstay`
+2. Petvet → React name `vetora`
+3. Thepetcare → React name `vetly`
 
 ## Open decisions
 
