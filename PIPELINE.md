@@ -5,19 +5,77 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 39
-- **Current template:** `hatch` — DONE (Apps, React
-  reference `/root/free-react-templates/apps/hatch`), spec at
-  `openspec/specs/template-hatch/spec.md`, `TEMPLATES.md` lines flipped
-  `[x]` (Apps appears twice: App Landing Page, Landing Page).
+- **Iteration:** 40
+- **Current template:** `closeknit` — DONE (Circles, React
+  reference `/root/free-react-templates/apps/closeknit`), spec at
+  `openspec/specs/template-closeknit/spec.md`, `TEMPLATES.md` line flipped
+  `[x]` (Circles appears once).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 39):** see below
+- **Last gates (iteration 40):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Circles → `closeknit`) and implement it spec-first, porting
+  (Appson → `takeoff`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 40 — `closeknit` (2026-12-12), all run for real:
+
+- `bash scripts/verify-app.sh closeknit` → exit 0 (`==> OK: closeknit passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/closeknit` (coverage gate) → **18 test files, 81/81
+    passed**; coverage **100%** statements 272/272, branches 153/153,
+    functions 117/117, lines 249/249 (20 files fully covered, 0 with missing
+    coverage)
+  - `next build` (closeknit) → exit 0, `apps/closeknit/out/index.html` produced
+    with the Manrope Google Fonts stylesheet
+    (`Manrope:wght@300;400;500;600;700;800`, grep-verified), the title
+    "Closeknit — Social Network Website Template", the "Share with the people"
+    hero copy, the "No public feed. No follower count. No algorithm." badge,
+    all nine seeded picsum image families (`closeknit-hero`, `closeknit-post-1`,
+    `closeknit-post-5`, `closeknit-circle-1`…`closeknit-circle-6`) and the
+    componentdock.com footer credit (all grep-verified); no source-site name in
+    the export (`grep -ci colorlib` → 0, `grep -ci circles.social` → 0)
+- Full repo `npx vitest run` (after closeknit) → exit 0: **344 files,
+  700/700 passed**, coverage **100%** (statements 1584/1584, branches
+  363/363, functions 905/905, lines 1509/1509; 381 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0 (40 apps static export, 40 ×
+  `apps/*/out/index.html`)
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` → exit 0
+- `npx openspec validate --specs` → **40 passed, 0 failed**
+  (`✓ spec/template-closeknit`); `npx prettier --check apps/closeknit` +
+  changed docs → clean (after `prettier --write` on the generated
+  `next-env.d.ts` and the spec)
+- `grep -ri -l colorlib apps/closeknit` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 files (exit 1)
+- Note: TEMPLATES.md shows **55 checked lines / 40 unique templates, 0
+  `[~]`, 2873 `[ ]`, total 2928** (Circles appears once).
+- Note: nine components are `'use client'` (Header, Hero, CounterBand,
+  People, Pricing, Testimonials, Faq, Footer, Chrome); SectionHead, Wordmark,
+  Feed, Circles, Privacy and ClosingCta are server components.
+- Note: Manrope 300–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: the Preloader uses `useSyncExternalStore` over `document.readyState`
+  (server snapshot `true`, so the static export ships no overlay and
+  hydration agrees); `react-hooks/set-state-in-effect` rejects the React
+  app's setState-in-effect version. The Testimonials `useSlots` initializes
+  at the desktop count (3) and syncs to `window.innerWidth` in an effect for
+  the same hydration reason; `prefersReducedMotion` gained a `typeof window`
+  guard (tested) for the prerender.
+- Note: no zod — the newsletter keeps the React app's controlled input +
+  clear-on-submit behaviour verbatim; `Footer` copyright is the static
+  content string (no `new Date()`).
+- Note: the page test's provenance assertion is positive only (brand +
+  `componentdock.com` credit) — the negative "no source-site name" check is
+  the repo-wide grep gate, since the forbidden literal must not appear in
+  any app file.
+- Note: the `tel:` hrefs keep reference values verbatim
+  (`tel:5035550142`) — visible text "(503) 555-0142".
 
 Iteration 39 — `hatch` (2026-12-12), all run for real:
 
@@ -1106,9 +1164,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Circles → React name `closeknit`
-2. Appson → React name `takeoff`
-3. Appy → React name `tandem`
+1. Appson → React name `takeoff`
+2. Appy → React name `tandem`
+3. Bold → React name `strive`
 
 ## Open decisions
 
