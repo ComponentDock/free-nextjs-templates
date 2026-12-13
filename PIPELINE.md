@@ -5,21 +5,93 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 60
-- **Current template:** `verve` — DONE (Racks, React reference
-  `/root/free-react-templates/apps/verve`), spec at
-  `openspec/specs/template-verve/spec.md`, all four `TEMPLATES.md`
-  `Racks` lines (App Landing Page, Bootstrap, Business, Startup)
-  flipped `[x]`.
+- **Iteration:** 61
+- **Current template:** `soar` — DONE (Raptor, React reference
+  `/root/free-react-templates/apps/soar`), spec at
+  `openspec/specs/template-soar/spec.md`, all four `TEMPLATES.md`
+  `Raptor` lines (App Landing Page, Bootstrap, Landing Page, Web
+  Hosting) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 60):** see below
+- **Last gates (iteration 61):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Raptor → `soar`) and implement it spec-first,
+  (Sasu → `driven`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 61 — `soar` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh soar` → exit 0 (`==> OK: soar passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/soar` (coverage gate) → **14 test files,
+    29/29 passed**; coverage **100%** statements 62/62, branches 10/10,
+    functions 34/34, lines 61/61 (14 files fully covered, 0 with
+    missing coverage)
+  - `next build` (soar) → exit 0, `apps/soar/out/index.html` produced
+    with the Poppins + Work Sans Google Fonts stylesheet
+    (`Poppins:wght@400;500;600;700` and
+    `Work+Sans:wght@400;500;600;700`, grep-verified), the title
+    "Soar — Domain & Hosting Template", the "Design. Development.
+    Hosting." hero copy, "Get A Domain Name", "Our Best Pricing", the
+    seeded picsum families (`soar-blog-1..3`) and the
+    componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ci colorlib apps/soar/out/index.html` →
+    0, `grep -ci raptor` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after soar) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after soar) → exit 0: **614 files,
+  1260/1260 passed**, coverage **100%** (statements 2840/2840,
+  branches 711/711, functions 1627/1627, lines 2707/2707; 661 files
+  fully covered, 0 with missing coverage, 1 empty file skipped)
+- Full `npm run build` → exit 0, **61 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **61 passed, 0 failed** ·
+  `npx prettier --check` on `apps/soar` + spec + README + PIPELINE →
+  clean (the spec needed one `prettier --write` pass first; the build
+  regenerated `next-env.d.ts` in 20 other apps, restored to HEAD)
+- `grep -ri -l -e colorlib -e raptor apps/soar` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*raptor*` filenames; same grep over
+  `apps/soar/out/index.html` → 0
+- Note: TEMPLATES.md shows **120 checked lines / 61 unique templates,
+  0 `[~]`, 2808 `[ ]`, total 2928** (`Raptor` appears in four
+  categories: App Landing Page, Bootstrap, Landing Page, Web Hosting).
+- Note: four components are `'use client'` (Navbar dark-mode toggle,
+  DomainSearch form state, HowItWorks tab switching, Newsletter form
+  state); `Hero`, `Services`, `Pricing`, `FunFacts`, `Testimonials`,
+  `Blog`, `Footer` and `SocialLinks` are server components (the footer
+  has no form). `Footer` renders `new Date().getFullYear()` (build-time
+  year under static export).
+- Note: Poppins 400–700 + Work Sans 400–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the
+  React `index.html` — verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#domain`, `#services`, `#pricing`,
+  `#fun-facts`, `#testimonials`, `#how-it-works`, `#newsletter`,
+  `#blog`, `#contact`) already resolves in the React reference — no
+  anchor delta this time; the page test's sweep asserts it anyway.
+- Note: page test adds a section-order assertion (home, domain,
+  services, pricing, fun-facts, testimonials, how-it-works, newsletter,
+  blog), an in-page anchor-resolution sweep, and the brand/credit
+  check; `Navbar.test.tsx` adds an unmount-cleanup scenario (`.dark`
+  removed from the root) and a fragment-target check; `Footer.test.tsx`
+  adds the Component Dock credit assertion and the `id="contact"`
+  fragment-target check.
+- Note: the React spec's four unchecked checklist items (provenance,
+  Domain search, Footer, Page composition) are checked in the Next
+  spec — all have scenario coverage and passing tests here; the Next
+  spec also adds an "In-page anchors" requirement, a "Section order"
+  scenario and a Navbar unmount scenario.
+- Note: the how-it-works tab buttons gained `type="button"` in the
+  port (identical behaviour — they sit in no form).
+- Note: no zod — the domain search and newsletter forms keep the React
+  app's preventDefault + clear-on-submit behaviour verbatim
+  (controlled inputs).
 
 Iteration 60 — `verve` (2026-12-13), all run for real:
 
