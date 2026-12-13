@@ -5,19 +5,75 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 55
-- **Current template:** `appmint` — DONE (Massive, React reference
-  `/root/free-react-templates/apps/appmint`), spec at
-  `openspec/specs/template-appmint/spec.md`, both `TEMPLATES.md`
-  `Massive` lines (App Landing Page, One Page) flipped `[x]`.
+- **Iteration:** 56
+- **Current template:** `motif` — DONE (Mosh, React reference
+  `/root/free-react-templates/apps/motif`), spec at
+  `openspec/specs/template-motif/spec.md`, all five `TEMPLATES.md` `Mosh`
+  lines (App Landing Page, Bootstrap, Business, Landing Page, Startup)
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 55):** see below
+- **Last gates (iteration 56):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Mosh → `motif`) and implement it spec-first, porting
+  (Nexus → `synapse`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 56 — `motif` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh motif` → exit 0 (`==> OK: motif passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/motif` (coverage gate) → **13 test files, 32/32
+    passed**; coverage **100%** statements 42/42, branches 7/7,
+    functions 27/27, lines 41/41 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (motif) → exit 0, `apps/motif/out/index.html` produced
+    with the Roboto Google Fonts stylesheet
+    (`Roboto:wght@400;500;700;900`, grep-verified), the title
+    "Motif — App Landing Template", the "A Clean and Modern Template" hero
+    copy, and the seeded picsum families (`motif-hero`, `motif-client-1`,
+    `motif-work-1`) plus the componentdock.com footer credit
+    (grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/motif/out/index.html` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after motif) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after motif) → exit 0: **560 files,
+  1131/1131 passed**, coverage **100%** (statements 2646/2646, branches
+  667/667, functions 1509/1509, lines 2518/2518; 607 files fully covered,
+  0 missing coverage, 1 empty file skipped)
+- Full `npm run build` → exit 0, **56 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **56 passed, 0 failed** ·
+  `npx prettier --check` on `apps/motif` + spec + README + TEMPLATES +
+  PIPELINE → clean (build-regenerated `next-env.d.ts` files in other apps
+  restored to HEAD)
+- `grep -ri -l -e colorlib -e gaas -e free-react apps/motif` (excluding
+  `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); same grep over
+  `apps/motif/out/index.html` → 0
+- Note: TEMPLATES.md shows **101 checked lines / 56 unique templates, 0
+  `[~]`, 2827 `[ ]`, total 2928** (`Mosh` appears in five categories:
+  App Landing Page, Bootstrap, Business, Landing Page, Startup).
+- Note: one component is `'use client'` (`Navbar` dark-mode toggle);
+  `Hero`, `Highlights`, `Clients`, `Services`, `FeatureCards`, `Portfolio`,
+  `Workflow`, `CallToAction`, `Footer` and `SocialLinks` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: Roboto 400/500/700/900 loads from Google Fonts via `<link>` tags
+  in `layout.tsx`'s `<head>` (weights exactly as the React `index.html` —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: the footer's "Fast links" keep the reference's labels but point at
+  ids that exist on the page (`About Us` → `#about`, `Blog` → `#home`,
+  since the page has no blog section) — the reference had two dangling
+  anchors here; the page test sweeps every `#`-anchor for resolution.
+- Note: page test adds a section-order assertion (`home, Highlights,
+about, services, Features, portfolio, Workflow, contact`), an in-page
+  anchor-resolution sweep, and the brand/credit check; `Navbar.test.tsx`
+  adds an unmount-cleanup scenario (`.dark` removed from the root).
 
 Iteration 55 — `appmint` (2026-12-13), all run for real:
 
