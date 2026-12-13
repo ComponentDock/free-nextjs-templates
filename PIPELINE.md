@@ -5,19 +5,78 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 47
-- **Current template:** `veranda` — DONE (Commons, React
-  reference `/root/free-react-templates/apps/veranda`), spec at
-  `openspec/specs/template-veranda/spec.md`, `TEMPLATES.md` line flipped
-  `[x]` (`Commons` appears once).
+- **Iteration:** 48
+- **Current template:** `makerly` — DONE (Crafted, React
+  reference `/root/free-react-templates/apps/makerly`), spec at
+  `openspec/specs/template-makerly/spec.md`, `TEMPLATES.md` all three
+  `Crafted` lines flipped `[x]` (App Landing Page, Business, Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 47):** see below
+- **Last gates (iteration 48):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Crafted → `makerly`) and implement it spec-first, porting
+  (Ecobit → `nodely`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 48 — `makerly` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh makerly` → exit 0 (`==> OK: makerly passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/makerly` (coverage gate) → **13 test files, 33/33
+    passed**; coverage **100%** statements 56/56, branches 13/13,
+    functions 36/36, lines 53/53 (14 files fully covered, 0 with missing
+    coverage)
+  - `next build` (makerly) → exit 0, `apps/makerly/out/index.html` produced
+    with the Playfair Display + Roboto Google Fonts stylesheet
+    (`Playfair+Display:wght@500;600;700` and
+    `Roboto:wght@300;400;500;700`, grep-verified), the title
+    "Makerly — Creative Agency Landing Template", the "We Are Makerly." hero
+    copy, the seeded picsum families (`makerly-hero`, `makerly-about`,
+    `makerly-project-1..3`, `makerly-team-1..4`, `makerly-blog-1..3`) and
+    the componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ci -e colorlib -e crafted
+apps/makerly/out/index.html` → 0)
+- Full repo `npx vitest run` (after makerly) → exit 0: **459 files,
+  920/920 passed**, coverage **100%** (statements 2274/2274, branches
+  573/573, functions 1272/1272, lines 2156/2156; 506 files fully covered,
+  1 pre-existing empty file skipped). Note: jsdom logs
+  `Not implemented: HTMLFormElement's requestSubmit()` warnings from the
+  newsletter submits — non-fatal, tests pass.
+- Full `npm run build` → exit 0, **48 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors (re-run after
+  bookkeeping)
+- `npx openspec validate --specs` → **48 passed, 0 failed**
+  (`✓ spec/template-makerly`) · `npx prettier --check` on `apps/makerly` +
+  spec → clean (after `prettier --write` on the generated `next-env.d.ts`
+  and the spec; the spec's Portfolio checklist line was reworded because
+  prettier's wrap of a line splitting an inline code span was not
+  idempotent — three rewrites oscillated before the short form settled)
+- `grep -ri -e colorlib -e crafted apps/makerly` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 matches; same grep over
+  `apps/makerly/out/index.html` → 0
+- Note: TEMPLATES.md shows **76 checked lines / 48 unique templates, 0
+  `[~]`, 2852 `[ ]`, total 2928** (`Crafted` appears three times: App
+  Landing Page, Business, Landing Page).
+- Note: three components are `'use client'` (Navbar dark-mode toggle,
+  Testimonials carousel, Footer newsletter form); `Hero`, `Brands`,
+  `Services`, `About`, `Portfolio`, `Team`, `CtaBand` and `Blog` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: dark mode survives the port (unlike veranda): `@custom-variant
+dark` in `globals.css` plus the client `Navbar` toggle; the static export
+  ships the light state (`<html>` has no class server-side) and hydration
+  agrees (initial state `false`).
+- Note: Playfair Display 500–700 + Roboto 300–700 load from Google Fonts
+  via `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: `layout.test.tsx`'s language assertion queries the rendered tree
+  first — RTL's `container` is the wrapper div, not the `<html>` element.
+- Note: no zod — the newsletter keeps the React app's
+  preventDefault-on-submit behaviour verbatim (controlled input).
 
 Iteration 47 — `veranda` (2026-12-12), all run for real:
 
@@ -1511,9 +1570,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Crafted → React name `makerly`
-2. Ecobit → React name `nodely`
-3. Favison → React name `upswing`
+1. Ecobit → React name `nodely`
+2. Favison → React name `upswing`
+3. Gaas → React name `upleap`
 
 ## Open decisions
 
