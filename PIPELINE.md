@@ -5,21 +5,74 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 58
-- **Current template:** `onepage` — DONE (One Page Wordpress Themes,
-  React reference `/root/free-react-templates/apps/onepage`), spec at
-  `openspec/specs/template-onepage/spec.md`, all four `TEMPLATES.md`
-  `One Page Wordpress Themes` lines (App Landing Page, Landing Page, One
-  Page, Startup) flipped `[x]`.
+- **Iteration:** 59
+- **Current template:** `appdeck` — DONE (Prantokon, React reference
+  `/root/free-react-templates/apps/appdeck`), spec at
+  `openspec/specs/template-appdeck/spec.md`, all four `TEMPLATES.md`
+  `Prantokon` lines (App Landing Page, Bootstrap, Landing Page, One Page)
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 58):** see below
+- **Last gates (iteration 59):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Prantokon → `appdeck`) and implement it spec-first,
+  (Racks → `verve`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 59 — `appdeck` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh appdeck` → exit 0 (`==> OK: appdeck passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/appdeck` (coverage gate) → **8 test files,
+    21/21 passed**; coverage **100%** statements 23/23, branches 4/4,
+    functions 15/15, lines 22/22 (8 files fully covered, 0 with missing
+    coverage)
+  - `next build` (appdeck) → exit 0, `apps/appdeck/out/index.html` produced
+    with the Poppins Google Fonts stylesheet
+    (`Poppins:wght@400;500;600;700;800`, grep-verified ×4), the title
+    "Appdeck — App Landing Showcase", the "Apps Landing Html Template"
+    subline, the "3 Home Page" showcase heading, the "Make your website"
+    CTA heading, the seeded picsum families (`appdeck-hero`, `appdeck-1`
+    … `appdeck-5`) and the componentdock.com footer credit
+    (grep-verified); no source-site name in the export (`grep -ci
+colorlib apps/appdeck/out/index.html` → 0, `grep -ci prantokon` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after appdeck) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after appdeck) → exit 0: **588 files,
+  1201/1201 passed**, coverage **100%** (statements 2734/2734, branches
+  697/697, functions 1567/1567, lines 2603/2603; 635 files fully covered,
+  0 with missing coverage, 1 empty file skipped)
+- Full `npm run build` → exit 0, **59 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **59 passed, 0 failed** ·
+  `npx prettier --check` on `apps/appdeck` + spec + README + TEMPLATES →
+  clean (all app files already formatted before the first gate run)
+- `grep -ri -l -e colorlib -e prantokon apps/appdeck` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*prantokon*` filenames; same grep over
+  `apps/appdeck/out/index.html` → 0
+- Note: TEMPLATES.md shows **112 checked lines / 59 unique templates, 0
+  `[~]`, 2816 `[ ]`, total 2928** (`Prantokon` appears in four
+  categories: App Landing Page, Bootstrap, Landing Page, One Page).
+- Note: one component is `'use client'` (`Navbar` dark-mode toggle);
+  `Hero`, `Showcase`, `CtaBand`, `Footer` and `SocialLinks` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time
+  year under static export).
+- Note: Poppins 400–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#showcase`, `#contact`) already
+  resolves in the React reference — no anchor delta this time; the page
+  test's anchor-resolution sweep asserts it anyway.
+- Note: page test adds a section-order assertion (`home, showcase,
+contact`), an in-page anchor-resolution sweep, and the brand/credit
+  check; `Navbar.test.tsx` adds an unmount-cleanup scenario (`.dark`
+  removed from the root) and a fragment-target check.
 
 Iteration 58 — `onepage` (2026-12-13), all run for real:
 
@@ -2154,9 +2207,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Prantokon → React name `appdeck`
-2. Racks → React name `verve`
-3. Raptor → React name `soar`
+1. Racks → React name `verve`
+2. Raptor → React name `soar`
+3. Sasu → React name `driven`
 
 ## Open decisions
 

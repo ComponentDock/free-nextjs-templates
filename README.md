@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 58 / 2928 marked in `TEMPLATES.md` (108 checked lines — `Appy`
+- **Checklist:** 59 / 2928 marked in `TEMPLATES.md` (112 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -87,7 +87,8 @@ verification gates, self-review). Supporting docs:
   Page, Landing Page, One Page and Startup categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
   the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
-  categories)
+  categories, `Prantokon` in the App Landing Page, Bootstrap, Landing Page
+  and One Page categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -96,7 +97,7 @@ verification gates, self-review). Supporting docs:
   `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`,
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
-  `appmint`, `motif`, `synapse`, `onepage`).
+  `appmint`, `motif`, `synapse`, `onepage`, `appdeck`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -125,5 +126,5 @@ verification gates, self-review). Supporting docs:
   `apps/vantix` (iteration 52), `apps/landing` (iteration 53),
   `apps/embark` (iteration 54), `apps/appmint` (iteration 55),
   `apps/motif` (iteration 56), `apps/synapse` (iteration 57),
-  `apps/onepage` (iteration 58).
+  `apps/onepage` (iteration 58), `apps/appdeck` (iteration 59).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
