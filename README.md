@@ -57,13 +57,13 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 48 / 2928 marked in `TEMPLATES.md` (76 checked lines — `Appy`
+- **Checklist:** 49 / 2928 marked in `TEMPLATES.md` (78 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
-  `Appru` in the App Landing Page, Bootstrap and Startup categories,
-  `Apps` in the App Landing Page and Landing Page categories, `Bold`
+  `Appru` in the App Landing Page, Bootstrap and Startup categories, `Apps`
+  in the App Landing Page and Landing Page categories, `Bold`
   is listed in the App Landing Page and Landing Page categories, `Bulkapp`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
   `Chimper`
@@ -72,7 +72,8 @@ verification gates, self-review). Supporting docs:
   is listed in the App Landing Page, Business and Landing Page categories,
   `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
-  Business and One Page categories, `Farmie` and `Horse Club` in the Animal
+  Business and One Page categories, `Ecobit` in the App Landing Page and
+  Business categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Leopet` in the Animal and Bootstrap categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
   the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
@@ -83,7 +84,7 @@ verification gates, self-review). Supporting docs:
   `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`,
   `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetly`,
   `flowly`, `velocity`, `knotly`, `craftora`, `pitchly`, `veranda`,
-  `makerly`).
+  `makerly`, `nodely`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -107,5 +108,5 @@ verification gates, self-review). Supporting docs:
   `apps/tandem` (iteration 42), `apps/strive` (iteration 43),
   `apps/bundle` (iteration 44), `apps/craftora` (iteration 45),
   `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47),
-  `apps/makerly` (iteration 48).
+  `apps/makerly` (iteration 48), `apps/nodely` (iteration 49).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

@@ -5,19 +5,71 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 48
-- **Current template:** `makerly` — DONE (Crafted, React
-  reference `/root/free-react-templates/apps/makerly`), spec at
-  `openspec/specs/template-makerly/spec.md`, `TEMPLATES.md` all three
-  `Crafted` lines flipped `[x]` (App Landing Page, Business, Landing Page).
+- **Iteration:** 49
+- **Current template:** `nodely` — DONE (Ecobit, React
+  reference `/root/free-react-templates/apps/nodely`), spec at
+  `openspec/specs/template-nodely/spec.md`, `TEMPLATES.md` both `Ecobit`
+  lines flipped `[x]` (App Landing Page, Business).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 48):** see below
+- **Last gates (iteration 49):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Ecobit → `nodely`) and implement it spec-first, porting
+  (Favison → `upswing`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 49 — `nodely` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh nodely` → exit 0 (`==> OK: nodely passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/nodely` (coverage gate) → **13 test files, 26/26
+    passed**; coverage **100%** statements 53/53, branches 13/13,
+    functions 34/34, lines 50/50 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (nodely) → exit 0, `apps/nodely/out/index.html` produced
+    with the Barlow Semi Condensed + Rajdhani Google Fonts stylesheet
+    (`Barlow+Semi+Condensed:wght@400;500;600;700` and
+    `Rajdhani:wght@500;600;700`, grep-verified), the title
+    "Nodely — App Landing Template", the "Building Networks For People"
+    hero copy, "Simple Pricing", the seeded picsum families
+    (`nodely-hero`, `nodely-about`, `nodely-opportunity`) and the
+    componentdock.com footer credit (all grep-verified); no source-site name
+    in the export (`grep -ci -e colorlib -e ecobit apps/nodely/out/index.html`
+    → 0)
+- Full repo `npx vitest run` (after nodely) → exit 0: **472 files,
+  946/946 passed**, coverage **100%** (statements 2327/2327, branches
+  586/586, functions 1306/1306, lines 2206/2206)
+- Full `npm run build` → exit 0, **49 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **49 passed, 0 failed**
+  (`✓ spec/template-nodely`) · `npx prettier --check` on `apps/nodely` +
+  spec + README + TEMPLATES + PIPELINE → clean (after `prettier --write`
+  on the regenerated `next-env.d.ts` and README rewrap)
+- `grep -ri -e colorlib -e ecobit apps/nodely` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 matches; same grep over
+  `apps/nodely/out/index.html` → 0
+- Note: TEMPLATES.md shows **78 checked lines / 49 unique templates, 0
+  `[~]`, 2850 `[ ]`, total 2928** (`Ecobit` appears twice: App Landing
+  Page, Business).
+- Note: three components are `'use client'` (Navbar dark-mode toggle,
+  Reviews carousel, Subscribe form); `Hero`, `Features`, `About`,
+  `Opportunity`, `Pricing`, `Clients`, `Footer` and `SocialLinks` are
+  server components. `Footer` renders `new Date().getFullYear()`
+  (build-time year under static export).
+- Note: Barlow Semi Condensed 400–700 + Rajdhani 500–700 load from Google
+  Fonts via `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: no zod — the subscribe form keeps the React app's controlled input
+  - preventDefault-on-submit behaviour verbatim.
+- Note: the Navbar test adds an unmount case asserting the `dark` class
+  cleanup (the React spec requires it; its tests did not exercise it).
+- Note: the React spec's six unchecked checklist items (Feature tiles,
+  Split sections, Reviews, Clients, Footer, Page composition) are checked
+  in the Next spec — all have scenario coverage and passing tests here.
 
 Iteration 48 — `makerly` (2026-12-13), all run for real:
 
@@ -1570,9 +1622,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Ecobit → React name `nodely`
-2. Favison → React name `upswing`
-3. Gaas → React name `upleap`
+1. Favison → React name `upswing`
+2. Gaas → React name `upleap`
+3. Itkol → React name `vantix`
 
 ## Open decisions
 
