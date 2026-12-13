@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 50 / 2928 marked in `TEMPLATES.md` (81 checked lines — `Appy`
+- **Checklist:** 51 / 2928 marked in `TEMPLATES.md` (85 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -75,7 +75,8 @@ verification gates, self-review). Supporting docs:
   Business and One Page categories, `Ecobit` in the App Landing Page and
   Business categories, `Favison` in the App Landing Page, Bootstrap and
   Business categories, `Farmie` and `Horse Club` in the Animal
-  and Business categories, `Leopet` in the Animal and Bootstrap categories,
+  and Business categories, `Gaas` in the App Landing Page, Bootstrap,
+  Business and Landing Page categories, `Leopet` in the Animal and Bootstrap categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
   the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
   categories)
@@ -85,7 +86,7 @@ verification gates, self-review). Supporting docs:
   `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`,
   `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetly`,
   `flowly`, `velocity`, `knotly`, `craftora`, `pitchly`, `veranda`,
-  `makerly`, `nodely`).
+  `makerly`, `nodely`, `upswing`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -110,5 +111,5 @@ verification gates, self-review). Supporting docs:
   `apps/bundle` (iteration 44), `apps/craftora` (iteration 45),
   `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47),
   `apps/makerly` (iteration 48), `apps/nodely` (iteration 49),
-  `apps/upswing` (iteration 50).
+  `apps/upswing` (iteration 50), `apps/upleap` (iteration 51).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

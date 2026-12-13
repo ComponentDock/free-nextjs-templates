@@ -5,19 +5,85 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 50
-- **Current template:** `upswing` — DONE (Favison, React
-  reference `/root/free-react-templates/apps/upswing`), spec at
-  `openspec/specs/template-upswing/spec.md`, `TEMPLATES.md` all three
-  `Favison` lines flipped `[x]` (App Landing Page, Bootstrap, Business).
+- **Iteration:** 51
+- **Current template:** `upleap` — DONE (Gaas, React
+  reference `/root/free-react-templates/apps/upleap`), spec at
+  `openspec/specs/template-upleap/spec.md`, `TEMPLATES.md` all four
+  `Gaas` lines flipped `[x]` (App Landing Page, Bootstrap, Business,
+  Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 50):** see below
+- **Last gates (iteration 51):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Gaas → `upleap`) and implement it spec-first, porting
+  (Itkol → `vantix`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 51 — `upleap` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh upleap` → exit 0 (`==> OK: upleap passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/upleap` (coverage gate) → **13 test files, 25/25
+    passed**; coverage **100%** statements 45/45, branches 9/9,
+    functions 29/29, lines 44/44 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (upleap) → exit 0, `apps/upleap/out/index.html` produced
+    with the Rajdhani + Roboto Google Fonts stylesheet
+    (`Rajdhani:wght@500;600;700` and `Roboto:wght@300;400;500;700`,
+    grep-verified ×4 each), the title "Upleap — App Landing Template",
+    the "Mass People Oriented Software" hero copy, "A Complete Software
+    Based Website", "Stunning Visuals", "Amazing Features That make it
+    Awesome!", "Our Pricing Plan", "Got Impressed to our features?", the
+    seeded picsum families (`upleap-hero` ×4, `upleap-split-1`,
+    `upleap-brand-1`) and the componentdock.com footer credit (all
+    grep-verified); no source-site name in the export
+    (`grep -o -i -e colorlib -e gaas apps/upleap/out/index.html` → 0)
+- Full repo `npx vitest run` (after upleap) → exit 0: **498 files,
+  995/995 passed**, coverage **100%** (statements 2422/2422, branches
+  602/602, functions 1366/1366, lines 2299/2299)
+- Full `npm run build` → exit 0, **51 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **51 passed, 0 failed** ·
+  `npx prettier --check` on `apps/upleap` + spec + README + TEMPLATES +
+  PIPELINE → clean
+- `grep -ri -l -e colorlib -e gaas apps/upleap` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files; same grep over
+  `apps/upleap/out/index.html` → 0
+- Note: TEMPLATES.md shows **85 checked lines / 51 unique templates, 0
+  `[~]`, 2843 `[ ]`, total 2928** (`Gaas` appears four times: App Landing
+  Page, Bootstrap, Business, Landing Page).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter form); `Hero`, `Features`, `FeatureTiles`, `Splits`,
+  `FeaturesSpecs`, `Pricing`, `Brands`, `Impress` and `SocialLinks` are
+  server components. `Footer` renders `new Date().getFullYear()`
+  (build-time year under static export).
+- Note: this port adds `id="features"` to the Features section — the React
+  reference only sets `aria-label="Features"`, so its `#features` links
+  (hero "watch the video", split "Learn More") dangle; the Next page test
+  requires every `#`-anchor to resolve (documented in the spec's
+  recreation decisions).
+- Note: Rajdhani 500–700 + Roboto 300–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: no zod — the newsletter keeps the React app's controlled input +
+  preventDefault-on-submit behaviour verbatim.
+- Note: the Navbar test adds an unmount case asserting the `dark` class
+  cleanup (spec requires it; the React tests never exercised it).
+- Note: the React spec's three unchecked checklist items (Features
+  section, Footer, Page composition) are checked in the Next spec — all
+  have scenario coverage and passing tests here; the Next spec also adds
+  an "Anchors resolve" scenario, a "Document metadata" requirement and a
+  Navbar unmount scenario.
+- Note: the document title lives in `layout.tsx`'s `metadata` export
+  (Next.js convention) instead of the React app's `useEffect`
+  `document.title`; `layout.test.tsx` asserts it.
+- Note: README's checklist bullet gained the `Gaas` four-category entry
+  and its stale template list gained `upswing` (omitted by iteration 50)
+  plus `upleap`.
 
 Iteration 50 — `upswing` (2026-12-13), all run for real:
 
