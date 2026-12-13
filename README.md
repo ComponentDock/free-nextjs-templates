@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 57 / 2928 marked in `TEMPLATES.md` (104 checked lines — `Appy`
+- **Checklist:** 58 / 2928 marked in `TEMPLATES.md` (108 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -83,7 +83,8 @@ verification gates, self-review). Supporting docs:
   `Massive` is listed in the App Landing Page and One Page categories,
   `Mosh` is listed in the App Landing Page, Bootstrap, Business, Landing Page
   and Startup categories, `Nexus` in the App Landing Page, Bootstrap and
-  Landing Page categories,
+  Landing Page categories, `One Page Wordpress Themes` in the App Landing
+  Page, Landing Page, One Page and Startup categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
   the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
   categories)
@@ -95,7 +96,7 @@ verification gates, self-review). Supporting docs:
   `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`,
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
-  `appmint`, `motif`, `synapse`).
+  `appmint`, `motif`, `synapse`, `onepage`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -123,5 +124,6 @@ verification gates, self-review). Supporting docs:
   `apps/upswing` (iteration 50), `apps/upleap` (iteration 51),
   `apps/vantix` (iteration 52), `apps/landing` (iteration 53),
   `apps/embark` (iteration 54), `apps/appmint` (iteration 55),
-  `apps/motif` (iteration 56), `apps/synapse` (iteration 57).
+  `apps/motif` (iteration 56), `apps/synapse` (iteration 57),
+  `apps/onepage` (iteration 58).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

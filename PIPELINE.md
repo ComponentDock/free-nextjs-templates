@@ -5,20 +5,76 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 57
-- **Current template:** `synapse` — DONE (Nexus, React reference
-  `/root/free-react-templates/apps/synapse`), spec at
-  `openspec/specs/template-synapse/spec.md`, all three `TEMPLATES.md`
-  `Nexus` lines (App Landing Page, Bootstrap, Landing Page) flipped `[x]`.
+- **Iteration:** 58
+- **Current template:** `onepage` — DONE (One Page Wordpress Themes,
+  React reference `/root/free-react-templates/apps/onepage`), spec at
+  `openspec/specs/template-onepage/spec.md`, all four `TEMPLATES.md`
+  `One Page Wordpress Themes` lines (App Landing Page, Landing Page, One
+  Page, Startup) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 57):** see below
+- **Last gates (iteration 58):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (One Page Wordpress Themes → `onepage`) and implement it spec-first,
+  (Prantokon → `appdeck`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 58 — `onepage` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh onepage` → exit 0 (`==> OK: onepage passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/onepage` (coverage gate) → **8 test files,
+    22/22 passed**; coverage **100%** statements 26/26, branches 4/4,
+    functions 17/17, lines 25/25 (8 files fully covered, 0 with missing
+    coverage)
+  - `next build` (onepage) → exit 0, `apps/onepage/out/index.html` produced
+    with the Poppins Google Fonts stylesheet
+    (`Poppins:wght@400;500;600;700;800`, grep-verified ×4), the title
+    "OnePage — App Landing Template", the "One Page, Infinite
+    Possibilities" hero copy, the "Designed to Convert" heading, the
+    seeded picsum image (`onepage-1`, ×2), the `id="contact"` footer
+    target and the componentdock.com footer credit (grep-verified); no
+    source-site name in the export (`grep -ci colorlib
+apps/onepage/out/index.html` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after onepage) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after onepage) → exit 0: **580 files,
+  1180/1180 passed**, coverage **100%** (statements 2711/2711, branches
+  693/693, functions 1552/1552, lines 2581/2581; 627 files fully covered,
+  0 with missing coverage, 1 empty file skipped)
+- Full `npm run build` → exit 0, **58 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **58 passed, 0 failed** ·
+  `npx prettier --check` on `apps/onepage` + spec + README + TEMPLATES →
+  clean (all app files already formatted before the first gate run)
+- `grep -ri -l -e colorlib -e 'one page wordpress' apps/onepage`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*wordpress*` filenames; same grep over
+  `apps/onepage/out/index.html` → 0
+- Note: TEMPLATES.md shows **108 checked lines / 58 unique templates, 0
+  `[~]`, 2820 `[ ]`, total 2928** (`One Page Wordpress Themes` appears in
+  four categories: App Landing Page, Landing Page, One Page, Startup).
+- Note: one component is `'use client'` (`Navbar` dark-mode toggle);
+  `Hero`, `Features`, `About`, `Footer` and `SocialLinks` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: Poppins 400–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note (documented deviation): the reference's `#contact` anchors
+  (Navbar "Contact", About "Learn More") dangled — the page has no
+  contact section; hrefs kept verbatim, the footer element now carries
+  `id="contact"` so every fragment resolves (recorded in the spec,
+  enforced by the page test's anchor sweep).
+- Note: page test adds a section-order assertion (`home, features,
+about`), an in-page anchor-resolution sweep, and the brand/credit
+  check; `Navbar.test.tsx` adds an unmount-cleanup scenario (`.dark`
+  removed from the root) and a fragment-target check.
 
 Iteration 57 — `synapse` (2026-12-13), all run for real:
 
@@ -2098,9 +2154,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. One Page Wordpress Themes → React name `onepage`
-2. Prantokon → React name `appdeck`
-3. Racks → React name `verve`
+1. Prantokon → React name `appdeck`
+2. Racks → React name `verve`
+3. Raptor → React name `soar`
 
 ## Open decisions
 
