@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 52 / 2928 marked in `TEMPLATES.md` (88 checked lines — `Appy`
+- **Checklist:** 53 / 2928 marked in `TEMPLATES.md` (93 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -77,7 +77,9 @@ verification gates, self-review). Supporting docs:
   Business categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Gaas` in the App Landing Page, Bootstrap,
   Business and Landing Page categories, `Itkol` in the App Landing Page,
-  Business and Landing Page categories, `Leopet` in the Animal and Bootstrap categories,
+  Business and Landing Page categories, `Landing Page Wordpress Themes`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page
+  and One Page categories, `Leopet` in the Animal and Bootstrap categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
   the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
   categories)
@@ -88,7 +90,7 @@ verification gates, self-review). Supporting docs:
   `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`,
   `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`,
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
-  `makerly`, `nodely`, `upswing`, `upleap`, `vantix`).
+  `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -114,5 +116,5 @@ verification gates, self-review). Supporting docs:
   `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47),
   `apps/makerly` (iteration 48), `apps/nodely` (iteration 49),
   `apps/upswing` (iteration 50), `apps/upleap` (iteration 51),
-  `apps/vantix` (iteration 52).
+  `apps/vantix` (iteration 52), `apps/landing` (iteration 53).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

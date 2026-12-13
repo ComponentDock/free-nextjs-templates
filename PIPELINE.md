@@ -5,19 +5,82 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 52
-- **Current template:** `vantix` — DONE (Itkol, React
-  reference `/root/free-react-templates/apps/vantix`), spec at
-  `openspec/specs/template-vantix/spec.md`, `TEMPLATES.md` all three
-  `Itkol` lines flipped `[x]` (App Landing Page, Business, Landing Page).
+- **Iteration:** 53
+- **Current template:** `landing` — DONE (Landing Page Wordpress Themes,
+  React reference `/root/free-react-templates/apps/landing`), spec at
+  `openspec/specs/template-landing/spec.md`, `TEMPLATES.md` all five
+  `Landing Page Wordpress Themes` lines flipped `[x]` (App Landing Page,
+  Bootstrap, Business, Landing Page, One Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 52):** see below
+- **Last gates (iteration 53):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Landing Page Wordpress Themes → `landing`) and implement it spec-first,
-  porting section-for-section from `/root/free-react-templates/apps/<name>`.
+  (Launch → `embark`) and implement it spec-first, porting
+  section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 53 — `landing` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh landing` → exit 0 (`==> OK: landing passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/landing` (coverage gate) → **8 test files, 21/21
+    passed**; coverage **100%** statements 27/27, branches 7/7,
+    functions 17/17, lines 26/26 (8 files fully covered, 0 with missing
+    coverage)
+  - `next build` (landing) → exit 0, `apps/landing/out/index.html` produced
+    with the Poppins Google Fonts stylesheet
+    (`Poppins:wght@400;500;600;700`, grep-verified ×4), the title
+    "Landing — App Landing Template", the "Landing pages that convert"
+    hero copy, "Everything you need to launch", "Built for modern teams"
+    (×2 each), the seeded picsum families (`landing-hero`,
+    `landing-about` ×4 each) and the componentdock.com footer credit
+    (×2, all grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/landing/out/index.html` → 0)
+- Full repo `npx vitest run` (after landing) → exit 0: **518 files,
+  1040/1040 passed**, coverage **100%** (statements 2492/2492, branches
+  616/616, functions 1410/1410, lines 2367/2367)
+- Full `npm run build` → exit 0, **53 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **53 passed, 0 failed** ·
+  `npx prettier --check` on `apps/landing` + spec + README + TEMPLATES +
+  PIPELINE → clean (the build regenerated `apps/landing/next-env.d.ts`
+  with double-quoted imports — prettier-formatted before commit; the 15
+  other build-regenerated `next-env.d.ts` files restored to HEAD)
+- `grep -ri -l -e colorlib -e gaas apps/landing` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); same grep over
+  `apps/landing/out/index.html` → 0
+- Note: TEMPLATES.md shows **93 checked lines / 53 unique templates, 0
+  `[~]`, 2835 `[ ]`, total 2928** (`Landing Page Wordpress Themes`
+  appears five times: App Landing Page, Bootstrap, Business, Landing
+  Page, One Page).
+- Note: only `Navbar` (dark-mode toggle) is `'use client'`; `Hero`,
+  `Features`, `About`, `Footer` and `SocialLinks` are server components —
+  the React `Footer` has no form, so no client boundary was needed.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export).
+- Note: Poppins 400–700 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+  The theme defines both `--font-sans` and `--font-display` as Poppins
+  (the React app's `font-display` utilities were dead classes there —
+  defining the token makes them real with identical rendering).
+- Note: the Navbar test adds an unmount case asserting the `dark` class
+  cleanup (spec requires it; the React tests never exercised it), and the
+  Features section gained a second scenario asserting every card carries
+  a blurb (coverage/spec completeness).
+- Note: every `#`-anchor (`#home`, `#features`, `#about`, `#contact`)
+  already resolves in the React reference — no anchor delta this time; the
+  page test asserts it anyway.
+- Note: README checklist bullet updated to **53 / 2928 (93 checked
+  lines)**, gained the `Landing Page Wordpress Themes` five-category
+  entry, the app-name list gained `landing`, and the ported list gained
+  `apps/landing` (iteration 53).
+- Note: this template's ColorLib source URL 301-redirects to a roundup
+  article and the preview demo 404s — the screenshot remained the sole
+  visual reference (carried over from the React spec's findings).
 
 Iteration 52 — `vantix` (2026-12-13), all run for real:
 
@@ -1806,9 +1869,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Gaas → React name `upleap`
-2. Itkol → React name `vantix`
-3. Landing Page Wordpress Themes → React name `landing`
+1. Launch → React name `embark`
+2. Massive → React name `appmint`
+3. Mosh → React name `motif`
 
 ## Open decisions
 
