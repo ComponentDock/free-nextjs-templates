@@ -5,19 +5,72 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 49
-- **Current template:** `nodely` — DONE (Ecobit, React
-  reference `/root/free-react-templates/apps/nodely`), spec at
-  `openspec/specs/template-nodely/spec.md`, `TEMPLATES.md` both `Ecobit`
-  lines flipped `[x]` (App Landing Page, Business).
+- **Iteration:** 50
+- **Current template:** `upswing` — DONE (Favison, React
+  reference `/root/free-react-templates/apps/upswing`), spec at
+  `openspec/specs/template-upswing/spec.md`, `TEMPLATES.md` all three
+  `Favison` lines flipped `[x]` (App Landing Page, Bootstrap, Business).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 49):** see below
+- **Last gates (iteration 50):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Favison → `upswing`) and implement it spec-first, porting
+  (Gaas → `upleap`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 50 — `upswing` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh upswing` → exit 0 (`==> OK: upswing passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/upswing` (coverage gate) → **13 test files, 24/24
+    passed**; coverage **100%** statements 50/50, branches 7/7,
+    functions 31/31, lines 49/49 (13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (upswing) → exit 0, `apps/upswing/out/index.html` produced
+    with the Poppins Google Fonts stylesheet
+    (`Poppins:wght@300;400;500;600;700`, grep-verified), the title
+    "Upswing — App Landing Template", the "Build a better business & faster"
+    hero copy, "Our Pricing Plan", "Read Our Latest News", the seeded
+    picsum families (`upswing-hero`, `upswing-stats`, `upswing-blog`) and
+    the componentdock.com footer credit (all grep-verified); no source-site
+    name in the export (`grep -ci -e colorlib -e favison apps/upswing/out/index.html`
+    → 0)
+- Full repo `npx vitest run` (after upswing) → exit 0: **485 files,
+  970/970 passed**, coverage **100%** (statements 2377/2377, branches
+  593/593, functions 1337/1337, lines 2255/2255)
+- Full `npm run build` → exit 0, **50 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **50 passed, 0 failed** ·
+  `npx prettier --check` on `apps/upswing` + spec + README + TEMPLATES +
+  PIPELINE → clean
+- `grep -ri -e colorlib -e favison apps/upswing` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files; same grep over
+  `apps/upswing/out/index.html` → 0
+- Note: TEMPLATES.md shows **81 checked lines / 50 unique templates, 0
+  `[~]`, 2847 `[ ]`, total 2928** (`Favison` appears three times: App
+  Landing Page, Bootstrap, Business).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter form); `Hero`, `Services`, `About`, `FeatureBand`,
+  `Pricing`, `Stats`, `Blog`, `Brands` and `SocialLinks` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: Poppins 300–700 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (React 19 hoists them — verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: no zod — the newsletter keeps the React app's controlled input +
+  preventDefault-on-submit behaviour verbatim.
+- Note: the Navbar test adds an unmount case asserting the `dark` class
+  cleanup (spec requires it; the React tests did not exercise it).
+- Note: the React spec's three unchecked checklist items (Brands, Footer,
+  Page composition) are checked in the Next spec — all have scenario
+  coverage and passing tests here.
+- Note: the document title lives in `layout.tsx`'s `metadata` export
+  (Next.js convention) instead of the React app's `useEffect`
+  `document.title`; `layout.test.tsx` asserts it.
 
 Iteration 49 — `nodely` (2026-12-13), all run for real:
 
@@ -1622,9 +1675,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Favison → React name `upswing`
-2. Gaas → React name `upleap`
-3. Itkol → React name `vantix`
+1. Gaas → React name `upleap`
+2. Itkol → React name `vantix`
+3. Landing Page Wordpress Themes → React name `landing`
 
 ## Open decisions
 

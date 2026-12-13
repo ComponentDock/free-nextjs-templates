@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 49 / 2928 marked in `TEMPLATES.md` (78 checked lines — `Appy`
+- **Checklist:** 50 / 2928 marked in `TEMPLATES.md` (81 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -73,6 +73,7 @@ verification gates, self-review). Supporting docs:
   `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
   Business and One Page categories, `Ecobit` in the App Landing Page and
+  Business categories, `Favison` in the App Landing Page, Bootstrap and
   Business categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Leopet` in the Animal and Bootstrap categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
@@ -108,5 +109,6 @@ verification gates, self-review). Supporting docs:
   `apps/tandem` (iteration 42), `apps/strive` (iteration 43),
   `apps/bundle` (iteration 44), `apps/craftora` (iteration 45),
   `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47),
-  `apps/makerly` (iteration 48), `apps/nodely` (iteration 49).
+  `apps/makerly` (iteration 48), `apps/nodely` (iteration 49),
+  `apps/upswing` (iteration 50).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
