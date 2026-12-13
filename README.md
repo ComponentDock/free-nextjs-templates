@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 51 / 2928 marked in `TEMPLATES.md` (85 checked lines — `Appy`
+- **Checklist:** 52 / 2928 marked in `TEMPLATES.md` (88 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -76,6 +76,7 @@ verification gates, self-review). Supporting docs:
   Business categories, `Favison` in the App Landing Page, Bootstrap and
   Business categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Gaas` in the App Landing Page, Bootstrap,
+  Business and Landing Page categories, `Itkol` in the App Landing Page,
   Business and Landing Page categories, `Leopet` in the Animal and Bootstrap categories,
   `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
   the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
@@ -84,9 +85,10 @@ verification gates, self-review). Supporting docs:
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
   `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`,
-  `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetly`,
-  `flowly`, `velocity`, `knotly`, `craftora`, `pitchly`, `veranda`,
-  `makerly`, `nodely`, `upswing`).
+  `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`,
+  `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`,
+  `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
+  `makerly`, `nodely`, `upswing`, `upleap`, `vantix`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -111,5 +113,6 @@ verification gates, self-review). Supporting docs:
   `apps/bundle` (iteration 44), `apps/craftora` (iteration 45),
   `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47),
   `apps/makerly` (iteration 48), `apps/nodely` (iteration 49),
-  `apps/upswing` (iteration 50), `apps/upleap` (iteration 51).
+  `apps/upswing` (iteration 50), `apps/upleap` (iteration 51),
+  `apps/vantix` (iteration 52).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

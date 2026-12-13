@@ -5,20 +5,85 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 51
-- **Current template:** `upleap` — DONE (Gaas, React
-  reference `/root/free-react-templates/apps/upleap`), spec at
-  `openspec/specs/template-upleap/spec.md`, `TEMPLATES.md` all four
-  `Gaas` lines flipped `[x]` (App Landing Page, Bootstrap, Business,
-  Landing Page).
+- **Iteration:** 52
+- **Current template:** `vantix` — DONE (Itkol, React
+  reference `/root/free-react-templates/apps/vantix`), spec at
+  `openspec/specs/template-vantix/spec.md`, `TEMPLATES.md` all three
+  `Itkol` lines flipped `[x]` (App Landing Page, Business, Landing Page).
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 51):** see below
+- **Last gates (iteration 52):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Itkol → `vantix`) and implement it spec-first, porting
-  section-for-section from `/root/free-react-templates/apps/<name>`.
+  (Landing Page Wordpress Themes → `landing`) and implement it spec-first,
+  porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 52 — `vantix` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh vantix` → exit 0 (`==> OK: vantix passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/vantix` (coverage gate) → **12 test files, 24/24
+    passed**; coverage **100%** statements 43/43, branches 7/7,
+    functions 27/27, lines 42/42 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (vantix) → exit 0, `apps/vantix/out/index.html` produced
+    with the Josefin Sans + Mulish Google Fonts stylesheet
+    (`Josefin+Sans:wght@500;600;700` and `Mulish:wght@300;400;500;700`,
+    grep-verified), the title "Vantix — App Landing Template", the "We
+    provide best IT solution" hero copy, "IT solutions for startup and
+    enterprises", "Grow your business fast.", "IT services customized for
+    your industry", "Innovative IT Solution for your Business & Startup",
+    "Vantix - Partner for Your Business", "Some of Our Great Stuffs", the
+    seeded picsum families (`vantix-hero`, `vantix-about`,
+    `vantix-case-1..3`) and the componentdock.com footer credit (all
+    grep-verified); no source-site name in the export
+    (`grep -c colorlib apps/vantix/out/index.html` → 0)
+- Full repo `npx vitest run` (after vantix) → exit 0: **510 files,
+  1019/1019 passed**, coverage **100%** (statements 2465/2465, branches
+  609/609, functions 1393/1393, lines 2341/2341; 557 files fully covered,
+  1 pre-existing empty file skipped)
+- Full `npm run build` → exit 0, **52 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **52 passed, 0 failed** ·
+  `npx prettier --check` on `apps/vantix` + spec + README + TEMPLATES +
+  PIPELINE → clean
+- `grep -ri -l -e colorlib -e gaas apps/vantix` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); same grep over
+  `apps/vantix/out/index.html` → 0
+- Note: TEMPLATES.md shows **88 checked lines / 52 unique templates, 0
+  `[~]`, 2840 `[ ]`, total 2928** (`Itkol` appears three times: App
+  Landing Page, Business, Landing Page).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter form); `Hero`, `Services`, `Features`, `Industries`,
+  `Cta`, `About`, `CaseStudies` and `SocialLinks` are server components.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export).
+- Note: Josefin Sans 500–700 + Mulish 300–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (React 19 hoists them —
+  verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: no zod — the newsletter keeps the React app's controlled input +
+  preventDefault-on-submit behaviour verbatim.
+- Note: the Navbar test adds an unmount case asserting the `dark` class
+  cleanup (spec requires it; the React tests never exercised it), and the
+  Features section — which the React repo left untested — gained its own
+  test file (coverage gate).
+- Note: every `#`-anchor (`#home`, `#services`, `#about`, `#contact`)
+  already resolves in the React reference — no anchor delta this time; the
+  page test asserts it anyway.
+- Note: README checklist bullet updated to **52 / 2928 (88 checked
+  lines)**, gained the `Itkol` three-category entry, and the stale app-name
+  list gained `upleap` (omitted by iteration 51), `vantix`, plus eight
+  older omissions that had accumulated (`vetora`, `rocket`, `hatch`,
+  `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`) — the list now
+  enumerates all 52 checked app names.
+- Note: `page.tsx`'s wrapper keeps the React reference's `text-ink` class
+  even though this app's theme defines no `--color-ink` (same as the React
+  build: the utility simply never matches, body text comes from the
+  section-level classes).
 
 Iteration 51 — `upleap` (2026-12-13), all run for real:
 
