@@ -5,3 +5,6 @@ dist
 coverage
 package-lock.json
 TEMPLATES.md
+# Framework-generated ambient declarations (written by `next build`,
+# "should not be edited") — excluded like `**/*.d.ts` in the coverage config.
+next-env.d.ts
