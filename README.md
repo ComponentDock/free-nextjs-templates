@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 61 / 2928 marked in `TEMPLATES.md` (120 checked lines — `Appy`
+- **Checklist:** 62 / 2928 marked in `TEMPLATES.md` (122 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -90,7 +90,8 @@ verification gates, self-review). Supporting docs:
   categories, `Prantokon` in the App Landing Page, Bootstrap, Landing Page
   and One Page categories, `Racks` in the App Landing Page, Bootstrap,
   Business and Startup categories, `Raptor` in the App Landing Page,
-  Bootstrap, Landing Page and Web Hosting categories)
+  Bootstrap, Landing Page and Web Hosting categories, `Sasu` in the App
+  Landing Page and Business categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -100,7 +101,7 @@ verification gates, self-review). Supporting docs:
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
-  `soar`).
+  `soar`, `driven`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -130,5 +131,6 @@ verification gates, self-review). Supporting docs:
   `apps/embark` (iteration 54), `apps/appmint` (iteration 55),
   `apps/motif` (iteration 56), `apps/synapse` (iteration 57),
   `apps/onepage` (iteration 58), `apps/appdeck` (iteration 59),
-  `apps/verve` (iteration 60), `apps/soar` (iteration 61).
+  `apps/verve` (iteration 60), `apps/soar` (iteration 61),
+  `apps/driven` (iteration 62).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

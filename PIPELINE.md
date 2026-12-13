@@ -5,21 +5,85 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 61
-- **Current template:** `soar` — DONE (Raptor, React reference
-  `/root/free-react-templates/apps/soar`), spec at
-  `openspec/specs/template-soar/spec.md`, all four `TEMPLATES.md`
-  `Raptor` lines (App Landing Page, Bootstrap, Landing Page, Web
-  Hosting) flipped `[x]`.
+- **Iteration:** 62
+- **Current template:** `driven` — DONE (Sasu, React reference
+  `/root/free-react-templates/apps/driven`), spec at
+  `openspec/specs/template-driven/spec.md`, both `TEMPLATES.md` `Sasu`
+  lines (App Landing Page, Business) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 61):** see below
+- **Last gates (iteration 62):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Sasu → `driven`) and implement it spec-first,
+  (Selene → `blush`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 62 — `driven` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh driven` → exit 0 (`==> OK: driven passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/driven` (coverage gate) → **12 test files,
+    26/26 passed**; coverage **100%** statements 42/42, branches 4/4,
+    functions 26/26, lines 41/41 (12 files fully covered, 0 with
+    missing coverage)
+  - `next build` (driven) → exit 0, `apps/driven/out/index.html` produced
+    with the Poppins + Roboto Google Fonts stylesheet
+    (`Poppins:wght@400;500;600;700` ×4 and `Roboto:wght@400;500;700`
+    ×4, grep-verified), the title "Driven — App Landing Template"
+    (×2), the "Drive More Customers Through Digital" hero copy (×2)
+    and the componentdock.com footer credit (×1, all grep-verified);
+    no source-site name in the export (`grep -ci colorlib
+apps/driven/out/index.html` → 0, `grep -ci sasu` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after driven) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after driven) → exit 0: **626 files,
+  1286/1286 passed**, coverage **100%** (statements 2882/2882,
+  branches 715/715, functions 1653/1653, lines 2748/2748; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0, **62 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **62 passed, 0 failed** ·
+  `npx prettier --check` on `apps/driven` + spec + README + TEMPLATES →
+  clean (the spec needed one `prettier --write` pass first)
+- `grep -ri -l -e colorlib -e sasu apps/driven` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*sasu*` filenames; same grep over
+  `apps/driven/out/index.html` → 0
+- Note: TEMPLATES.md shows **122 checked lines / 62 unique templates,
+  0 `[~]`, 2806 `[ ]`, total 2928** (`Sasu` appears in two categories:
+  App Landing Page, Business).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Footer newsletter form); `Hero`, `Features`, `AboutSplit`,
+  `WhoCanUse`, `MobileSplit`, `Pricing`, `CTA` and `SocialLinks` are
+  server components. `Footer` renders `new Date().getFullYear()`
+  (build-time year under static export).
+- Note: Poppins 400–700 + Roboto 400–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the React
+  `index.html` — verified in `out/index.html`); `next/font` avoided
+  because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#features`, `#pricing`, `#contact`)
+  already resolves in the React reference — no anchor delta this time;
+  the page test's sweep asserts it anyway.
+- Note: page test adds a section-order assertion (home, features,
+  About, Who can use, Mobile application, pricing, Call to action), an
+  in-page anchor-resolution sweep, and the brand/credit check;
+  `Navbar.test.tsx` adds an unmount-cleanup scenario (`.dark` removed
+  from the root); `Footer.test.tsx` keeps the React newsletter + credit
+  assertions.
+- Note: the React spec's three unchecked checklist items (Feature
+  tiles, Pricing, Page composition) are checked in the Next spec — all
+  have scenario coverage and passing tests here; the Next spec also
+  adds "Document metadata" and "Google Fonts" requirements, an
+  "In-page anchors" scenario, a "Section order" scenario and a Navbar
+  unmount scenario.
+- Note: no zod — the newsletter form keeps the React app's
+  preventDefault + clear-on-submit behaviour verbatim (controlled
+  input).
 
 Iteration 61 — `soar` (2026-12-13), all run for real:
 
