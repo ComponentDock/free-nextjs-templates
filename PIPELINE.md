@@ -5,21 +5,79 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 59
-- **Current template:** `appdeck` — DONE (Prantokon, React reference
-  `/root/free-react-templates/apps/appdeck`), spec at
-  `openspec/specs/template-appdeck/spec.md`, all four `TEMPLATES.md`
-  `Prantokon` lines (App Landing Page, Bootstrap, Landing Page, One Page)
+- **Iteration:** 60
+- **Current template:** `verve` — DONE (Racks, React reference
+  `/root/free-react-templates/apps/verve`), spec at
+  `openspec/specs/template-verve/spec.md`, all four `TEMPLATES.md`
+  `Racks` lines (App Landing Page, Bootstrap, Business, Startup)
   flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 59):** see below
+- **Last gates (iteration 60):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Racks → `verve`) and implement it spec-first,
+  (Raptor → `soar`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 60 — `verve` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh verve` → exit 0 (`==> OK: verve passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/verve` (coverage gate) → **12 test files,
+    30/30 passed**; coverage **100%** statements 44/44, branches 4/4,
+    functions 26/26, lines 43/43 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (verve) → exit 0, `apps/verve/out/index.html` produced
+    with the Work Sans Google Fonts stylesheet
+    (`Work+Sans:wght@400;500;600;700`, grep-verified), the title
+    "Verve — App Landing Template", the "I love to" hero copy, the
+    seeded picsum hero (`verve-hero`) and the componentdock.com footer
+    credit (grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/verve/out/index.html` → 0, `grep -ci racks`
+    → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after verve) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after verve) → exit 0: **600 files,
+  1231/1231 passed**, coverage **100%** (statements 2778/2778, branches
+  701/701, functions 1593/1593, lines 2646/2646; 647 files fully
+  covered, 0 with missing coverage, 1 empty file skipped)
+- Full `npm run build` → exit 0, **60 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **60 passed, 0 failed** ·
+  `npx prettier --check` on `apps/verve` + spec + README + TEMPLATES +
+  PIPELINE → clean (all app files already formatted before the gate run)
+- `grep -ri -l -e colorlib -e racks apps/verve` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*racks*` filenames; same grep over
+  `apps/verve/out/index.html` → 0
+- Note: TEMPLATES.md shows **116 checked lines / 60 unique templates, 0
+  `[~]`, 2812 `[ ]`, total 2928** (`Racks` appears in four categories:
+  App Landing Page, Bootstrap, Business, Startup).
+- Note: two components are `'use client'` (`Navbar` dark-mode toggle,
+  `Footer` newsletter form); `Hero`, `Services`, `CtaBand`, `Works`,
+  `Testimonials`, `Counter`, `Blog` and `SocialLinks` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time
+  year under static export).
+- Note: Work Sans 400–700 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#services`, `#works`, `#blog`,
+  `#contact`) already resolves in the React reference — no anchor delta
+  this time; the page test's anchor-resolution sweep asserts it anyway.
+- Note: page test adds a section-order assertion (`home, services, cta,
+works, testimonials, achievements, blog`), an in-page anchor-resolution
+  sweep, and the brand/credit check; `Navbar.test.tsx` adds an
+  unmount-cleanup scenario (`.dark` removed from the root) and a
+  fragment-target check; `Footer.test.tsx` adds the `id="contact"`
+  fragment-target check and the Component Dock credit assertion.
+- Note: the Blog metadata test initially used `getByText` for the
+  per-card date/author/comments (each appears three times) — switched to
+  `getAllByText(...).toHaveLength(3)`; the gate was re-run afterwards.
 
 Iteration 59 — `appdeck` (2026-12-13), all run for real:
 
