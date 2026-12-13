@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 53 / 2928 marked in `TEMPLATES.md` (93 checked lines — `Appy`
+- **Checklist:** 54 / 2928 marked in `TEMPLATES.md` (94 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -90,7 +90,7 @@ verification gates, self-review). Supporting docs:
   `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`,
   `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`,
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
-  `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`).
+  `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -116,5 +116,6 @@ verification gates, self-review). Supporting docs:
   `apps/pitchly` (iteration 46), `apps/veranda` (iteration 47),
   `apps/makerly` (iteration 48), `apps/nodely` (iteration 49),
   `apps/upswing` (iteration 50), `apps/upleap` (iteration 51),
-  `apps/vantix` (iteration 52), `apps/landing` (iteration 53).
+  `apps/vantix` (iteration 52), `apps/landing` (iteration 53),
+  `apps/embark` (iteration 54).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

@@ -5,20 +5,74 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 53
-- **Current template:** `landing` — DONE (Landing Page Wordpress Themes,
-  React reference `/root/free-react-templates/apps/landing`), spec at
-  `openspec/specs/template-landing/spec.md`, `TEMPLATES.md` all five
-  `Landing Page Wordpress Themes` lines flipped `[x]` (App Landing Page,
-  Bootstrap, Business, Landing Page, One Page).
+- **Iteration:** 54
+- **Current template:** `embark` — DONE (Launch, React reference
+  `/root/free-react-templates/apps/embark`), spec at
+  `openspec/specs/template-embark/spec.md`, `TEMPLATES.md` `Launch` line
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 53):** see below
+- **Last gates (iteration 54):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Launch → `embark`) and implement it spec-first, porting
+  (Massive → `appmint`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 54 — `embark` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh embark` → exit 0 (`==> OK: embark passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/embark` (coverage gate) → **12 test files, 29/29
+    passed**; coverage **100%** statements 60/60, branches 31/31,
+    functions 37/37, lines 59/59 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (embark) → exit 0, `apps/embark/out/index.html` produced
+    with the Nunito Google Fonts stylesheet
+    (`Nunito:wght@400;600;700;800`, grep-verified), the title
+    "Embark — App Landing Template", the "Promote Your Products with
+    Component Dock" hero copy, "Simple, Transparent Pricing", "Advantage of
+    using our products", "Our Customers Feedback", the seeded picsum
+    families (`embark-about`, `embark-news-0`) and the componentdock.com
+    footer credit (all grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/embark/out/index.html` → 0)
+- Full repo `npx vitest run` (after embark) → exit 0: **530 files,
+  1069/1069 passed**, coverage **100%** (statements 2552/2552, branches
+  647/647, functions 1447/1447, lines 2426/2426; 577 files fully covered,
+  1 empty file skipped)
+- Full `npm run build` → exit 0, **54 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **54 passed, 0 failed** ·
+  `npx prettier --check` on `apps/embark` + spec + README + TEMPLATES +
+  PIPELINE → clean
+- `grep -ri -l -e colorlib -e gaas apps/embark` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files; same grep over
+  `apps/embark/out/index.html` → 0
+- Note: TEMPLATES.md shows **94 checked lines / 54 unique templates, 0
+  `[~]`, 2834 `[ ]`, total 2928** (`Launch` appears once, App Landing Page
+  category).
+- Note: `'use client'` boundaries — `page.tsx` (modal state), `Navbar`
+  (dark-mode toggle), `Pricing` (billing toggle), `Contact` (form
+  submit), `AuthModal` (tabs); `Hero`, `Features`, `Testimonials`,
+  `About`, `Footer`, `SocialLinks` are server components. `Footer`
+  renders `new Date().getFullYear()` (build-time year under static
+  export).
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export (`title: 'Embark — App Landing Template'`)
+  — the page test asserts landmarks/modal, the layout test asserts the
+  metadata title.
+- Note: Nunito 400/600/700/800 loads from Google Fonts via `<link>` tags
+  in `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest. The
+  theme defines both `--font-sans` and `--font-display` as Nunito (the
+  React app's `font-display` utilities were dead classes there — defining
+  the token makes them real with identical rendering).
+- Note: page test adds a section-order assertion
+  (`home, pricing, features, testimonials, about, contact`), an in-page
+  anchor-resolution sweep, and the brand/credit check (extras vs. the
+  React App test, which asserted `document.title`).
 
 Iteration 53 — `landing` (2026-12-13), all run for real:
 
