@@ -5,20 +5,78 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 56
-- **Current template:** `motif` — DONE (Mosh, React reference
-  `/root/free-react-templates/apps/motif`), spec at
-  `openspec/specs/template-motif/spec.md`, all five `TEMPLATES.md` `Mosh`
-  lines (App Landing Page, Bootstrap, Business, Landing Page, Startup)
-  flipped `[x]`.
+- **Iteration:** 57
+- **Current template:** `synapse` — DONE (Nexus, React reference
+  `/root/free-react-templates/apps/synapse`), spec at
+  `openspec/specs/template-synapse/spec.md`, all three `TEMPLATES.md`
+  `Nexus` lines (App Landing Page, Bootstrap, Landing Page) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 56):** see below
+- **Last gates (iteration 57):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Nexus → `synapse`) and implement it spec-first, porting
-  section-for-section from `/root/free-react-templates/apps/<name>`.
+  (One Page Wordpress Themes → `onepage`) and implement it spec-first,
+  porting section-for-section from
+  `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 57 — `synapse` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh synapse` → exit 0 (`==> OK: synapse passed
+the per-app gate`), run twice (after the prettier `--write` pass too),
+  which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/synapse` (coverage gate) → **12 test files,
+    27/27 passed**; coverage **100%** statements 39/39, branches 22/22,
+    functions 26/26, lines 38/38 (12 files fully covered, 0 with missing
+    coverage)
+  - `next build` (synapse) → exit 0, `apps/synapse/out/index.html` produced
+    with the Heebo + Roboto Google Fonts stylesheet
+    (`Heebo:wght@400;500;600;700;800` + `Roboto:wght@400;500;700`,
+    grep-verified), the title "Synapse — SaaS Landing Template", the
+    "Mass People Oriented Software" hero copy, the seeded picsum families
+    (`synapse-screen-1`/`-4`, `synapse-cta`, `synapse-impress`) and the
+    componentdock.com footer credit (grep-verified); no source-site name
+    in the export (`grep -ci colorlib apps/synapse/out/index.html` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after synapse) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after synapse) → exit 0: **572 files,
+  1158/1158 passed**, coverage **100%** (statements 2685/2685, branches
+  689/689, functions 1535/1535, lines 2556/2556; no files with missing
+  coverage)
+- Full `npm run build` → exit 0, **57 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **57 passed, 0 failed** ·
+  `npx prettier --check` on `apps/synapse` + spec + README + TEMPLATES +
+  PIPELINE → clean (32 files first needed `prettier --write`; the
+  per-app gate was re-run afterwards; build-regenerated `next-env.d.ts`
+  files in other apps restored to HEAD)
+- `grep -ri -l -e colorlib -e gaas -e free-react apps/synapse` (excluding
+  `out/`, `.next/`, `node_modules/`) → 0 files; same grep over
+  `apps/synapse/out/index.html` → 0; no `*colorlib*`/`*nexus*` filenames
+- Note: TEMPLATES.md shows **104 checked lines / 57 unique templates, 0
+  `[~]`, 2824 `[ ]`, total 2928** (`Nexus` appears in three categories:
+  App Landing Page, Bootstrap, Landing Page).
+- Note: one component is `'use client'` (`Navbar` dark-mode toggle);
+  `Hero`, `HowItWorks`, `CtaSplit`, `Screenshots`, `Pricing`,
+  `Testimonials`, `Impress`, `Footer` and `SocialLinks` are server
+  components. `Footer` renders `new Date().getFullYear()` (build-time year
+  under static export).
+- Note: Heebo 400–800 + Roboto 400/500/700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the React
+  `index.html` — verified in `out/index.html`); `next/font` avoided
+  because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note (documented deviation): the reference Navbar's "Services" link
+  pointed at `#services`, which no section carried — the label is kept
+  verbatim, the href now points at `#about`; the page test's
+  anchor-resolution sweep enforces it (recorded in the spec).
+- Note: page test adds a section-order assertion (`home, about, Call to
+action, screenshots, Call to action, pricing, Testimonials, Call to
+action, contact`), an in-page anchor-resolution sweep, and the
+  brand/credit check; `Navbar.test.tsx` adds an unmount-cleanup scenario
+  (`.dark` removed from the root) and a fragment-target check.
 
 Iteration 56 — `motif` (2026-12-13), all run for real:
 
@@ -2040,9 +2098,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Launch → React name `embark`
-2. Massive → React name `appmint`
-3. Mosh → React name `motif`
+1. One Page Wordpress Themes → React name `onepage`
+2. Prantokon → React name `appdeck`
+3. Racks → React name `verve`
 
 ## Open decisions
 
