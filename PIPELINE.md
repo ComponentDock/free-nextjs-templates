@@ -5,19 +5,80 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 54
-- **Current template:** `embark` — DONE (Launch, React reference
-  `/root/free-react-templates/apps/embark`), spec at
-  `openspec/specs/template-embark/spec.md`, `TEMPLATES.md` `Launch` line
-  flipped `[x]`.
+- **Iteration:** 55
+- **Current template:** `appmint` — DONE (Massive, React reference
+  `/root/free-react-templates/apps/appmint`), spec at
+  `openspec/specs/template-appmint/spec.md`, both `TEMPLATES.md`
+  `Massive` lines (App Landing Page, One Page) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 54):** see below
+- **Last gates (iteration 55):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Massive → `appmint`) and implement it spec-first, porting
+  (Mosh → `motif`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 55 — `appmint` (2026-12-13), all run for real:
+
+- `bash scripts/verify-app.sh appmint` → exit 0 (`==> OK: appmint passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/appmint` (coverage gate) → **17 test files, 30/30
+    passed**; coverage **100%** statements 52/52, branches 13/13,
+    functions 35/35, lines 51/51 (17 files fully covered, 0 with missing
+    coverage)
+  - `next build` (appmint) → exit 0, `apps/appmint/out/index.html` produced
+    with the Open Sans + Libre Baskerville Google Fonts stylesheet
+    (`Open+Sans:wght@400;500;600;700;800` and `Libre+Baskerville`,
+    grep-verified), the title "Appmint — App Landing Template", the
+    "Welcome To Appmint App Store." hero copy, "Pricing Table", "How it
+    work", "Get In Touch", the seeded picsum families (`appmint-shot-1`,
+    `appmint-team-1`) and the componentdock.com footer credit
+    (grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/appmint/out/index.html` → 0)
+- Full repo `npx vitest run` (after appmint) → exit 0: **547 files,
+  1099/1099 passed**, coverage **100%** (statements 2604/2604, branches
+  660/660, functions 1482/1482, lines 2477/2477; 594 files fully covered,
+  0 missing coverage)
+- Full `npm run build` → exit 0, **55 × `apps/*/out/index.html`** ·
+  repo-wide `npx tsc --noEmit` + `npx eslint .` → 0 errors ·
+  `npx openspec validate --specs` → **55 passed, 0 failed** ·
+  `npx prettier --check` on `apps/appmint` + spec + README + TEMPLATES +
+  PIPELINE → clean (build-regenerated `next-env.d.ts` files in other apps
+  restored to HEAD)
+- `grep -ri -l -e colorlib -e gaas -e free-react apps/appmint` (excluding
+  `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); same grep over
+  `apps/appmint/out/index.html` → 0
+- Note: TEMPLATES.md shows **96 checked lines / 55 unique templates, 0
+  `[~]`, 2832 `[ ]`, total 2928** (`Massive` appears twice: App Landing
+  Page, One Page).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  Contact form `preventDefault`); `Hero`, `Features`, `AppSplit`, `Video`,
+  `Work`, `Screenshots`, `Testimonials`, `Download`, `Team`, `Pricing`,
+  `Blog`, `Footer` and `SocialLinks` are server components. `Footer`
+  renders `new Date().getFullYear()` (build-time year under static
+  export).
+- Note: Open Sans 400–800 + Libre Baskerville 400/700 + italic 400 load
+  from Google Fonts via `<link>` tags in `layout.tsx`'s `<head>` (weights
+  exactly as the React `index.html` — verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: no zod — the contact form keeps the React app's
+  preventDefault-on-submit behaviour verbatim (uncontrolled inputs).
+- Note: the React spec's three unchecked checklist items (Testimonials,
+  Footer, Page composition) are checked in the Next spec — all have
+  scenario coverage and passing tests here; the Next spec also adds an
+  "In-page anchors" requirement (every `#`-anchor resolves) and a
+  "Document metadata" scenario, plus a Navbar unmount scenario.
+- Note: the document title lives in `layout.tsx`'s `metadata` export
+  (Next.js convention) instead of the React app's `useEffect`
+  `document.title`; `layout.test.tsx` asserts it.
+- Note: page test adds a section-order assertion
+  (`home, features, app, video, How it works, screenshot, Testimonials,
+download, team, pricing, Blog, contact`), an in-page anchor-resolution
+  sweep, and the brand/credit check.
 
 Iteration 54 — `embark` (2026-12-13), all run for real:
 
