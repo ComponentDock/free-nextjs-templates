@@ -5,20 +5,84 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 62
-- **Current template:** `driven` — DONE (Sasu, React reference
-  `/root/free-react-templates/apps/driven`), spec at
-  `openspec/specs/template-driven/spec.md`, both `TEMPLATES.md` `Sasu`
-  lines (App Landing Page, Business) flipped `[x]`.
+- **Iteration:** 63
+- **Current template:** `blush` — DONE (Selene, React reference
+  `/root/free-react-templates/apps/blush`), spec at
+  `openspec/specs/template-blush/spec.md`, the `Selene`
+  `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 62):** see below
+- **Last gates (iteration 63):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Selene → `blush`) and implement it spec-first,
+  (Sierra → `violet`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 63 — `blush` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh blush` → exit 0 (`==> OK: blush passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/blush` (coverage gate) → **11 test files,
+    24/24 passed**; coverage **100%** statements 42/42, branches 12/12,
+    functions 26/26, lines 41/41 (11 files fully covered, 0 with
+    missing coverage)
+  - `next build` (blush) → exit 0, `apps/blush/out/index.html` produced
+    with the Poppins + Open Sans Google Fonts stylesheet
+    (`Poppins:wght@400;500;600;700` ×4 and
+    `Open+Sans:wght@400;500;600;700` ×4, grep-verified), the title
+    "Blush — App Landing Template" (×2) and the componentdock.com footer
+    credit (×2, all grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/blush/out/index.html` → 0, `grep -ci
+selene` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after blush) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after blush) → exit 0: **637 files,
+  1310/1310 passed**, coverage **100%** (statements 2924/2924,
+  branches 727/727, functions 1679/1679, lines 2789/2789; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0, **63 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **63 passed, 0 failed** ·
+  `npx prettier --check` on `apps/blush` + spec + README + TEMPLATES →
+  clean (the spec needed one `prettier --write` pass; 17
+  build-regenerated `next-env.d.ts` in other apps restored to HEAD)
+- `grep -ri -l -e colorlib -e selene apps/blush` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*selene*` filenames; same grep over
+  `apps/blush/out/index.html` → 0
+- Note: TEMPLATES.md shows **123 checked lines / 63 unique templates,
+  0 `[~]`, 2805 `[ ]`, total 2928** (`Selene` appears in one category:
+  App Landing Page).
+- Note: two components are `'use client'` (Navbar dark-mode toggle,
+  FAQ accordion state); `Hero`, `AboutSplit`, `Stats`, `Features`,
+  `Pricing`, `Footer` and `SocialLinks` are server components.
+  `Footer` renders `new Date().getFullYear()` (build-time year under
+  static export).
+- Note: Poppins 400–700 + Open Sans 400–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the React
+  `index.html` — verified in `out/index.html`); `next/font` avoided
+  because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#about`, `#features`, `#pricing`,
+  `#contact`) already resolves in the React reference — no anchor delta
+  this time; the page test's sweep asserts it anyway.
+- Note: page test adds a section-order assertion (home, about,
+  Frequently asked questions, Stats, features, pricing), an in-page
+  anchor-resolution sweep, and the brand/credit check;
+  `Navbar.test.tsx` adds an unmount-cleanup scenario (`.dark` removed
+  from the root); `Faq.test.tsx` adds the "Used worldwide" map-panel
+  assertion; `Footer.test.tsx` adds the Component Dock credit assertion.
+- Note: the Next spec carries 14 requirements with `#### Scenario:`
+  blocks (Navigation bar incl. unmount cleanup, Hero, About split, FAQ
+  incl. accordion + map panel, Stats, Features, Pricing, Footer,
+  Document metadata, Google Fonts, Page composition incl. section order
+  - anchors, Component Dock attribution, No source-site references) and
+    a fully checked verification checklist.
+- Note: no zod, no forms — the React blush app has none either.
 
 Iteration 62 — `driven` (2026-12-13), all run for real:
 
