@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 63 / 2928 marked in `TEMPLATES.md` (123 checked lines — `Appy`
+- **Checklist:** 64 / 2928 marked in `TEMPLATES.md` (128 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -91,7 +91,8 @@ verification gates, self-review). Supporting docs:
   and One Page categories, `Racks` in the App Landing Page, Bootstrap,
   Business and Startup categories, `Raptor` in the App Landing Page,
   Bootstrap, Landing Page and Web Hosting categories, `Sasu` in the App
-  Landing Page and Business categories)
+  Landing Page and Business categories, `Sierra` in the App Landing
+  Page, Bootstrap, Business, Landing Page and Startup categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -101,7 +102,7 @@ verification gates, self-review). Supporting docs:
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
-  `soar`, `driven`, `blush`).
+  `soar`, `driven`, `blush`, `violet`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -132,5 +133,6 @@ verification gates, self-review). Supporting docs:
   `apps/motif` (iteration 56), `apps/synapse` (iteration 57),
   `apps/onepage` (iteration 58), `apps/appdeck` (iteration 59),
   `apps/verve` (iteration 60), `apps/soar` (iteration 61),
-  `apps/driven` (iteration 62), `apps/blush` (iteration 63).
+  `apps/driven` (iteration 62), `apps/blush` (iteration 63),
+  `apps/violet` (iteration 64).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

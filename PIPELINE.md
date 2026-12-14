@@ -5,20 +5,60 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 63
-- **Current template:** `blush` — DONE (Selene, React reference
-  `/root/free-react-templates/apps/blush`), spec at
-  `openspec/specs/template-blush/spec.md`, the `Selene`
-  `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 64
+- **Current template:** `violet` — DONE (Sierra, React reference
+  `/root/free-react-templates/apps/violet`), spec at
+  `openspec/specs/template-violet/spec.md`, all 5 `Sierra`
+  `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 63):** see below
+- **Last gates (iteration 64):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Sierra → `violet`) and implement it spec-first,
+  (Standout → `postie`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 64 — `violet` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh violet` → exit 0 (`==> OK: violet passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/violet` (coverage gate) → **10 test files,
+    20/20 passed**; coverage **100%** statements 32/32, branches 4/4,
+    functions 21/21, lines 31/31 (10 files fully covered, 0 with
+    missing coverage)
+  - `next build` (violet) → exit 0, `apps/violet/out/index.html`
+    produced with the Open Sans + Roboto Google Fonts stylesheet
+    (`Open+Sans:wght@400;500;600;700` ×4 and
+    `Roboto:wght@400;500;700` ×4, grep-verified), the title
+    "Violet — Startup Landing Template" (×2) and the componentdock.com
+    footer credit (×2, all grep-verified); no source-site name in the
+    export (`grep -ci colorlib apps/violet/out/index.html` → 0,
+    `grep -ci sierra` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after violet) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after violet) → exit 0: **647 files,
+  1330/1330 passed**, coverage **100%** (statements 2956/2956,
+  branches 731/731, functions 1700/1700, lines 2820/2820; "No files
+  with missing coverage", 1 empty file skipped)
+- Full `npm run build` → exit 0, **64 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **64 passed, 0 failed** ·
+  `npx prettier --check` on `apps/violet` + spec + README + TEMPLATES +
+  PIPELINE → clean
+- `grep -ri -l -e colorlib -e sierra apps/violet` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*sierra*` filenames; same grep over
+  `apps/violet/out/index.html` → 0
+- Note: TEMPLATES.md shows **128 checked lines / 64 unique templates,
+  0 `[~]`, 2800 `[ ]`, total 2928** (`Sierra` appears in 5 categories:
+  App Landing Page, Bootstrap, Business, Landing Page, Startup).
+- Note: only the Navbar is `'use client'` (dark-mode toggle); Hero,
+  Features, Testimonials, Team, Contact, Footer, SocialLinks are server
+  components; footer copy adapts the twin's framework mention to
+  "crafted with Next.js and Tailwind CSS".
 
 Iteration 63 — `blush` (2026-12-14), all run for real:
 
@@ -2465,9 +2505,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Racks → React name `verve`
-2. Raptor → React name `soar`
-3. Sasu → React name `driven`
+1. Standout → React name `postie`
+2. Susan → React name `showkit`
+3. Transcend → React name `chroma`
 
 ## Open decisions
 
