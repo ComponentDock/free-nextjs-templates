@@ -5,20 +5,78 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 65
-- **Current template:** `postie` — DONE (Standout, React reference
-  `/root/free-react-templates/apps/postie`), spec at
-  `openspec/specs/template-postie/spec.md`, both `Standout`
+- **Iteration:** 66
+- **Current template:** `showkit` — DONE (Susan, React reference
+  `/root/free-react-templates/apps/showkit`), spec at
+  `openspec/specs/template-showkit/spec.md`, both `Susan`
   `TEMPLATES.md` lines flipped `[x]`.
-- **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
+- **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 65):** see below
+- **Last gates (iteration 66):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Susan → `showkit`) and implement it spec-first,
+  (Transcend → `chroma`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 66 — `showkit` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh showkit` → exit 0 (`==> OK: showkit passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/showkit` (coverage gate) → **8 test files,
+    19/19 passed**; coverage **100%** statements 21/21, branches 4/4,
+    functions 14/14, lines 20/20 (8 files fully covered, 0 with
+    missing coverage)
+  - `next build` (showkit) → exit 0, `apps/showkit/out/index.html`
+    produced with the Montserrat + Open Sans Google Fonts stylesheet
+    (`Montserrat:wght@300;400;600;700` ×4 and
+    `Open+Sans:wght@400;600;700` ×4, grep-verified), the title
+    "Showkit — App Landing Template" (×2) and the componentdock.com
+    footer credit (×2, all grep-verified); no source-site name in the
+    export (`grep -ci colorlib apps/showkit/out/index.html` → 0,
+    `grep -ci susan` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after showkit) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after showkit) → exit 0: **666 files,
+  1370/1370 passed**, coverage **100%** (statements 3015/3015,
+  branches 739/739, functions 1739/1739, lines 2877/2877; "No files
+  with missing coverage", 713 files fully covered, 1 empty file
+  skipped)
+- Full `npm run build` → exit 0, **66 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **66 passed, 0 failed** ·
+  `npx prettier --check` on `apps/showkit` + spec + README + TEMPLATES +
+  PIPELINE → clean · build-regenerated `next-env.d.ts` in other
+  apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e susan apps/showkit`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*susan*` filenames; same grep over
+  `apps/showkit/out/index.html` → 0
+- Note: TEMPLATES.md shows **132 checked lines / 66 unique templates,
+  0 `[~]`, 2796 `[ ]`, total 2928** (`Susan` appears in 2 categories:
+  App Landing Page, Landing Page).
+- Note: iteration 65 had reported both `Standout` lines flipped `[x]`
+  but only ever committed the `[~]` claim (`ea660d0`); iteration 66
+  restored them to `[x]` so the checklist matches README/PIPELINE
+  (postie was already complete and green).
+- Note: only the Navbar is `'use client'` (dark-mode toggle); Hero,
+  HomeDemos, BlogDemos, DemoCard, Footer and page/layout are server
+  components; `Footer` hardcodes "Copyright © 2026" exactly like the
+  React twin.
+- Note: Montserrat 300–700 + Open Sans 400–700 load from Google Fonts
+  via `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the
+  React `index.html` — verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor resolves on the composed page (the page test's
+  sweep asserts it): the navbar's `#home` link → hero section id;
+  HomeDemos carries id `demos` with no inbound anchor (as in the
+  reference); BlogDemos is the only section without an `id`. The single
+  copy delta: the footer credit says "made with ❤ in Next.js" (React
+  twin says "in React"), documented in the spec.
 
 Iteration 65 — `postie` (2026-12-14), all run for real:
 
