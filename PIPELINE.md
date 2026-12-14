@@ -5,20 +5,83 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 75
-- **Current template:** `keystone` — DONE (Archi,
-  React reference `/root/free-react-templates/apps/keystone`), spec at
-  `openspec/specs/template-keystone/spec.md`, both `Archi` `TEMPLATES.md`
-  lines (Architects + Interior Design) flipped `[x]`.
+- **Iteration:** 76
+- **Current template:** `foundry` — DONE (Architect,
+  React reference `/root/free-react-templates/apps/foundry`), spec at
+  `openspec/specs/template-foundry/spec.md`, both `Architect` `TEMPLATES.md`
+  lines (Architects + Construction) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 75):** see below
+- **Last gates (iteration 76):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Architect → `foundry`) and implement it spec-first,
+  (Archlab → `beamline`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 76 — `foundry` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh foundry` → exit 0 (`==> OK: foundry passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/foundry` (coverage gate) → **13 test files,
+    29/29 passed**; coverage **100%** statements 81/81, branches 13/13,
+    functions 43/43, lines 73/73 (14 files fully covered, "No files with
+    missing coverage")
+  - `next build` (foundry) → exit 0, `apps/foundry/out/index.html` produced
+    with the title "Foundry — Construction Template", the componentdock.com
+    footer credit ×1 and the Montserrat Google Fonts stylesheet
+    (`Montserrat:wght@400;500;600;700;800`, grep-verified); no source-site
+    name in the export (`grep -ci colorlib` → 0, `grep -rniw architect`
+    over app source → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **771 files, 1624/1624 passed**,
+  coverage **100%** (statements 3497/3497, branches 827/827, functions
+  2024/2024, lines 3339/3339; "No files with missing coverage") — run as
+  a background job (the foreground tool cap is 420s and this suite now
+  exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **76 ×
+  `apps/*/out/index.html`** (background job, 76 × "Compiled successfully") ·
+  `npx openspec validate --specs` → **76 passed, 0 failed** ·
+  `npx prettier --check` on `apps/foundry` + spec + README + TEMPLATES →
+  clean after one `--write` pass on the spec · 18 build-regenerated
+  `next-env.d.ts` in other apps restored to HEAD ·
+  `package-lock.json` updated by `npm install` (the new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template"
+apps/foundry` (excluding `out/`, `.next/`, `node_modules/`) → 0 files
+  (exit 1); `grep -rniw architect` over `apps/foundry/src` → 0; no
+  `*architect*`/`*colorlib*` filenames; same greps over
+  `apps/foundry/out/index.html` → 0
+- Note: TEMPLATES.md shows **163 checked lines / 76 unique templates,
+  0 `[~]`, 2765 `[ ]`, total 2928** (`Architect` appears in 2 categories:
+  Architects, Construction).
+- Note: three components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Hero — slider state + 6s interval;
+  Newsletter — form validation); Welcome, Work, Counters, Services, Blog,
+  Engineers, Testimonials, Footer, BrandIcon, page and layout are server
+  components. Montserrat 400–800 loads from Google Fonts via `<link>` tags
+  in `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`, `#work`,
+  `#services`, `#blog`, `#engineers`, `#contact`) already resolves in the
+  React reference (footer carries `id="contact"`); the page test's sweep
+  asserts it. Section ids in main: home, about, work, (untitled counters
+  band), services, blog, engineers, testimonials, newsletter.
+- Note: shared `Button` (Newsletter submit) and `ButtonLink` (Hero, Work,
+  Blog CTAs) from `@free-nextjs-templates/ui` (72 of 76 apps use it);
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Note: the spec carries 16 requirements (Navbar incl. dark-toggle
+  unmount cleanup + mobile menu, Hero incl. slider controls, Welcome,
+  Works, Counters, Services, Blog, Engineers, Testimonials, Newsletter
+  incl. validation, Footer incl. contact-anchor scenario, Document
+  metadata, Google Fonts, Page composition incl. section order + anchor
+  sweep, Component Dock attribution, No source-site references) with a
+  fully checked verification checklist.
 
 Iteration 75 — `keystone` (2026-12-14), all run for real:
 
@@ -3039,9 +3102,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Architect → React name `foundry`
-2. Archlab → React name `beamline`
-3. Arclabs → React name `facade`
+1. Archlab → React name `beamline`
+2. Arclabs → React name `facade`
+3. Astral → React name `masonry`
 
 ## Open decisions
 
