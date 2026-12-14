@@ -5,20 +5,62 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 70
-- **Current template:** `wordpressapp` — DONE (Wordpress App Themes,
-  React reference `/root/free-react-templates/apps/wordpressapp`), spec at
-  `openspec/specs/template-wordpressapp/spec.md`, all six `Wordpress App
-Themes` `TEMPLATES.md` lines flipped `[x]`.
+- **Iteration:** 71
+- **Current template:** `zest` — DONE (Zeedapp,
+  React reference `/root/free-react-templates/apps/zest`), spec at
+  `openspec/specs/template-zest/spec.md`, all four `Zeedapp`
+  `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 70):** see below
+- **Last gates (iteration 71):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Zeedapp → `zest`) and implement it spec-first,
+  (Alpha → `archon`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 71 — `zest` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh zest` → exit 0 (`==> OK: zest passed the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/zest` (coverage gate) → **7 test files, 19/19
+    passed**; coverage **100%** statements 23/23, branches 2/2, functions
+    15/15, lines 22/22 (7 files fully covered, "No files with missing
+    coverage"); one test fixed during the run (the section-order assertion
+    used `element.id`, which yields `''` rather than `null` for a missing
+    id — switched to `getAttribute('id')`; root cause, not a weakened gate)
+  - `next build` (zest) → exit 0, `apps/zest/out/index.html` produced with
+    the title "Zest — App Landing Template", the componentdock.com footer
+    credit and the Next.js hero blurb (all grep-verified); no source-site
+    name in the export (`grep -ci colorlib` → 0, `grep -ci zeedapp` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after zest) → exit 0, 0 errors
+- Full repo `npx vitest run` (after zest) → exit 0: **716 files,
+  1481/1481 passed**, coverage **100%** (statements 3199/3199,
+  branches 763/763, functions 1853/1853, lines 3056/3056; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **71 ×
+  `apps/*/out/index.html`** (background job; 71 × "Compiled successfully")
+  · `npx openspec validate --specs` → **71 passed, 0 failed** ·
+  `npx prettier --check` on `apps/zest` + spec + README + TEMPLATES +
+  PIPELINE → clean (the spec was reformatted with `--write` before the
+  check) · 17 build-regenerated `next-env.d.ts` in other apps restored to
+  HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e zeedapp apps/zest`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*zeedapp*` filenames; same greps over
+  `apps/zest/out/index.html` → 0
+- Note: TEMPLATES.md shows **153 checked lines / 71 unique templates,
+  0 `[~]`, 2775 `[ ]`, total 2928** (`Zeedapp` appears in 4 categories:
+  App Landing Page, Bootstrap, Landing Page and One Page).
+- Note: one component is `'use client'` (Navbar — dark-mode toggle with
+  unmount cleanup); Hero, Demos, Cta, Footer, page and layout are server
+  components. One copy adaptation from the React twin, documented in the
+  spec: the hero blurb names Next.js instead of React.
+- Note: the React twin's spec has 3 unchecked checklist items (demo
+  showcase, footer, page composition — the React app implements them);
+  this Next spec covers all of them and the checklist is fully checked.
 
 Iteration 70 — `wordpressapp` (2026-12-14), all run for real:
 
@@ -2835,9 +2877,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Zeedapp → React name `zest`
-2. Alpha → React name `archon`
-3. Ararat → React name `atrium`
+1. Alpha → React name `archon`
+2. Ararat → React name `atrium`
+3. Arcade → React name `trestle`
 
 ## Open decisions
 

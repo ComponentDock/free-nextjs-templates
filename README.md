@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 70 / 2928 marked in `TEMPLATES.md` (149 checked lines — `Appy`
+- **Checklist:** 71 / 2928 marked in `TEMPLATES.md` (153 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -98,7 +98,8 @@ verification gates, self-review). Supporting docs:
   Landing Page, Business, Landing Page, One Page and Portfolio categories,
   `Webapp` is listed in the App Landing Page and One Page categories,
   `Wordpress App Themes` in the App Landing Page, Bootstrap, Landing Page,
-  One Page, Seo and Startup categories)
+  One Page, Seo and Startup categories, `Zeedapp` in the App Landing Page,
+  Bootstrap, Landing Page and One Page categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -109,7 +110,7 @@ verification gates, self-review). Supporting docs:
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
   `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`,
-  `blueprint`, `boost`, `wordpressapp`).
+  `blueprint`, `boost`, `wordpressapp`, `zest`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -144,5 +145,5 @@ verification gates, self-review). Supporting docs:
   `apps/violet` (iteration 64), `apps/postie` (iteration 65),
   `apps/showkit` (iteration 66), `apps/chroma` (iteration 67),
   `apps/blueprint` (iteration 68), `apps/boost` (iteration 69),
-  `apps/wordpressapp` (iteration 70).
+  `apps/wordpressapp` (iteration 70), `apps/zest` (iteration 71).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
