@@ -57,8 +57,9 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 73 / 2928 marked in `TEMPLATES.md` (156 checked lines — `Ararat`
-  is listed in the Architects and Business categories, `Appy`
+- **Checklist:** 74 / 2928 marked in `TEMPLATES.md` (159 checked lines — `Ararat`
+  is listed in the Architects and Business categories, `Arcade`
+  is listed in the Architects, Business and Construction categories, `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -111,7 +112,8 @@ verification gates, self-review). Supporting docs:
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
   `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`,
-  `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`).
+  `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`,
+  `trestle`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -147,5 +149,6 @@ verification gates, self-review). Supporting docs:
   `apps/showkit` (iteration 66), `apps/chroma` (iteration 67),
   `apps/blueprint` (iteration 68), `apps/boost` (iteration 69),
   `apps/wordpressapp` (iteration 70), `apps/zest` (iteration 71),
-  `apps/archon` (iteration 72), `apps/atrium` (iteration 73).
+  `apps/archon` (iteration 72), `apps/atrium` (iteration 73),
+  `apps/trestle` (iteration 74).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

@@ -5,20 +5,81 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 73
-- **Current template:** `atrium` — DONE (Ararat,
-  React reference `/root/free-react-templates/apps/atrium`), spec at
-  `openspec/specs/template-atrium/spec.md`, both `Ararat`
-  `TEMPLATES.md` lines (Architects + Business) flipped `[x]`.
+- **Iteration:** 74
+- **Current template:** `trestle` — DONE (Arcade,
+  React reference `/root/free-react-templates/apps/trestle`), spec at
+  `openspec/specs/template-trestle/spec.md`, all three `Arcade`
+  `TEMPLATES.md` lines (Architects + Business + Construction) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 73):** see below
+- **Last gates (iteration 74):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Arcade → `trestle`) and implement it spec-first,
+  (Archi → `keystone`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 74 — `trestle` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh trestle` → exit 0 (`==> OK: trestle passed the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/trestle` (coverage gate) → **11 test files, 29/29
+    passed**; coverage **100%** statements 59/59, branches 17/17,
+    functions 32/32, lines 58/58 (12 files fully covered, "No files with
+    missing coverage")
+  - `next build` (trestle) → exit 0, `apps/trestle/out/index.html` produced
+    with the title "Trestle — Architecture Template", the componentdock.com
+    footer credit ×1 and the Roboto Google Fonts stylesheet
+    (`Roboto:wght@400;500;700;900`, all grep-verified); no source-site
+    name in the export (`grep -ci colorlib` → 0, `grep -ci arcade` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after trestle) → exit 0, 0 errors
+- Full repo `npx vitest run` (after trestle) → exit 0: **747 files,
+  1561/1561 passed**, coverage **100%** (statements 3372/3372,
+  branches 809/809, functions 1952/1952, lines 3223/3223; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **74 ×
+  `apps/*/out/index.html`** (background job; 74 × "Compiled successfully") ·
+  `npx openspec validate --specs` → **74 passed, 0 failed** ·
+  `npx prettier --check` on `apps/trestle` + spec + README + TEMPLATES +
+  PIPELINE → clean (page.test.tsx and the spec reformatted with `--write`
+  first) · 17 build-regenerated `next-env.d.ts` in other apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template" -e arcade
+apps/trestle` (src + configs, excluding `out/`, `.next/`,
+  `node_modules/`) → 0 files (exit 1); no bad filenames; same greps over
+  `apps/trestle/out/index.html` → 0
+- Note: TEMPLATES.md shows **159 checked lines / 74 unique templates,
+  0 `[~]`, 2769 `[ ]`, total 2928** (`Arcade` appears in 3 categories:
+  Architects, Business, Construction).
+- Note: `Navbar`, `Projects` and `Footer` are `'use client'` (state:
+  dark toggle + mobile menu, project filter, newsletter form); Hero,
+  Studio, Services, Cta, Milestones, Clients, page and layout are server
+  components. Roboto 400–900 loads via `<link>` tags in the root
+  layout's `<head>`.
+- Note: one additive deviation from the React twin — the `<footer>` got
+  `id="footer"` so the spec's anchor sweep resolves every `#footer`
+  link (the React twin leaves those anchors dangling; same delta as
+  iteration 72 `archon`).
+- Note: the React spec ships 5 unchecked checklist items (Milestones,
+  Clients, Footer, Page composition, provenance) — the React app
+  implements them; this Next spec covers all of them and the checklist
+  is fully checked. `Navbar.test.tsx` adds the dark-toggle unmount
+  cleanup scenario the spec requires.
+
+Iteration 73 — `atrium` (2026-12-14), carried from iteration 73's run report:
+
+- `bash scripts/verify-app.sh atrium` → exit 0 (`==> OK`): tsc 0 ·
+  eslint 0 · vitest **11 files, 20/20**, coverage **100%** (47/47 stmts,
+  16/16 br, 29/29 fn, 46/46 lines) · `next build` static export
+  (title "Atrium — Architecture Template", componentdock.com credit,
+  Playfair Display + Roboto stylesheets; `colorlib`/`ararat` → 0 in export)
+- Full repo: tsc + eslint 0 errors · full vitest **736 files, 1532/1532
+  passed**, coverage 100% (3313/3313 stmts, 792/792 br, 1920/1920 fn,
+  3165/3165 lines) · full `npm run build` → exit 0, **73 ×
+  `apps/*/out/index.html`** · `npx openspec validate --specs` → **73
+  passed, 0 failed** · prettier clean · provenance greps 0
+- Commits `7190cd6` (claim) + `04cba57` (feat atrium).
 
 Iteration 72 — `archon` (2026-12-14), all run for real:
 
