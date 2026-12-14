@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 69 / 2928 marked in `TEMPLATES.md` (143 checked lines — `Appy`
+- **Checklist:** 70 / 2928 marked in `TEMPLATES.md` (149 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -96,7 +96,9 @@ verification gates, self-review). Supporting docs:
   `Standout` in the App Landing Page and Business categories, `Susan` in the
   App Landing Page and Landing Page categories, `Transcend` in the App
   Landing Page, Business, Landing Page, One Page and Portfolio categories,
-  `Webapp` is listed in the App Landing Page and One Page categories)
+  `Webapp` is listed in the App Landing Page and One Page categories,
+  `Wordpress App Themes` in the App Landing Page, Bootstrap, Landing Page,
+  One Page, Seo and Startup categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -107,7 +109,7 @@ verification gates, self-review). Supporting docs:
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
   `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`,
-  `blueprint`, `boost`).
+  `blueprint`, `boost`, `wordpressapp`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -141,5 +143,6 @@ verification gates, self-review). Supporting docs:
   `apps/driven` (iteration 62), `apps/blush` (iteration 63),
   `apps/violet` (iteration 64), `apps/postie` (iteration 65),
   `apps/showkit` (iteration 66), `apps/chroma` (iteration 67),
-  `apps/blueprint` (iteration 68), `apps/boost` (iteration 69).
+  `apps/blueprint` (iteration 68), `apps/boost` (iteration 69),
+  `apps/wordpressapp` (iteration 70).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

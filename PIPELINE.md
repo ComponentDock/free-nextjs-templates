@@ -5,20 +5,63 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 69
-- **Current template:** `boost` — DONE (Webapp, React reference
-  `/root/free-react-templates/apps/boost`), spec at
-  `openspec/specs/template-boost/spec.md`, both `Webapp`
-  `TEMPLATES.md` lines flipped `[x]`.
+- **Iteration:** 70
+- **Current template:** `wordpressapp` — DONE (Wordpress App Themes,
+  React reference `/root/free-react-templates/apps/wordpressapp`), spec at
+  `openspec/specs/template-wordpressapp/spec.md`, all six `Wordpress App
+Themes` `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 69):** see below
+- **Last gates (iteration 70):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Wordpress App Themes → `wordpressapp`) and implement it spec-first,
+  (Zeedapp → `zest`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 70 — `wordpressapp` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh wordpressapp` → exit 0 (`==> OK: wordpressapp passed the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/wordpressapp` (coverage gate) → **8 test files,
+    21/21 passed**; coverage **100%** statements 34/34, branches 4/4,
+    functions 20/20, lines 33/33 (8 files fully covered, 0 with
+    missing coverage); re-run after Prettier `--write` → same 8/21, 100%
+  - `next build` (wordpressapp) → exit 0, `apps/wordpressapp/out/index.html`
+    produced with the Open Sans Google Fonts stylesheet
+    (`Open+Sans:wght@300;400;500;600;700`, grep-verified), the title
+    "WordpressApp — App Landing Template" and the componentdock.com footer
+    credit (all grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/wordpressapp/out/index.html` → 0,
+    `grep -ci wordpress-app-themes` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after wordpressapp) → exit 0, 0 errors
+- Full repo `npx vitest run` (after wordpressapp) → exit 0: **709 files,
+  1462/1462 passed**, coverage **100%** (statements 3176/3176,
+  branches 761/761, functions 1838/1838, lines 3034/3034; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **70 ×
+  `apps/*/out/index.html`** (run as a background job — the foreground
+  tool cap is 420s and this build needs longer) ·
+  `npx openspec validate --specs` → **70 passed, 0 failed** ·
+  `npx prettier --check` on `apps/wordpressapp` + spec + README + TEMPLATES +
+  PIPELINE → clean (3 files reformatted with `--write`, tests re-run green
+  after) · 17 build-regenerated `next-env.d.ts` in other apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e wordpress-app-themes
+apps/wordpressapp` (excluding `out/`, `.next/`, `node_modules/`) → 0 files
+  (exit 1); no `*colorlib*`/`*wordpress-app*` filenames; same greps over
+  `apps/wordpressapp/out/index.html` → 0
+- Note: TEMPLATES.md shows **149 checked lines / 70 unique templates,
+  0 `[~]`, 2779 `[ ]`, total 2928** (`Wordpress App Themes` appears in 6
+  categories: App Landing Page, Bootstrap, Landing Page, One Page, Seo,
+  Startup).
+- Note: two components are `'use client'` (Navbar — dark-mode toggle with
+  unmount cleanup; Footer — newsletter form reset); Hero, Features,
+  AppSplit, SocialLinks and page/layout are server components. Title via
+  the `metadata` export (replaces the React twin's `document.title`
+  effect); Open Sans 300–700 via `<link>` in `layout.tsx`. One copy
+  adaptation (metadata description names Next.js) — documented in the spec.
 
 Iteration 69 — `boost` (2026-12-14), all run for real:
 
@@ -2792,9 +2835,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Unapp → React name `blueprint`
-2. Webapp → React name `boost`
-3. Wordpress App Themes → React name `wordpressapp`
+1. Zeedapp → React name `zest`
+2. Alpha → React name `archon`
+3. Ararat → React name `atrium`
 
 ## Open decisions
 
