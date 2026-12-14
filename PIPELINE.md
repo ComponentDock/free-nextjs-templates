@@ -5,16 +5,16 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 72
-- **Current template:** `archon` — DONE (Alpha,
-  React reference `/root/free-react-templates/apps/archon`), spec at
-  `openspec/specs/template-archon/spec.md`, the single `Alpha`
-  `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 73
+- **Current template:** `atrium` — DONE (Ararat,
+  React reference `/root/free-react-templates/apps/atrium`), spec at
+  `openspec/specs/template-atrium/spec.md`, both `Ararat`
+  `TEMPLATES.md` lines (Architects + Business) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 72):** see below
+- **Last gates (iteration 73):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Ararat → `atrium`) and implement it spec-first,
+  (Arcade → `trestle`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
@@ -2920,9 +2920,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Ararat → React name `atrium`
-2. Arcade → React name `trestle`
-3. Archi → React name `keystone`
+1. Arcade → React name `trestle`
+2. Archi → React name `keystone`
+3. Architect → React name `foundry`
 
 ## Open decisions
 
