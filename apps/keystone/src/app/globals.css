@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Keystone brand red — from the reference design
+     (assets/css/style.css): #ff1f1f accents, #ff1313 buttons. */
+  --color-brand: #ff1f1f;
+
+  /* Deeper red for hover states. */
+  --color-brand-dark: #d91818;
+
+  /* Navy — headlines and dark accents (#1f2b7b). */
+  --color-navy: #1f2b7b;
+
+  /* Ink — section title color (#1d2434). */
+  --color-ink: #1d2434;
+
+  /* Light section backgrounds (#f9f9ff, #f0e9ff). */
+  --color-paper: #f9f9ff;
+  --color-lilac: #f0e9ff;
+
+  /* Muted secondary text (#888888). */
+  --color-mist: #888888;
+
+  /* Footer charcoal (#292c37 from the original stylesheet). */
+  --color-coal: #292c37;
+
+  /* Original fonts: "Rajdhani" (display) + "Poppins" (body), Google Fonts. */
+  --font-display: 'Rajdhani', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}

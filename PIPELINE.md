@@ -5,22 +5,80 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 74
-- **Current template:** `trestle` — DONE (Arcade,
-  React reference `/root/free-react-templates/apps/trestle`), spec at
-  `openspec/specs/template-trestle/spec.md`, all three `Arcade`
-  `TEMPLATES.md` lines (Architects + Business + Construction) flipped `[x]`.
+- **Iteration:** 75
+- **Current template:** `keystone` — DONE (Archi,
+  React reference `/root/free-react-templates/apps/keystone`), spec at
+  `openspec/specs/template-keystone/spec.md`, both `Archi` `TEMPLATES.md`
+  lines (Architects + Interior Design) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 74):** see below
+- **Last gates (iteration 75):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Archi → `keystone`) and implement it spec-first,
+  (Architect → `foundry`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
 
-Iteration 74 — `trestle` (2026-12-14), all run for real:
+Iteration 75 — `keystone` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh keystone` → exit 0 (`==> OK: keystone passed the per-app gate`), run twice (again after the Prettier `--write` pass), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/keystone` (coverage gate) → **11 test files, 34/34
+    passed**; coverage **100%** statements 44/44, branches 5/5,
+    functions 29/29, lines 43/43 (12 files fully covered, "No files with
+    missing coverage")
+  - `next build` (keystone) → exit 0, `apps/keystone/out/index.html` produced
+    with the title "Keystone — Architecture Template", the componentdock.com
+    footer credit ×1 and the Poppins + Rajdhani Google Fonts stylesheets
+    (`Poppins:wght@400;500;600`, `Rajdhani:wght@500;600;700`, all
+    grep-verified); no source-site name in the export (`grep -ci colorlib`
+    → 0, standalone-word `grep -rniw archi` → 0 over app source and export —
+    the only `archi` substrings in the export are the 8 occurrences of
+    "architecture")
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **758 files, 1595/1595 passed**,
+  coverage **100%** (statements 3416/3416, branches 814/814, functions
+  1981/1981, lines 3266/3266; "No files with missing coverage", 809 files
+  fully covered, 1 empty file skipped)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **75 ×
+  `apps/*/out/index.html`** (background job; 75 × "Compiled successfully")
+  · `npx openspec validate --specs` → **75 passed, 0 failed** ·
+  `npx prettier --check` on `apps/keystone` + spec + README + TEMPLATES +
+  PIPELINE → clean after one `--write` pass (25 files reformatted; the
+  per-app gate was re-run green afterwards) · 18 build-regenerated
+  `next-env.d.ts` in other apps restored to HEAD
+- Provenance greps: `grep -ri -l colorlib apps/keystone` (excluding `out/`,
+  `.next/`, `node_modules/`) → 0 files (exit 1); `grep -rniw archi` → 0;
+  no bad filenames (`find apps/keystone -iname '*archi*' -o -iname
+'*colorlib*'` → 0); `grep -ci colorlib apps/keystone/out/index.html` → 0
+- Note: TEMPLATES.md shows **161 checked lines / 75 unique templates,
+  0 `[~]`, 2767 `[ ]`, total 2928** (`Archi` appears in 2 categories:
+  Architects, Interior Design).
+- Note: only the Navbar is `'use client'` (dark toggle with unmount
+  cleanup + mobile menu); Hero, About, Services, Work, Experience, Team,
+  Blog, Footer, page and layout are server components (the footer has no
+  form). Poppins 400–600 + Rajdhani 500–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — the footer already carries `id="contact"` in the
+  React twin, so every `#`-anchor resolves; the page test's sweep asserts
+  it. Section order: home, about, services, work, experience, team, blog.
+- Note: no `packages/ui` usage — the React twin uses none either (its
+  spec mentions Button/ButtonLink but no component imports them), so the
+  app ships no workspace dependency.
+- Note: the spec carries 14 requirements (Navigation bar incl. dark-toggle
+  unmount cleanup + mobile menu, Hero, About, Services, Popular work,
+  Experience band, Team, Blog, Footer incl. anchor scenario, Document
+  metadata, Google Fonts, Page composition incl. section order + anchors,
+  Component Dock attribution, No source-site references) and the
+  verification checklist is fully checked.
+
+Iteration 74 — `trestle` (2026-12-14), carried from iteration 74's run report:
 
 - `bash scripts/verify-app.sh trestle` → exit 0 (`==> OK: trestle passed the per-app gate`), which runs:
   - `npx tsc --noEmit` → exit 0, 0 errors
@@ -2981,9 +3039,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Arcade → React name `trestle`
-2. Archi → React name `keystone`
-3. Architect → React name `foundry`
+1. Architect → React name `foundry`
+2. Archlab → React name `beamline`
+3. Arclabs → React name `facade`
 
 ## Open decisions
 
