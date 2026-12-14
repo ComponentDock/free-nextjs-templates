@@ -5,20 +5,75 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 66
-- **Current template:** `showkit` — DONE (Susan, React reference
-  `/root/free-react-templates/apps/showkit`), spec at
-  `openspec/specs/template-showkit/spec.md`, both `Susan`
+- **Iteration:** 67
+- **Current template:** `chroma` — DONE (Transcend, React reference
+  `/root/free-react-templates/apps/chroma`), spec at
+  `openspec/specs/template-chroma/spec.md`, all five `Transcend`
   `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 66):** see below
+- **Last gates (iteration 67):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Transcend → `chroma`) and implement it spec-first,
+  (Unapp → `blueprint`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 67 — `chroma` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh chroma` → exit 0 (`==> OK: chroma passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/chroma` (coverage gate) → **10 test files,
+    21/21 passed**; coverage **100%** statements 34/34, branches 4/4,
+    functions 22/22, lines 33/33 (11 files fully covered, 0 with
+    missing coverage)
+  - `next build` (chroma) → exit 0, `apps/chroma/out/index.html`
+    produced with the Domine + Poppins Google Fonts stylesheet
+    (`Domine:wght@400;500;600;700` ×4 and
+    `Poppins:wght@400;500;600;700` ×4, grep-verified), the title
+    "Chroma — Studio Landing Template" (×2) and the componentdock.com
+    footer credit (×2, all grep-verified); no source-site name in the
+    export (`grep -ci colorlib apps/chroma/out/index.html` → 0,
+    `grep -ci transcend` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after chroma) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after chroma) → exit 0: **676 files,
+  1391/1391 passed**, coverage **100%** (statements 3049/3049,
+  branches 743/743, functions 1761/1761, lines 2910/2910; "No files
+  with missing coverage", 724 files fully covered, 1 empty file
+  skipped)
+- Full `npm run build` → exit 0, **67 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **67 passed, 0 failed** ·
+  `npx prettier --check` on `apps/chroma` + spec + README + TEMPLATES +
+  PIPELINE → clean (spec needed `--write`, re-validated green) ·
+  17 build-regenerated `next-env.d.ts` in other apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e transcend apps/chroma`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*transcend*` filenames; same grep over
+  `apps/chroma/out/index.html` → 0
+- Note: TEMPLATES.md shows **137 checked lines / 67 unique templates,
+  0 `[~]`, 2791 `[ ]`, total 2928** (`Transcend` appears in 5
+  categories: App Landing Page, Business, Landing Page, One Page,
+  Portfolio).
+- Note: only the Navbar is `'use client'` (dark-mode toggle with
+  unmount cleanup); Hero, WhoWeAre, WhatWeDo, Works, Stats, Contact,
+  Footer, SocialLinks and page/layout are server components; `Footer`
+  renders `new Date().getFullYear()` (build-time year under static
+  export). Footer blurb adapts the twin's framework mention to
+  "crafted with Next.js and Tailwind CSS".
+- Note: Domine 400–700 + Poppins 400–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the
+  React `index.html` — verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#about`, `#services`, `#works`,
+  `#contact`) resolves on the composed page — the page test's sweep
+  asserts it; Stats is the only section without an `id` (identified by
+  its `aria-label`).
 
 Iteration 66 — `showkit` (2026-12-14), all run for real:
 
@@ -2617,9 +2672,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Susan → React name `showkit`
-2. Transcend → React name `chroma`
-3. Unapp → React name `blueprint`
+1. Unapp → React name `blueprint`
+2. Webapp → React name `boost`
+3. Wordpress App Themes → React name `wordpressapp`
 
 ## Open decisions
 

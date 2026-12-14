@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 66 / 2928 marked in `TEMPLATES.md` (132 checked lines — `Appy`
+- **Checklist:** 67 / 2928 marked in `TEMPLATES.md` (137 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -94,7 +94,8 @@ verification gates, self-review). Supporting docs:
   Landing Page and Business categories, `Sierra` in the App Landing
   Page, Bootstrap, Business, Landing Page and Startup categories,
   `Standout` in the App Landing Page and Business categories, `Susan` in the
-  App Landing Page and Landing Page categories)
+  App Landing Page and Landing Page categories, `Transcend` in the App
+  Landing Page, Business, Landing Page, One Page and Portfolio categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -104,7 +105,7 @@ verification gates, self-review). Supporting docs:
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
-  `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`).
+  `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -137,5 +138,5 @@ verification gates, self-review). Supporting docs:
   `apps/verve` (iteration 60), `apps/soar` (iteration 61),
   `apps/driven` (iteration 62), `apps/blush` (iteration 63),
   `apps/violet` (iteration 64), `apps/postie` (iteration 65),
-  `apps/showkit` (iteration 66).
+  `apps/showkit` (iteration 66), `apps/chroma` (iteration 67).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
