@@ -5,20 +5,63 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 71
-- **Current template:** `zest` — DONE (Zeedapp,
-  React reference `/root/free-react-templates/apps/zest`), spec at
-  `openspec/specs/template-zest/spec.md`, all four `Zeedapp`
-  `TEMPLATES.md` lines flipped `[x]`.
+- **Iteration:** 72
+- **Current template:** `archon` — DONE (Alpha,
+  React reference `/root/free-react-templates/apps/archon`), spec at
+  `openspec/specs/template-archon/spec.md`, the single `Alpha`
+  `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 71):** see below
+- **Last gates (iteration 72):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Alpha → `archon`) and implement it spec-first,
+  (Ararat → `atrium`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 72 — `archon` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh archon` → exit 0 (`==> OK: archon passed the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/archon` (coverage gate) → **9 test files, 31/31
+    passed**; coverage **100%** statements 67/67, branches 13/13,
+    functions 38/38, lines 63/63 (10 files fully covered, "No files with
+    missing coverage"); one test fixed during the run at root cause:
+    React 19 hoists `<link>` metadata tags out of the RTL render container
+    into `document.head`, so the Montserrat stylesheet assertion now
+    queries `document` instead of `container`
+  - `next build` (archon) → exit 0, `apps/archon/out/index.html` produced
+    with the title "Archon — Architecture Template", the componentdock.com
+    footer credit and the Montserrat Google Fonts stylesheet (all
+    grep-verified); no source-site name in the export (`grep -ci colorlib`
+    → 0, `grep -ci alpha` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after archon) → exit 0, 0 errors
+- Full repo `npx vitest run` (after archon) → exit 0: **725 files,
+  1512/1512 passed**, coverage **100%** (statements 3266/3266,
+  branches 776/776, functions 1891/1891, lines 3119/3119; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **72 ×
+  `apps/*/out/index.html`** (background job; 72 × "Compiled successfully")
+  · `npx openspec validate --specs` → **72 passed, 0 failed** ·
+  `npx prettier --check` on `apps/archon` + spec + README + TEMPLATES →
+  clean (the spec was reformatted with `--write` before the check) ·
+  17 build-regenerated `next-env.d.ts` in other apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template" apps/archon`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*alpha*`/`*colorlib*` filenames; same greps over
+  `apps/archon/out/index.html` → 0
+- Note: TEMPLATES.md shows **154 checked lines / 72 unique templates,
+  0 `[~]`, 2774 `[ ]`, total 2928** (`Alpha` appears in one category).
+- Note: `Navbar`, `Testimonials` and `Footer` are `'use client'`
+  (state: dark toggle + dropdown + mobile menu, carousel, subscribe
+  form); Hero, Mission, Services, News, page and layout are server
+  components. Montserrat is loaded via `<link>` tags in the root
+  layout's `<head>`.
+- Note: one additive deviation from the React twin — the `<footer>` got
+  `id="footer"` so the spec's anchor sweep resolves every `#footer`
+  link (the React twin leaves those anchors dangling).
 
 Iteration 71 — `zest` (2026-12-14), all run for real:
 
@@ -2877,9 +2920,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Alpha → React name `archon`
-2. Ararat → React name `atrium`
-3. Arcade → React name `trestle`
+1. Ararat → React name `atrium`
+2. Arcade → React name `trestle`
+3. Archi → React name `keystone`
 
 ## Open decisions
 
