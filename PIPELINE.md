@@ -5,20 +5,81 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 68
-- **Current template:** `blueprint` — DONE (Unapp, React reference
-  `/root/free-react-templates/apps/blueprint`), spec at
-  `openspec/specs/template-blueprint/spec.md`, all four `Unapp`
+- **Iteration:** 69
+- **Current template:** `boost` — DONE (Webapp, React reference
+  `/root/free-react-templates/apps/boost`), spec at
+  `openspec/specs/template-boost/spec.md`, both `Webapp`
   `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 68):** see below
+- **Last gates (iteration 69):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Webapp → `boost`) and implement it spec-first,
+  (Wordpress App Themes → `wordpressapp`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 69 — `boost` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh boost` → exit 0 (`==> OK: boost passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/boost` (coverage gate) → **12 test files,
+    26/26 passed**; coverage **100%** statements 46/46, branches 8/8,
+    functions 28/28, lines 45/45 (12 files fully covered, 0 with
+    missing coverage)
+  - `next build` (boost) → exit 0, `apps/boost/out/index.html` produced
+    with the Open Sans Google Fonts stylesheet
+    (`Open+Sans:wght@300;400;500;600;700`, grep-verified), the title
+    "Boost — App Landing Template" and the componentdock.com footer
+    credit (all grep-verified); no source-site name in the export
+    (`grep -ci colorlib apps/boost/out/index.html` → 0,
+    `grep -ci webapp` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after boost) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after boost) → exit 0: **701 files,
+  1441/1441 passed**, coverage **100%** (statements 3142/3142,
+  branches 757/757, functions 1818/1818, lines 3001/3001; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **69 ×
+  `apps/*/out/index.html`** (run as a background job — the foreground
+  tool cap is 420s and this build needs longer) ·
+  `npx openspec validate --specs` → **69 passed, 0 failed** ·
+  `npx prettier --check` on `apps/boost` + spec + README + TEMPLATES +
+  PIPELINE → clean · 17 build-regenerated `next-env.d.ts` in other
+  apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e webapp apps/boost`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*webapp*` filenames; same greps over
+  `apps/boost/out/index.html` → 0
+- Note: TEMPLATES.md shows **143 checked lines / 69 unique templates,
+  0 `[~]`, 2785 `[ ]`, total 2928** (`Webapp` appears in 2 categories:
+  App Landing Page, One Page).
+- Note: three components are `'use client'` (Navbar dark-mode toggle
+  with unmount cleanup, Contact form reset, Footer newsletter reset);
+  Hero, Features, MoreFeatures, Testimonials, Pricing, Blog,
+  SocialLinks and page/layout are server components; `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+- Note: Open Sans 300–700 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (weights exactly as the React twin's
+  `index.html` — verified in `out/index.html`); `next/font` avoided
+  because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. Single
+  copy delta vs the React twin: the metadata description says "built
+  with Next.js" (twin's `index.html` says "with React") — documented in
+  the spec.
+- Note: shared `Button` from `@free-nextjs-templates/ui`
+  (variant `ghost`, size `sm`) drives the Navbar dark-mode toggle,
+  mirroring the twin's `@free-react-templates/ui` usage.
+- Note: every `#`-anchor (`#home`, `#features`, `#more`, `#testimonials`,
+  `#pricing`, `#blog`, `#contact`) resolves on the composed page — the
+  page test's sweep asserts it; all seven sections carry an `id`.
+- Note: the React spec's four unchecked checklist items (verify-app,
+  spec:validate, README status, TEMPLATES `[x]`) are checked in the
+  Next spec — all have scenario coverage and passing gates here.
 
 Iteration 68 — `blueprint` (2026-12-14), all run for real:
 
