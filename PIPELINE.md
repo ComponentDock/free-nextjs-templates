@@ -5,20 +5,79 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 67
-- **Current template:** `chroma` — DONE (Transcend, React reference
-  `/root/free-react-templates/apps/chroma`), spec at
-  `openspec/specs/template-chroma/spec.md`, all five `Transcend`
+- **Iteration:** 68
+- **Current template:** `blueprint` — DONE (Unapp, React reference
+  `/root/free-react-templates/apps/blueprint`), spec at
+  `openspec/specs/template-blueprint/spec.md`, all four `Unapp`
   `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 67):** see below
+- **Last gates (iteration 68):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Unapp → `blueprint`) and implement it spec-first,
+  (Webapp → `boost`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 68 — `blueprint` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh blueprint` → exit 0 (`==> OK: blueprint passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/blueprint` (coverage gate) → **13 test files,
+    24/24 passed**; coverage **100%** statements 47/47, branches 6/6,
+    functions 29/29, lines 46/46 (13 files fully covered, 0 with
+    missing coverage)
+  - `next build` (blueprint) → exit 0, `apps/blueprint/out/index.html`
+    produced with the Nunito + Poppins Google Fonts stylesheet
+    (`Nunito:wght@400;500;600;700` ×4 and
+    `Poppins:wght@400;500;600;700` ×4, grep-verified), the title
+    "Blueprint — App Landing Template" (×2) and the componentdock.com
+    footer credit (×2, all grep-verified); no source-site name in the
+    export (`grep -ci colorlib apps/blueprint/out/index.html` → 0,
+    `grep -ci unapp` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after blueprint) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after blueprint) → exit 0: **689 files,
+  1415/1415 passed**, coverage **100%** (statements 3096/3096,
+  branches 749/749, functions 1790/1790, lines 2956/2956; "No files
+  with missing coverage")
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **68 ×
+  `apps/*/out/index.html`** (all 68 rebuilt this run) ·
+  `npx openspec validate --specs` → **68 passed, 0 failed** ·
+  `npx prettier --check` on `apps/blueprint` + spec + README + TEMPLATES +
+  PIPELINE → clean (`page.test.tsx` needed `--write` first)
+- Provenance greps: `grep -ri -l -e colorlib -e unapp apps/blueprint`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*unapp*` filenames; same greps over
+  `apps/blueprint/out/index.html` → 0
+- Note: TEMPLATES.md shows **141 checked lines / 68 unique templates,
+  0 `[~]`, 2787 `[ ]`, total 2928** (`Unapp` appears in 4 categories).
+- Note: only Navbar and Trust are `'use client'` (dark-mode toggle with
+  unmount cleanup; subscribe form state); Hero, Features, Collaborate,
+  Steps, Stats, Blog, Pricing, Footer, SocialLinks and page/layout are
+  server components; `Footer` renders `new Date().getFullYear()`
+  (build-time year under static export).
+- Note: Nunito 400–700 + Poppins 400–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the
+  React twin's `index.html` — verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. Single
+  copy delta vs the React twin: the metadata description says "built
+  with Next.js" (twin says "with React") — documented in the spec.
+- Note: shared `ButtonLink` from `@free-nextjs-templates/ui` is used for
+  the pill CTAs (Navbar, Hero, Steps, Pricing), mirroring the twin's
+  `@free-react-templates/ui` usage.
+- Note: every `#`-anchor resolves on the composed page — the page test's
+  sweep asserts it; Stats and Trust are the only sections without an
+  `id` (identified by their `aria-label`).
+- Note: a full `npm run build` launched via a foreground terminal call
+  was killed at the 420s tool timeout mid-run (48/68); it was re-run as
+  a background job and completed exit 0 with 68/68 — the gate numbers
+  above come from the completed run.
 
 Iteration 67 — `chroma` (2026-12-14), all run for real:
 

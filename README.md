@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 67 / 2928 marked in `TEMPLATES.md` (137 checked lines — `Appy`
+- **Checklist:** 68 / 2928 marked in `TEMPLATES.md` (141 checked lines — `Appy`
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -105,7 +105,8 @@ verification gates, self-review). Supporting docs:
   `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`,
   `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`,
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
-  `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`).
+  `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`,
+  `blueprint`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -138,5 +139,6 @@ verification gates, self-review). Supporting docs:
   `apps/verve` (iteration 60), `apps/soar` (iteration 61),
   `apps/driven` (iteration 62), `apps/blush` (iteration 63),
   `apps/violet` (iteration 64), `apps/postie` (iteration 65),
-  `apps/showkit` (iteration 66), `apps/chroma` (iteration 67).
+  `apps/showkit` (iteration 66), `apps/chroma` (iteration 67),
+  `apps/blueprint` (iteration 68).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
