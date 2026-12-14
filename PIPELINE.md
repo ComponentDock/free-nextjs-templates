@@ -5,20 +5,74 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 64
-- **Current template:** `violet` — DONE (Sierra, React reference
-  `/root/free-react-templates/apps/violet`), spec at
-  `openspec/specs/template-violet/spec.md`, all 5 `Sierra`
+- **Iteration:** 65
+- **Current template:** `postie` — DONE (Standout, React reference
+  `/root/free-react-templates/apps/postie`), spec at
+  `openspec/specs/template-postie/spec.md`, both `Standout`
   `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (ColorLib "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 64):** see below
+- **Last gates (iteration 65):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Standout → `postie`) and implement it spec-first,
+  (Susan → `showkit`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 65 — `postie` (2026-12-14), all run for real:
+
+- `bash scripts/verify-app.sh postie` → exit 0 (`==> OK: postie passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/postie` (coverage gate) → **11 test files,
+    21/21 passed**; coverage **100%** statements 38/38, branches 4/4,
+    functions 25/25, lines 37/37 (11 files fully covered, 0 with
+    missing coverage)
+  - `next build` (postie) → exit 0, `apps/postie/out/index.html`
+    produced with the IBM Plex Sans + IBM Plex Serif Google Fonts
+    stylesheet (`IBM+Plex+Sans:wght@400;500;600;700` ×4 and
+    `IBM+Plex+Serif:wght@400;500;600;700` ×4, grep-verified), the
+    title "Postie — App Landing Template" (×2) and the
+    componentdock.com footer credit (×2, all grep-verified); no
+    source-site name in the export (`grep -ci colorlib
+apps/postie/out/index.html` → 0, `grep -ci standout` → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` (after postie) → exit 0,
+  0 errors
+- Full repo `npx vitest run` (after postie) → exit 0: **658 files,
+  1351/1351 passed**, coverage **100%** (statements 2994/2994,
+  branches 735/735, functions 1725/1725, lines 2857/2857; "No files
+  with missing coverage", 705 files fully covered, 1 empty file
+  skipped)
+- Full `npm run build` → exit 0, **65 × `apps/*/out/index.html`** ·
+  `npx openspec validate --specs` → **65 passed, 0 failed** ·
+  `npx prettier --check` on `apps/postie` + spec + README + TEMPLATES +
+  PIPELINE → clean · 17 build-regenerated `next-env.d.ts` in other
+  apps restored to HEAD
+- Provenance greps: `grep -ri -l -e colorlib -e standout apps/postie`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files (exit 1); no
+  `*colorlib*`/`*standout*` filenames; same grep over
+  `apps/postie/out/index.html` → 0
+- Note: TEMPLATES.md shows **130 checked lines / 65 unique templates,
+  0 `[~]`, 2798 `[ ]`, total 2928** (`Standout` appears in 2
+  categories: App Landing Page, Business).
+- Note: only the Navbar is `'use client'` (dark-mode toggle);
+  Hero, About, HowItWorks, Features, Testimonials, Pricing, Footer
+  and SocialLinks are server components; `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
+  Footer copy adapts the twin's framework mention to "crafted with
+  Next.js and Tailwind CSS".
+- Note: IBM Plex Sans + IBM Plex Serif 400–700 load from Google Fonts
+  via `<link>` tags in `layout.tsx`'s `<head>` (weights exactly as the
+  React `index.html` — verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: every `#`-anchor (`#home`, `#about`, `#process`, `#features`,
+  `#pricing`) resolves on the composed page — the page test's sweep
+  asserts it; Testimonials is the only section without an `id`
+  (identified by its `aria-label`).
 
 Iteration 64 — `violet` (2026-12-14), all run for real:
 
@@ -2505,9 +2559,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Standout → React name `postie`
-2. Susan → React name `showkit`
-3. Transcend → React name `chroma`
+1. Susan → React name `showkit`
+2. Transcend → React name `chroma`
+3. Unapp → React name `blueprint`
 
 ## Open decisions
 
