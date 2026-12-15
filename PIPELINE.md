@@ -5,20 +5,95 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 78
-- **Current template:** `facade` — DONE (Arclabs,
-  React reference `/root/free-react-templates/apps/facade`), spec at
-  `openspec/specs/template-facade/spec.md`, all three `Arclabs`
-  `TEMPLATES.md` lines (Architects, Bootstrap, Business) flipped `[x]`.
+- **Iteration:** 79
+- **Current template:** `masonry` — DONE (Astral,
+  React reference `/root/free-react-templates/apps/masonry`), spec at
+  `openspec/specs/template-masonry/spec.md`, the single `Astral`
+  `TEMPLATES.md` line (Architects) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 78):** see below
+- **Last gates (iteration 79):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Astral → `masonry`) and implement it spec-first,
+  (Belara → `abode`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 79 — `masonry` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh masonry` → exit 0 (`==> OK: masonry passed
+the per-app gate`) — the first run failed two tests, fixed at root
+  cause (jest-dom's `toHaveAttribute` does not coerce a regex matcher in
+  this version → assert with `getAttribute(...).toMatch(...)`; and
+  `getByText('Residential')` matched two project cards → `getAllByText`),
+  then the gate was re-run green:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/masonry` (coverage gate) → **10 test files,
+    32/32 passed**; coverage **100%** statements 76/76, branches 9/9,
+    functions 37/37, lines 71/71 (11 files fully covered, "No files with
+    missing coverage")
+  - `next build` (masonry) → exit 0, `apps/masonry/out/index.html`
+    produced with the title "Masonry — Architecture Template", the
+    componentdock.com footer credit ×1 and the Oswald + Roboto Google
+    Fonts stylesheet
+    (`Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap`,
+    grep-verified); no source-site name in the export (`grep -ci colorlib`
+    → 0, `grep -ci astral` → 0, no bad filenames; picsum seeds in the
+    export are all `masonry-*`: `masonry-hero-1/2`, `masonry-project-1..6`)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **804 files, 1714/1714 passed**,
+  coverage **100%** (statements 3694/3694, branches 862/862, functions
+  2134/2134, lines 3528/3528; "No files with missing coverage", 859
+  files fully covered) — run as a background job (the foreground tool
+  cap is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`, captured from
+  `npm run build`'s own status), **79 × `apps/*/out/index.html`** and
+  **79 × "Compiled successfully"** (background job) ·
+  `npx openspec validate --specs` → **79 passed, 0 failed** ·
+  `npx prettier --check` on `apps/masonry` + spec + README + TEMPLATES +
+  PIPELINE → clean (one `--write` pass on the spec and new files before
+  the gate) · 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template"
+apps/masonry` (excluding `out/`, `.next/`, `node_modules/`) → 0 files
+  (exit 1); `grep -rniw astral` over `apps/masonry/src` → 0; no
+  `*astral*`/`*colorlib*` filenames; same greps over
+  `apps/masonry/out/index.html` → 0; seed families in the export are all
+  `masonry-*`
+- Note: TEMPLATES.md shows **169 checked lines / 79 unique templates,
+  0 `[~]`, 2759 `[ ]`, total 2928** (`Astral` appears in one category:
+  Architects).
+- Note: four components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Testimonials — quote slider; Contact —
+  form validation; Footer — newsletter form); Hero, About, Services,
+  Portfolio, BrandIcon, page and layout are server components. Oswald
+  400–700 + Roboto 300–700 load from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`,
+  `#services`, `#portfolio`, `#contact`) already resolves in the React
+  reference; the page test's sweep asserts it. Section ids in main:
+  home, about, services, portfolio, testimonials, contact.
+- Note: shared `Button` (Hero, About, Services, Portfolio, Contact,
+  Footer), `Card` (Services) and `cn` (Navbar, Testimonials) from
+  `@free-nextjs-templates/ui`; `package.json` declares
+  `"@free-nextjs-templates/ui": "*"` like the other adopters.
+- Note: the spec carries 13 requirements / 23 scenarios (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. images, About,
+  Services, Portfolio, Testimonials incl. slider navigation, Contact
+  incl. form submit + invalid-email error, Footer incl. newsletter
+  submit, Document metadata, Google Fonts, Page composition incl.
+  landmarks + section order + anchor sweep, Component Dock attribution,
+  No source-site references) with a fully checked verification
+  checklist.
+- Deviations (documented in spec): picsum seed family renamed
+  `astral-*` → `masonry-*`; footer blurb says "built with Next.js"
+  instead of "with React".
 
 Iteration 78 — `facade` (2026-12-15), all run for real:
 
@@ -3247,9 +3322,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Arclabs → React name `facade`
-2. Astral → React name `masonry`
-3. Belara → React name `abode`
+1. Belara → `abode`
+2. Buildarch → `elevation`
+3. Constructed → `girder`
 
 ## Open decisions
 

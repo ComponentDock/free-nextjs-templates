@@ -1,0 +1,102 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+import { Menu, X } from 'lucide-react'
+import { cn } from '@free-nextjs-templates/ui'
+
+const links = [
+  { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Portfolio', href: '#portfolio' },
+  { label: 'Contact', href: '#contact' },
+] as const
+
+export function Navbar() {
+  const [dark, setDark] = useState(false)
+  const [open, setOpen] = useState(false)
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark)
+    return () => {
+      document.documentElement.classList.remove('dark')
+    }
+  }, [dark])
+
+  return (
+    <header className="sticky top-0 z-50 bg-white/95 shadow-md backdrop-blur dark:bg-coal/95">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+        <a
+          href="#home"
+          className="font-display text-xl font-bold uppercase tracking-wider text-ink dark:text-white"
+        >
+          Masonry<span className="text-brand">.</span>
+        </a>
+
+        <div className="flex items-center gap-3">
+          <nav aria-label="Primary" className="hidden items-center lg:flex">
+            {links.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                className="px-3 py-2 text-sm font-semibold uppercase tracking-wide text-ink/80 transition-colors hover:text-brand dark:text-white/80"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+
+          <button
+            type="button"
+            onClick={() => setDark((d) => !d)}
+            className="rounded-full border border-brand px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white"
+          >
+            {dark ? 'Light mode' : 'Dark mode'}
+          </button>
+
+          <button
+            type="button"
+            aria-label="Open menu"
+            onClick={() => setOpen(true)}
+            className="rounded-full p-2 text-ink hover:bg-paper dark:text-white dark:hover:bg-white/10 lg:hidden"
+          >
+            <Menu className="h-6 w-6" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <div className="fixed inset-0 z-50 flex flex-col bg-white dark:bg-coal lg:hidden">
+          <div className="flex items-center justify-between px-4 py-4 sm:px-6">
+            <span className="font-display text-xl font-bold uppercase tracking-wider text-ink dark:text-white">
+              Masonry<span className="text-brand">.</span>
+            </span>
+            <button
+              type="button"
+              aria-label="Close menu"
+              onClick={() => setOpen(false)}
+              className="rounded-full p-2 text-ink hover:bg-paper dark:text-white dark:hover:bg-white/10"
+            >
+              <X className="h-6 w-6" aria-hidden="true" />
+            </button>
+          </div>
+          <nav id="mobile-menu" aria-label="Mobile menu" className="flex flex-col gap-2 px-6 py-4">
+            {links.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className={cn(
+                  'rounded-lg px-4 py-3 text-base font-semibold uppercase tracking-wide',
+                  'text-ink/80 hover:bg-paper dark:text-white/80 dark:hover:bg-white/10',
+                )}
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        </div>
+      )}
+    </header>
+  )
+}
