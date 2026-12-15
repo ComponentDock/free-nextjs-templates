@@ -57,7 +57,8 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 76 / 2928 marked in `TEMPLATES.md` (163 checked lines — `Architect`
+- **Checklist:** 77 / 2928 marked in `TEMPLATES.md` (165 checked lines — `Architect`
+  is listed in the Architects and Construction categories, `Archlab`
   is listed in the Architects and Construction categories, `Archi`
   is listed in the Architects and Interior Design categories, `Ararat`
   is listed in the Architects and Business categories, `Arcade`
@@ -115,7 +116,8 @@ verification gates, self-review). Supporting docs:
   `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`,
   `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`,
   `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`,
-  `trestle`, `keystone`, `foundry`).
+  `trestle`, `keystone`, `foundry`,
+  `beamline`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -153,5 +155,6 @@ verification gates, self-review). Supporting docs:
   `apps/wordpressapp` (iteration 70), `apps/zest` (iteration 71),
   `apps/archon` (iteration 72), `apps/atrium` (iteration 73),
   `apps/trestle` (iteration 74), `apps/keystone` (iteration 75),
-  `apps/foundry` (iteration 76).
+  `apps/foundry` (iteration 76),
+  `apps/beamline` (iteration 77).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

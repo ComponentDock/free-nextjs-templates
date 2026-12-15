@@ -5,20 +5,88 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 76
-- **Current template:** `foundry` — DONE (Architect,
-  React reference `/root/free-react-templates/apps/foundry`), spec at
-  `openspec/specs/template-foundry/spec.md`, both `Architect` `TEMPLATES.md`
+- **Iteration:** 77
+- **Current template:** `beamline` — DONE (Archlab,
+  React reference `/root/free-react-templates/apps/beamline`), spec at
+  `openspec/specs/template-beamline/spec.md`, both `Archlab` `TEMPLATES.md`
   lines (Architects + Construction) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 76):** see below
+- **Last gates (iteration 77):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Archlab → `beamline`) and implement it spec-first,
+  (Arclabs → `facade`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 77 — `beamline` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh beamline` → exit 0 (`==> OK: beamline passed
+the per-app gate`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/beamline` (coverage gate) → **12 test files,
+    33/33 passed**; coverage **100%** statements 64/64, branches 17/17,
+    functions 39/39, lines 63/63 (13 files fully covered, "No files with
+    missing coverage")
+  - `next build` (beamline) → exit 0, `apps/beamline/out/index.html`
+    produced with the title "Beamline — Architecture Template", the
+    componentdock.com footer credit ×1 and the Nunito Sans Google Fonts
+    stylesheet (`Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,600;
+6..12,700;6..12,800`, grep-verified); no source-site name in the
+    export (`grep -ci colorlib` → 0, `grep -rniw archlab` over app source
+    → 0)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **783 files, 1657/1657 passed**,
+  coverage **100%** (statements 3561/3561, branches 844/844, functions
+  2063/2063, lines 3402/3402; "No files with missing coverage", 836
+  files fully covered) — run as a background job (the foreground tool cap
+  is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **77 ×
+  `apps/*/out/index.html`** (background job, 77 × "Compiled successfully") ·
+  `npx openspec validate --specs` → **77 passed, 0 failed** ·
+  `npx prettier --check` on `apps/beamline` + spec + README + TEMPLATES +
+  PIPELINE → clean on first pass · 19 build-regenerated
+  `next-env.d.ts` in other apps restored to HEAD · `package-lock.json`
+  updated by `npm install` (the new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template"
+apps/beamline` (excluding `out/`, `.next/`, `node_modules/`) → 0 files;
+  `grep -rniw archlab` over `apps/beamline/src` → 0; no
+  `*archlab*`/`*colorlib*` filenames; same greps over
+  `apps/beamline/out/index.html` → 0
+- Note: TEMPLATES.md shows **165 checked lines / 77 unique templates,
+  0 `[~]`, 2763 `[ ]`, total 2928** (`Archlab` appears in 2 categories:
+  Architects, Construction).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Quote — controlled form state); Hero,
+  Process, Stats, Projects, Testimonials, Pricing, Blog, Footer,
+  BrandIcon, page and layout are server components. Nunito Sans
+  300–800 (variable optical-size axis) loads from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`, `#team`,
+  `#services`, `#projects`, `#blog`, `#quote`, `#pricing`, `#contact`)
+  already resolves in the React reference (footer carries
+  `id="contact"`); the page test's sweep asserts it. Section ids in main:
+  home, services, quote, (untitled stats band), projects, team, pricing,
+  blog.
+- Note: no `packages/ui` usage — the React twin uses none either (its
+  spec mentions Button/ButtonLink but no component imports them), so the
+  app ships no workspace dependency.
+- Note: the spec carries 15 requirements / 23 scenarios (Navigation bar
+  incl. dark-toggle unmount cleanup + mobile menu, Hero, Process band,
+  Quote form incl. controlled inputs + no-navigate submit, Stats band,
+  Projects, Testimonials, Pricing, Blog, Footer incl. contact-anchor
+  scenario, Document metadata, Google Fonts, Page composition incl.
+  section order + anchor sweep, Component Dock attribution, No
+  source-site references) with a fully checked verification checklist.
+- Deviations: none — the port is 1:1 with the React reference (the
+  Pricing heading keeps its plain `&`, JSX text renders it as
+  "Price & Plans").
 
 Iteration 76 — `foundry` (2026-12-14), all run for real:
 
@@ -3102,9 +3170,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Archlab → React name `beamline`
-2. Arclabs → React name `facade`
-3. Astral → React name `masonry`
+1. Arclabs → React name `facade`
+2. Astral → React name `masonry`
+3. Belara → React name `abode`
 
 ## Open decisions
 
