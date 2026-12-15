@@ -5,20 +5,124 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 91
-- **Current template:** `villa` — DONE (Layal / interior design landing,
-  React reference `/root/free-react-templates/apps/villa`), spec at
-  `openspec/specs/template-villa/spec.md`, both `Layal` `TEMPLATES.md`
-  lines (Architects, Creative) flipped `[x]`.
+- **Iteration:** 92
+- **Current template:** `maison` — DONE (Loaft / architecture landing,
+  React reference `/root/free-react-templates/apps/maison`), spec at
+  `openspec/specs/template-maison/spec.md`, both `Loaft` `TEMPLATES.md`
+  lines (Architects, Interior Design) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 91):** see below
+- **Last gates (iteration 92):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Loaft → `maison`) and implement it spec-first,
+  (Marga → `lintel`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 92 — `maison` (2026-12-16), all run for real:
+
+- Claim commit `859c121` (both `Loaft` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-maison/spec.md` — 15 requirements / 23
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero incl. photo accessible name + CTA target, Divider,
+  Projects, Services, Testimonials, Counters incl. labelled region,
+  Blog incl. meta lines, CTA, Footer incl. newsletter submit clearing the
+  input, metadata, Google Fonts, page composition incl. landmarks +
+  section order + anchor sweep, accessibility, Component Dock
+  attribution, no source-site references with a clause that
+  "Architecture"/"Interior Design"/"Loft Renovation for Posh Living"
+  in copy are content not provenance), 15-item checklist fully checked;
+  then 12 test files; then the section-for-section port from the React
+  twin: sticky navbar ("Maison." → `#home`, five links Home / Projects /
+  Services / Blog / Contact, `Dark mode` toggle with unmount cleanup,
+  full-screen mobile menu) → `#home` hero (`maison-hero` photo, "Precise
+  Concept design" eyebrow, "Precise Concept design for **Posh living**"
+  h1, blank-cassettes intro, "Learn More About Precise Design" ButtonLink
+  → `#projects`) → aria-hidden gold divider band → `#projects` ("We are
+  Maison" eyebrow, "Here are some of Our Latest Works", three cards
+  `maison-proj-1..3` with View Details) → `#services` paper band ("Top
+  Services That We Offers", Smart Kitchen Setup / Space Planning /
+  Lighting Design cards with lucide glyphs + View Details) →
+  `#testimonials` ("What Our Priority Client's Say", quoted figure —
+  Olivia Carter — Homeowner) → counters band (`aria-label="Project
+counters"`, 1990 / 50+ / 25+ tiles) → `#blog` ("A Glimpse from Our
+  Latest Blog", three cards `maison-blog-1..3` with date / 121 Likes /
+  05 Comments meta) → `#contact` gold CTA ("Join us today without any
+  hesitation", Learn More → `#home`) → dark footer `#000410` (About Me +
+  four social circles, Newsletter labelled email form that clears on
+  submit, Follow Me with four labelled social links, © 2026 Maison +
+  Component Dock credit). Tokens from the twin: brand gold `#f5ca56`,
+  brand-dark `#f8b600`, ink `#222222`, mist `#777777`, paper `#f9f9ff`,
+  coal `#000410` + `--color-primary-*` scale; Roboto 300–700 + Rajdhani
+  500–700 via `<link>`; title via `metadata`; `'use client'` on Navbar +
+  Footer only; `@free-nextjs-templates/ui` (Button, ButtonLink, cn).
+
+- `bash scripts/verify-app.sh maison` → exit 0
+  (`==> OK: maison passed the per-app gate`), green on run 2 (first run
+  failed one of my own page tests — `getByText` on the blog date meta
+  matched all three cards; fixed at root cause to `getAllByText` … 3):
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/maison` (coverage gate) → **12 test files,
+    27/27 passed**; coverage **100%** statements 46/46, branches 5/5,
+    functions 30/30, lines 45/45 ("No files with missing coverage",
+    13 files fully covered)
+  - `next build` (maison) → exit 0, `apps/maison/out/index.html` with the
+    title "Maison — Architecture Template", the componentdock.com footer
+    credit ×1 and the stylesheet
+    (`Rajdhani:wght@500;600;700` + `Roboto:wght@300;400;500;700` +
+    `display=swap`, grep-verified); `grep -ric colorlib apps/maison` → 0
+    in source and export; picsum seeds in the export are `maison-hero`,
+    `maison-proj-1..3`, `maison-blog-1..3` (no other image slots)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run --coverage` → exit 0: **933 files,
+  2041/2041 passed**, coverage **100%** (statements 4337/4337, branches
+  960/960, functions 2517/2517, lines 4151/4151; "No files with missing
+  coverage", 1000 files fully covered, 1 empty file skipped) —
+  background job (784s)
+- `npx openspec validate --specs` → **92 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **92 ×
+  `apps/*/out/index.html`** and **92 × "Compiled successfully"** —
+  background job
+- `npx prettier --check` on `apps/maison` + spec + README + TEMPLATES +
+  PIPELINE → clean (3 test files reformatted with `--write` first, and
+  those 3 files re-run green afterwards: 3 files, 8/8)
+- Provenance: `grep -ri -l -e colorlib -e "wp/template" apps/maison`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files; no
+  `*colorlib*`/`*loaft*` filenames; same grep over
+  `apps/maison/out/index.html` → 0.
+- Note: TEMPLATES.md shows **198 checked lines / 92 unique templates,
+  0 `[~]`, 2730 `[ ]`, total 2928** (`Loaft` appears in 2 categories:
+  Architects, Interior Design — README's multi-category clause gained the
+  `Loaft` clause, the checklist's app-name list gained `maison`, the
+  status line moved to 94 / 2928, and the ported-apps list gained
+  `apps/maison` (iteration 92)).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form state); Hero,
+  Divider, Projects, Services, Testimonials, Counters, Blog, Cta,
+  BrandIcon, page and layout are server components. Roboto + Rajdhani
+  load from Google Fonts via `<link>` tags in `layout.tsx`'s `<head>`
+  (verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#projects`,
+  `#services`, `#blog`, `#contact`) resolves (the CTA band carries
+  `id="contact"`); the page test's sweep asserts it. Section ids in main:
+  home, projects, services, testimonials, (counters has no id), blog,
+  contact. Level-2 headings: 5; level-3: 12 (3 projects + 3 services +
+  3 blog + 3 footer columns).
+- Note: shared `Button` (Footer submit), `ButtonLink` (Hero, Projects,
+  Services, Cta) and `cn` (Navbar) from `@free-nextjs-templates/ui`;
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Deviations (documented in spec): the React twin's Divider comment
+  naming the source screenshot was reworded to "the reference
+  screenshot" (provenance rule); metadata description says "built with
+  Next.js"; no deploy target line (React spec's `homepage` omitted —
+  open decision in this file).
 
 Iteration 91 — `villa` (2026-12-15), all run for real:
 
@@ -4293,9 +4397,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Loaft → `maison`
-2. Marga → `lintel`
-3. Maxitechture → `cantilever`
+1. Marga → `lintel`
+2. Maxitechture → `cantilever`
+3. Monarch → `trellis`
 
 ## Open decisions
 
