@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 85 / 2928 marked in `TEMPLATES.md` (184 checked lines — `Belara`
+- **Checklist:** 86 / 2928 marked in `TEMPLATES.md` (185 checked lines — `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -175,5 +175,5 @@ verification gates, self-review). Supporting docs:
   `apps/masonry` (iteration 79), `apps/abode` (iteration 80),
   `apps/elevation` (iteration 81), `apps/girder` (iteration 82),
   `apps/edifice` (iteration 83), `apps/manorly` (iteration 84),
-  `apps/terracotta` (iteration 85).
+  `apps/terracotta` (iteration 85), `apps/anvil` (iteration 86).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

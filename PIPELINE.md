@@ -5,21 +5,99 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 85
-- **Current template:** `terracotta` — DONE (Heaven / Architecture &
-  Design, React reference `/root/free-react-templates/apps/terracotta`),
-  spec at `openspec/specs/template-terracotta/spec.md`, all four `Heaven`
-  `TEMPLATES.md` lines (Architects, Bootstrap, Business, Interior Design)
-  flipped `[x]`.
+- **Iteration:** 86
+- **Current template:** `anvil` — DONE (Industrie / Industrial &
+  Technical Solutions, React reference
+  `/root/free-react-templates/apps/anvil`),
+  spec at `openspec/specs/template-anvil/spec.md`, the single
+  `Industrie` `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 85):** see below
+- **Last gates (iteration 86):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Industrie → `anvil`) and implement it spec-first,
+  (Interior → `foyer`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 86 — `anvil` (2026-12-15), all run for real:
+
+- Claim commit `75dcd01` (the single `Industrie` `TEMPLATES.md` line
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-anvil/spec.md` — 16 requirements / 24
+  `#### Scenario:` blocks (Navbar incl. topbar + dark-toggle unmount
+  cleanup + mobile menu, Hero incl. image seed + both CTAs, Stats,
+  Services incl. Read More targets, Grow incl. testimonial, Projects incl.
+  play link + gallery alts, Promo, Footer incl. Navigations anchors +
+  `id="contact"` deviation, Document metadata, Google Fonts, Page
+  composition incl. section order + anchor sweep, Accessibility,
+  Component Dock attribution, no source-site references), 16-item
+  checklist fully checked; then 10 test files; then the section-for-
+  section port from the React twin: sticky navbar (topbar email/phone,
+  "Anvil." wordmark → `#home`, Home/About/Services/Projects/News/Contact,
+  `Dark mode` toggle, mobile menu) → `#home` photo hero under the
+  black→transparent left gradient ("Anvil / Industrial Solutions" mono
+  eyebrow, "Specialized Technical Solutions" h1, `Get In Touch` →
+  `#contact`, `Download` → `#projects`) → `#about` stats band ("Let the
+  number speaks for us." + 7000+/90+/2900+) → `#services` four-card grid
+  (Automative Manufacturing, Mechanical Engineering, Oil & Gas Energy,
+  Industrial Construction — lucide icons, `Read More` → `#contact`) →
+  `#news` "Let's grow together" checklist + testimonial (John doe / CEO,
+  XYZ Inc, seeded avatar) → `#projects` "See Our Video" two-column band
+  (play-overlay link, four-image gallery with alt captions) → id-less
+  red promo strip ("Contact us for quotations" → `#contact`) → dark
+  `#25262a` five-column footer (Anvil blurb + four social circles,
+  Company, Navigations, Quick Menu, Europe/USA, © 2026 + Component Dock
+  credit). Tokens from the React twin: brand `#f23a2e`, hover `#d92a1f`,
+  ink `#343a40`, mist `#6c757d`, paper `#edf0f5`, coal `#25262a` +
+  `--color-primary-*` scale so the shared `ButtonLink` primary resolves
+  to brand red; Nunito Sans 300–900 + Roboto Mono 400–500 via `<link>`;
+  title via `metadata`. `'use client'` on Navbar only (dark toggle with
+  unmount cleanup + mobile menu); the rest server components. Uses
+  `@free-nextjs-templates/ui` (ButtonLink, cn).
+
+- `bash scripts/verify-app.sh anvil` → exit 0
+  (`==> OK: anvil passed the per-app gate`), green on the first run
+  (re-run after a prettier `--write` pass, still green):
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/anvil` (coverage gate) → **10 test files,
+    28/28 passed**; coverage **100%** statements 44/44, branches 5/5,
+    functions 28/28, lines 43/43 ("No files with missing coverage",
+    11 files fully covered)
+  - `next build` (anvil) → exit 0, `apps/anvil/out/index.html` with the
+    title "Anvil — Industrial & Technical Solutions Template", the
+    componentdock.com footer credit ×1 and the font stylesheets
+    (`Nunito+Sans:wght@300;400;600;700;900` and
+    `Roboto+Mono:wght@400;500`, grep-verified);
+    `grep -ric colorlib apps/anvil` → 0 in source and export; picsum
+    seeds in the export are all `anvil-*` (hero, john, video, p1..p4)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- `npx prettier --check` on `apps/anvil` + spec + README + TEMPLATES +
+  PIPELINE → clean (one `--write` pass before the final gate)
+- Full repo `npx vitest run` → exit 0: **876 files, 1880/1880 passed**,
+  coverage **100%** (statements 4049/4049, branches 918/918, functions
+  2346/2346, lines 3869/3869; "No files with missing coverage") —
+  background job
+- `npx openspec validate --specs` → **86 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **86 ×
+  `apps/*/out/index.html`** and **86 × "Compiled successfully"** —
+  background job; 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance: `grep -ric colorlib apps/anvil` → 0 (source and export),
+  no bad filenames.
+- Note: TEMPLATES.md shows **185 checked lines / 86 unique templates,
+  0 `[~]`, 2743 `[ ]`, total 2928** (`Industrie` appears in one
+  category only — no README multi-category clause change needed; the
+  README status line moved to 86 / 2928 and the ported-apps list gained
+  `apps/anvil` (iteration 86)).
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; footer carries `id="contact"` (the reference leaves
+  `#contact` dangling — the footer is the natural target, layout/copy
+  unchanged); no deploy target line (React spec's `homepage` omitted —
+  open decision in this file).
 
 Iteration 85 — `terracotta` (2026-12-15), all run for real:
 
@@ -3785,9 +3863,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Heaven → `terracotta`
-2. Industrie → `anvil`
-3. Interior → `foyer`
+1. Interior → `foyer`
+2. Interior Design → `mint`
+3. Kd → `gable`
 
 ## Open decisions
 
