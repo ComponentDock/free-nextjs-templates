@@ -5,26 +5,123 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 90
-- **Current template:** `truss` — DONE (Kraft / architecture landing,
-  React reference `/root/free-react-templates/apps/truss`), spec at
-  `openspec/specs/template-truss/spec.md`, the single `Kraft`
-  `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 91
+- **Current template:** `villa` — DONE (Layal / interior design landing,
+  React reference `/root/free-react-templates/apps/villa`), spec at
+  `openspec/specs/template-villa/spec.md`, both `Layal` `TEMPLATES.md`
+  lines (Architects, Creative) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 90):** see below
+- **Last gates (iteration 91):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Layal → `villa`) and implement it spec-first,
+  (Loaft → `maison`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
 
+Iteration 91 — `villa` (2026-12-15), all run for real:
+
+- Claim commit `7551606` (both `Layal` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-villa/spec.md` — 12 requirements / 21
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero incl. photo accessible name, Features, Services incl.
+  Learn More targets, Projects incl. photo band, Newsletter incl. invalid
+  - empty error and success-replaces-form, Footer incl. quick contact,
+    metadata, Google Fonts, page composition incl. landmarks + section
+    order + anchor sweep, accessibility, Component Dock attribution, no
+    source-site references with a clause that "Interior Design"/"Architecture"
+    in copy are content not provenance), 12-item checklist fully checked;
+    then 9 test files; then the section-for-section port from the React
+    twin: sticky navbar ("Villa." → `#home`, five links, `Dark mode` toggle,
+    full-screen mobile menu) → `#home` photo hero (`villa-1` rounded-3xl
+    photo, "Villa Interior Studio" eyebrow, "Design with **love**" h1,
+    intro paragraph, `Get Started` pill Button) → `#about` black features
+    band (three numbered steps 01/02/03 "Becoming A Dvd Repair Expert
+    Online" + gradient panel with `Lightbulb`) → `#services` paper band
+    ("Our **Offred** Services", two "Reasons To Choose Notebook" cards,
+    `Learn More` → `#contact`) → `#projects` photo band under `black/80`
+    ("Our latest **Projects**", three "Download Free Song For Ipod" cards
+    `villa-2`…`villa-4` over `villa-bg`) → `#contact` newsletter band
+    ("Subscribe **Us**", "We won't send any kind of spam", labelled email
+    input, validation error → `role="alert"`, success `role="status"`
+    replacing the form) → light footer (Top Products / Company / Support /
+    Quick Contact columns, phone + `hello@componentdock.com`, four social
+    circles, © 2026 Villa + Component Dock credit). Tokens from the twin:
+    brand sky `#77d5f7`, brand-dark indigo `#3c50ca`, ink `#222222`,
+    mist `#777777`, paper `#f9f9ff`, coal `#000000` + `--color-primary-*`
+    scale; Poppins 300–700 via `<link>`; title via `metadata`;
+    `'use client'` on Navbar + Newsletter only; `@free-nextjs-templates/ui`
+    (Button, ButtonLink, cn).
+
+- `bash scripts/verify-app.sh villa` → exit 0
+  (`==> OK: villa passed the per-app gate`), green on the first run and
+  re-run green after the Prettier `--write` pass:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/villa` (coverage gate) → **9 test files,
+    24/24 passed**; coverage **100%** statements 52/52, branches 11/11,
+    functions 27/27, lines 51/51 ("No files with missing coverage",
+    10 files fully covered)
+  - `next build` (villa) → exit 0, `apps/villa/out/index.html` with the
+    title "Villa — Interior Design Template", the componentdock.com
+    footer credit ×1 and the Poppins stylesheet
+    (`Poppins:wght@300;400;500;600;700`, grep-verified);
+    `grep -ric colorlib apps/villa` → 0 in source and export; picsum
+    seeds in the export are `villa-1`…`villa-4` + `villa-bg` (no other
+    image slots — footer and newsletter carry none)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run --coverage` → exit 0: **921 files,
+  2014/2014 passed**, coverage **100%** (statements 4291/4291, branches
+  955/955, functions 2487/2487, lines 4106/4106; "No files with missing
+  coverage", 987 files fully covered, 1 empty file skipped) — background
+  job (765s)
+- `npx openspec validate --specs` → **91 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **91 ×
+  `apps/*/out/index.html`** and **91 × "Compiled successfully"** —
+  background job
+- `npx prettier --check` on `apps/villa` + spec + README + TEMPLATES →
+  clean (2 test files reformatted with `--write` first, gate re-run
+  green after)
+- Provenance: `grep -ri -l -e colorlib -e "wp/template" apps/villa`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files; no
+  `*colorlib*`/`*layal*` filenames; same grep over
+  `apps/villa/out/index.html` → 0.
+- Note: TEMPLATES.md shows **196 checked lines / 91 unique templates,
+  0 `[~]`, 2732 `[ ]`, total 2928** (`Layal` appears in 2 categories:
+  Architects, Creative — README's multi-category clause gained the
+  `Layal` clause, the checklist's app-name list gained `villa`, the
+  status line moved to 93 / 2928, and the ported-apps list gained
+  `apps/villa` (iteration 91)).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Newsletter — form state + validation);
+  Hero, Features, Services, Projects, Footer, BrandIcon, page and layout
+  are server components. Poppins 300–700 loads from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`,
+  `#services`, `#projects`, `#contact`) resolves (the newsletter band
+  carries `id="contact"`); the page test's sweep asserts it. Section ids
+  in main: home, about, services, projects, contact. Level-3 headings: 9
+  (2 services + 3 projects + 4 footer columns); the three feature steps
+  are level-2.
+- Note: shared `Button` (Hero, Newsletter submit), `ButtonLink`
+  (Services) and `cn` (Navbar) from `@free-nextjs-templates/ui`;
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target line (React spec's `homepage` omitted —
+  open decision in this file).
+
 Iteration 90 — `truss` (2026-12-15), all run for real:
 
 - Claim commit `6d71b0e` (the single `Kraft` `TEMPLATES.md` line
   `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
-  `openspec/specs/template-truss/spec.md` — 12 requirements / 18
+  `openspec/specs/template-truss/spec.md` — 12 requirements / 21
   `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
   mobile menu, Hero incl. photo stack, Mission block, Services, Testimonials
   incl. slide navigation + wrap-around, Projects, Footer, metadata, Google
@@ -4196,9 +4293,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Layal → `villa`
-2. Loaft → `maison`
-3. Marga → `lintel`
+1. Loaft → `maison`
+2. Marga → `lintel`
+3. Maxitechture → `cantilever`
 
 ## Open decisions
 
