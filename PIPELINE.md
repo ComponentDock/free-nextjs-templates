@@ -5,20 +5,94 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 81
-- **Current template:** `elevation` — DONE (Buildarch,
-  React reference `/root/free-react-templates/apps/elevation`), spec at
-  `openspec/specs/template-elevation/spec.md`, the `Buildarch`
-  `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 82
+- **Current template:** `girder` — DONE (Constructed,
+  React reference `/root/free-react-templates/apps/girder`), spec at
+  `openspec/specs/template-girder/spec.md`, the `Constructed`
+  `TEMPLATES.md` lines (Architects + Bootstrap 5) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 81):** see below
+- **Last gates (iteration 82):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Constructed → `girder`) and implement it spec-first,
+  (Construction → `edifice`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 82 — `girder` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh girder` → exit 0 (`==> OK: girder passed
+the per-app gate`), green on the second run — the first run failed one
+  test I wrote (`window.location.href` assumed jsdom's default
+  `about:blank`; this suite's jsdom base URL is `http://localhost:3000/`) —
+  fixed at root cause (assert the location is _unchanged_ across submit,
+  which is the actual "no navigation" intent), then the gate passed:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/girder` (coverage gate) → **9 test files,
+    20/20 passed**; coverage **100%** statements 45/45, branches 5/5,
+    functions 27/27, lines 44/44 (10 files fully covered, "No files with
+    missing coverage")
+  - `next build` (girder) → exit 0, `apps/girder/out/index.html`
+    produced with the title "Girder — Architecture Template", the
+    componentdock.com footer credit ×1 and the Montserrat + Roboto Google
+    Fonts stylesheet
+    (`Montserrat:wght@400;600;700;800` and
+    `Roboto:wght@300;400;500;700`, grep-verified); no source-site name in
+    the export (`grep -ci colorlib` → 0, `grep -ci constructed` → 0, no
+    bad filenames; picsum seeds in the export are all `girder-*`:
+    `girder-hero`, `girder-project-1..6`)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **833 files, 1782/1782 passed**,
+  coverage **100%** (statements 3827/3827, branches 877/877, functions
+  2216/2216, lines 3658/3658; "No files with missing coverage", 891
+  files fully covered, 1 empty file skipped) — run as a background job
+  (the foreground tool cap is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`, captured from
+  `npm run build`'s own status), **82 × `apps/*/out/index.html`** and
+  **82 × "Compiled successfully"** (background job) ·
+  `npx openspec validate --specs` → **82 passed, 0 failed** ·
+  `npx prettier --check` on `apps/girder` + spec + README + TEMPLATES +
+  PIPELINE → clean (one `--write` pass on the spec and new app files
+  before the gate) · 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template"
+apps/girder` (excluding `out/`, `.next/`, `node_modules/`) → 0 files;
+  `grep -rniw constructed` over `apps/girder` → 0; no
+  `*constructed*`/`*colorlib*` filenames; same greps over
+  `apps/girder/out/index.html` → 0; seed families in the export are all
+  `girder-*`
+- Note: TEMPLATES.md shows **175 checked lines / 82 unique templates,
+  0 `[~]`, 2753 `[ ]`, total 2928** (`Constructed` appears in 2
+  categories: Architects, Bootstrap 5).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form), Hero,
+  Services, Projects, Testimonials, CallToAction, BrandIcon, page and
+  layout are server components. Montserrat 400–800 + Roboto 300–700 load
+  from Google Fonts via `<link>` tags in `layout.tsx`'s `<head>` (verified
+  in `out/index.html`); `next/font` avoided because its bundler-only
+  loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#projects`,
+  `#services`, `#about`, `#contact`) resolves in the React reference
+  (footer carries `id="contact"`, Testimonials carries `id="about"`);
+  the page test's sweep asserts it. Section ids in main: home, services,
+  projects, about, null (CTA banner).
+- Note: shared `Button` (Footer submit), `ButtonLink` (Hero, Projects,
+  CTA) and `cn` (Navbar) from `@free-nextjs-templates/ui`;
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Note: the spec carries 12 requirements / 19 scenarios (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. image, Services,
+  Projects, Testimonials, CTA, Footer incl. newsletter submit, Document
+  metadata, Google Fonts, Page composition incl. landmarks + section
+  order + anchor sweep, Component Dock attribution, No source-site
+  references) with a fully checked verification checklist.
+- Deviations (documented in spec): metadata description says "built with
+  Next.js" instead of "with React".
 
 Iteration 81 — `elevation` (2026-12-15), all run for real:
 
