@@ -5,21 +5,113 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 87
-- **Current template:** `foyer` — DONE (Interior / interior design,
-  React reference `/root/free-react-templates/apps/foyer`),
-  spec at `openspec/specs/template-foyer/spec.md`, both
-  `Interior` `TEMPLATES.md` lines (Architects + Interior Design) flipped
-  `[x]`.
+- **Iteration:** 88
+- **Current template:** `mint` — DONE (Interior Design / interior design
+  landing, React reference `/root/free-react-templates/apps/mint`),
+  spec at `openspec/specs/template-mint/spec.md`, all three
+  `Interior Design` `TEMPLATES.md` lines (Architects, Business,
+  Interior Design) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 87):** see below
+- **Last gates (iteration 88):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Interior Design → `mint`) and implement it spec-first,
+  (Kd → `gable`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 88 — `mint` (2026-12-15), all run for real:
+
+- Claim commit `b2f0683` (all three `Interior Design` `TEMPLATES.md`
+  lines `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-mint/spec.md` — 14 requirements / 21
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero incl. image seed, Services, Why Us incl. four
+  numbered FAQs, Testimonials incl. four attributions, Works incl.
+  seed family, Blog incl. dates, Footer incl. newsletter clear +
+  navigation/news anchors, Document metadata, Google Fonts, Page
+  composition incl. section order + anchor sweep, Accessibility,
+  Component Dock attribution, no source-site references with a
+  documented clause that the generic phrase "Interior Design" in copy
+  is content not provenance), 16-item checklist fully checked; then 10
+  test files; then the section-for-section port from the React twin:
+  sticky navbar ("Mint." wordmark → `#home`, Home/About/Services/
+  Projects/Blog/Contact, `Dark mode` toggle, full-screen mobile menu)
+  → `#home` photo hero under the `bg-brand/30` multiply wash ("Interior
+  Design Studio" eyebrow, "Experience Interior Design" h1, `Get Started`
+  → `#service`) → `#service` three-card services grid (Interior
+  Architecture, Interior Design, Furniture — `Ruler`/`Sofa`/`Armchair`)
+  → `#why-us` four numbered FAQ cards (`CheckCircle2`) →
+  `#testimonials` four quotes with teal initial circles (Cloe Marena,
+  Nathalie Channie, Will Turner, Nicolas Stainer) → `#works` four-image
+  gallery with gradient captions (Pool Decor, Seat Decor, Intuitive
+  Idea, Decorations) → `#blog` three-post grid ("Architecture is ready
+  to take the world to the next level", May 02 2019) → dark `#212529`
+  footer on `id="contact"` (About blurb + four social circles,
+  Navigation → `#home`, Recent News → `#blog`, Newsletter form that
+  clears, © 2026 Mint + Component Dock credit). Tokens from the twin:
+  brand teal `#98ccd3`, hover `#7dbfc8`, ink `#212529`, mist `#6c757d`,
+  paper `#edf0f5`, coal `#212529` + `--color-primary-*` scale; Nunito
+  Sans 300–900 via `<link>`; title via `metadata`; `'use client'` on
+  Navbar + Footer only; `@free-nextjs-templates/ui` (Button, ButtonLink,
+  cn).
+
+- `bash scripts/verify-app.sh mint` → exit 0
+  (`==> OK: mint passed the per-app gate`), green on the first run:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/mint` (coverage gate) → **10 test files,
+    29/29 passed**; coverage **100%** statements 50/50, branches 5/5,
+    functions 30/30, lines 49/49 ("No files with missing coverage",
+    11 files fully covered)
+  - `next build` (mint) → exit 0, `apps/mint/out/index.html` with the
+    title "Mint — Architecture & Interior Design Template", the
+    componentdock.com footer credit ×1 and the Nunito Sans stylesheet
+    (`Nunito+Sans:wght@300;400;600;700;900`, grep-verified);
+    `grep -ric colorlib apps/mint` → 0 in source and export; no
+    `*colorlib*` filenames; picsum seeds in the export are all
+    `mint-*` (hero, work-1..4, blog-1..3)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+  (run inside the per-app gate)
+- Full repo `npx vitest run` → exit 0: **897 files, 1939/1939 passed**,
+  coverage **100%** (statements 4148/4148, branches 928/928, functions
+  2406/2406, lines 3966/3966; "No files with missing coverage", 960
+  files fully covered, 1 empty file skipped) — background job
+- `npx openspec validate --specs` → **88 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **88 ×
+  `apps/*/out/index.html`** and **88 × "Compiled successfully"** —
+  background job; 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- `npx prettier --check` on `apps/mint` + spec + README + TEMPLATES →
+  clean
+- Provenance: `grep -ric colorlib apps/mint` → 0 (source and export),
+  no bad filenames.
+- Note: TEMPLATES.md shows **190 checked lines / 88 unique templates,
+  0 `[~]`, 2738 `[ ]`, total 2928** (`Interior Design` appears in 3
+  categories: Architects, Business, Interior Design).
+- Note: README's status line moved to 90 / 2928 (190 checked lines),
+  the multi-category note gained the `Interior Design` clause, the
+  checklist's app-name list gained `mint`, and the ported-apps list
+  gained `apps/mint` (iteration 88).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form); Hero,
+  Services, WhyUs, Testimonials, Works, Blog, page and layout are
+  server components. Nunito Sans 300–900 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run
+  under vitest.
+- Note: section ids in main: home, service, why-us, testimonials,
+  works, blog — footer carries `id="contact"`; the page test's sweep
+  asserts every `#`-anchor resolves (footer Navigation links point at
+  `#home`, Recent News at `#blog`, socials at `#home` — all resolve);
+  22 level-3 headings (3 services + 4 FAQs + 4 testimonial authors +
+  4 works captions + 3 blog posts + 4 footer columns).
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; a `--color-primary-*` scale added so shared ui primary
+  variants resolve to brand teal; no deploy target line (React spec's
+  `homepage` omitted — open decision in this file).
 
 Iteration 87 — `foyer` (2026-12-15), all run for real:
 
