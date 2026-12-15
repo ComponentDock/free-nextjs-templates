@@ -5,20 +5,97 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 77
-- **Current template:** `beamline` — DONE (Archlab,
-  React reference `/root/free-react-templates/apps/beamline`), spec at
-  `openspec/specs/template-beamline/spec.md`, both `Archlab` `TEMPLATES.md`
-  lines (Architects + Construction) flipped `[x]`.
+- **Iteration:** 78
+- **Current template:** `facade` — DONE (Arclabs,
+  React reference `/root/free-react-templates/apps/facade`), spec at
+  `openspec/specs/template-facade/spec.md`, all three `Arclabs`
+  `TEMPLATES.md` lines (Architects, Bootstrap, Business) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 77):** see below
+- **Last gates (iteration 78):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Arclabs → `facade`) and implement it spec-first,
+  (Astral → `masonry`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 78 — `facade` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh facade` → exit 0 (`==> OK: facade passed
+the per-app gate`), run twice (once before, once after the Prettier
+  `--write` pass on `page.test.tsx`), which runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/facade` (coverage gate) → **11 test files,
+    25/25 passed**; coverage **100%** statements 57/57, branches 9/9,
+    functions 34/34, lines 55/55 (12 files fully covered, "No files with
+    missing coverage")
+  - `next build` (facade) → exit 0, `apps/facade/out/index.html`
+    produced with the title "Facade — Architecture Template", the
+    componentdock.com footer credit ×1 and the Roboto + Roboto Condensed
+    Google Fonts stylesheet
+    (`Roboto:wght@300;400;500;700&family=Roboto+Condensed:wght@400;700&display=swap`,
+    grep-verified); no source-site name in the export (`grep -ci colorlib`
+    → 0, `grep -rniw arclabs` over app source and export → 0, no bad
+    filenames; picsum seeds renamed to the `facade-` family)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **794 files, 1682/1682 passed**,
+  coverage **100%** (statements 3618/3618, branches 853/853, functions
+  2097/2097, lines 3457/3457; "No files with missing coverage", 848
+  files fully covered, 1 empty file skipped) — run as a background job
+  (the foreground tool cap is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`, captured from
+  `npm run build`'s own status), **78 × `apps/*/out/index.html`** and
+  **78 × "Compiled successfully"** (background job; a first run whose
+  exit was masked by a `| tail` pipeline was re-run with the real exit
+  code) · `npx openspec validate --specs` → **78 passed, 0 failed** ·
+  `npx prettier --check` on `apps/facade` + spec + README + TEMPLATES +
+  PIPELINE → clean (one `--write` pass on `page.test.tsx`, gate re-run
+  green after) · 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template"
+apps/facade` (excluding `out/`, `.next/`, `node_modules/`) → 0 files;
+  `grep -rniw arclabs` over `apps/facade/src` → 0; no
+  `*arclabs*`/`*colorlib*` filenames; same greps over
+  `apps/facade/out/index.html` → 0; seed families in the export are all
+  `facade-*`
+- Note: TEMPLATES.md shows **168 checked lines / 78 unique templates,
+  0 `[~]`, 2760 `[ ]`, total 2928** (`Arclabs` appears in 3 categories:
+  Architects, Bootstrap, Business).
+- Note: three components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Projects — filter state; Footer —
+  newsletter form); Hero, Features, About, CallToAction, Testimonials,
+  Brands, BrandIcon, page and layout are server components. Roboto
+  300–700 + Roboto Condensed 400–700 load from Google Fonts via `<link>`
+  tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note (documented deviation): the reference Navbar's "Blog" link
+  points at `#blog`, but the page has no blog section — the label is
+  kept verbatim and the href now points at `#home` (same treatment as
+  iteration 56 `motif`); the page test's anchor sweep enforces it. Two
+  sections carry no id in the reference (video band, brand strip) —
+  kept as-is; section ids in main: home, services, about, projects,
+  (none), testimonial, (none).
+- Note: shared `Button` (Projects filter, Footer submit),
+  `ButtonLink` (Hero, About, CallToAction), `Badge` (project cards),
+  `Card` (Features, Testimonials) and `cn` from
+  `@free-nextjs-templates/ui` — the React twin imports the same set
+  from `@free-react-templates/ui`; `package.json` declares
+  `"@free-nextjs-templates/ui": "*"` like the other adopters.
+- Note: single copy delta vs the React twin — the footer blurb says
+  "built with Next.js" (twin says "with React"), documented in the spec.
+- Note: the spec carries 14 requirements / 22 scenarios (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. social links,
+  Feature tiles, About, Recent work incl. filtering, Call-to-action,
+  Testimonials, Brand logos, Footer incl. newsletter submit, Document
+  metadata, Google Fonts, Page composition incl. landmarks + section
+  order + anchor sweep, Component Dock attribution, No source-site
+  references) with a fully checked verification checklist.
 
 Iteration 77 — `beamline` (2026-12-15), all run for real:
 
