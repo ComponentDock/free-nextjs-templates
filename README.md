@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 86 / 2928 marked in `TEMPLATES.md` (185 checked lines — `Belara`
+- **Checklist:** 87 / 2928 marked in `TEMPLATES.md` (187 checked lines — `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -93,7 +93,8 @@ verification gates, self-review). Supporting docs:
   Business categories, `Favison` in the App Landing Page, Bootstrap and
   Business categories, `Farmie` and `Horse Club` in the Animal
   and Business categories, `Gaas` in the App Landing Page, Bootstrap,
-  Business and Landing Page categories, `Itkol` in the App Landing Page,
+  Business and Landing Page categories, `Interior` is listed in the
+  Architects and Interior Design categories, `Itkol` in the App Landing Page,
   Business and Landing Page categories, `Landing Page Wordpress Themes`
   is listed in the App Landing Page, Bootstrap, Business, Landing Page
   and One Page categories, `Leopet` in the Animal and Bootstrap categories,
@@ -132,7 +133,7 @@ verification gates, self-review). Supporting docs:
   `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`,
   `trestle`, `keystone`, `foundry`,
   `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`,
-  `edifice`, `manorly`).
+  `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -175,5 +176,6 @@ verification gates, self-review). Supporting docs:
   `apps/masonry` (iteration 79), `apps/abode` (iteration 80),
   `apps/elevation` (iteration 81), `apps/girder` (iteration 82),
   `apps/edifice` (iteration 83), `apps/manorly` (iteration 84),
-  `apps/terracotta` (iteration 85), `apps/anvil` (iteration 86).
+  `apps/terracotta` (iteration 85), `apps/anvil` (iteration 86),
+  `apps/foyer` (iteration 87).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

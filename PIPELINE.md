@@ -5,21 +5,108 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 86
-- **Current template:** `anvil` — DONE (Industrie / Industrial &
-  Technical Solutions, React reference
-  `/root/free-react-templates/apps/anvil`),
-  spec at `openspec/specs/template-anvil/spec.md`, the single
-  `Industrie` `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 87
+- **Current template:** `foyer` — DONE (Interior / interior design,
+  React reference `/root/free-react-templates/apps/foyer`),
+  spec at `openspec/specs/template-foyer/spec.md`, both
+  `Interior` `TEMPLATES.md` lines (Architects + Interior Design) flipped
+  `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 86):** see below
+- **Last gates (iteration 87):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Interior → `foyer`) and implement it spec-first,
+  (Interior Design → `mint`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 87 — `foyer` (2026-12-15), all run for real:
+
+- Claim commit `3def58b` (both `Interior` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-foyer/spec.md` — 15 requirements / 22
+  `#### Scenario:` blocks (Navbar incl. topbar + dark-toggle unmount
+  cleanup + mobile menu, Hero incl. image seed, Services, Gallery incl.
+  More Details targets, Features, Testimonials incl. seeded avatars,
+  Call to action, Blog, Footer incl. quick-link anchors + newsletter
+  clear, Document metadata, Google Fonts, Page composition incl. section
+  order + anchor sweep, Accessibility, Component Dock attribution, no
+  source-site references with the generic-word "Interior" content
+  clause), 17-item checklist fully checked; then 11 test files; then the
+  section-for-section port from the React twin: sticky navbar (topbar
+  `+953 012 3654 896` / `hello@componentdock.com`, "Foyer." → `#home`,
+  Home/About/Services/Projects/Blog/Contact, `Dark mode` toggle, mobile
+  menu) → `#home` photo hero under the black overlay ("Foyer / Interior
+  Design" eyebrow, "Precise concept design for stylish living" h1,
+  `Get Started` → `#services`) → `#services` three-card grid (Interior
+  Design, Architecture Design, Concept Design) → `#projects` three-figure
+  gallery (Lavendar ambient interior + two more, `More Details` →
+  `#projects`) → `#about` six-card features grid (Expert Technicians …
+  Positive Reviews) → id-less testimonial band (Mark Alviro Wiens / Lina
+  Harrington, seeded avatars) → id-less dark quote strip ("Request quote
+  now" → `#contact`) → `#blog` two-post grid (Low Cost Advertising,
+  Creative Outdoor Ads) → dark `#04091e` footer on `id="contact"` (About
+  Us, Newsletter form that clears on submit, Follow Us + four social
+  circles + quick links, © 2026 Foyer + Component Dock credit). Tokens
+  from the React twin: brand gold `#c6b069`, hover `#a8914f`, ink
+  `#222222`, mist `#6c757d`, paper `#f9f9ff`, coal `#04091e` +
+  `--color-primary-*` scale so the shared `Button`/`ButtonLink` primary
+  resolves to brand gold; Poppins 300–700 via `<link>`; title via
+  `metadata`. `'use client'` on Navbar (dark toggle with unmount cleanup
+  - mobile menu) and Footer (newsletter); the rest server components.
+    Uses `@free-nextjs-templates/ui` (Button, ButtonLink, cn).
+
+- `bash scripts/verify-app.sh foyer` → exit 0
+  (`==> OK: foyer passed the per-app gate`), green on the first run:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/foyer` (coverage gate) → **11 test files,
+    30/30 passed**; coverage **100%** statements 49/49, branches 5/5,
+    functions 30/30, lines 48/48 ("No files with missing coverage",
+    12 files fully covered)
+  - `next build` (foyer) → exit 0, `apps/foyer/out/index.html` with the
+    title "Foyer — Interior Design Template", the componentdock.com
+    footer credit ×1 and the Poppins stylesheet
+    (`Poppins:wght@300;400;500;600;700`, grep-verified);
+    `grep -ric colorlib apps/foyer` → 0 in source and export; picsum
+    seeds in the export are all `foyer-*` (hero, g1..g3, b1..b2,
+    mark-alviro-wiens, lina-harrington)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+  (run inside the per-app gate)
+- Full repo `npx vitest run` → exit 0: **887 files, 1910/1910 passed**,
+  coverage **100%** (statements 4098/4098, branches 923/923, functions
+  2376/2376, lines 3917/3917; "No files with missing coverage") —
+  background job
+- `npx openspec validate --specs` → **87 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **87 ×
+  `apps/*/out/index.html`** and **87 × "Compiled successfully"** —
+  background job; 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance: `grep -ric colorlib apps/foyer` → 0 (source and export),
+  no bad filenames.
+- Note: TEMPLATES.md shows **187 checked lines / 87 unique templates,
+  0 `[~]`, 2741 `[ ]`, total 2928** (`Interior` appears in 2 categories:
+  Architects, Interior Design).
+- Note: README's multi-category note gained the `Interior` clause, and
+  the checklist's app-name list caught up — iterations 85/86 had not
+  appended `terracotta`/`anvil`; both are added together with `foyer`.
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form); Hero,
+  Services, Gallery, Features, Testimonials, Cta, Blog, page and layout
+  are server components. Poppins 300–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: section ids in main: home, services, projects, about, null
+  (testimonials), null (call to action), blog — footer carries
+  `id="contact"`; the page test's sweep asserts every `#`-anchor
+  resolves; 14 level-3 headings (3 services + 6 features + 2 blog + 3
+  footer columns).
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target line (React spec's `homepage` omitted —
+  open decision in this file).
 
 Iteration 86 — `anvil` (2026-12-15), all run for real:
 
@@ -3863,9 +3950,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Interior → `foyer`
-2. Interior Design → `mint`
-3. Kd → `gable`
+1. Interior Design → `mint`
+2. Kd → `gable`
+3. Kraft → `truss`
 
 ## Open decisions
 
