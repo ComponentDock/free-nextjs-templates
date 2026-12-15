@@ -5,20 +5,92 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 79
-- **Current template:** `masonry` — DONE (Astral,
-  React reference `/root/free-react-templates/apps/masonry`), spec at
-  `openspec/specs/template-masonry/spec.md`, the single `Astral`
-  `TEMPLATES.md` line (Architects) flipped `[x]`.
+- **Iteration:** 80
+- **Current template:** `abode` — DONE (Belara,
+  React reference `/root/free-react-templates/apps/abode`), spec at
+  `openspec/specs/template-abode/spec.md`, the three `Belara`
+  `TEMPLATES.md` lines (Architects, Bootstrap 5, Interior Design) flipped
+  `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 79):** see below
+- **Last gates (iteration 80):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Belara → `abode`) and implement it spec-first,
+  (Buildarch → `elevation`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 80 — `abode` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh abode` → exit 0 (`==> OK: abode passed
+the per-app gate`), green on the first run — the gate runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/abode` (coverage gate) → **9 test files,
+    24/24 passed**; coverage **100%** statements 42/42, branches 5/5,
+    functions 26/26, lines 41/41 (10 files fully covered, "No files with
+    missing coverage")
+  - `next build` (abode) → exit 0, `apps/abode/out/index.html`
+    produced with the title "Abode — Architecture Template", the
+    componentdock.com footer credit ×1 and the Questrial + Cabin Google
+    Fonts stylesheet
+    (`Questrial&family=Cabin:wght@400;500;600;700&display=swap`,
+    grep-verified — HTML-escaped as `&amp;` in the export); no
+    source-site name in the export (`grep -ci colorlib` → 0,
+    `grep -rniw belara` → 0, no bad filenames; picsum seeds in the
+    export are all `abode-*`: `abode-hero`, `abode-about`,
+    `abode-project-1`)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **813 files, 1738/1738 passed**,
+  coverage **100%** (statements 3736/3736, branches 867/867, functions
+  2160/2160, lines 3569/3569; "No files with missing coverage", 869
+  files fully covered, 1 empty file skipped) — run as a background job
+  (the foreground tool cap is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`, captured from
+  `npm run build`'s own status), **80 × `apps/*/out/index.html`** and
+  **80 × "Compiled successfully"** (background job) ·
+  `npx openspec validate --specs` → **80 passed, 0 failed** ·
+  `npx prettier --check` on `apps/abode` + spec + README + TEMPLATES +
+  PIPELINE → clean (one `--write` pass on the spec and new files before
+  the gate) · 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template" -e belara
+apps/abode/src apps/abode/*.json apps/abode/*.mjs apps/abode/*.ts`
+  → 0 files (exit 1); no `*belara*`/`*colorlib*` filenames; same greps
+  over `apps/abode/out/index.html` → 0; seed families in the export are
+  all `abode-*`
+- Note: TEMPLATES.md shows **172 checked lines / 80 unique templates,
+  0 `[~]`, 2756 `[ ]`, total 2928** (`Belara` appears in 3 categories:
+  Architects, Bootstrap 5, Interior Design).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form); Hero, About,
+  Services, Projects, WhyUs, BrandIcon, page and layout are server
+  components. Questrial (400) + Cabin 400–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`,
+  `#services`, `#projects`, `#why-us`, `#contact`) resolves in the React
+  reference (footer carries `id="contact"`); the page test's sweep
+  asserts it. Section ids in main: home, about, services, projects,
+  why-us.
+- Note: shared `Button` (Hero, About, Projects, Footer submit),
+  `Card` (Services) and `cn` (Navbar) from `@free-nextjs-templates/ui`;
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Note: the spec carries 13 requirements / 21 scenarios (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. image, About,
+  Services, Projects, Why Us, Footer incl. newsletter submit, Document
+  metadata, Google Fonts, Page composition incl. landmarks + section
+  order + anchor sweep, Component Dock attribution, No source-site
+  references) with a fully checked verification checklist.
+- Deviations (documented in spec): picsum seed family renamed
+  `belara-*` → `abode-*`; footer blurb and metadata description say
+  "built with Next.js" instead of "with React".
 
 Iteration 79 — `masonry` (2026-12-15), all run for real:
 

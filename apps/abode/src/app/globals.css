@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Abode brand gold — measured from the reference stylesheet
+     (assets/css/style.css): #D6A04C buttons, accents, hover fills. */
+  --color-brand: #d6a04c;
+
+  /* Deeper gold for hover states. */
+  --color-brand-dark: #b98a3c;
+
+  /* Royal — deep purple-blue secondary (#415094 from the original). */
+  --color-royal: #415094;
+
+  /* Ink — headings and dark text. */
+  --color-ink: #222222;
+
+  /* Mist — muted body text (#999999 from the original). */
+  --color-mist: #999999;
+
+  /* Paper — light section backgrounds (#f9f9ff from the original). */
+  --color-paper: #f9f9ff;
+
+  /* Lavender — alternate light background (#f0e9ff from the original). */
+  --color-lavender: #f0e9ff;
+
+  /* Cream — section background (#E9E3D9 from the original). */
+  --color-cream: #e9e3d9;
+
+  /* Coal — footer background (deep navy derived from the original). */
+  --color-coal: #10142a;
+
+  /* Primary scale so shared ui Button/ButtonLink `primary` variants
+     resolve to the brand gold. */
+  --color-primary-50: #fdf8ef;
+  --color-primary-100: #f9edcf;
+  --color-primary-200: #f2d896;
+  --color-primary-300: #e8bf5f;
+  --color-primary-400: #d6a04c;
+  --color-primary-500: #c08a38;
+  --color-primary-600: #a06f2c;
+  --color-primary-700: #825726;
+  --color-primary-800: #6b4723;
+  --color-primary-900: #5a3d20;
+
+  /* Original fonts: "Questrial" (display) + "Cabin" (body). */
+  --font-sans: 'Cabin', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Questrial', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
