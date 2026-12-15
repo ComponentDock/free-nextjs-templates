@@ -5,21 +5,92 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 80
-- **Current template:** `abode` — DONE (Belara,
-  React reference `/root/free-react-templates/apps/abode`), spec at
-  `openspec/specs/template-abode/spec.md`, the three `Belara`
-  `TEMPLATES.md` lines (Architects, Bootstrap 5, Interior Design) flipped
-  `[x]`.
+- **Iteration:** 81
+- **Current template:** `elevation` — DONE (Buildarch,
+  React reference `/root/free-react-templates/apps/elevation`), spec at
+  `openspec/specs/template-elevation/spec.md`, the `Buildarch`
+  `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 80):** see below
+- **Last gates (iteration 81):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Buildarch → `elevation`) and implement it spec-first,
+  (Constructed → `girder`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 81 — `elevation` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh elevation` → exit 0 (`==> OK: elevation passed
+the per-app gate`), green on the first run — the gate runs:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/elevation` (coverage gate) → **11 test files,
+    24/24 passed**; coverage **100%** statements 46/46, branches 5/5,
+    functions 29/29, lines 45/45 (12 files fully covered, "No files with
+    missing coverage")
+  - `next build` (elevation) → exit 0, `apps/elevation/out/index.html`
+    produced with the title "Elevation — Architecture Template", the
+    componentdock.com footer credit ×1 and the Heebo + Roboto Google
+    Fonts stylesheet
+    (`Heebo:wght@300;400;500;700;800&family=Roboto:wght@300;400;500;700&display=swap`,
+    grep-verified — HTML-escaped as `&amp;` in the export); no
+    source-site name in the export (`grep -ci colorlib` → 0,
+    `grep -rniw buildarch` over app source and export → 0, no bad
+    filenames; picsum seeds in the export are all `elevation-*`:
+    `elevation-hero`, `elevation-concept`, `elevation-feature`,
+    `elevation-testimonial`, `elevation-avatar`,
+    `elevation-project-1..4`)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **824 files, 1762/1762 passed**,
+  coverage **100%** (statements 3782/3782, branches 872/872, functions
+  2189/2189, lines 3614/3614; "No files with missing coverage", 881
+  files fully covered, 1 empty file skipped) — run as a background job
+  (the foreground tool cap is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`, captured from
+  `npm run build`'s own status), **81 × `apps/*/out/index.html`** and
+  **81 × "Compiled successfully"** (background job) ·
+  `npx openspec validate --specs` → **81 passed, 0 failed** ·
+  `npx prettier --check` on `apps/elevation` + spec + README + TEMPLATES +
+  PIPELINE → clean (one `--write` pass on the spec before the gate) ·
+  17 build-regenerated `next-env.d.ts` in other apps restored to HEAD ·
+  `package-lock.json` updated by `npm install` (the new workspace)
+- Provenance greps: `grep -ri -l -e colorlib -e "wp/template"
+apps/elevation/src apps/elevation/*.json apps/elevation/*.mjs
+apps/elevation/*.ts` → 0 files; `grep -rniw buildarch` over
+  `apps/elevation` → 0; no `*buildarch*`/`*colorlib*` filenames; same greps
+  over `apps/elevation/out/index.html` → 0; seed families in the export are
+  all `elevation-*`
+- Note: TEMPLATES.md shows **173 checked lines / 81 unique templates,
+  0 `[~]`, 2755 `[ ]`, total 2928** (`Buildarch` appears in one category:
+  Architects).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form); Hero, Concept,
+  Features, FunFacts, Testimonials, Projects, ClientsLogo, BrandIcon,
+  page and layout are server components. Roboto 300–700 + Heebo 300–800
+  load from Google Fonts via `<link>` tags in `layout.tsx`'s `<head>`
+  (verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`,
+  `#services`, `#projects`, `#contact`) resolves in the React reference
+  (footer carries `id="contact"`); the page test's sweep asserts it.
+  Section ids in main: home, about, services, null (FunFacts),
+  null (Testimonials), projects, null (ClientsLogo).
+- Note: shared `Button` (Footer submit), `ButtonLink` (Hero, Concept)
+  and `cn` (Navbar) from `@free-nextjs-templates/ui`; `package.json`
+  declares `"@free-nextjs-templates/ui": "*"` like the other adopters.
+- Note: the spec carries 13 requirements / 21 scenarios (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. image, Concept,
+  Features, Fun facts, Testimonials, Projects, Clients, Footer incl.
+  newsletter submit, Document metadata, Google Fonts, Page composition
+  incl. landmarks + section order + anchor sweep, Component Dock
+  attribution, No source-site references) with a fully checked
+  verification checklist.
+- Deviations (documented in spec): footer blurb and metadata description
+  say "built with Next.js" instead of "with React".
 
 Iteration 80 — `abode` (2026-12-15), all run for real:
 
@@ -3394,9 +3465,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Belara → `abode`
-2. Buildarch → `elevation`
-3. Constructed → `girder`
+1. Constructed → `girder`
+2. Construction → `edifice`
+3. Dreamrs → `manorly`
 
 ## Open decisions
 
