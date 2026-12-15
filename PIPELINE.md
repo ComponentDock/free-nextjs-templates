@@ -5,20 +5,88 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 82
-- **Current template:** `girder` — DONE (Constructed,
-  React reference `/root/free-react-templates/apps/girder`), spec at
-  `openspec/specs/template-girder/spec.md`, the `Constructed`
-  `TEMPLATES.md` lines (Architects + Bootstrap 5) flipped `[x]`.
+- **Iteration:** 83
+- **Current template:** `edifice` — DONE (Construction,
+  React reference `/root/free-react-templates/apps/edifice`), spec at
+  `openspec/specs/template-edifice/spec.md`, both `Construction`
+  `TEMPLATES.md` lines (Architects + Construction) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 82):** see below
+- **Last gates (iteration 83):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Construction → `edifice`) and implement it spec-first,
+  (Dreamrs → `manorly`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 83 — `edifice` (2026-12-15), all run for real:
+
+- `bash scripts/verify-app.sh edifice` → exit 0 (`==> OK: edifice passed
+the per-app gate`), green on the first run:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/edifice` (coverage gate) → **11 test files,
+    23/23 passed**; coverage **100%** statements 61/61, branches 5/5,
+    functions 35/35, lines 56/56 (12 files fully covered, "No files with
+    missing coverage")
+  - `next build` (edifice) → exit 0, `apps/edifice/out/index.html`
+    produced with the title "Edifice — Construction Template", the
+    componentdock.com footer credit ×1 and the Poppins Google Fonts
+    stylesheet (`Poppins:wght@300;400;500;600;700;800`, grep-verified);
+    `grep -ric colorlib apps/edifice` → 0 everywhere, no bad filenames;
+    picsum seeds in the export are all `edifice-*`: `edifice-hero`,
+    `edifice-project-1..6`, `edifice-blog-1..3`
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **844 files, 1805/1805 passed**,
+  coverage **100%** (statements 3888/3888, branches 882/882, functions
+  2251/2251, lines 3714/3714; "No files with missing coverage", 903
+  files fully covered, 1 empty file skipped) — run as a background job
+  (the foreground tool cap is 180s and this suite far exceeds it)
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`, captured from
+  `npm run build`'s own status), **83 × `apps/*/out/index.html`** and
+  **83 × "Compiled successfully"** (background job) ·
+  `npx openspec validate --specs` → **83 passed, 0 failed** ·
+  `npx prettier --check` on `apps/edifice` + spec + README + TEMPLATES +
+  PIPELINE → clean · 17 build-regenerated `next-env.d.ts` in other apps
+  restored to HEAD · `package-lock.json` updated by `npm install` (the
+  new workspace)
+- Provenance: `grep -ric colorlib apps/edifice` → 0 (source and export),
+  no `*colorlib*`/`*construction*` filenames. The source slug is the
+  generic word "construction", which does appear in ordinary copy (title
+  suffix "Construction Template", blog post "Smart City Construction" +
+  `Construction` tag, "under construction" in an image alt) — exactly as
+  in the React twin; the spec's provenance requirement documents those as
+  content, not provenance.
+- Note: TEMPLATES.md shows **177 checked lines / 83 unique templates,
+  0 `[~]`, 2751 `[ ]`, total 2928** (`Construction` appears in 2
+  categories: Architects, Construction).
+- Note: three components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Testimonials — quote carousel; Footer —
+  newsletter form); Hero, Features, Projects, Facts, Services, Blog,
+  BrandIcon, page and layout are server components. Poppins 300–800 load
+  from Google Fonts via `<link>` tags in `layout.tsx`'s `<head>`
+  (verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — footer carries `id="contact"`; section ids in
+  main: home, feature, project, null (facts band), service, null
+  (testimonials), blog — matching the React twin; the page test's sweep
+  asserts every `#`-anchor resolves.
+- Note: shared `Button` (Footer submit), `ButtonLink` (Hero) and `cn`
+  (Navbar) from `@free-nextjs-templates/ui`;
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Note: the spec carries 14 requirements / 22 scenarios (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. image, Features,
+  Projects, Facts, Services, Testimonials incl. wrap-around navigation,
+  Blog, Footer incl. newsletter submit, Document metadata, Google Fonts,
+  Page composition incl. landmarks + section order + anchor sweep,
+  Component Dock attribution, No source-site references) with a fully
+  checked verification checklist (16 items).
+- Deviations (documented in spec): metadata description says "built with
+  Next.js" instead of "with React".
 
 Iteration 82 — `girder` (2026-12-15), all run for real:
 
@@ -3539,9 +3607,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Constructed → `girder`
-2. Construction → `edifice`
-3. Dreamrs → `manorly`
+1. Dreamrs → `manorly`
+2. Heaven → `terracotta`
+3. Industrie → `anvil`
 
 ## Open decisions
 
