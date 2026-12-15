@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 90 / 2928 marked in `TEMPLATES.md` (190 checked lines — `Belara`
+- **Checklist:** 91 / 2928 marked in `TEMPLATES.md` (193 checked lines — `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -75,6 +75,8 @@ verification gates, self-review). Supporting docs:
   is listed in the Architects, Bootstrap, Business and Interior Design
   categories,
   `Interior Design`
+  is listed in the Architects, Business and Interior Design categories,
+  `Kd`
   is listed in the Architects, Business and Interior Design categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
@@ -135,7 +137,8 @@ verification gates, self-review). Supporting docs:
   `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`,
   `trestle`, `keystone`, `foundry`,
   `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`,
-  `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`).
+  `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`,
+  `gable`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -179,5 +182,6 @@ verification gates, self-review). Supporting docs:
   `apps/elevation` (iteration 81), `apps/girder` (iteration 82),
   `apps/edifice` (iteration 83), `apps/manorly` (iteration 84),
   `apps/terracotta` (iteration 85), `apps/anvil` (iteration 86),
-  `apps/foyer` (iteration 87), `apps/mint` (iteration 88).
+  `apps/foyer` (iteration 87), `apps/mint` (iteration 88),
+  `apps/gable` (iteration 89).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

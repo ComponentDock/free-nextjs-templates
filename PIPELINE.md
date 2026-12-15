@@ -5,21 +5,89 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 88
-- **Current template:** `mint` — DONE (Interior Design / interior design
-  landing, React reference `/root/free-react-templates/apps/mint`),
-  spec at `openspec/specs/template-mint/spec.md`, all three
-  `Interior Design` `TEMPLATES.md` lines (Architects, Business,
-  Interior Design) flipped `[x]`.
+- **Iteration:** 89
+- **Current template:** `gable` — DONE (Kd / architecture studio
+  landing, React reference `/root/free-react-templates/apps/gable`),
+  spec at `openspec/specs/template-gable/spec.md`, all three `Kd`
+  `TEMPLATES.md` lines (Architects, Business, Interior Design) flipped
+  `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 88):** see below
+- **Last gates (iteration 89):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Kd → `gable`) and implement it spec-first,
+  (Kraft → `truss`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 89 — `gable` (2026-12-15), all run for real:
+
+- Claim commits `1fb13c1` + follow-up (all three `Kd` `TEMPLATES.md`
+  lines `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-gable/spec.md` — 11 requirements / 17
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero, About incl. image seed + counters + feature
+  cards, Projects incl. seed family + CTA, Footer incl. newsletter
+  clear, metadata, Google Fonts, page composition incl. section order +
+  anchor sweep, accessibility, Component Dock attribution, no
+  source-site references with a clause that "Architecture" /
+  "Interior Design" in copy are content not provenance), 13-item
+  checklist fully checked; then 7 test files; then the
+  section-for-section port from the React twin: sticky navbar
+  ("Gable." → `#home`, six links, `Dark mode` toggle, full-screen
+  mobile menu) → `#home` paper hero ("Gable Architecture Studio"
+  eyebrow, "Architects with need a different design" h1) → `#about`
+  band (full-bleed `gable-1` photo under `bg-black/70`, "Who we are" /
+  "About Gable Architecture", four counters 18/351/564/300, three
+  feature cards Perfectly Design / Carefully Planned / Smartly Execute
+  with `Lightbulb`/`Compass`/`Layers`) → `#projects` gallery ("Selected
+  work" / "Our Projects", `View All Projects` → `#contact`, six cards
+  `gable-2`…`gable-7` captioned "Interior Architecture") → coal-black
+  footer on `id=\"contact\"` (About + four social circles, Navigation →
+  `#home`, Archives → `#projects`, clearing newsletter, © 2026 Gable +
+  Component Dock credit). Tokens from the twin: brand gold `#ccb78f`,
+  hover `#b59a68`, ink `#212529`, mist `#6c757d`, paper `#f8f9fa`,
+  coal `#000000` + `--color-primary-*` scale; Poppins 300–700 +
+  Work Sans 400–800 via `<link>`; title via `metadata`; `'use client'`
+  on Navbar + Footer only; `@free-nextjs-templates/ui` (Button,
+  ButtonLink, cn).
+
+- `bash scripts/verify-app.sh gable` → exit 0
+  (`==> OK: gable passed the per-app gate`), green on the first run:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/gable` (coverage gate) → **7 test files,
+    22/22 passed**; coverage **100%** statements 43/43, branches 5/5,
+    functions 25/25, lines 42/42 (\"No files with missing coverage\",
+    8 files fully covered)
+  - `next build` (gable) → exit 0, `apps/gable/out/index.html` with the
+    title \"Gable — Architecture Template\", the componentdock.com footer
+    credit ×1 and the Poppins + Work Sans stylesheet
+    (`Poppins:wght@300;400;500;600;700` + `Work+Sans:wght@400;500;600;700;800`,
+    grep-verified); `grep -ric colorlib apps/gable` → 0 in source and
+    export; picsum seeds in the export are all `gable-1`…`gable-7`
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+  (run inside the per-app gate)
+- Full repo `npx vitest run --coverage.enabled=true` → exit 0:
+  **904 files, 1961/1961 passed**, coverage **100%** (statements
+  4191/4191, branches 933/933, functions 2431/2431, lines 4008/4008)
+- `npx openspec validate --specs` → **89 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), 89 ×
+  `apps/*/out/index.html` and 89 × \"Compiled successfully\"
+- `npx prettier --check` on `apps/gable` + spec + README + PIPELINE +
+  TEMPLATES → clean (2 files reformatted first)
+- Note: TEMPLATES.md shows **193 checked lines / 89 unique templates,
+  0 `[~]`, 2735 `[ ]`, total 2928** (`Kd` appears in 3 categories:
+  Architects, Business, Interior Design).
+- Note: README's status line moved to 91 / 2928 (193 checked lines),
+  the multi-category note gained the `Kd` clause, the checklist's
+  app-name list gained `gable`, and the ported-apps list gained
+  `apps/gable` (iteration 89).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form); Hero,
+  About, Projects, page and layout are server components. No deploy
+  target (open decision, unchanged).
 
 Iteration 88 — `mint` (2026-12-15), all run for real:
 
@@ -4042,9 +4110,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Interior Design → `mint`
-2. Kd → `gable`
-3. Kraft → `truss`
+1. Kraft → `truss`
+2. Layal → `villa`
+3. Loaft → `maison`
 
 ## Open decisions
 
