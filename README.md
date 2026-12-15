@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 84 / 2928 marked in `TEMPLATES.md` (180 checked lines — `Belara`
+- **Checklist:** 85 / 2928 marked in `TEMPLATES.md` (184 checked lines — `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -71,6 +71,9 @@ verification gates, self-review). Supporting docs:
   is listed in the Architects and Bootstrap 5 categories, `Construction`
   is listed in the Architects and Construction categories, `Dreamrs`
   is listed in the Architects, Interior Design and Real Estate categories,
+  `Heaven`
+  is listed in the Architects, Bootstrap, Business and Interior Design
+  categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
@@ -171,5 +174,6 @@ verification gates, self-review). Supporting docs:
   `apps/beamline` (iteration 77), `apps/facade` (iteration 78),
   `apps/masonry` (iteration 79), `apps/abode` (iteration 80),
   `apps/elevation` (iteration 81), `apps/girder` (iteration 82),
-  `apps/edifice` (iteration 83), `apps/manorly` (iteration 84).
+  `apps/edifice` (iteration 83), `apps/manorly` (iteration 84),
+  `apps/terracotta` (iteration 85).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

@@ -5,21 +5,111 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 84
-- **Current template:** `manorly` — DONE (Dreamrs / City real-estate,
-  React reference `/root/free-react-templates/apps/manorly`), spec at
-  `openspec/specs/template-manorly/spec.md`, all three `Dreamrs`
-  `TEMPLATES.md` lines (Architects + Interior Design + Real Estate)
+- **Iteration:** 85
+- **Current template:** `terracotta` — DONE (Heaven / Architecture &
+  Design, React reference `/root/free-react-templates/apps/terracotta`),
+  spec at `openspec/specs/template-terracotta/spec.md`, all four `Heaven`
+  `TEMPLATES.md` lines (Architects, Bootstrap, Business, Interior Design)
   flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 84):** see below
+- **Last gates (iteration 85):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Heaven → `terracotta`) and implement it spec-first,
+  (Industrie → `anvil`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 85 — `terracotta` (2026-12-15), all run for real:
+
+- Claim commit `e7fc426` (all four `Heaven` lines `[ ]` → `[~]`, flipped
+  `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-terracotta/spec.md` — 15 requirements / 22
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero incl. image seed, Innovative strip, About, Services
+  incl. watermark, Projects, Blog, Contact, Footer incl. newsletter clear
+  on submit, Document metadata, Google Fonts, Page composition incl.
+  landmarks + section order + anchor sweep, Accessibility, Component Dock
+  attribution, no source-site references) with a 17-item checklist fully
+  checked; then 11 test files; then the section-for-section port from the
+  React twin: sticky white Navbar ("Terracotta." wordmark → `#home`,
+  Home/About/Service/Project/Blog/Contact, `Dark mode` toggle, mobile menu)
+  → `#home` photo hero under the black→transparent left gradient
+  ("Architecture + Design" eyebrow, "Terracotta Latest Project" h1, `Learn
+More` → `#project`) → id-less three-card Innovative strip → `#about`
+  "About Us" band (`Learn More` → `#project`) → `#service` six-card grid
+  behind the faint "Our Service" watermark → `#project` six-card grid
+  (John Doe captions, `View All Projects` → `#blog`) → `#blog` six-post
+  grid (John Deo / May 02 2019, `Next` → `#blog`) → `#contact` orange
+  Melbourne band → dark `#242429` footer (About Us + four social circles,
+  Projects links, Contact us, clearing newsletter, © 2026 + Component Dock
+  credit). Tokens from the React twin: brand `#ff7e00`, hover `#e56f00`,
+  ink `#2c2c2c`, mist `#999999`, paper `#f9f9ff`, coal `#242429` + a
+  `--color-primary-*` scale so the shared `Button`/`ButtonLink` primary
+  resolves to brand orange; Poppins 300–700 via `<link>`; title via the
+  `metadata` export. `'use client'` on Navbar (dark toggle with unmount
+  cleanup + mobile menu) and Footer (newsletter); the rest server
+  components. Uses `@free-nextjs-templates/ui` (Button, ButtonLink, cn).
+
+- `bash scripts/verify-app.sh terracotta` → exit 0
+  (`==> OK: terracotta passed the per-app gate`), green on the first run:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/terracotta` (coverage gate) → **11 test files,
+    21/21 passed**; coverage **100%** statements 47/47, branches 5/5,
+    functions 29/29, lines 46/46 ("No files with missing coverage",
+    12 files fully covered)
+  - `next build` (terracotta) → exit 0, `apps/terracotta/out/index.html`
+    with the title "Terracotta — Architecture & Design Template", the
+    componentdock.com footer credit ×1 and the Poppins stylesheet
+    (`Poppins:wght@300;400;500;700`, grep-verified);
+    `grep -ric colorlib apps/terracotta` → 0 in source and export; no
+    `*colorlib*`/`*heaven*` filenames; picsum seeds in the export are all
+    `terracotta-*` (hero, project-1..6, blog-1..6)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **866 files, 1852/1852 passed**,
+  coverage **100%** (statements 4005/4005, branches 913/913, functions
+  2318/2318, lines 3826/3826; "No files with missing coverage", 926
+  files fully covered, 1 empty file skipped) — background job
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **85 ×
+  `apps/*/out/index.html`** and **85 × "Compiled successfully"**
+  (background job) · `npx openspec validate --specs` → **85 passed, 0
+  failed** · `npx prettier --check` on `apps/terracotta` + spec + README
+  → clean (spec formatted with `--write` before the gate) · 17
+  build-regenerated `next-env.d.ts` in other apps restored to HEAD ·
+  `package-lock.json` updated by `npm install` (the new workspace)
+- Provenance: `grep -ric colorlib apps/terracotta` → 0 (source and
+  export), no bad filenames.
+- Note: TEMPLATES.md shows **184 checked lines / 85 unique templates, 0
+  `[~]`, 2744 `[ ]`, total 2928** (`Heaven` appears in 4 categories:
+  Architects, Bootstrap, Business, Interior Design).
+- Note: README's multi-category note gained the `Heaven` clause — the
+  checked multi-category set is now 50 and every name is present in the
+  note (verified by computation).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Footer — newsletter form); Hero,
+  Innovative, About, Services, Projects, Blog, Contact, page and layout
+  are server components. Poppins 300–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`, `#service`,
+  `#project`, `#blog`, `#contact`) resolves in the React reference (the
+  Contact section carries `id="contact"`); the page test's sweep asserts
+  it. Section ids in main: home, null (Innovative strip), about, service,
+  project, blog, contact.
+- Note: shared `Button` (Footer submit), `ButtonLink` (Hero, About,
+  Projects, Blog) and `cn` (Navbar) from `@free-nextjs-templates/ui`;
+  `package.json` declares `"@free-nextjs-templates/ui": "*"` like the
+  other adopters.
+- Note: the footer "About Us" blurb keeps the React twin's lorem copy
+  verbatim (content, not provenance — no colorlib string anywhere).
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target line (React spec's `homepage` omitted — open
+  decision in this file).
 
 Iteration 84 — `manorly` (2026-12-15), all run for real:
 
