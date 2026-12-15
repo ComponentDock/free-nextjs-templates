@@ -5,21 +5,107 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 89
-- **Current template:** `gable` — DONE (Kd / architecture studio
-  landing, React reference `/root/free-react-templates/apps/gable`),
-  spec at `openspec/specs/template-gable/spec.md`, all three `Kd`
-  `TEMPLATES.md` lines (Architects, Business, Interior Design) flipped
-  `[x]`.
+- **Iteration:** 90
+- **Current template:** `truss` — DONE (Kraft / architecture landing,
+  React reference `/root/free-react-templates/apps/truss`), spec at
+  `openspec/specs/template-truss/spec.md`, the single `Kraft`
+  `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 89):** see below
+- **Last gates (iteration 90):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Kraft → `truss`) and implement it spec-first,
+  (Layal → `villa`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 90 — `truss` (2026-12-15), all run for real:
+
+- Claim commit `6d71b0e` (the single `Kraft` `TEMPLATES.md` line
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-truss/spec.md` — 12 requirements / 18
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero incl. photo stack, Mission block, Services, Testimonials
+  incl. slide navigation + wrap-around, Projects, Footer, metadata, Google
+  Fonts, page composition incl. landmarks + section order + anchor sweep,
+  accessibility, Component Dock attribution, no source-site references with
+  a clause that "Architecture"/"Architects" in copy are content not
+  provenance), 12-item checklist fully checked; then 8 test files; then the
+  section-for-section port from the React twin: sticky navbar ("Truss." →
+  `#home`, five links, `Dark mode` toggle, full-screen mobile menu) →
+  `#home` hero ("Creates Smart Architecture." h1, INTRO label, 60×60 orange
+  arrow CTA → `#about`, stats 25 Years / 159 Projects / 298 Number, photo
+  stack `truss-1` + overlapping `truss-2`, then the `#about` mission block
+  "Architectures for Complex Projects" → READ MORE `#services`) →
+  `#services` staggered 2×2 grid (Architect, Interior Design, Landscape
+  Design, Consultancy — `truss-3`…`truss-6`, READ MORE → `#contact`) →
+  id-less `#fff9f6` testimonial carousel (Carl Anderson / Maria Gomez /
+  David Lee / Emma Wilson, avatars `truss-7`…`truss-10`, prev/next + dot
+  controls with wrap-around) → `#projects` five-card hover-overlay gallery
+  (La Lega Stadium, France Building, 22 New Homes, Manage Center, Sports
+  Hall — `truss-11`…`truss-15` → `#contact`) → light `#efefef` footer on
+  `id="contact"` (About Truss. + six social circles, Projects, Services,
+  Contact columns, © 2026 Truss + Component Dock credit). Tokens from the
+  twin: brand orange `#ff5200`, hover `#ff6014`, ink `#000000`,
+  mist `#888888`, faint `#bfbfbf`, paper `#efefef`, coal `#000000` +
+  `--color-primary-*` scale; Inter 300–700 via `<link>`; title via
+  `metadata`; `'use client'` on Navbar + Testimonials only (Footer has no
+  form); `@free-nextjs-templates/ui` (cn).
+
+- `bash scripts/verify-app.sh truss` → exit 0
+  (`==> OK: truss passed the per-app gate`) on the second run — the first
+  run failed two page tests I wrote (the h3 count forgot the footer's
+  fifth "Connect" heading, and the section-order array expected the id-less
+  testimonial band to be absent); both fixed at root cause (14 headings,
+  `['home','services',null,'projects']`), then green:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/truss` (coverage gate) → **8 test files,
+    29/29 passed**; coverage **100%** statements 48/48, branches 11/11,
+    functions 29/29, lines 47/47 ("No files with missing coverage",
+    9 files fully covered)
+  - `next build` (truss) → exit 0, `apps/truss/out/index.html` with the
+    title "Truss — Architecture Template", the componentdock.com footer
+    credit ×1 and the Inter stylesheet (`Inter:wght@300;400;500;600;700`,
+    grep-verified); `grep -ric colorlib apps/truss` → 0 in source and
+    export; picsum seeds in the export are `truss-1`…`truss-7` +
+    `truss-11`…`truss-15` (8–10 render only behind the carousel's later
+    slides, which are client-state, so they are absent from the static HTML)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run --coverage` → exit 0: **912 files,
+  1990/1990 passed**, coverage **100%** (statements 4239/4239, branches
+  944/944, functions 2460/2460, lines 4055/4055; "No files with missing
+  coverage", 977 files fully covered, 1 empty file skipped) — background
+  job (719s)
+- `npx openspec validate --specs` → **90 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **90 ×
+  `apps/*/out/index.html`** and **90 × "Compiled successfully"** —
+  background job
+- `npx prettier --check` on `apps/truss` + spec → clean
+- Note: TEMPLATES.md shows **194 checked lines / 90 unique templates,
+  0 `[~]`, 2734 `[ ]`, total 2928** (`Kraft` appears in one category —
+  no README multi-category clause change needed; README's status line
+  moved to 92 / 2928 and the ported-apps list gained `apps/truss`
+  (iteration 90)).
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Testimonials — quote carousel); Hero,
+  Services, Projects, Footer, BrandIcon, page and layout are server
+  components. Inter 300–700 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#services`,
+  `#projects`, `#about`, `#contact`) resolves in the React reference
+  (footer carries `id="contact"`); the page test's sweep asserts it.
+  Section ids in main: home, services, null (testimonials), projects.
+- Note: shared `cn` (Navbar, Services, Testimonials) from
+  `@free-nextjs-templates/ui`; `package.json` declares
+  `"@free-nextjs-templates/ui": "*"` like the other adopters.
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target line (React spec's `homepage` omitted — open
+  decision in this file).
 
 Iteration 89 — `gable` (2026-12-15), all run for real:
 
@@ -4110,9 +4196,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Kraft → `truss`
-2. Layal → `villa`
-3. Loaft → `maison`
+1. Layal → `villa`
+2. Loaft → `maison`
+3. Marga → `lintel`
 
 ## Open decisions
 
