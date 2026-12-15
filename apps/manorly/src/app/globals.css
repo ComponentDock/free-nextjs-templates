@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Manorly brand palette — measured from the reference stylesheet
+     (css/style.css): brand red #ff3334 (61 declarations), hero gradient
+     #f73347 → indigo at .2, mist #f9f9ff, panel #f4f4f4, ink #030305
+     (footer ground), muted #999999. */
+  --color-brand: #ff3334;
+  --color-brand-deep: #f73347;
+  --color-mist: #f9f9ff;
+  --color-panel: #f4f4f4;
+  --color-ink: #030305;
+  --color-muted: #999999;
+
+  /* Primary scale so shared ui Button/ButtonLink `primary` variants
+     resolve to the brand red. */
+  --color-primary-50: #fff1f1;
+  --color-primary-100: #ffe0e0;
+  --color-primary-200: #ffc7c7;
+  --color-primary-300: #ffa0a1;
+  --color-primary-400: #ff6b6c;
+  --color-primary-500: #ff3334;
+  --color-primary-600: #e62e2f;
+  --color-primary-700: #c22526;
+  --color-primary-800: #a12223;
+  --color-primary-900: #862223;
+
+  /* Poppins — the reference's only typeface. */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}

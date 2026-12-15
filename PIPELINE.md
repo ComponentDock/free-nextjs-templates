@@ -5,20 +5,108 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 83
-- **Current template:** `edifice` — DONE (Construction,
-  React reference `/root/free-react-templates/apps/edifice`), spec at
-  `openspec/specs/template-edifice/spec.md`, both `Construction`
-  `TEMPLATES.md` lines (Architects + Construction) flipped `[x]`.
+- **Iteration:** 84
+- **Current template:** `manorly` — DONE (Dreamrs / City real-estate,
+  React reference `/root/free-react-templates/apps/manorly`), spec at
+  `openspec/specs/template-manorly/spec.md`, all three `Dreamrs`
+  `TEMPLATES.md` lines (Architects + Interior Design + Real Estate)
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 83):** see below
+- **Last gates (iteration 84):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Dreamrs → `manorly`) and implement it spec-first,
+  (Heaven → `terracotta`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 84 — `manorly` (2026-12-15), all run for real:
+
+- Claim commit `d5dba20` (all three `Dreamrs` lines `[ ]` → `[~]`, flipped
+  `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-manorly/spec.md` — 15 requirements / 26
+  `#### Scenario:` blocks (Header incl. disclosure + mobile-menu behaviour,
+  Hero, About incl. counters + framed photo, filterable portfolio, services
+  grid, services call-out, gallery incl. like toggle, blog, footer incl.
+  newsletter validation, document metadata, Google Fonts, page composition
+  incl. section order + anchor sweep, accessibility, Component Dock
+  attribution, no source-site references) with a 17-item checklist fully
+  checked; then 11 test files; then the port section-for-section from the
+  React reference: translucent white Header (hexagon-house "Manorly" mark,
+  Home/About/Services, `Blog ▾` + `Pages ▾` disclosures, Contact Us, mobile
+  menu) → `#home` aerial hero under the `5deg #f73347 → rgba(18,1,248,.2)`
+  wash ("Dream" eyebrow, "Properties Now In City" h1) → `#about` framed
+  photo + "Hello City We are leader in properties." + Learn More →
+  `#projects` + 100/300/150 counters → `#projects` four-filter portfolio
+  (`aria-pressed` + live count, 10 cards with badges) → `#services` four
+  cards (reference's repeated "Design & Build") → red services call-out →
+  `#gallery` four apartment cards with Like/Liked hearts + 04/03/2400
+  stats → `#blog` three teasers → `#contact` footer (About Us, Contact
+  Info, Important Link, newsletter form that validates before confirming,
+  logo + Component Dock copyright). Tokens from the React twin: brand
+  `#ff3334`, wash `#f73347`, ink `#030305`, mist `#f9f9ff`, panel `#f4f4f4`,
+  muted `#999999` + a `--color-primary-*` scale so the shared `ButtonLink`
+  primary resolves to brand red; Poppins 300–700 via `<link>` in the root
+  layout; title via the `metadata` export. `'use client'` on Header,
+  Projects, Gallery, Footer; the rest server components. Uses
+  `@free-nextjs-templates/ui` (ButtonLink, cn).
+
+- `bash scripts/verify-app.sh manorly` → exit 0
+  (`==> OK: manorly passed the per-app gate`), green on the first run:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/manorly` (coverage gate) → **11 test files,
+    26/26 passed**; coverage **100%** statements 70/70, branches 26/26,
+    functions 38/38, lines 66/66 ("No files with missing coverage",
+    11 files fully covered)
+  - `next build` (manorly) → exit 0, `apps/manorly/out/index.html` with
+    the title "Manorly — City Real Estate", the componentdock.com footer
+    credit ×1 and the Poppins stylesheet
+    (`Poppins:wght@300;400;500;600;700`, grep-verified);
+    `grep -ric colorlib apps/manorly` → 0 in source, `.next` and export;
+    no `*colorlib*`/`*dreamrs*` filenames; picsum seeds in the export are
+    all `manorly-*` (hero, about, project-1..4 visible by default — the
+    rest render behind the portfolio filter, gallery-1..4, blog-1..3)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run` → exit 0: **855 files, 1831/1831 passed**,
+  coverage **100%** (statements 3958/3958, branches 908/908, functions
+  2289/2289, lines 3780/3780) — background job
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **84 ×
+  `apps/*/out/index.html`** and **84 × "Compiled successfully"**
+  (background job) · `npx openspec validate --specs` → **84 passed, 0
+  failed** · `npx prettier --check` on `apps/manorly` + spec + README +
+  TEMPLATES + PIPELINE → clean · 17 build-regenerated `next-env.d.ts` in
+  other apps restored to HEAD · `package-lock.json` updated by
+  `npm install` (the new workspace)
+- Provenance: `grep -ric colorlib apps/manorly` → 0 (source and export),
+  no bad filenames.
+- Note: TEMPLATES.md shows **180 checked lines / 84 unique templates, 0
+  `[~]`, 2748 `[ ]`, total 2928** (`Dreamrs` appears in 3 categories:
+  Architects, Interior Design, Real Estate).
+- Note: README's multi-category note was missing `Colid` and `Unapp`
+  (both long-checked, 4 categories each) — added while inserting
+  `Dreamrs`; the note now matches the computed 49 exactly.
+- Note: four components are `'use client'` (Header — disclosures + mobile
+  menu; Projects — filter state; Gallery — per-card like state; Footer —
+  newsletter form); Hero, About, Services, ServicesBanner, Blog, page and
+  layout are server components. Poppins 300–700 load from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in `out/index.html`);
+  `next/font` avoided because its bundler-only loader does not run under
+  vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: section ids in main: home, about, projects, services, null (red
+  call-out), gallery, blog — footer carries `id="contact"`; the page test's
+  sweep asserts every `#`-anchor resolves; the full-page test asserts the
+  19 level-3 headings (4 projects + 4 services + 4 gallery + 3 blog + 4
+  footer columns).
+- Note: shared `ButtonLink` (About, ServicesBanner) and `cn` (Header,
+  Projects, Gallery) from `@free-nextjs-templates/ui`; `package.json`
+  declares `"@free-nextjs-templates/ui": "*"` like the other adopters.
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target lines (React spec's CNAME/homepage omitted —
+  open decision in this file).
 
 Iteration 83 — `edifice` (2026-12-15), all run for real:
 
@@ -3607,9 +3695,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Dreamrs → `manorly`
-2. Heaven → `terracotta`
-3. Industrie → `anvil`
+1. Heaven → `terracotta`
+2. Industrie → `anvil`
+3. Interior → `foyer`
 
 ## Open decisions
 

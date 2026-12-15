@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 83 / 2928 marked in `TEMPLATES.md` (177 checked lines — `Belara`
+- **Checklist:** 84 / 2928 marked in `TEMPLATES.md` (180 checked lines — `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -69,7 +69,9 @@ verification gates, self-review). Supporting docs:
   is listed in the App Landing Page, Bootstrap and Business categories,
   `Constructed`
   is listed in the Architects and Bootstrap 5 categories, `Construction`
-  is listed in the Architects and Construction categories, `Appson`
+  is listed in the Architects and Construction categories, `Dreamrs`
+  is listed in the Architects, Interior Design and Real Estate categories,
+  `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
   `Appru` in the App Landing Page, Bootstrap and Startup categories, `Apps`
@@ -78,7 +80,9 @@ verification gates, self-review). Supporting docs:
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
   `Chimper`
   is listed in the App Landing Page, Business and Landing Page categories,
-  `Crafted`
+  `Colid`
+  is listed in the App Landing Page, Business, Creative and Landing Page
+  categories, `Crafted`
   is listed in the App Landing Page, Business and Landing Page categories,
   `Dogger`
   is listed in the Animal and One Page categories, `Doglife` in the Animal,
@@ -106,6 +110,8 @@ verification gates, self-review). Supporting docs:
   `Standout` in the App Landing Page and Business categories, `Susan` in the
   App Landing Page and Landing Page categories, `Transcend` in the App
   Landing Page, Business, Landing Page, One Page and Portfolio categories,
+  `Unapp` in the App Landing Page, Bootstrap, Landing Page and One Page
+  categories,
   `Webapp` is listed in the App Landing Page and One Page categories,
   `Wordpress App Themes` in the App Landing Page, Bootstrap, Landing Page,
   One Page, Seo and Startup categories, `Zeedapp` in the App Landing Page,
@@ -123,7 +129,7 @@ verification gates, self-review). Supporting docs:
   `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`,
   `trestle`, `keystone`, `foundry`,
   `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`,
-  `edifice`).
+  `edifice`, `manorly`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -165,5 +171,5 @@ verification gates, self-review). Supporting docs:
   `apps/beamline` (iteration 77), `apps/facade` (iteration 78),
   `apps/masonry` (iteration 79), `apps/abode` (iteration 80),
   `apps/elevation` (iteration 81), `apps/girder` (iteration 82),
-  `apps/edifice` (iteration 83).
+  `apps/edifice` (iteration 83), `apps/manorly` (iteration 84).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
