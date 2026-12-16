@@ -76,6 +76,72 @@ tanaka/okonkwo/rossi/park` picsum portraits + roles + talk chips) →
   Space Grotesk 400–700 via `<link>`; `metadata` title; `'use client'` on
   Navbar, Countdown and Faq only; `ButtonLink` + `cn` from
   `@free-nextjs-templates/ui`.
+- `bash scripts/verify-app.sh keynote` → `==> OK: keynote passed the
+per-app gate`, green on run 1 and green again after `prettier --write`
+  reformatted 4 test files:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/keynote` (coverage gate) → **13 test files,
+    40/40 passed**; coverage **100%** statements 86/86, branches 24/24,
+    functions 48/48, lines 81/81 ("No files with missing coverage",
+    14 files fully covered)
+  - `next build` (keynote) → exit 0, `apps/keynote/out/index.html` with
+    the title "Keynote — AI Conference Template", the componentdock.com
+    footer credit ×1, `Outfit:wght@300;400;500;600;700` +
+    `Space+Grotesk:wght@400;500;600;700` + `display=swap`
+    grep-verified; `grep -ci colorlib` → 0; picsum seeds in the export
+    are exactly the 8 `keynote-<lastname>` speaker portraits (patel,
+    kovalenko, chen, thompson, tanaka, okonkwo, rossi, park — the design
+    has no other image slots)
+- Full repo `npx vitest run --coverage` at HEAD → exit 0: **1063 files,
+  2390/2390 passed**, coverage **100%** (statements 5082/5082, branches
+  1163/1163, functions 2959/2959, lines 4854/4854; "No files with missing
+  coverage", 1140 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (618s)
+- `npx openspec validate --specs` → **104 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → `BUILD_EXIT=0`, **104 × "Compiled successfully",
+  104 × `apps/*/out/index.html`**, 0 error lines; no build-regenerated
+  `next-env.d.ts` drift in other apps
+- `npx prettier --check` on `apps/keynote` + spec + README + TEMPLATES +
+  PIPELINE → clean (4 test files + PIPELINE formatted with `--write`
+  before the final push)
+- Provenance: `grep -rni -e colorlib -e aisumit -e "ai summit" -
+e "ai-summit" apps/keynote` (excluding `node_modules/`, `.next/`,
+  `out/`) → 0 matches; no `*colorlib*`/`*aisumit*` filenames; export →
+  `colorlib` 0.
+- Note: TEMPLATES.md shows **230 checked lines / 104 unique names,
+  0 `[~]`, 2698 `[ ]`, total 2928** (`Ai Summit` appears in 3
+  categories: Astro, Event and Tailwind Css — README's multi-category
+  clause gained the `Ai Summit` clause, the status line moved to
+  104 / 2928, the checklist's app-name list gained `keynote`, and the
+  ported-apps list gained `apps/keynote` (iteration 104)).
+- Note: three components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Countdown — ticking timer; Faq —
+  accordion state); Hero, Speakers, Tracks, Schedule, Tickets, Sponsors,
+  Venue, Footer, social-icons, page and layout are server components
+  (Hero imports the client `Countdown` as a client boundary). Outfit +
+  Space Grotesk load from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. The page
+  starts in light mode (`useState(false)` in Navbar, matching the
+  reference) and the Navbar unmount removes the `.dark` class (tested).
+- Note: no anchor delta — every `#`-anchor resolves (`#home`, `#speakers`,
+  `#tracks`, `#schedule`, `#tickets`, `#sponsors`, `#venue`, `#faq`; the
+  footer and legal links → `#home`); the page test's sweep asserts the
+  dangling set is empty. Section ids in main: home, speakers, tracks,
+  schedule, tickets, sponsors, venue, faq (8, none id-less). Headings: 1
+  level-1, 7 level-2 (speakers, tracks, schedule, tickets, sponsors,
+  venue, FAQ), 33 level-3 (8 speakers + 3 tracks + 3 days + 4 tiers +
+  5 sponsor headings + 1 nearby-hotels + 6 FAQ questions + 3 footer
+  columns) — asserted in `page.test.tsx`.
+- Note: no copy deltas vs. the React twin; images are the 8 seeded picsum
+  speaker portraits only; footer copyright keeps the reference's literal
+  `© 2026 Keynote Conference`.
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target line (open decision in this file).
 
 Iteration 103 — `cortex` (2026-12-16), all run for real:
 
