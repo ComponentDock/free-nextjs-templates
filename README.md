@@ -57,7 +57,9 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 103 / 2928 marked in `TEMPLATES.md` (227 checked lines — `Belara`
+- **Checklist:** 104 / 2928 marked in `TEMPLATES.md` (230 checked lines — `Ai Summit`
+  is listed in the Astro, Event and Tailwind Css categories,
+  `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -164,8 +166,8 @@ verification gates, self-review). Supporting docs:
   `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`,
   `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`,
   `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`,
-  `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`,
-  `cortex`).
+  `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`,
+  `keynote`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -217,5 +219,5 @@ verification gates, self-review). Supporting docs:
   (iteration 97), `apps/pinnacle` (iteration 98), `apps/facet`
   (iteration 99), `apps/bastion` (iteration 100), `apps/rafter`
   (iteration 101), `apps/schola` (iteration 102), `apps/cortex`
-  (iteration 103).
+  (iteration 103), `apps/keynote` (iteration 104).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

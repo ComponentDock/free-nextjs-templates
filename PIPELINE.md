@@ -5,24 +5,77 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 103
-- **Current template:** `cortex` — DONE (Agentforge / AI agent platform
-  landing page: sticky navbar with dark toggle + mobile menu, dark hero with
-  badge + stats strip + Python code panel, feature cards, testimonials,
-  validated contact form, FAQ accordion, dark CTA band, footer with
-  Component Dock credit, React reference `/root/free-react-templates/apps/cortex`),
-  spec at
-  `openspec/specs/template-cortex/spec.md`, all three `Agentforge`
-  `TEMPLATES.md` lines (Astro, Startup, Tailwind Css) flipped `[x]`.
+- **Iteration:** 104
+- **Current template:** `keynote` — DONE (Ai Summit / AI conference landing
+  page: sticky navbar with dark toggle + mobile menu, dark hero with date
+  badge + live countdown + stats row, speakers, tracks, dark schedule,
+  ticket tiers, dark sponsors, venue, FAQ accordion, footer with
+  Component Dock credit, React reference
+  `/root/free-react-templates/apps/keynote`), spec at
+  `openspec/specs/template-keynote/spec.md`, all three `Ai Summit`
+  `TEMPLATES.md` lines (Astro, Event, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 103):** see below
+- **Last gates (iteration 104):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Ai Summit → `keynote`) and implement it spec-first,
+  (Alex Rivera → `arlo`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 104 — `keynote` (2026-12-16), all run for real:
+
+- Claim commit `8c72e6b` (all three `Ai Summit` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-keynote/spec.md` — **15 requirements / 21
+  `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar incl.
+  dark toggle both directions + unmount cleanup + mobile menu
+  `aria-expanded`, Hero incl. badge + CTAs + stats, Countdown incl.
+  computed values + ticking + unmount cleanup + post-event clamp,
+  Speakers incl. 8 cards + portraits, Tracks incl. 3 tracks, Schedule incl.
+  3 days + 21 session times, Tickets incl. sold-out + popular + 3 links,
+  Sponsors incl. 4 tiers + CTA, Venue incl. external directions link,
+  FAQ incl. 6 questions first open + single-open accordion, Footer incl.
+  3 columns + socials + legal links, Document metadata + Outfit/Space
+  Grotesk fonts, Page composition incl. landmarks + section ids
+  `home, speakers, tracks, schedule, tickets, sponsors, venue, faq` +
+  heading counts 1/7/33 + anchor sweep with an empty dangling set,
+  Component Dock attribution, no source-site references with a
+  source-template-name clause); spec commit `73b09c6` (openspec validate
+  **104 passed, 0 failed**); then 13 test files; then the
+  section-for-section port from the React twin `apps/keynote`:
+  sticky navbar (emerald "K" tile + "Keynote" → `#home`, Speakers /
+  Tracks / Schedule / Tickets / Venue, "Get Your Ticket" → `#tickets`,
+  dark toggle starting light + unmount cleanup, hamburger → mobile menu
+  with `aria-expanded` closing on link/CTA) → `#home` dark hero (date
+  badge "September 18–20, 2026 · San Francisco, CA", level-1 "The Future
+  of AI is Here", blurb, glow "Get Your Ticket" → `#tickets` + outline
+  "View Schedule" → `#schedule`, "Event starts in" + live `Countdown`
+  (Days/Hours/Mins/Secs to 2026-09-18T09:00-07:00, 1s interval cleared on
+  unmount, clamped at 0), stats 5,000+ / 80+ / 3 / 30+) → `#speakers`
+  ("Learn from the Best", 8 cards `keynote-patel/kovaleko/chen/thompson/
+tanaka/okonkwo/rossi/park` picsum portraits + roles + talk chips) →
+  `#tracks` ("Three Distinct Paths", Research / Industry / Hands-on Labs
+  with lucide icons) → dark `#schedule` ("Three Days of Innovation", Day
+  1–3 with dates, 7 sessions each = 21 time labels) → `#tickets`
+  ("Secure Your Spot", Early Access $599 sold out / Builder $999
+  "Popular" / Researcher $1,499 / Enterprise Custom, 3 "Get Tickets" →
+  `#faq`) → dark `#sponsors` ("Backed by Leaders", Diamond / Platinum /
+  Gold / Silver = 12 text chips + "Become a Sponsor" card → `#tickets`) →
+  `#venue` ("The Armory", address 1800 Mission Street, external "Get
+  Directions" `target="_blank"` `rel="noopener noreferrer"`, 6 features,
+  "Nearby Hotels" card with 4 hotels) → `#faq` ("Got Questions?", 6
+  questions, first open, `aria-expanded`/`aria-controls` + `hidden`
+  panels, single-open) → dark footer ("Keynote" → `#home`, blurb, GitHub /
+  X / LinkedIn inline-SVG socials, Event / Resources / Connect columns →
+  `#home`, © 2026 Keynote Conference + legal links + Component Dock
+  credit). Tokens from the twin: green primary scale (50 `#f0fdf4` … 900
+  `#14532d`, 400 `#4ade80`, 500 `#22c55e`), gray neutrals,
+  `--font-sans: Outfit`, `--font-display: Space Grotesk`; Outfit 300–700 +
+  Space Grotesk 400–700 via `<link>`; `metadata` title; `'use client'` on
+  Navbar, Countdown and Faq only; `ButtonLink` + `cn` from
+  `@free-nextjs-templates/ui`.
 
 Iteration 103 — `cortex` (2026-12-16), all run for real:
 
