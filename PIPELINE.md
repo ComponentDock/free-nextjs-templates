@@ -5,20 +5,120 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 97
-- **Current template:** `chisel` — DONE (Reshape / architecture firm,
-  React reference `/root/free-react-templates/apps/chisel`), spec at
-  `openspec/specs/template-chisel/spec.md`, both `Reshape`
+- **Iteration:** 98
+- **Current template:** `pinnacle` — DONE (Sparsh / architecture studio,
+  React reference `/root/free-react-templates/apps/pinnacle`), spec at
+  `openspec/specs/template-pinnacle/spec.md`, both `Sparsh`
   `TEMPLATES.md` lines (Architects, Interior Design) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 97):** see below
+- **Last gates (iteration 98):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Sparsh → `pinnacle`) and implement it spec-first,
+  (Square → `facet`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 98 — `pinnacle` (2026-12-16), all run for real:
+
+- Claim commit `a4376dd` (both `Sparsh` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-pinnacle/spec.md` — **14 requirements / 20
+  `#### Scenario:` blocks / 16-item checklist, all checked** (Navbar incl.
+  dark-toggle unmount cleanup + full-screen mobile menu, Hero incl. 3-slide
+  carousel prev/next wrap-around + dots, About incl. the 26 badge, Overview
+  incl. the four counters, Portfolio incl. load-more reveal, Estimate incl.
+  `id="service"`, Testimonials, Footer incl. newsletter subscribe, Document
+  metadata, Google Fonts, Page composition incl. section order + anchor
+  sweep, Accessibility, Component Dock attribution, no source-site
+  references), spec commit `c7b500b`; then 10 test files; then the
+  section-for-section port from the React twin `apps/pinnacle`:
+  transparent navbar (`Pinnacle` + yellow dot → `#home`, Home / About /
+  Projects / Service / Contact, `Light mode` toggle starting in dark mode
+  with unmount cleanup, full-screen mobile menu) → `#home` full-height hero
+  carousel (`pinnacle-hero-1..3` under a navy overlay, bottom card with
+  level-1 "Dream Heaven City" + blurb + bordered "Details" → `#about`,
+  prev/next with wrap-around, 3 dot indicators) → `#about` (photo
+  `pinnacle-about` + yellow "26 Years of Creativity" badge, "About our
+  Company" eyebrow, "We've been creating Awesome Since 1992", two blurbs,
+  "Read More") → dark Overview band (286+ / 942+ / 263+ / 2000+ with
+  Building2 / Smile / Users / Coffee icons, translucent cards) → `#projects`
+  paper portfolio ("OUR PORTFOLIO" + "Latest Completed Projects",
+  `pinnacle-portfolio-1..4` alternating cards with date / "Pure Bedroom
+  Architecture" / blurb / "Read More", "Load More Projects" reveals
+  `pinnacle-portfolio-5..6` — Lakeside Villa, Skyline Loft) → yellow
+  `#service` estimate CTA ("Get to Know Project Estimate?" + dark
+  "Get Estimate" → `#contact`) → dark testimonials ("OUR TESTIMONIAL" +
+  "What People Say About Us", 2 Falcon Astle / Google Android quote
+  cards) → navy `#contact` footer (Top Products / Quick Links / Features /
+  Resources columns, Newsletter form with "Thanks for subscribing!"
+  confirmation, Facebook / X / Instagram / LinkedIn labelled circles,
+  copyright bar © 2026 Pinnacle + Component Dock credit). Tokens from the
+  twin: brand `#f9cc41`, brand-dark `#e2b62a`, ink/night `#262533`, mist
+  `#8f8f8f`, paper `#f9f9ff` + `--color-primary-*` scale (400 = brand
+  yellow); Oswald 300–700 + Roboto 300–900 via `<link>` in the root
+  layout; title via `metadata`; `'use client'` on Navbar, Hero, Portfolio
+  and Footer only; `cn` from `@free-nextjs-templates/ui`.
+- `bash scripts/verify-app.sh pinnacle` → `==> OK: pinnacle passed the
+per-app gate`, green on run 1 and green again after `prettier --write`
+  reformatted the app + spec:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/pinnacle` (coverage gate) → **10 test files,
+    25/25 passed**; coverage **100%** statements 60/60, branches 21/21,
+    functions 36/36, lines 57/57 ("No files with missing coverage",
+    11 files fully covered)
+  - `next build` (pinnacle) → exit 0, `apps/pinnacle/out/index.html`
+    with the title "Pinnacle — Architecture Template", the
+    componentdock.com footer credit ×1, `Oswald:wght@300;400;500;600;700`
+    - `Roboto:wght@300;400;500;700;900` + `display=swap` grep-verified,
+      `colorlib` 0; 8 unique `pinnacle-*` picsum seeds in the static HTML
+      (`portfolio-5..6` render only behind the client-side load-more state;
+      the app's full seed family is 10)
+- Full repo `npx vitest run --coverage` → exit 0: **994 files,
+  2195/2195 passed**, coverage **100%** (statements 4705/4705, branches
+  1032/1032, functions 2739/2739, lines 4501/4501; "No files with
+  missing coverage", 1067 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0`
+- `npx openspec validate --specs` → **98 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → **BUILD_EXIT=0, 98 × out/index.html, 98 ×
+  "Compiled successfully"**, 0 "error" lines — background job
+- `npx prettier --check` on `apps/pinnacle` + spec + README + TEMPLATES +
+  PIPELINE → clean (app and spec formatted with `--write` before the
+  final gate)
+- Provenance: `grep -rni -e colorlib -e "wp/template" -e sparsh
+apps/pinnacle` (excluding `node_modules/`, `out/`, `.next/`) → 0 files;
+  `grep -rniw reshape` → 0; no `*colorlib*`/`*sparsh*` filenames; export
+  → 0
+- Note: TEMPLATES.md shows **212 checked lines / 98 unique / 60
+  duplicate (multi-category) names, 0 `[~]`, 2716 `[ ]`, total 2928**
+  (`Sparsh` appears in 2 categories: Architects, Interior Design —
+  README's multi-category clause gained the `Sparsh` clause, the status
+  line moved to 100 / 2928, the checklist's app-name list gained
+  `pinnacle`, and the ported-apps list gained `apps/pinnacle`
+  (iteration 98)). (README's "marked" number keeps the file's
+  established +2 convention vs. the measured unique count — same offset
+  as iterations 93–97.)
+- Note: four components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Hero — carousel state; Portfolio —
+  load-more state; Footer — newsletter form state); About, Overview,
+  Estimate, Testimonials, BrandIcon, page and layout are server
+  components. Oswald + Roboto load from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. The page
+  starts in dark mode (`useState(true)` in Navbar, matching the navy
+  design) and the Navbar unmount removes the `.dark` class (tested).
+- Note: anchor delta vs. the twin — the React app leaves `#service`
+  (navbar "Service" + three footer links) without a target; this port
+  binds it to the estimate CTA band (`id="service"`), so the page test's
+  full anchor sweep passes. Section ids in main: home, about, null
+  (overview), projects, service, null (testimonials); footer id contact.
+  Headings: 1 level-1, 4 level-2, 9 level-3 (4 portfolio titles + 5
+  footer columns).
 
 Iteration 97 — `chisel` (2026-12-16), all run for real:
 
