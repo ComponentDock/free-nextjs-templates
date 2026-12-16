@@ -5,21 +5,130 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 99
-- **Current template:** `facet` — DONE (Square / architecture landing page,
-  React reference `/root/free-react-templates/apps/facet`), spec at
-  `openspec/specs/template-facet/spec.md`, all four `Square`
-  `TEMPLATES.md` lines (Architects, Business, Interior Design, One Page)
+- **Iteration:** 100
+- **Current template:** `bastion` — DONE (Tough / architecture landing
+  page with a four-slide hero carousel, React reference
+  `/root/free-react-templates/apps/bastion`), spec at
+  `openspec/specs/template-bastion/spec.md`, all three `Tough`
+  `TEMPLATES.md` lines (Architects, Interior Design, Portfolio)
   flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 99):** see below
+- **Last gates (iteration 100):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Tough → `bastion`) and implement it spec-first,
+  (Woodrox → `rafter`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 100 — `bastion` (2026-12-16), all run for real:
+
+- Claim commit `71727a0` (all three `Tough` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-bastion/spec.md` — **15 requirements / 21
+  `#### Scenario:` blocks / 18-item checklist, all checked** (Navbar incl.
+  dark-toggle unmount cleanup + numbered links + mobile menu, Hero incl.
+  4-slide carousel prev/next wrap + dots + CTAs, Counter band, Services,
+  Quote CTA, Portfolio incl. 8 seeded cards, Testimonials, Pricing incl.
+  "Free 30 Day Trial", Footer incl. quick links + socials, Document
+  metadata, Google Fonts, Page composition incl. landmarks + section
+  order + anchor sweep, Accessibility incl. 1/6/16 heading counts,
+  Component Dock attribution, no source-site references with a
+  source-template-name clause); spec commit `c468da1`; then the
+  section-for-section port from the React twin `apps/bastion`:
+  sticky charcoal navbar (`B` mint tile + "Bastion" → `#home`, numbered
+  01 Home / 02 About / 03 Services / 04 Pricing / 05 Portfolio / 06 Blog →
+  `#testimonials` / 07 Contact, dark-mode toggle starting light with
+  unmount cleanup, hamburger → mobile navigation) → `#home` hero
+  carousel (charcoal photo slider: "Featured Projects" eyebrow, level-1
+  `#01 Exterior Building` etc. over four slides `#01 Exterior Building` /
+  `#02 American Building` / `#03 Louie's Residences` / `#04 Business
+Building`, mint "Request a quote" ButtonLink → `#contact`, outline
+  "View our work" → `#portfolio`, jump dots + prev/next with wrap-around)
+  → `#about` counter band (photo over charcoal: 250 Finished Projects /
+  1,200 Happy Customers / 9,500 Working Hours / 750 Cups of Coffee,
+  outline "Explore Further" → `#portfolio`) → `#services` (What we do /
+  "Services", four icon cards Interior Design / Concept Design /
+  Residential Design / Hospitality Design with "Learn More" → `#contact`)
+  → id-less charcoal quote band ("Let's talk" / "Get started" + mint
+  "Request a quote") → `#portfolio` ("Our work" / "Portfolio", eight
+  `bastion-6..13` cards Residence Work 01–08 → `#contact`) →
+  `#testimonials` ("Clients Says", three quote cards: Dennis Green /
+  Architect, Sarah Mitchell / Interior Designer, James Carter / Retail
+  Owner) → `#pricing` ("Choose your plan", Basic / Standard (featured,
+  "Free 30 Day Trial") / Premium, `$29 per month` + features + CTA →
+  `#contact`) → charcoal footer `id="contact"` (mint "B" + "Bastion" →
+  `#home`, blurb, X / Facebook / LinkedIn / Instagram inline-SVG
+  BrandIcon circles, "Contact Us" + `mailto:hello@bastion.studio`,
+  "Quick Links" nav → page anchors, © year Bastion + Component Dock
+  credit line). Tokens from the twin: brand mint `#53d397`,
+  brand-dark `#3fbf82`, accent `#79efb4`, ink `#1b212c`, mist `#6c757d`,
+  paper `#f8f9fa`, charcoal `#1b212c` + `--color-primary-*` scale (400 =
+  mint); Montserrat 300–900 via `<link>`; `metadata` for the title;
+  `'use client'` on Navbar + Hero (both hold state); 12 test files.
+- `bash scripts/verify-app.sh bastion` → `==> OK: bastion passed the
+per-app gate`, green on **run 1**:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/bastion` (coverage gate) → **12 test files,
+    37/37 passed**; coverage **100%** statements 56/56, branches 21/21,
+    functions 35/35, lines 50/50 ("No files with missing coverage",
+    12 files fully covered)
+  - `next build` (bastion) → exit 0, `apps/bastion/out/index.html` with
+    the title "Bastion — Architecture Template", the componentdock.com
+    footer credit ×1, `Montserrat:wght@300;400;500;600;700;800;900` +
+    `display=swap` grep-verified; `grep -ci colorlib` → 0, `grep -ci
+tough` → 0; picsum seeds in the export are `bastion-1` (hero slide 1
+    — slides 2–4 render on demand behind the carousel state), `bastion-5`
+    (counter band) and `bastion-6..13` (portfolio) — 10 seeds, matching
+    the source components
+- Full repo `npx vitest run --coverage` → exit 0: **1018 files,
+  2256/2256 passed**, coverage **100%** (statements 4810/4810, branches
+  1060/1060, functions 2806/2806, lines 4599/4599; "No files with
+  missing coverage", 1092 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (863s)
+- `npx openspec validate --specs` → **100 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → **BUILD_EXIT=0, 100 × out/index.html, 100 ×
+  "Compiled successfully"**, 0 "error" lines; no build-regenerated
+  `next-env.d.ts` drift in other apps
+- `npx prettier --check` on `apps/bastion` + spec + README + TEMPLATES +
+  PIPELINE → clean (app and spec formatted with `--write` before the
+  gates)
+- Provenance: `grep -rni -e colorlib -e "wp/template" -e tough
+apps/bastion` (excluding `node_modules/`, `.next/`, `out/`) → 0
+  matches; no `*colorlib*`/`*tough*` filenames; export → 0.
+- Note: TEMPLATES.md shows **219 checked lines / 100 unique / 62
+  multi-category duplicates, 0 `[~]`, 2709 `[ ]`, total 2928** (`Tough`
+  appears in 3 categories: Architects, Interior Design and Portfolio —
+  README's multi-category clause gained the `Tough` clause (all 62
+  checked multi-category names verified present), the status line moved
+  to 102 / 2928, the checklist's app-name list gained `bastion`, and the
+  ported-apps list gained `apps/bastion` (iteration 100)). (README's
+  "marked" number keeps the file's established +2 convention vs. the
+  measured unique count — same offset as iterations 93–99.)
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Hero — carousel state); CounterBand,
+  Services, QuoteBand, Portfolio, Testimonials, Pricing, Footer,
+  BrandIcon, page and layout are server components. Montserrat 300–900
+  loads from Google Fonts via a `<link>` tag in `layout.tsx`'s `<head>`
+  (verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. The page
+  starts in light mode (`useState(false)` in Navbar, matching the
+  reference) and the Navbar unmount removes the `.dark` class (tested).
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`,
+  `#services`, `#pricing`, `#portfolio`, `#testimonials`, `#contact`)
+  resolves (the footer carries `id="contact"`); the page test's sweep
+  asserts it. Section ids in main: home, about, services, null (quote
+  band), portfolio, testimonials, pricing. Headings: 1 level-1, 6
+  level-2, 16 level-3 (4 services + 8 portfolio cards + 3 plan names +
+  Quick Links) — asserted in `page.test.tsx`.
+- Note: no copy deltas vs. the React twin; plain `<img>` elements carry
+  the seeded picsum placeholders (static export, no `next/image`
+  config).
 
 Iteration 99 — `facet` (2026-12-16), all run for real:
 
@@ -5057,9 +5166,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Monarch → `trellis`
-2. Mosaic → `tessera`
-3. Reshape → `chisel`
+1. Woodrox → `rafter`
+2. Academix → `schola`
+3. Agentforge → `cortex`
 
 ## Open decisions
 
