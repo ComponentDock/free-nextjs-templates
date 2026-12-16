@@ -5,24 +5,126 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 102
-- **Current template:** `schola` — DONE (Academix / education & e-learning
-  landing page: gradient navbar with dark toggle + mobile menu, hero with
-  course-card visual and stats strip, category tiles, featured courses,
-  feature tiles, instructor cards, testimonials, pricing with billing
-  toggle, gradient CTA band, footer with Component Dock credit, React
-  reference `/root/free-react-templates/apps/schola`), spec at
-  `openspec/specs/template-schola/spec.md`, all three `Academix`
-  `TEMPLATES.md` lines (Astro, Education, Tailwind Css) flipped `[x]`.
+- **Iteration:** 103
+- **Current template:** `cortex` — DONE (Agentforge / AI agent platform
+  landing page: sticky navbar with dark toggle + mobile menu, dark hero with
+  badge + stats strip + Python code panel, feature cards, testimonials,
+  validated contact form, FAQ accordion, dark CTA band, footer with
+  Component Dock credit, React reference `/root/free-react-templates/apps/cortex`),
+  spec at
+  `openspec/specs/template-cortex/spec.md`, all three `Agentforge`
+  `TEMPLATES.md` lines (Astro, Startup, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 102):** see below
+- **Last gates (iteration 103):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Agentforge → `cortex`) and implement it spec-first,
+  (Ai Summit → `keynote`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 103 — `cortex` (2026-12-16), all run for real:
+
+- Claim commit `d77bcbc` (all three `Agentforge` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-cortex/spec.md` — **12 requirements / 18
+  `#### Scenario:` blocks / 12-item checklist, all checked** (Navbar incl.
+  dark toggle both directions + unmount cleanup + mobile menu
+  `aria-expanded`, Hero incl. badge + stats + `agent.py` panel,
+  Features incl. 6 cards, SocialProof incl. 2 testimonials with roles,
+  Contact incl. 5 fields + 4 info cards + validation + success states, FAQ
+  incl. 4 questions first open + expand/collapse, CTA band, Footer incl.
+  3 columns + socials + privacy links, Document metadata + Manrope fonts,
+  Page composition incl. landmarks + section ids
+  `home, platform, about, contact, faq, null` + heading counts 1/5/17 +
+  anchor sweep with an empty dangling set, Component Dock attribution, no
+  source-site references with a source-template-name clause); spec commit
+  `edc624b` (openspec validate **103 passed, 0 failed**); then 10 test
+  files; then the section-for-section port from the React twin
+  `apps/cortex`: sticky navbar (emerald bot tile + "Cortex" → `#home`,
+  links Platform / Pricing / Integrations / About / Blog / Contact —
+  Pricing+Blog → `#faq`, About → `#about` — "Start Building" → `#contact`,
+  dark toggle starting light with unmount cleanup, hamburger → mobile menu
+  with `aria-expanded`) → `#home` hero ("Trusted by 10,000+ developers
+  worldwide" badge, level-1 "Build Autonomous AI Agents" with emerald
+  "AI Agents" span, blurb, glow "Start Building Free" → `#platform` +
+  outline "View Documentation" → `#faq`, stats 100K+ / 5B+ / 200+ / 99.99%,
+  `agent.py` window with traffic-light dots + the Python agent snippet) →
+  `#platform` features ("Everything You Need to Build AI Agents", 6 cards:
+  Agent Builder / Workflow Orchestration / Knowledge Base / Multi-Agent
+  Teams / API Gateway / Monitoring & Observability) → `#about` social proof
+  ("Trusted by AI Teams Everywhere", Sarah Chen + Marcus Webb quotes with
+  initial avatars) → `#contact` ("Talk to Our Team", validated form Full
+  Name / Email Address / Phone Number / Project Type (select) / Project
+  Details + Send Message; 4 `role="alert"` errors on invalid submit;
+  `role="status"` "Thanks for reaching out!" on valid submit; aside cards
+  Phone (555) 345-6789 / Email agents@cortex.dev / Address 200 Pioneer
+  Square / Office Hours) → `#faq` ("Frequently Asked Questions", 4
+  questions, first open, `aria-expanded`/`aria-controls` + `hidden` panels)
+  → id-less dark CTA band ("Ready to Build Your First Agent?", "Start
+  Building Free" → `#contact` + outline "Read the Docs" → `#platform`) →
+  footer (Cortex → `#home`, blurb, GitHub / X / LinkedIn inline-SVG brand
+  icons, Platform / Resources / Company columns → `#home`, © 2026 Cortex +
+  Component Dock credit, Privacy Policy / Terms of Service / Style Guide →
+  `#home`). Tokens from the twin: emerald primary scale (400 `#34d399`,
+  500 `#10b981`, 600 `#059669`, 700 `#047857`, 50 `#ecfdf5` … 900
+  `#064e3b`), `gray` neutrals, `--font-sans: Manrope`; Manrope 300–800 via
+  `<link>`; `metadata` title; `'use client'` on Navbar, Contact and Faq;
+  `Button` + `ButtonLink` + `cn` from `@free-nextjs-templates/ui`.
+- `bash scripts/verify-app.sh cortex` → `==> OK: cortex passed the
+per-app gate`, green on run 1:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/cortex` (coverage gate) → **10 test files,
+    32/32 passed**; coverage **100%** statements 84/84, branches 34/34,
+    functions 40/40, lines 77/77 ("No files with missing coverage",
+    11 files fully covered)
+  - `next build` (cortex) → exit 0, `apps/cortex/out/index.html` with the
+    title "Cortex — AI Agent Platform Template", the componentdock.com
+    footer credit ×1, `Manrope:wght@300;400;500;600;700;800` +
+    `display=swap` grep-verified; `grep -ci colorlib` → 0; no picsum
+    placeholders (the design has no photos — code panel is text, icons are
+    lucide/inline SVG); `from cortex import Agent` present in the export
+- Full repo `npx vitest run --coverage` → exit 0: **1050 files,
+  2350/2350 passed**, coverage **100%** (statements 4996/4996, branches
+  1139/1139, functions 2911/2911, lines 4773/4773; "No files with missing
+  coverage", 1126 files fully covered, 1 empty file skipped)
+- `npx openspec validate --specs` → **103 passed, 0 failed** (+1 new
+  spec)
+- Provenance: `grep -rni -e colorlib -e agentforge -e "wp/template"
+apps/cortex` (excluding `node_modules/`, `.next/`, `out/`) → 0 matches;
+  no `*colorlib*`/`*agentforge*` filenames; export → 0 for `colorlib`.
+- Note: TEMPLATES.md shows **227 checked lines / 103 unique names, 0
+  `[~]`, 2701 `[ ]`, total 2928** (`Agentforge` appears in 3 categories:
+  Astro, Startup and Tailwind Css — README's multi-category clause gained
+  the `Agentforge` clause, the status line moved to 103 / 2928, the
+  checklist's app-name list gained `cortex`, and the ported-apps list
+  gained `apps/cortex` (iteration 103)).
+- Note: three components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Contact — form state and validation; Faq
+  — accordion state); Hero, Features, SocialProof, CtaBand, Footer,
+  social-icons, page and layout are server components. Manrope loads from
+  Google Fonts via `<link>` tags in `layout.tsx`'s `<head>` (verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. The page
+  starts in light mode (`useState(false)` in Navbar, matching the
+  reference) and the Navbar unmount removes the `.dark` class (tested).
+- Note: no anchor delta — every `#`-anchor resolves (the reference maps
+  navbar Pricing/Blog onto `#faq`, About onto `#about`; footer links →
+  `#home`); the page test's sweep asserts the dangling set is empty.
+  Section ids in main: home, platform, about, contact, faq, null (CTA
+  band). Headings: 1 level-1, 5 level-2 (features, social proof, contact,
+  FAQ, CTA band), 17 level-3 (6 feature cards + 4 contact detail cards +
+  4 FAQ questions + 3 footer columns) — asserted in `page.test.tsx`.
+- Note: no copy deltas vs. the React twin; no images at all (no picsum
+  seeds needed); footer copyright keeps the reference's literal `© 2026`.
+- Full `npm run build` → `BUILD_EXIT=0`, **103 × "Compiled successfully",
+  103 × `apps/*/out/index.html`**, 0 error lines
+- `npx prettier --check` on `apps/cortex` + spec + README + TEMPLATES +
+  PIPELINE → clean (app + spec formatted with `--write` before the gates)
 
 Iteration 102 — `schola` (2026-12-16), all run for real:
 
@@ -5336,9 +5438,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Agentforge → `cortex`
-2. Ai Summit → `keynote`
-3. Alex Rivera → `arlo`
+1. Ai Summit → `keynote`
+2. Alex Rivera → `arlo`
+3. Apiforge → `endpoint`
 
 ## Open decisions
 
