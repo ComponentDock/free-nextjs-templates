@@ -5,22 +5,78 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 100
-- **Current template:** `bastion` — DONE (Tough / architecture landing
-  page with a four-slide hero carousel, React reference
-  `/root/free-react-templates/apps/bastion`), spec at
-  `openspec/specs/template-bastion/spec.md`, all three `Tough`
-  `TEMPLATES.md` lines (Architects, Interior Design, Portfolio)
-  flipped `[x]`.
+- **Iteration:** 101
+- **Current template:** `rafter` — DONE (Woodrox / architecture & furniture
+  landing page: sticky navbar with dark toggle, photo hero, furniture
+  grid, project gallery, six feature cards, blog cards, charcoal footer,
+  React reference `/root/free-react-templates/apps/rafter`), spec at
+  `openspec/specs/template-rafter/spec.md`, both `Woodrox`
+  `TEMPLATES.md` lines (Architects, Interior Design) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 100):** see below
+- **Last gates (iteration 101):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Woodrox → `rafter`) and implement it spec-first,
+  (Academix → `schola`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 101 — `rafter` (2026-12-16), all run for real:
+
+- Claim commit `fc9327b` (both `Woodrox` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-rafter/spec.md` — **11 requirements / 18
+  `#### Scenario:` blocks / 11-item checklist, all checked** (Navbar
+  incl. dark-toggle unmount cleanup + mobile menu `aria-expanded`,
+  Hero, Furniture, Projects, Features, Blog, Footer, Page composition
+  incl. landmarks + section ids `home, about, projects, null, blog` +
+  heading counts 1/5/17 + anchor sweep, Document metadata + Heebo/Roboto
+  Google Fonts, Component Dock attribution, no source-site references
+  with a source-template-name clause); spec commit `025a5a3`; then the
+  section-for-section port from the React twin `apps/rafter`: sticky
+  charcoal navbar (yellow "R" tile + "Rafter" → `#home`, links Home /
+  About / Projects / Blog / Contact, dark-mode toggle starting light
+  with unmount cleanup, hamburger → mobile menu) → `#home` photo hero
+  ("Architecture & Interiors" eyebrow, level-1 "Precise concept design
+  for stylish living", yellow square "Get Started" → `#projects`) →
+  `#about` furniture grid ("Our furniture" / "Most Popular Furnitures",
+  three `rafter-1..3` Green Butter Sofa cards) → `#projects` gallery
+  ("Our projects" / "Alex Complex for esidence", four `rafter-4..7`
+  captioned cards → `#contact`) → id-less paper features band ("Why
+  choose us" / "Some Features that Made us Unique", six lucide icon
+  cards) → `#blog` ("Our blog" / "Recent Posts from our blog", three
+  `rafter-8..10` Travel · 31st January, 2018 · "Low Cost Advertising"
+  cards with outline "Read Details" → `#blog`) → charcoal footer
+  `id="contact"` (yellow "R" + "Rafter" → `#home`, socials X / Facebook /
+  LinkedIn / Instagram via inline-SVG BrandIcon, "Newsletter" +
+  `mailto:hello@rafter.studio`, "Quick Links" → page anchors, © year
+  Rafter + Component Dock credit). Tokens brand yellow `#faba00` /
+  charcoal `#222222` + primary scale; Heebo 400–800 + Roboto 300–700
+  via `<link>`; `metadata` title; `'use client'` on Navbar.
+- Bookkeeping: both `Woodrox` lines → `[x]`, README status 101/2928
+  (221 checked lines, `Woodrox` Architects + Interior Design clause,
+  `rafter` in both app lists; the "marked" count was corrected −2 — a
+  double-count introduced in iteration 88, see Notes), PIPELINE
+  iteration 101 + backlog.
+- Gates: `bash scripts/verify-app.sh rafter` → `==> OK: rafter passed
+the per-app gate` (tsc 0 · eslint 0 · vitest **10 files, 28/28**,
+  coverage **100%** — 40/40 stmts, 11/11 branches, 25/25 funcs, 38/38
+  lines, 10 files fully covered · `next build` static export,
+  `out/index.html` present).
+- Full repo: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1028 files, 2284/2284**, 100%
+  (4850/4850 stmts, 1071/1071 branches, 2831/2831 funcs, 4637/4637
+  lines), `VITEST_EXIT=0` · `npx openspec validate --specs` **101
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **101 ×
+  Compiled successfully, 101 × out/index.html, 0 error lines** ·
+  prettier clean (app + spec + README + TEMPLATES + PIPELINE) ·
+  provenance greps `colorlib`/`woodrox` over `apps/rafter` → 0, no bad
+  filenames.
+- Static-export spot checks on `apps/rafter/out/index.html`: `<title>Rafter
+— Architecture Template</title>`, `Heebo:wght@400;500;700;800` +
+  `Roboto:wght@300;400;500;700` + `display=swap`, `componentdock.com` ×1,
+  `colorlib` 0, seeds `rafter-1..10` + `rafter-hero`.
 
 Iteration 100 — `bastion` (2026-12-16), all run for real:
 
@@ -5166,9 +5222,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Woodrox → `rafter`
-2. Academix → `schola`
-3. Agentforge → `cortex`
+1. Academix → `schola`
+2. Agentforge → `cortex`
+3. Ai Summit → `keynote`
 
 ## Open decisions
 
@@ -5190,3 +5246,8 @@ Bootstrap run (2026-12-10), all run for real:
   the root layout's `<head>` (React 19 hoists them into the head during SSR —
   verified present in `out/index.html`); `next/font` was avoided because its
   bundler-only loader does not run under vitest.
+- README "marked" count corrected in iteration 101: it had drifted +2
+  (102 for 100 unique templates) because iteration 88's bookkeeping added
+  +3 for the three `Interior Design` category lines of one template. The
+  count is now unique checked names (101 after `rafter`), consistent with
+  the "2928 total lines" denominator.
