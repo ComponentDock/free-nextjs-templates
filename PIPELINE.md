@@ -24,7 +24,7 @@ Iteration 97 — `chisel` (2026-12-16), all run for real:
 
 - Claim commit `bc09fc2` (both `Reshape` `TEMPLATES.md` lines
   `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
-  `openspec/specs/template-chisel/spec.md` — 17 requirements / 22
+  `openspec/specs/template-chisel/spec.md` — 15 requirements / 20
   `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
   mobile menu, Hero incl. image, Stats, About, Services, Portfolio incl.
   slider advance + wrap-around, Testimonials, Blog incl. meta, Footer
