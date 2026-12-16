@@ -5,20 +5,74 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 93
-- **Current template:** `lintel` — DONE (Marga / architecture landing,
-  React reference `/root/free-react-templates/apps/lintel`), spec at
-  `openspec/specs/template-lintel/spec.md`, all three `Marga`
-  `TEMPLATES.md` lines (Architects, Bootstrap, Business) flipped `[x]`.
+- **Iteration:** 94
+- **Current template:** `cantilever` — DONE (Maxitechture / architecture
+  landing, React reference `/root/free-react-templates/apps/cantilever`),
+  spec at `openspec/specs/template-cantilever/spec.md`, all three
+  `Maxitechture` `TEMPLATES.md` lines (Architects, Business, Landing Page)
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 93):** see below
+- **Last gates (iteration 94):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Maxitechture → `cantilever`) and implement it spec-first,
+  (Monarch → `trellis`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 94 — `cantilever` (2026-12-16), all run for real:
+
+- Claim commit `0a3c927` (all three `Maxitechture` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-cantilever/spec.md` — 15 requirements / 23
+  `#### Scenario:` blocks (Navbar incl. dark toggle unmount cleanup +
+  mobile menu, Hero, Welcome/About, Services, Projects, Testimonials
+  incl. quote navigation wrap-around, Client logos, Blog, Footer incl.
+  newsletter submit clearing the input, Document metadata, Google Fonts,
+  Page composition incl. landmarks + section order + anchor sweep,
+  Accessibility, Component Dock attribution, no source-site references
+  with a clause that "Architecture"/"Architect"/"Interior" in copy are
+  content not provenance), 15-item checklist fully checked; then 11
+  test files; then the section-for-section port from the React twin
+  `apps/cantilever`: sticky navbar (left Home / About / Work, centred
+  "Cantilever." → `#home`, right Services / Blog / Contact, lime-outlined
+  `Dark mode` toggle with unmount cleanup, full-screen mobile menu) →
+  `#home` photo hero (uppercase h1 "Precise Concept Design for Stylish
+  Living", subtext, lime "Get Started" ButtonLink → `#contact`, seeded
+  cover photo) → `#about` welcome band (studio photo, eyebrow "Welcome
+  to Cantilever", h2 "Precise Concept Design for Unique Stylish Living
+  Alone", two paragraphs, "More About Us" → `#services`) → `#services`
+  "What We Offer to Our Clients" (3 lucide cards: Architecture,
+  Interior Design, Concept Design) → `#projects` "Our Recent Completed
+  Projects" (6 seeded cards) → `#testimonials` quote carousel (Mark
+  Alviro Wiens, 5-star rating, prev/next + 3 dots with wrap-around) →
+  "Trusted by" client strip (Vantage, Northline, Arclight, Forma,
+  Kestrel) → `#blog` "Recent From Our Blog" (3 dated cards) → charcoal
+  footer `id="contact"` (About Me / Newsletter that clears / Follow Me
+  inline-SVG socials, © 2026 Cantilever + Component Dock credit). Tokens:
+  lime `#a7cb00`/`#8fae00`, ink `#222222`, mist `#777777`, paper
+  `#f9f9ff`, charcoal `#1f1f1f`; Roboto 300–700 + Heebo 400–700 via
+  `<link>`; `'use client'` on Navbar, Testimonials, Footer only.
+- `bash scripts/verify-app.sh cantilever` → `==> OK`, green on run 1 and
+  re-run green after a prettier reformat of `page.test.tsx`: tsc 0 ·
+  eslint 0 · vitest **11 files, 23/23**, coverage **100%** (56/56,
+  7/7, 35/35, 55/55) · `next build` static export: title "Cantilever —
+  Architecture Template", componentdock.com ×1, `Roboto:wght@300;400;500;700`
+  - `Heebo:wght@400;500;700` + `display=swap` grep-verified, `colorlib`
+    0, 11 unique `cantilever-*` picsum seeds (hero-1, about-1, proj-1..6,
+    blog-1..3).
+- Full repo: `npx vitest run --coverage` → **954 files, 2097/2097**,
+  100% (4465/4465 statements, 984/984 branches, 2597/2597 functions,
+  4277/4277 lines), 1023 files fully covered, `VITEST_EXIT=0` (the
+  prettier-only reformat landed after this run; cantilever's 11 files
+  re-ran green in the verify re-run).
+- `npm run spec:validate` → **94 passed, 0 failed** (+1 new spec).
+- Full `npm run build` → **BUILD_EXIT=0, 94 × out/index.html, 94 ×
+  Compiled successfully** (0 errors).
+- prettier clean (spec + PIPELINE + README + TEMPLATES + apps/cantilever).
+- Provenance: `colorlib`/`maxitechture` greps over `apps/cantilever/`
+  → 0 files; no `*colorlib*`/`*marga*` filenames; export → 0.
 
 Iteration 93 — `lintel` (2026-12-16), all run for real:
 
@@ -4504,9 +4558,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Marga → `lintel`
-2. Maxitechture → `cantilever`
-3. Monarch → `trellis`
+1. Monarch → `trellis`
+2. Mosaic → `tessera`
+3. Reshape → `chisel`
 
 ## Open decisions
 
