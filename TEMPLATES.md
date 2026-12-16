@@ -130,7 +130,7 @@
 
 - [x] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
 - [x] **Agentforge** — [colorlib](https://colorlib.com/wp/template/agentforge/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/agentforge-template-1771944000058.jpg) · [react demo](https://componentdock-demo-cortex.surge.sh)
-- [ ] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
+- [~] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
 - [ ] **Alex Rivera** — [colorlib](https://colorlib.com/wp/template/alex-rivera/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/alexrivera-template-1771943723675.jpg) · [react demo](https://componentdock-demo-arlo.surge.sh)
 - [ ] **Apiforge** — [colorlib](https://colorlib.com/wp/template/apiforge/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/apiforge-template-1771944059634.jpg) · [react demo](https://componentdock-demo-endpoint.surge.sh)
 - [ ] **Atelier** — [colorlib](https://colorlib.com/wp/template/atelier/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/atelier-template.jpg) · [react demo](https://componentdock-demo-forma.surge.sh)
@@ -1747,7 +1747,7 @@
 
 - [ ] **Advent** — [colorlib](https://colorlib.com/wp/template/advent/) · [react demo](https://componentdock-demo-liturgy.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/advent-free-template.jpg)
 - [ ] **Agenda** — [colorlib](https://colorlib.com/wp/template/agenda/) · [react demo](https://componentdock-demo-lineup.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/agenda-free-template.jpg)
-- [ ] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
+- [~] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
 - [ ] **Confe** — [colorlib](https://colorlib.com/wp/template/confe/) · [react demo](https://componentdock-demo-huddle.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/confe-free-template.jpg)
 - [ ] **Confer** — [colorlib](https://colorlib.com/wp/template/confer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/confer-free-template-1.jpg) · [react demo](https://componentdock-demo-summit.surge.sh)
 - [ ] **Conference** — [colorlib](https://colorlib.com/wp/template/conference/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/conference-free-template.jpg) · [react demo](https://componentdock-demo-forum.surge.sh)
@@ -2982,7 +2982,7 @@
 
 - [x] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
 - [x] **Agentforge** — [colorlib](https://colorlib.com/wp/template/agentforge/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/agentforge-template-1771944000058.jpg) · [react demo](https://componentdock-demo-cortex.surge.sh)
-- [ ] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
+- [~] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
 - [ ] **Alex Rivera** — [colorlib](https://colorlib.com/wp/template/alex-rivera/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/alexrivera-template-1771943723675.jpg) · [react demo](https://componentdock-demo-arlo.surge.sh)
 - [ ] **Apiforge** — [colorlib](https://colorlib.com/wp/template/apiforge/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/apiforge-template-1771944059634.jpg) · [react demo](https://componentdock-demo-endpoint.surge.sh)
 - [ ] **Atelier** — [colorlib](https://colorlib.com/wp/template/atelier/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/atelier-template.jpg) · [react demo](https://componentdock-demo-forma.surge.sh)
