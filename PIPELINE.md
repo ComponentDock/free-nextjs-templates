@@ -5,20 +5,127 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 92
-- **Current template:** `maison` — DONE (Loaft / architecture landing,
-  React reference `/root/free-react-templates/apps/maison`), spec at
-  `openspec/specs/template-maison/spec.md`, both `Loaft` `TEMPLATES.md`
-  lines (Architects, Interior Design) flipped `[x]`.
+- **Iteration:** 93
+- **Current template:** `lintel` — DONE (Marga / architecture landing,
+  React reference `/root/free-react-templates/apps/lintel`), spec at
+  `openspec/specs/template-lintel/spec.md`, all three `Marga`
+  `TEMPLATES.md` lines (Architects, Bootstrap, Business) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 92):** see below
+- **Last gates (iteration 93):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Marga → `lintel`) and implement it spec-first,
+  (Maxitechture → `cantilever`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 93 — `lintel` (2026-12-16), all run for real:
+
+- Claim commit `d206c2f` (all three `Marga` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-lintel/spec.md` — 14 requirements / 24
+  `#### Scenario:` blocks (Navbar incl. split left/right links + dark
+  toggle unmount cleanup + mobile menu, Hero carousel incl. slide
+  navigation + wrap-around, About incl. photo carousel wrap-around,
+  Services, Projects, Testimonials incl. quote navigation + wrap-around,
+  Blog, Footer incl. newsletter submit clearing the input, Document
+  metadata, Google Fonts, Page composition incl. landmarks + section
+  order + anchor sweep, Accessibility, Component Dock attribution, no
+  source-site references with a clause that "Architect"/"Architecture"
+  in copy are content not provenance), 14-item checklist fully checked;
+  then 10 test files; then the section-for-section port from the React
+  twin `apps/lintel`: sticky navbar (left links Home / Projects /
+  Services, centred "Lintel." → `#home`, right links About / Blog /
+  Contact, `Dark mode` toggle with unmount cleanup, full-screen mobile
+  menu) → `#home` 3-slide photo hero (white centred card with the
+  uppercase h1 "We Are Specialist In The Field of Architect" / "Design
+  That Makes You Feel At Home" / "Ready To Start Your Home", subtext,
+  teal "Contact Us" ButtonLink → `#contact`, prev/next controls + three
+  dots with wrap-around) → `#about` light band (white text box "Welcome
+  To Our Company", two blurbs, "Bruce Smith — Founder, CEO" signature +
+  3-photo carousel `lintel-about-1..3` with controls and dots) →
+  `#services` "What We Do" (six lucide cards: Creative Stairs, Kitchen
+  Design, Lamp Decoration, Interior Blueprint, Dinning Table, Modern
+  Design) → `#projects` "Our Projects" + View All Projects (four cards
+  `lintel-proj-1..4`, "Downside Up House" / "Melbourne, Australia",
+  alternating 4:5 / 4:3 aspects) → `#testimonials` quote carousel
+  (Quote glyph, three quotes, "Mike Dorney — CEO and Co-Founder"
+  attribution, prev/next + dots with wrap-around) → `#blog` "Blog and
+  Updates" + subtext (four cards, "September 30, 2019" date meta, Read
+  More) → light footer `#c9ccd4` on `id="contact"` (About Us, Features
+  list, Subscribe to Newsletter form that clears on submit, Follow Us
+  with four labelled social circles, © 2026 Lintel + Component Dock
+  credit). Tokens from the twin: brand teal `#43ab92`, hover `#36907b`,
+  ink `#212529`, mist `#666666`, paper `#f8f9fa`, coal `#c9ccd4`, slate
+  `#364d59` + `--color-primary-*` scale; DM Sans 300–700 via `<link>`;
+  `'use client'` on Navbar, Hero, About, Testimonials and Footer only;
+  `@free-nextjs-templates/ui` (Button, ButtonLink, cn).
+
+- `bash scripts/verify-app.sh lintel` → exit 0
+  (`==> OK: lintel passed the per-app gate`), green on the first run and
+  re-run green after a duplicate `'use client'` directive was removed
+  from `Navbar.tsx` (a leftover from the mechanical port — it was an
+  extra executable statement, not a functional change):
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/lintel` (coverage gate) → **10 test files,
+    33/33 passed**; coverage **100%** statements 72/72, branches 17/17,
+    functions 45/45, lines 71/71 ("No files with missing coverage",
+    11 files fully covered)
+  - `next build` (lintel) → exit 0, `apps/lintel/out/index.html` with
+    the title "Lintel — Architecture Template", the componentdock.com
+    footer credit ×1 and the DM Sans stylesheet
+    (`DM+Sans:opsz,wght@9..40,300;…,700` + `display=swap`,
+    grep-verified); `grep -ci colorlib apps/lintel/out/index.html` → 0;
+    picsum seeds in the export are `lintel-hero-1..3`,
+    `lintel-about-1..3`, `lintel-proj-1..4` (10 unique — no other image
+    slots)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+- Full repo `npx vitest run --coverage` → exit 0: **943 files,
+  2074/2074 passed**, coverage **100%** (statements 4409/4409, branches
+  977/977, functions 2562/2562, lines 4222/4222; "No files with missing
+  coverage", 1011 files fully covered) — background job, re-run to
+  completion after the `Navbar.tsx` cleanup
+- `npx openspec validate --specs` → **93 passed, 0 failed**
+- Full `npm run build` → exit 0 (`BUILD_EXIT=0`), **93 ×
+  `apps/*/out/index.html`** and **93 × "Compiled successfully"** —
+  background job (re-run after the cleanup)
+- `npx prettier --check` on `apps/lintel` + spec + README + TEMPLATES +
+  PIPELINE → clean (the spec formatted with `--write` before the gate)
+- Provenance: `grep -ri -l -e colorlib -e "wp/template" apps/lintel`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files; no
+  `*colorlib*`/`*marga*` filenames; `grep -ci colorlib
+apps/lintel/out/index.html` → 0.
+- Note: TEMPLATES.md shows **201 checked lines / 93 unique templates,
+  0 `[~]`, 2727 `[ ]`, total 2928** (`Marga` appears in 3 categories:
+  Architects, Bootstrap, Business — README's multi-category clause
+  gained the `Marga` clause (all 56 checked multi-category names
+  verified present), the status line moved to 95 / 2928 (201 checked
+  lines), the checklist's app-name list gained `lintel`, and the
+  ported-apps list gained `apps/lintel` (iteration 93)).
+- Note: five components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Hero — 3-slide carousel; About —
+  photo carousel; Testimonials — quote carousel; Footer — newsletter
+  form). Services, Projects, Blog, BrandIcon, page and layout are
+  server components. DM Sans 300–700 loads from Google Fonts via
+  `<link>` tags in `layout.tsx`'s `<head>` (verified in
+  `out/index.html`); `next/font` avoided because its bundler-only
+  loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`,
+  `#services`, `#projects`, `#blog`, `#contact`) resolves (the footer
+  carries `id="contact"`); the page test's sweep asserts it. Section
+  ids in main: home, about, services, projects, testimonials, blog.
+  Level-2 headings: 4 (About, Services, Projects, Blog); level-3: 18
+  (6 services + 4 projects + 4 blog + 4 footer columns).
+- Note: shared `Button` (Footer submit), `ButtonLink` (Hero) and `cn`
+  (Navbar) from `@free-nextjs-templates/ui`; `package.json` declares
+  `"@free-nextjs-templates/ui": "*"` like the other adopters.
+- Deviations (documented in spec): metadata description says "built with
+  Next.js"; no deploy target line (React spec's `homepage` omitted —
+  open decision in this file).
 
 Iteration 92 — `maison` (2026-12-16), all run for real:
 
