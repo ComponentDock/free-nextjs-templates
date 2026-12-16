@@ -123,7 +123,7 @@
 - [x] **Reshape** — [colorlib](https://colorlib.com/wp/template/reshape/) · [react demo](https://componentdock-demo-chisel.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/reshape-free-template.jpg)
 - [x] **Sparsh** — [colorlib](https://colorlib.com/wp/template/sparsh/) · [react demo](https://componentdock-demo-pinnacle.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/sparsh-free-template.jpg)
 - [x] **Square** — [colorlib](https://colorlib.com/wp/template/square/) · [react demo](https://componentdock-demo-facet.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/square-free-template.jpg)
-- [ ] **Tough** — [colorlib](https://colorlib.com/wp/template/tough/) · [react demo](https://componentdock-demo-bastion.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tough-free-template.jpg)
+- [~] **Tough** — [colorlib](https://colorlib.com/wp/template/tough/) · [react demo](https://componentdock-demo-bastion.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tough-free-template.jpg)
 - [ ] **Woodrox** — [colorlib](https://colorlib.com/wp/template/woodrox/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/woodrox-free-template.jpg) · [react demo](https://componentdock-demo-rafter.surge.sh)
 
 ## Astro (48)
@@ -2068,7 +2068,7 @@
 - [x] **Square** — [colorlib](https://colorlib.com/wp/template/square/) · [react demo](https://componentdock-demo-facet.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/square-free-template.jpg)
 - [ ] **Staging** — [colorlib](https://colorlib.com/wp/template/staging/) · [react demo](https://componentdock-demo-pediment.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/staging-free-template.jpg)
 - [ ] **Theinterior** — [colorlib](https://colorlib.com/wp/template/theinterior/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/theinterior-free-template.jpg) · [react demo](https://componentdock-demo-chamfer.surge.sh)
-- [ ] **Tough** — [colorlib](https://colorlib.com/wp/template/tough/) · [react demo](https://componentdock-demo-bastion.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tough-free-template.jpg)
+- [~] **Tough** — [colorlib](https://colorlib.com/wp/template/tough/) · [react demo](https://componentdock-demo-bastion.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tough-free-template.jpg)
 - [ ] **Woodrox** — [colorlib](https://colorlib.com/wp/template/woodrox/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/woodrox-free-template.jpg) · [react demo](https://componentdock-demo-rafter.surge.sh)
 
 ## Job Board (15)
@@ -2653,7 +2653,7 @@
 - [ ] **Strategy** — [colorlib](https://colorlib.com/wp/template/strategy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/strategy-free-template.jpg) · [react demo](https://componentdock-demo-playbook.surge.sh)
 - [ ] **Sun** — [colorlib](https://colorlib.com/wp/template/sun/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/sun-free-template.jpg) · [react demo](https://componentdock-demo-daybreak.surge.sh)
 - [ ] **Sunzine** — [colorlib](https://colorlib.com/wp/template/sunzine/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/sunzine-free-template.jpg) · [react demo](https://componentdock-demo-aperture.surge.sh)
-- [ ] **Tough** — [colorlib](https://colorlib.com/wp/template/tough/) · [react demo](https://componentdock-demo-bastion.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tough-free-template.jpg)
+- [~] **Tough** — [colorlib](https://colorlib.com/wp/template/tough/) · [react demo](https://componentdock-demo-bastion.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tough-free-template.jpg)
 - [ ] **Trace Developer** — [colorlib](https://colorlib.com/wp/template/trace-developer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/trace-developer-featured.jpg) · [react demo](https://componentdock-demo-devfolio.surge.sh)
 - [x] **Transcend** — [colorlib](https://colorlib.com/wp/template/transcend/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/transcend-free-template-1.jpg) · [react demo](https://componentdock-demo-chroma.surge.sh)
 - [ ] **Tulen** — [colorlib](https://colorlib.com/wp/template/tulen/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/tulen-free-template.jpg) · [react demo](https://componentdock-demo-pana.surge.sh)
