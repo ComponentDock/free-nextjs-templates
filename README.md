@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 100 / 2928 marked in `TEMPLATES.md` (212 checked lines — `Belara`
+- **Checklist:** 101 / 2928 marked in `TEMPLATES.md` (216 checked lines — `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
   is listed in the Architects, Bootstrap and Business categories, `Architect`
@@ -92,6 +92,9 @@ verification gates, self-review). Supporting docs:
   is listed in the Architects and Interior Design categories,
   `Sparsh`
   is listed in the Architects and Interior Design categories,
+  `Square`
+  is listed in the Architects, Business, Interior Design and One Page
+  categories,
   `Appson`
   is listed in the App Landing Page and One Page categories, `Appli`
   is listed in the App Landing Page, Bootstrap and Landing Page categories,
@@ -153,7 +156,7 @@ verification gates, self-review). Supporting docs:
   `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`,
   `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`,
   `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`,
-  `tessera`, `chisel`, `pinnacle`).
+  `tessera`, `chisel`, `pinnacle`, `facet`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -202,5 +205,6 @@ verification gates, self-review). Supporting docs:
   `apps/villa` (iteration 91), `apps/maison` (iteration 92), `apps/lintel`
   (iteration 93), `apps/cantilever` (iteration 94), `apps/trellis`
   (iteration 95), `apps/tessera` (iteration 96), `apps/chisel`
-  (iteration 97), `apps/pinnacle` (iteration 98).
+  (iteration 97), `apps/pinnacle` (iteration 98), `apps/facet`
+  (iteration 99).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

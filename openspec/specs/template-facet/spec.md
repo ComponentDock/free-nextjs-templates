@@ -72,8 +72,8 @@ Facet lives in `apps/facet` and uses shared components from `packages/ui`
 
 <!-- brand-claim:2026-10-23 -->
 
-| Token                       | Value     | Evidence in the reference                                                                                                                                  |
-| --------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Token                       | Value     | Evidence in the reference                                                                                                                                                                 |
+| --------------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Brand (stated in this prep) | `#2e9e5b` | live sheet paints it ×55 — `background` on `.ftco-navbar-light .navbar-nav > .nav-item.cta > a`; style.css (76,518 B, sha256 2f9244af9f38) · <https://preview.colorlib.com/theme/square/> |
 
 Recorded so the palette is machine-readable: the prep already states this colour in its design notes, and this row carries the same value with the live-sheet evidence.
@@ -276,7 +276,7 @@ The system SHALL keep the page's landmark and heading structure testable.
 - **GIVEN** the page is rendered
 - **WHEN** headings are counted
 - **THEN** there SHALL be exactly one level-1 heading (the hero)
-- **AND** the level-2 and level-3 counts SHALL match the reference composition (6 level-2, 18 level-3)
+- **AND** the level-2 and level-3 counts SHALL match the reference composition (6 level-2, 22 level-3)
 
 #### Scenario: Named controls
 
@@ -333,6 +333,6 @@ are styling utilities, not provenance.
 - [x] Document metadata — title "Facet — Architecture Template" and a Next.js description
 - [x] Google Fonts — Rubik 300–900 stylesheet with display=swap linked from the root layout
 - [x] Page composition — banner/main/contentinfo landmarks, reference section order, every `#`-anchor resolves
-- [x] Accessibility — one level-1 heading, 6 level-2 / 18 level-3 headings, named icon controls
+- [x] Accessibility — one level-1 heading, 6 level-2 / 22 level-3 headings, named icon controls
 - [x] Component Dock attribution — footer link to https://www.componentdock.com/
 - [x] No source-site references in any app file or filename (hero eyebrow reworded to "Facet — Free Architecture Template")

@@ -5,20 +5,128 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 98
-- **Current template:** `pinnacle` — DONE (Sparsh / architecture studio,
-  React reference `/root/free-react-templates/apps/pinnacle`), spec at
-  `openspec/specs/template-pinnacle/spec.md`, both `Sparsh`
-  `TEMPLATES.md` lines (Architects, Interior Design) flipped `[x]`.
+- **Iteration:** 99
+- **Current template:** `facet` — DONE (Square / architecture landing page,
+  React reference `/root/free-react-templates/apps/facet`), spec at
+  `openspec/specs/template-facet/spec.md`, all four `Square`
+  `TEMPLATES.md` lines (Architects, Business, Interior Design, One Page)
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 98):** see below
+- **Last gates (iteration 99):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Square → `facet`) and implement it spec-first,
+  (Tough → `bastion`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 99 — `facet` (2026-12-16), all run for real:
+
+- Claim commit `2c46069` (all four `Square` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-facet/spec.md` — **16 requirements / 22
+  `#### Scenario:` blocks / 18-item checklist, all checked** (Navbar incl.
+  dark-toggle unmount cleanup + mobile menu, Hero incl. image seed + eyebrow,
+  Services, CTA, Stats, Projects, Team, Blog, Contact, Footer incl.
+  anchors, Document metadata, Google Fonts, Page composition incl.
+  landmarks + section order + anchor sweep, Accessibility, Component Dock
+  attribution, no source-site references with a "square" geometry-class
+  clause); spec commit; then 12 test files; then the section-for-section
+  port from the React twin `apps/facet`: transparent navbar (`Facet` +
+  green dot → `#home`, Home / About / Projects / Team / Blog / Contact,
+  `Request a quote` → `#contact`, `Dark mode` toggle starting in light mode
+  with unmount cleanup, full-screen mobile menu) → `#home` full-height photo
+  hero (`facet-hero` under a charcoal wash, accent eyebrow, level-1 "We have
+  a passion in creating new and unique spaces", green "Request a quote"
+  ButtonLink → `#contact`, translucent "Watch Video" with Play →
+  `#projects`) → `#about` three service cards (Perfectly Design /
+  Carefully Planned / Smartly Execute — PencilRuler / DraftingCompass /
+  Ruler in paper squares, "Read more") → green CTA band ("Be Part of our
+  Business" + white "Request A Quote" → `#contact`) → id-less paper stats
+  band ("Accomplishments", "Since we started work in 1980", 42 / 740 / 86 /
+  1200 with labels) → `#projects` "Portfolio / Our Projects" (4 cards
+  `facet-project-1..4` with category + title) → `#team` ("Our Team" /
+  "Behind those Beautiful Works", 5 members `facet-team-1..5` with roles) →
+  `#blog` ("Read Our Stories", 3 posts `facet-blog-1..3` with month-year +
+  Admin + "Read More") → `#contact` "Get in touch / Contact Us" (Address /
+  Contact Number / Email Address cards, `tel:`/`mailto:` links) → charcoal
+  footer (Facet blurb + "Connect" Facebook / X / Instagram / LinkedIn
+  circles → `#contact`, Links + Services columns, "Have a Questions?"
+  block, black copyright bar © 2026 Facet + Component Dock credit). Tokens
+  from the twin: brand green `#2e9e5b`, brand-dark `#268a4f`, accent
+  `#fdb72c`, ink `#000000`, mist `#6c757d`, paper `#f8f9fa`, charcoal
+  `#212529` + `--color-primary-*` scale (500 = brand green); Rubik 300–900
+  via `<link>`; `metadata` for the title; `'use client'` on Navbar only;
+  `ButtonLink` from `@free-nextjs-templates/ui`.
+- One deliberate delta: the React twin's hero eyebrow reads "Square — Free
+  Bootstrap 4 Template" — it carries the source template's name (and a stack
+  the recreation does not use), so this port rewords it to "Facet — Free
+  Architecture Template" (recorded in the spec's design-reference and
+  provenance clauses).
+- `bash scripts/verify-app.sh facet` → `==> OK: facet passed the per-app
+gate`, green on run 2 (run 1 failed one of my own page tests — the
+  level-3 heading count forgot the 4 project-card headings: expected 18,
+  actual 22; fixed at root cause to 22 with the breakdown comment):
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/facet` (coverage gate) → **12 test files,
+    24/24 passed**; coverage **100%** statements 49/49, branches 7/7,
+    functions 32/32, lines 48/48 ("No files with missing coverage",
+    13 files fully covered)
+  - `next build` (facet) → exit 0, `apps/facet/out/index.html` with the
+    title "Facet — Architecture Template", the componentdock.com footer
+    credit ×1, `Rubik:wght@300;400;500;600;700;800;900` + `display=swap`
+    grep-verified; `grep -ci colorlib` → 0; no `square` string anywhere in
+    the export; picsum seeds in the export are exactly the 13 `facet-*`
+    family members (hero, project-1..4, team-1..5, blog-1..3 — nothing is
+    hidden behind client state)
+- Full repo `npx vitest run --coverage` → exit 0: **1006 files,
+  2219/2219 passed**, coverage **100%** (statements 4754/4754, branches
+  1039/1039, functions 2771/2771, lines 4549/4549; "No files with missing
+  coverage", 1080 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (759s)
+- `npx openspec validate --specs` → **99 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → **BUILD_EXIT=0, 99 × out/index.html, 99 ×
+  "Compiled successfully"**, 0 "error" lines (background job); no
+  build-regenerated `next-env.d.ts` drift in other apps
+- `npx prettier --check` on `apps/facet` + spec + README + TEMPLATES →
+  clean (app and spec formatted with `--write` before the gate)
+- Provenance: `grep -rni -e colorlib -e "wp/template" -e square
+apps/facet` (excluding `node_modules/`, `.next/`, `out/`) → 0 matches;
+  `grep -rniw square` over `apps/facet/src` → 0; no `*colorlib*`/`*square*`
+  filenames; export → 0.
+- Note: TEMPLATES.md shows **216 checked lines / 99 unique / 61
+  multi-category duplicates, 0 `[~]`, 2712 `[ ]`, total 2928** (`Square`
+  appears in 4 categories: Architects, Business, Interior Design, One Page
+  — README's multi-category clause gained the `Square` clause (all 61
+  checked multi-category names verified present), the status line moved to
+  101 / 2928, the checklist's app-name list gained `facet`, and the
+  ported-apps list gained `apps/facet` (iteration 99)). (README's
+  "marked" number keeps the file's established +2 convention vs. the
+  measured unique count — same offset as iterations 93–98.)
+- Note: one component is `'use client'` (Navbar — dark toggle with unmount
+  cleanup + mobile menu); Hero, Services, Cta, Stats, Projects, Team,
+  Blog, Contact, Footer, BrandIcon, page and layout are server components.
+  Rubik 300–900 loads from Google Fonts via a `<link>` tag in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. The page
+  starts in light mode (`useState(false)` in Navbar, matching the
+  reference) and the Navbar unmount removes the `.dark` class (tested).
+- Note: no anchor delta — every `#`-anchor (`#home`, `#about`, `#projects`,
+  `#team`, `#blog`, `#contact`) resolves (the contact section carries
+  `id="contact"`); the page test's sweep asserts it. Section ids in main:
+  home, about, null (CTA), null (stats), projects, team, blog, contact.
+  Headings: 1 level-1, 6 level-2, 22 level-3 (3 services + 4 projects +
+  5 team + 3 blog + 3 contact + 4 footer columns) — asserted in
+  `page.test.tsx`.
+- Deviations (documented in spec): hero eyebrow reworded (source-name
+  provenance); metadata description says "built with Next.js"; no deploy
+  target line (React spec's `homepage` omitted — open decision in this
+  file).
 
 Iteration 98 — `pinnacle` (2026-12-16), all run for real:
 
