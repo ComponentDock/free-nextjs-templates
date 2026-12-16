@@ -47,8 +47,8 @@ Measured from the live reference stylesheet
 canonical over any screenshot sample.
 
 - `@theme` yellow accent scale: `#fefce8 50 / #fef9c3 100 / #fef08a 200 /
-  #fde047 300 / #facc15 400 / #eab308 500 / #ca8a04 600 / #a16207 700 /
-  #854d0e 800 / #713f12 900` — used as `primary-*` utilities.
+#fde047 300 / #facc15 400 / #eab308 500 / #ca8a04 600 / #a16207 700 /
+#854d0e 800 / #713f12 900` — used as `primary-*` utilities.
 - `--font-sans: 'Inter'`, `--font-display: 'Space Grotesk'`.
 - Radii: `rounded-2xl` cards, `rounded-lg` inputs, `rounded-full` pills.
 
@@ -287,7 +287,7 @@ credit line, the recreation SHALL credit Component Dock
 ## Verification checklist
 
 - [x] Navigation bar — site name "Arlo", section links, dark toggle
-  (both directions + unmount cleanup), mobile menu with `aria-expanded`
+      (both directions + unmount cleanup), mobile menu with `aria-expanded`
 - [x] Hero — level-1 heading, blurb, CTAs to `#projects` / `#contact`
 - [x] About section — heading "About Me" + two paragraphs
 - [x] Expertise section — heading "My Expertise" + 3 skill cards
@@ -298,11 +298,11 @@ credit line, the recreation SHALL credit Component Dock
 - [x] Contact section — heading "Let's Work Together" + details + form
 - [x] Footer — 3 columns, socials, copyright line
 - [x] Document metadata — title "Arlo — Portfolio Template" + Inter /
-  Space Grotesk `<link>` fonts
+      Space Grotesk `<link>` fonts
 - [x] Page composition — landmarks, section ids in order, heading counts
-  1/7/14, anchor sweep with an empty dangling set
+      1/7/14, anchor sweep with an empty dangling set
 - [x] Footer credits Component Dock with a link to
-  https://www.componentdock.com/
+      https://www.componentdock.com/
 - [x] No references to the source site (name, domain or URL) in any app
-  file or filename — provenance stays in this spec, TEMPLATES.md and the
-  commit text
+      file or filename — provenance stays in this spec, TEMPLATES.md and the
+      commit text

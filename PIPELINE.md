@@ -5,24 +5,99 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 104
-- **Current template:** `keynote` — DONE (Ai Summit / AI conference landing
-  page: sticky navbar with dark toggle + mobile menu, dark hero with date
-  badge + live countdown + stats row, speakers, tracks, dark schedule,
-  ticket tiers, dark sponsors, venue, FAQ accordion, footer with
-  Component Dock credit, React reference
-  `/root/free-react-templates/apps/keynote`), spec at
-  `openspec/specs/template-keynote/spec.md`, all three `Ai Summit`
-  `TEMPLATES.md` lines (Astro, Event, Tailwind Css) flipped `[x]`.
+- **Iteration:** 105
+- **Current template:** `arlo` — DONE (Alex Rivera / personal portfolio
+  landing: sticky navbar with dark toggle + mobile menu, hero with CTAs,
+  about, expertise (3 skill cards), featured work (4 projects), career
+  timeline (4 roles), testimonials (3), FAQ accordion (first open),
+  contact form, footer with Component Dock credit, Inter + Space Grotesk
+  via `<link>`, React reference
+  `/root/free-react-templates/apps/arlo`), spec at
+  `openspec/specs/template-arlo/spec.md`, all three `Alex Rivera`
+  `TEMPLATES.md` lines (Astro, Portfolio, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 104):** see below
+- **Last gates (iteration 105):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Alex Rivera → `arlo`) and implement it spec-first,
+  (Apiforge → `endpoint`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 105 — `arlo` (2026-12-16), all run for real:
+
+- Claim commit `92159d0` (all three `Alex Rivera` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-arlo/spec.md` — **14 requirements / 18
+  `#### Scenario:` blocks / 14-item checklist, all checked** (Navbar
+  incl. dark toggle both directions + unmount cleanup + mobile menu
+  `aria-expanded` closing on link, Hero incl. blurb + 2 CTAs, About incl.
+  2 paragraphs, Expertise incl. 3 skill cards, Featured Work incl. 4
+  project cards, Experience incl. 4 roles, Testimonials incl. 3 quotes,
+  FAQ incl. 4 questions first open + single-open, Contact incl. details +
+  3 fields + prevented submit, Footer incl. 3 columns + socials +
+  copyright, Document metadata incl. title + Inter/Space Grotesk `<link>`
+  fonts, Page composition incl. landmarks + section ids in reference
+  order (`home`, `about`, `skills`, `projects`, `experience`,
+  `testimonials`, `faq`, `contact`) + heading counts 1/7/14 + anchor
+  sweep with an empty dangling set, Component Dock attribution, no
+  source-site references with a source-template-name clause); spec
+  commit `24a6974` (openspec
+  validate **105 passed, 0 failed**); then 12 test files (10 component +
+  page + layout → 31 tests); then the section-for-section port from the
+  React twin `apps/arlo`:
+- Port: sticky navbar (yellow "A" tile + "Arlo" → `#home`, About /
+  Skills / Projects / Experience / Contact, light-default dark toggle +
+  unmount cleanup, hamburger → mobile menu `#mobile-menu` with
+  `aria-expanded` closing on link) → `#home` hero ("Hello, I'm Arlo" +
+  level-1 "I design & build digital experiences" + blurb + "View My Work"
+  → `#projects` / "Let's Talk" → `#contact`) → `#about` ("About Me", 2
+  paragraphs) → `#skills` ("My Expertise", Frontend/Backend/Design
+  cards) → `#projects` ("Featured Work", E-commerce Platform / Design
+  System / Analytics Dashboard / Mobile Fitness App) → `#experience`
+  ("Career Journey", 4 roles on a vertical timeline) → `#testimonials`
+  ("What Clients Say", 3 quotes) → `#faq` ("Frequently Asked
+  Questions", 4 questions, first open, single-open accordion) →
+  `#contact` ("Let's Work Together", hello@arlo.dev + San Francisco,
+  name/email/message form with `preventDefault`, mailto CTA) → footer
+  (Arlo blurb + GitHub/X/LinkedIn inline SVG socials, Explore/Resources/
+  Contact columns → `#home`, © {year} Arlo. All rights reserved., More
+  templates at Component Dock credit). Yellow primary scale
+  (`#facc15` 400) in `@theme`; Inter 400–700 + Space Grotesk 500–700 via
+  `<link>`; `'use client'` on Navbar, Faq, Contact only; title via the
+  `metadata` export (replaces the React twin's `document.title` effect).
+- Bookkeeping: all three `Alex Rivera` lines → `[x]`, README status
+  **105/2928** (233 checked lines / 105 unique, `Alex Rivera` clause in
+  the Astro, Portfolio and Tailwind Css categories), PIPELINE iteration
+  105 + gate record below.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh arlo` → OK (exact output:
+  `==> OK: arlo passed the per-app gate`), run twice — green on the
+  first run and again after prettier reformatted `page.test.tsx`:
+  tsc 0 · eslint 0 · vitest
+  **12 files, 31/31**, coverage **100%** (54/54 stmts, 16/16 branches,
+  34/34 funcs, 52/52 lines, 13 files) · `next build` static export
+  `out/index.html` (`<title>Arlo — Portfolio Template</title>`,
+  `Inter:wght@400;500;600;700` + `Space+Grotesk:wght@500;600;700` +
+  `display=swap`, componentdock.com ×2, `colorlib` 0, `Alex Rivera` 0).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1075 files, 2421/2421**, 100%
+  (5136/5136 stmts, 1179/1179 branches, 2993/2993 funcs, 4906/4906
+  lines), `VITEST_EXIT=0` (608s) · `npx openspec validate --specs`
+  **105 passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`,
+  **105 × Compiled successfully, 105 × out/index.html, 0 error lines** ·
+  prettier clean on every file touched this run · provenance greps
+  `colorlib`/`alex rivera`/`alexrivera` over `apps/arlo` (excl.
+  node_modules/out/.next) → 0, no bad filenames.
+- Note: repo-wide `npx prettier --check .` reports 32 pre-existing
+  files (canter, drift, furhaven, houndly, orbit, pawstay, tears, vetly,
+  docs/, old specs, packages/ui) that fail at HEAD without any change
+  from this run (`packages/ui/src/Badge.test.tsx` is byte-identical to
+  bootstrap commit `bb755c9`); not touched here — prettier is not one of
+  the four gates.
 
 Iteration 104 — `keynote` (2026-12-16), all run for real:
 
@@ -5557,9 +5632,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Ai Summit → `keynote`
-2. Alex Rivera → `arlo`
-3. Apiforge → `endpoint`
+1. Apiforge → `endpoint`
+2. Atelier → `forma`
+3. Barberkraft → `fade`
 
 ## Open decisions
 

@@ -57,8 +57,10 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 104 / 2928 marked in `TEMPLATES.md` (230 checked lines — `Ai Summit`
+- **Checklist:** 105 / 2928 marked in `TEMPLATES.md` (233 checked lines — `Ai Summit`
   is listed in the Astro, Event and Tailwind Css categories,
+  `Alex Rivera`
+  is listed in the Astro, Portfolio and Tailwind Css categories,
   `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
