@@ -5,20 +5,125 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 96
-- **Current template:** `tessera` — DONE (Mosaic / architecture firm,
-  React reference `/root/free-react-templates/apps/tessera`), spec at
-  `openspec/specs/template-tessera/spec.md`, all three `Mosaic`
-  `TEMPLATES.md` lines flipped `[x]`.
+- **Iteration:** 97
+- **Current template:** `chisel` — DONE (Reshape / architecture firm,
+  React reference `/root/free-react-templates/apps/chisel`), spec at
+  `openspec/specs/template-chisel/spec.md`, both `Reshape`
+  `TEMPLATES.md` lines (Architects, Interior Design) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 96):** see below
+- **Last gates (iteration 97):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Reshape → `chisel`) and implement it spec-first,
+  (Sparsh → `pinnacle`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 97 — `chisel` (2026-12-16), all run for real:
+
+- Claim commit `bc09fc2` (both `Reshape` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-chisel/spec.md` — 17 requirements / 22
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu, Hero incl. image, Stats, About, Services, Portfolio incl.
+  slider advance + wrap-around, Testimonials, Blog incl. meta, Footer
+  incl. socials + contact, Document metadata, Google Fonts, Page
+  composition incl. section order + anchor sweep, Accessibility,
+  Component Dock attribution, no source-site references), 17-item
+  checklist fully checked; then 11 test files; then the section-for-section
+  port from the React twin `apps/chisel`: transparent navbar
+  (`Chisel` wordmark with the blue dot → `#home`, Home / About us /
+  Our services / Portfolio / Contact us, `Dark mode` toggle with unmount
+  cleanup, full-screen mobile menu) → `#home` full-viewport split hero
+  (eyebrow "Separated they live in…", h1 "We are Chisel, and we shape
+  buildings.", "About us" ButtonLink → `#about` + black "Our services"
+  button → `#services`, `chisel-hero` photo) → dark stats band
+  (`bg-charcoal`: 1087 / 57 / 670 / 900 with the four labels) → `#about`
+  (photo left, "About us" eyebrow, "Chisel shapes buildings from concept
+  to completion.", two Little Blind Text paragraphs, "About us" link) →
+  `#services` paper band ("OUR SERVICES" eyebrow + "Far far away…"
+  intro, 6 cards Construction Consultation / House Renovation / Planning
+  / Interior Design / Architecture / Installation Works — HardHat,
+  Wrench, DraftingCompass, PencilRuler, Building2, Ruler in blue
+  circles, "Learn more") → `#portfolio` slider (`chisel-project-1..4`,
+  Project Title One..Four + Duden copy + "See Case Study", prev/next
+  with wrap-around) → id-less testimonial band (avatar `chisel-client`,
+  blockquote, "James Anderson") → `#blog` "Blog Posts" (4 cards
+  `chisel-blog-1..4`, "Separated they live in" + "Aug 4, 2020 by Admin
+  in Architect") → charcoal `#222` footer `id="contact"` (Home /
+  Practice Area / Services link columns incl. Component Dock entries,
+  Contact address/phone/email, Facebook / X / Instagram / LinkedIn
+  blue circles → `#contact`, black copyright bar © 2026 Chisel +
+  Component Dock credit). Tokens from the twin: brand `#0779e4`,
+  brand-dark `#0883f7`, ink `#000000`, mist `#6c757d`, paper `#f8f9fa`,
+  charcoal `#222222` + `--color-primary-*` scale (500 = brand blue);
+  Mulish 300–900 via `<link>` in the root layout; title via
+  `metadata`; `'use client'` on Navbar and Portfolio only;
+  `ButtonLink` from `@free-nextjs-templates/ui`.
+- `bash scripts/verify-app.sh chisel` → `==> OK: chisel passed the
+per-app gate`, green on run 1:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/chisel` (coverage gate) → **11 test files,
+    28/28 passed**; coverage **100%** statements 51/51, branches 5/5,
+    functions 32/32, lines 48/48 ("No files with missing coverage",
+    12 files fully covered)
+  - `next build` (chisel) → exit 0, `apps/chisel/out/index.html` with
+    the title "Chisel — Architecture Template", the componentdock.com
+    footer credit ×1, the Mulish stylesheet
+    (`Mulish:wght@300;400;500;600;700;800;900` + `display=swap`,
+    grep-verified); `grep -ci colorlib` → 0; picsum seeds in the export
+    are 8 unique `chisel-*` (hero, about, client, project-1, blog-1..4 —
+    `chisel-project-2..4` render only behind the client-side slider
+    state, so they are absent from the static HTML; the app's full seed
+    family is 11)
+- Full repo `npx vitest run --coverage` → exit 0: **984 files,
+  2170/2170 passed**, coverage **100%** (statements 4645/4645,
+  branches 1011/1011, functions 2703/2703, lines 4444/4444; "No files
+  with missing coverage", 1056 files fully covered, 1 empty file
+  skipped), `VITEST_EXIT=0` (614s, background job)
+- `npx openspec validate --specs` → **97 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → **BUILD_EXIT=0, 97 × out/index.html, 97 ×
+  "Compiled successfully"** (0 errors) — background job; no
+  build-regenerated `next-env.d.ts` drift in other apps this run
+- `npx prettier --check` on `apps/chisel` + spec + README + TEMPLATES +
+  PIPELINE → clean (spec and app files formatted with `--write` before
+  the gate)
+- Provenance: `grep -ri -l -e colorlib -e "wp/template" apps/chisel`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files;
+  `grep -rniw reshape` over the app → 0; no `*colorlib*`/`*reshape*`
+  filenames; export → 0.
+- Note: TEMPLATES.md shows **210 checked lines / 97 unique, 0 `[~]`,
+  2718 `[ ]`, total 2928** (`Reshape` appears in 2 categories:
+  Architects, Interior Design — README's multi-category clause gained
+  the `Reshape` clause (all 59 checked multi-category names verified
+  present), the status line moved to 99 / 2928, the checklist's
+  app-name list gained `chisel`, and the ported-apps list gained
+  `apps/chisel` (iteration 97)). (README's "marked" number keeps the
+  file's established +2 convention vs. my measured unique count — same
+  offset as iterations 93–96.)
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Portfolio — slider state); Hero, Stats,
+  About, Services, Testimonials, Blog, Footer, BrandIcon, page and
+  layout are server components. Mulish 300–900 loads from Google Fonts
+  via `<link>` tags in `layout.tsx`'s `<head>` (verified in
+  `out/index.html`); `next/font` avoided because its bundler-only loader
+  does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home` on the hero,
+  `#about`, `#services`, `#portfolio`, `#blog` on the sections,
+  `#contact` on the footer) resolves; the page test's sweep asserts it.
+  Section ids in main: home, null (stats), about, services, portfolio,
+  null (testimonials), blog. Headings: 1 level-1 (hero), 4 level-2
+  (About, Services, Portfolio, Blog), 16 level-3 (6 services + 1
+  portfolio card + 4 blog posts + 5 footer columns incl. "Connect") —
+  asserted in `page.test.tsx`.
+- Deviations (documented in spec): metadata description says "built
+  with Next.js"; no deploy target line (React spec's `homepage`
+  omitted — open decision in this file).
 
 Iteration 96 — `tessera` (2026-12-16), all run for real:
 
