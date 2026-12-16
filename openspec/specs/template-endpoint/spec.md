@@ -6,7 +6,8 @@ Endpoint is a single-page API platform landing template in the
 free-nextjs-templates monorepo. It is an original Next.js recreation of the
 ColorLib free "Apiforge" website template design (see TEMPLATES.md), built
 under a different name with the monorepo stack: Next.js App Router + React 19
-+ Tailwind CSS 4 + TypeScript, statically exported.
+
+- Tailwind CSS 4 + TypeScript, statically exported.
 
 ## Design reference (replication findings)
 
@@ -56,11 +57,11 @@ spec (`_astro/Base.mMnpPx9A.css`, 69,535 B, sha256 `f103be96fd37…`).
 CSS values are canonical over any screenshot sample.
 
 - `@theme` orange accent scale: `#fff7ed 50 / #ffedd5 100 / #fed7aa 200 /
-  #fdba74 300 / #fb923c 400 / #f97316 500 / #ea580c 600 / #c2410c 700 /
-  #9a3412 800 / #7c2d12 900` — used as `primary-*` utilities.
+#fdba74 300 / #fb923c 400 / #f97316 500 / #ea580c 600 / #c2410c 700 /
+#9a3412 800 / #7c2d12 900` — used as `primary-*` utilities.
 - Named surfaces: `--color-paper: #f9fafb`, `--color-ink: #111827`,
   `--color-body: #6b7280`, `--color-muted: #9ca3af`, `--color-night:
-  #030712`, `--color-carbon: #111827`, `--color-slate: #1f2937`.
+#030712`, `--color-carbon: #111827`, `--color-slate: #1f2937`.
 - `--font-sans: 'Outfit'`, mono stack for terminal code.
 - Radii: `rounded-xl` cards, `rounded-2xl` panels, `rounded-full` pills.
 

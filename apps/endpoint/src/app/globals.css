@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>) — Tailwind v4 default is
+   prefers-color-scheme; the app toggles a .dark class instead. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Endpoint brand palette — orange accent scale (Tailwind orange
+     family): #fff7ed 50 / #ffedd5 100 / #fed7aa 200 / #fdba74 300 /
+     #fb923c 400 / #f97316 500 / #ea580c 600 / #c2410c 700 / #9a3412 800
+     / #7c2d12 900. */
+  --color-primary-50: #fff7ed;
+  --color-primary-100: #ffedd5;
+  --color-primary-200: #fed7aa;
+  --color-primary-300: #fdba74;
+  --color-primary-400: #fb923c;
+  --color-primary-500: #f97316;
+  --color-primary-600: #ea580c;
+  --color-primary-700: #c2410c;
+  --color-primary-800: #9a3412;
+  --color-primary-900: #7c2d12;
+
+  /* Named surfaces + text: light paper/ink, dark night/carbon/slate. */
+  --color-paper: #f9fafb;
+  --color-ink: #111827;
+  --color-body: #6b7280;
+  --color-muted: #9ca3af;
+  --color-night: #030712;
+  --color-carbon: #111827;
+  --color-slate: #1f2937;
+
+  /* Outfit (Google Fonts <link> in the root layout) + mono stack for
+     the terminal code. */
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
