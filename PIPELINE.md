@@ -5,21 +5,103 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 94
-- **Current template:** `cantilever` — DONE (Maxitechture / architecture
-  landing, React reference `/root/free-react-templates/apps/cantilever`),
-  spec at `openspec/specs/template-cantilever/spec.md`, all three
-  `Maxitechture` `TEMPLATES.md` lines (Architects, Business, Landing Page)
-  flipped `[x]`.
+- **Iteration:** 95
+- **Current template:** `trellis` — DONE (Monarch / architecture portfolio,
+  React reference `/root/free-react-templates/apps/trellis`), spec at
+  `openspec/specs/template-trellis/spec.md`, the single `Monarch`
+  `TEMPLATES.md` line flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 94):** see below
+- **Last gates (iteration 95):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Monarch → `trellis`) and implement it spec-first,
+  (Mosaic → `tessera`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 95 — `trellis` (2026-12-16), all run for real:
+
+- Claim commit `aff48fe` (the single `Monarch` `TEMPLATES.md` line
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-trellis/spec.md` — 9 requirements / 13
+  `#### Scenario:` blocks (Brand header, Navbar incl. dark-toggle
+  unmount cleanup + mobile menu close-on-link, Portfolio incl. seed
+  family + labelled links, Footer incl. socials + three columns +
+  copyright, Document metadata, Page composition incl. landmarks +
+  section order + anchor sweep, Component Dock attribution, no
+  source-site references), 14-item checklist fully checked; then 5
+  test files; then the section-for-section port from the React twin
+  `apps/trellis`: brand header (compass badge + "Trellis" → `#home` +
+  "Architecture Agency" tagline) → sticky dark navbar (six links Home
+  / About / Services / Portfolio / Blog / Contact, lime-outlined
+  `Dark mode` toggle with unmount cleanup, full-screen mobile menu) →
+  `#portfolio` 12-card grid (`trellis-1`…`trellis-12` seeded photos,
+  220px cards, hover dims photo + reveals 50px search circle →
+  `#portfolio`) → white footer `id="contact"` (Trellis h2 + lorem
+  blurb, "Connect with us" X/Facebook/Instagram inline-SVG chips →
+  `#home`, Navigation / Press / Legal columns, charcoal copyright bar
+  © 2026 Trellis + Component Dock credit). Tokens from the twin:
+  brand sage `#8db1ab`, hover `#7b9c96`, ink `#212529`, mist `#6c757d`,
+  paper `#f8f9fa`, charcoal `#141b25` + `--color-primary-*` scale;
+  Bootstrap system sans stack via `--font-sans`/`--font-display` (no
+  Google Fonts link — the original loads no webfont); title via
+  `metadata`; `'use client'` on Navbar only; `cn` from
+  `@free-nextjs-templates/ui`.
+- `bash scripts/verify-app.sh trellis` → `==> OK: trellis passed the
+per-app gate`, green on run 2 (run 1 failed one of my own page tests —
+  `getAllByRole('heading', { level: 1 })` throws on zero matches;
+  fixed at root cause to `queryAllByRole` for the documented "no h1"
+  assertion):
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/trellis` (coverage gate) → **5 test files,
+    16/16 passed**; coverage **100%** statements 34/34, branches 5/5,
+    functions 21/21, lines 32/32 ("No files with missing coverage",
+    6 files fully covered)
+  - `next build` (trellis) → exit 0, `apps/trellis/out/index.html`
+    with the title "Trellis — Architecture Template", the
+    componentdock.com footer credit ×1, `grep -c fonts.googleapis` → 0
+    (system stack, by design), `grep -ci colorlib` → 0; picsum seeds in
+    the export are exactly `trellis-1`…`trellis-12` (12 unique)
+- Full repo `npx tsc --noEmit` + `npx eslint .` → exit 0, 0 errors
+  (run inside the per-app gate)
+- Full repo `npx vitest run --coverage` → exit 0: **959 files,
+  2113/2113 passed**, coverage **100%** (statements 4499/4499,
+  branches 989/989, functions 2618/2618, lines 4309/4309; "No files
+  with missing coverage", 1029 files fully covered, 1 empty file
+  skipped), `VITEST_EXIT=0`
+- `npx openspec validate --specs` → **95 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → **BUILD_EXIT=0, 95 × out/index.html, 95 ×
+  Compiled successfully** (0 errors)
+- `npx prettier --check` on `apps/trellis` + spec → clean (all files
+  formatted before the gate)
+- Provenance: `grep -ri -l -e colorlib -e "wp/template" apps/trellis`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files; no
+  `*colorlib*`/`*monarch*` filenames; export → 0.
+- Note: TEMPLATES.md shows **205 checked lines / 97 unique templates,
+  0 `[~]`, 2723 `[ ]`, total 2928** (`Monarch` appears in one category
+  only — no README multi-category clause change; the status line moved
+  to 97 / 2928, the checklist's app-name list gained `trellis`, and the
+  ported-apps list gained `apps/trellis` (iteration 95)).
+- Note: one component is `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu); Portfolio, Footer, BrandIcon, page
+  and layout are server components. No Google Fonts `<link>` — the
+  reference uses the Bootstrap system sans stack, carried as
+  `--font-sans`/`--font-display` in `globals.css` (asserted in
+  `layout.test.tsx`).
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: the reference page has no h1 — headings are h2 (sr-only
+  "Portfolio" + footer "Trellis") and h3 ("Connect with us" +
+  "Navigation"); the page test asserts the counts and documents this.
+- Note: no anchor delta — every `#`-anchor (`#home` on the header,
+  `#portfolio` on the section, `#contact` on the footer) resolves; the
+  page test's sweep asserts it.
+- Deviations (documented in spec): metadata description says "built
+  with Next.js"; no deploy target line (React spec's `homepage`
+  omitted — open decision in this file).
 
 Iteration 94 — `cantilever` (2026-12-16), all run for real:
 
