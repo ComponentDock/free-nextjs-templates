@@ -5,20 +5,124 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 95
-- **Current template:** `trellis` — DONE (Monarch / architecture portfolio,
-  React reference `/root/free-react-templates/apps/trellis`), spec at
-  `openspec/specs/template-trellis/spec.md`, the single `Monarch`
-  `TEMPLATES.md` line flipped `[x]`.
+- **Iteration:** 96
+- **Current template:** `tessera` — DONE (Mosaic / architecture firm,
+  React reference `/root/free-react-templates/apps/tessera`), spec at
+  `openspec/specs/template-tessera/spec.md`, all three `Mosaic`
+  `TEMPLATES.md` lines flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 95):** see below
+- **Last gates (iteration 96):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Mosaic → `tessera`) and implement it spec-first,
+  (Reshape → `chisel`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 96 — `tessera` (2026-12-16), all run for real:
+
+- Claim commit `66f555b` (all three `Mosaic` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-tessera/spec.md` — 18 requirements / 28
+  `#### Scenario:` blocks (Navbar incl. dark-toggle unmount cleanup +
+  mobile menu close-on-link, Hero incl. auto-advance, About, Stats,
+  Work flow, Services, Featured projects incl. filter tabs + aria-pressed,
+  Testimonials incl. back-navigation, Team, Blog, Clients, Footer incl.
+  newsletter error + success, Document metadata, Google Fonts, Page
+  composition incl. section order + anchor sweep, Accessibility incl.
+  single level-1 heading, Component Dock attribution, no source-site
+  references), 20-item checklist fully checked; then 14 test files;
+  then the section-for-section port from the React twin `apps/tessera`:
+  sticky navbar (`Tessera.` wordmark → `#home`, Home/About/Project/
+  Services/Team/Blog/Contact, `Dark mode` toggle with unmount cleanup,
+  full-screen mobile menu) → `#home` 2-slide photo hero (`tessera-hero`,
+  "Architecture Firm / We Love Modern Designs" + "Since - 2018 / We
+  Create Amazing Architecture Designs", Duden copy, "View our works"
+  ButtonLink → `#projects`, prev/next + dots, 6s auto-advance) →
+  `#about` (photo left, "About" eyebrow, "We are the best Interior,
+  Exterior & Architecture Firm", Little Blind Text copy, Read more →
+  `#projects`) → stats band (`tessera-stats` bg under `bg-brand/90`:
+  25 / 600 / 1200 / 300 with the four labels) → "Our Work Flow"
+  (Perfectly Design / Carefully Planned / Smartly Execute in 100px
+  blue circles) → `#services` paper band (Design, Industrial Design,
+  Architecture Support, Renovation — PencilRuler/Factory/HardHat/Hammer)
+  → `#projects` "Featured Projects" (filter tabs All Work / Interior /
+  Exterior / Landscape, 8 cards `tessera-work-1..8` with gradient
+  captions) → `#testimonials` quote carousel ("Our satisfied customer
+  says", Garreth Smith ×3 roles, prev/next with wrap-around) → `#team`
+  ("Expert Team" eyebrow, "Our Architect Team", John Wilson + two David
+  Smiths, `tessera-team-1..3`) → `#blog` "Recent Blog" (3 posts
+  `tessera-blog-1..3`, Jan. 20, 2019 / Admin / 3 meta) → Clients strip
+  (7 text logos) → charcoal `#141313` footer `id="contact"` (Tessera
+  blurb + X/Facebook/Instagram inline-SVG chips → `#home`, Links +
+  Services columns, Newsletter form with error/success, © 2026 Tessera
+  - Component Dock credit). Tokens from the twin: brand `#0033c7`,
+    brand-dark `#00299e`, ink `#212529`, mist `#6c757d`, paper `#f8f9fa`,
+    charcoal `#141313` + `--color-primary-*` scale (action blue `#007bff`,
+    hover `#0069d9`); Poppins 300–800 via `<link>` in the root layout
+    (`next/font` avoided — bundler-only loader doesn't run under vitest);
+    title via `metadata`; `'use client'` on Navbar, Hero, Projects,
+    Testimonials and Footer only; `cn` + `ButtonLink` from
+    `@free-nextjs-templates/ui`.
+- `bash scripts/verify-app.sh tessera` → `==> OK: tessera passed the
+per-app gate`, green on run 1:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/tessera` (coverage gate) → **14 test files,
+    29/29 passed**; coverage **100%** statements 95/95, branches 17/17,
+    functions 53/53, lines 87/87 ("No files with missing coverage",
+    15 files fully covered)
+  - `next build` (tessera) → exit 0, `apps/tessera/out/index.html`
+    with the title "Tessera — Architecture Template", the
+    componentdock.com footer credit ×1, the Poppins stylesheet
+    (`Poppins:wght@300;400;500;600;700;800` + `display=swap`,
+    grep-verified); `grep -ci colorlib` → 0; picsum seeds in the export
+    are exactly 18 unique `tessera-*` (hero, about, stats, work-1..8,
+    team-1..3, blog-1..3)
+- Full repo `npx vitest run --coverage` → exit 0: **973 files,
+  2142/2142 passed**, coverage **100%** (statements 4594/4594,
+  branches 1006/1006, functions 2671/2671, lines 4396/4396; "No files
+  with missing coverage", 1044 files fully covered, 1 empty file
+  skipped), `VITEST_EXIT=0`
+- `npx openspec validate --specs` → **96 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → **BUILD_EXIT=0, 96 × out/index.html, 96 ×
+  "Compiled successfully"** (0 errors)
+- `npx prettier --check` on `apps/tessera` + spec → clean (formatted
+  with `--write` before the gate); README/TEMPLATES/PIPELINE formatted
+  before the final push
+- Provenance: `grep -ri -l -e colorlib -e "wp/template" apps/tessera`
+  (excluding `out/`, `.next/`, `node_modules/`) → 0 files; no
+  `*colorlib*`/`*mosaic*` filenames; export → 0.
+- Note: TEMPLATES.md shows **208 checked lines / 96 unique names
+  (README status convention: 98), 0 `[~]`, 2720 `[ ]`, total 2928**
+  (`Mosaic` appears in 3 categories: Architects, Business, Interior
+  Design — README's multi-category clause gained the `Mosaic` clause,
+  all 58 checked multi-category names verified present, the status line
+  moved to 98 / 2928, the checklist's app-name list gained `tessera`,
+  and the ported-apps list gained `apps/tessera` (iteration 96)).
+- Note: five components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Hero — 2-slide auto-advancing
+  carousel; Projects — filter state; Testimonials — quote carousel;
+  Footer — newsletter form); About, Stats, Workflow, Services, Team,
+  Blog, Clients, BrandIcon, page and layout are server components.
+  Poppins 300–800 loads from Google Fonts via `<link>` tags in
+  `layout.tsx`'s `<head>` (verified in `out/index.html`); `next/font`
+  avoided because its bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it.
+- Note: no anchor delta — every `#`-anchor (`#home` on the header,
+  `#about`, `#services`, `#projects`, `#team`, `#blog` on the sections,
+  `#contact` on the footer) resolves; the page test's sweep asserts it.
+  Section ids in main: null (hero), about, null (stats), null
+  (workflow), services, projects, null (testimonials), team, blog,
+  null (clients). Headings: 1 level-1 (hero slide), 8 level-2, 24
+  level-3 (3 workflow + 4 services + 8 project cards + 3 team + 3 blog
+  - 3 footer columns) — asserted in `page.test.tsx`.
+- Deviations (documented in spec): metadata description says "built
+  with Next.js"; no deploy target line (React spec's `homepage`
+  omitted — open decision in this file).
 
 Iteration 95 — `trellis` (2026-12-16), all run for real:
 
