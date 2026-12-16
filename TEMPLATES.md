@@ -128,7 +128,7 @@
 
 ## Astro (48)
 
-- [~] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
+- [x] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
 - [ ] **Agentforge** — [colorlib](https://colorlib.com/wp/template/agentforge/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/agentforge-template-1771944000058.jpg) · [react demo](https://componentdock-demo-cortex.surge.sh)
 - [ ] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
 - [ ] **Alex Rivera** — [colorlib](https://colorlib.com/wp/template/alex-rivera/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/alexrivera-template-1771943723675.jpg) · [react demo](https://componentdock-demo-arlo.surge.sh)
@@ -1701,7 +1701,7 @@
 - [ ] **Academia** — [colorlib](https://colorlib.com/wp/template/academia/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academia-free-template.jpg) · [react demo](https://componentdock-demo-learnly.surge.sh)
 - [ ] **Academica** — [colorlib](https://colorlib.com/wp/template/academica/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academica-free-template.jpg) · [react demo](https://componentdock-demo-lectio.surge.sh)
 - [ ] **Academics** — [colorlib](https://colorlib.com/wp/template/academics/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academics-free-template.jpeg) · [react demo](https://componentdock-demo-learnly.surge.sh)
-- [~] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
+- [x] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
 - [ ] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
 - [ ] **Cairn** — [colorlib](https://colorlib.com/wp/template/cairn/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/cairn-template.jpg) · [react demo](https://componentdock-demo-chalkline.surge.sh)
 - [ ] **Clever** — [colorlib](https://colorlib.com/wp/template/clever/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/clever-free-template.jpg) · [react demo](https://componentdock-demo-learnwise.surge.sh)
@@ -2980,7 +2980,7 @@
 
 ## Tailwind Css (48)
 
-- [~] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
+- [x] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
 - [ ] **Agentforge** — [colorlib](https://colorlib.com/wp/template/agentforge/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/agentforge-template-1771944000058.jpg) · [react demo](https://componentdock-demo-cortex.surge.sh)
 - [ ] **Ai Summit** — [colorlib](https://colorlib.com/wp/template/ai-summit/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aisummit-template-1770211095695.jpg) · [react demo](https://componentdock-demo-keynote.surge.sh)
 - [ ] **Alex Rivera** — [colorlib](https://colorlib.com/wp/template/alex-rivera/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/alexrivera-template-1771943723675.jpg) · [react demo](https://componentdock-demo-arlo.surge.sh)

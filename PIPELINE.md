@@ -5,22 +5,136 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 101
-- **Current template:** `rafter` — DONE (Woodrox / architecture & furniture
-  landing page: sticky navbar with dark toggle, photo hero, furniture
-  grid, project gallery, six feature cards, blog cards, charcoal footer,
-  React reference `/root/free-react-templates/apps/rafter`), spec at
-  `openspec/specs/template-rafter/spec.md`, both `Woodrox`
-  `TEMPLATES.md` lines (Architects, Interior Design) flipped `[x]`.
+- **Iteration:** 102
+- **Current template:** `schola` — DONE (Academix / education & e-learning
+  landing page: gradient navbar with dark toggle + mobile menu, hero with
+  course-card visual and stats strip, category tiles, featured courses,
+  feature tiles, instructor cards, testimonials, pricing with billing
+  toggle, gradient CTA band, footer with Component Dock credit, React
+  reference `/root/free-react-templates/apps/schola`), spec at
+  `openspec/specs/template-schola/spec.md`, all three `Academix`
+  `TEMPLATES.md` lines (Astro, Education, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 101):** see below
+- **Last gates (iteration 102):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Academix → `schola`) and implement it spec-first,
+  (Agentforge → `cortex`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 102 — `schola` (2026-12-16), all run for real:
+
+- Claim commit `e7d6e20` (all three `Academix` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-schola/spec.md` — **14 requirements / 23
+  `#### Scenario:` blocks / 14-item checklist, all checked** (Navbar incl.
+  Sign in → `#login` + Get Started → `#signup` + dark-toggle unmount
+  cleanup + mobile menu, Hero incl. badge + stats strip, Categories incl.
+  8 tiles → `#courses`, Featured courses incl. 5 cards, Features, Instructors
+  incl. 5 cards, Testimonials incl. 4 quotes, Pricing incl. `role="switch"`
+  billing toggle both directions, CTA band incl. trust bullets, Footer incl.
+  4 columns + socials, Page composition incl. landmarks + section ids
+  `home, categories, courses, null, instructors, null, pricing, null` +
+  heading counts 1/7/32 + anchor sweep with the dangling set exactly
+  `about, login, signup`, Document metadata + DM Sans/Space Grotesk fonts,
+  Component Dock attribution, no source-site references with a
+  source-template-name clause); spec commit `35cbbfa` (openspec validate
+  **102 passed, 0 failed**); then 12 test files; then the section-for-
+  section port from the React twin `apps/schola`: sticky navbar (gradient
+  logo tile + "Schola" → `#home`, links Courses / Categories / Instructors /
+  Pricing / About, "Sign in" → `#login`, gradient "Get Started" → `#signup`,
+  dark-mode toggle starting light with unmount cleanup, hamburger → mobile
+  menu with `aria-expanded`) → `#home` hero ("New: AI & Machine Learning
+  Track" badge, level-1 "Forge Your Future with Expert-Led Courses", blurb,
+  glow "Browse Courses" → `#courses` + outline "View Pricing" → `#pricing`,
+  course-card visual with Bestseller / 42 hours chips + skill-progress bar,
+  stats strip 100K+ / 500+ / 95% / 4.9) → `#categories` ("Browse by
+  Category", 8 colored lucide tiles → `#courses`) → `#courses` ("Featured
+  Courses" + "View All Courses", 5 cards `schola-ml/ux/react/aws/python`
+  with Bestseller/Sale badges, level chip, category, title, instructor,
+  rating, price) → id-less features band ("Everything You Need to Succeed",
+  6 tiles: Expert-Led Content / Hands-On Projects / Learn at Your Pace /
+  Career Support / Community Access / Certificates) → `#instructors`
+  ("Learn from Industry Leaders", 5 cards `schola-maya/marcus/elena/james/
+priya` with role, rating, course count) → id-less testimonials band
+  ("What Our Learners Say", 4 quotes David Park / Sophie Williams / Ahmed
+  Hassan / Rachel Kim with 5-star rows) → `#pricing` ("Choose Your
+  Learning Path", Monthly/Yearly switch with "Save 25%" pill, Explorer
+  $0 / Professional $39 "Most Popular" / Enterprise $79, yearly $348/$708
+  - "Billed annually", 30-day money-back note) → id-less gradient CTA band
+    ("Ready to Start Your Learning Journey?", white "Get Started Free" →
+    `#signup` + outline "Browse Courses" → `#courses`, three trust bullets)
+    → footer (gradient logo tile + "Schola" → `#home`, blurb, X / LinkedIn /
+    YouTube / Instagram inline-SVG BrandIcon, 4 columns Categories / Company /
+    Support / Legal → `#home`, © year Schola + Component Dock credit). Tokens
+    from the twin: primary teal scale (500 `#008574`), accent orange scale
+    (500 `#e65f2a`), ink `#111827`, `bg-gray-100/50` bands + `dark:` variant
+    (`@custom-variant dark`), `card-hover` + `btn-glow` utilities; DM Sans
+    400–700 + Space Grotesk 500–700 via `<link>`; `metadata` title; `'use
+client'` on Navbar + Pricing only; `ButtonLink` + `cn` from
+    `@free-nextjs-templates/ui`.
+- One documented anchor decision: the reference keeps `#about`, `#login`
+  and `#signup` hrefs without in-page targets (they are separate pages in
+  the source design) — this port does NOT invent ids or re-point hrefs; the
+  page test's sweep asserts the dangling set is exactly
+  `['about','login','signup']`, so any new untargeted anchor fails.
+- `bash scripts/verify-app.sh schola` → `==> OK: schola passed the
+per-app gate`, green on run 1:
+  - `npx tsc --noEmit` → exit 0, 0 errors (repo-wide)
+  - `npx eslint .` → exit 0, 0 errors (repo-wide)
+  - `npx vitest run apps/schola` (coverage gate) → **12 test files,
+    34/34 passed**; coverage **100%** statements 62/62, branches 34/34,
+    functions 40/40, lines 59/59 ("No files with missing coverage",
+    13 files fully covered)
+  - `next build` (schola) → exit 0, `apps/schola/out/index.html` with the
+    title "Schola — Education Landing Template", the componentdock.com
+    footer credit ×1, `DM+Sans:wght@400;500;600;700` +
+    `Space+Grotesk:wght@500;600;700` + `display=swap` grep-verified;
+    `grep -ci colorlib` → 0, `grep -ci academix` → 0; picsum seeds in the
+    export are exactly the 16 `schola-*` family members (course,
+    instructor, ml/ux/react/aws/python, maya/marcus/elena/james/priya,
+    david/sophie/ahmed/rachel — nothing hidden behind client state)
+- Full repo `npx vitest run --coverage` → exit 0: **1040 files,
+  2318/2318 passed**, coverage **100%** (statements 4912/4912, branches
+  1105/1105, functions 2871/2871, lines 4696/4696; "No files with missing
+  coverage", 1115 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (828s)
+- `npx openspec validate --specs` → **102 passed, 0 failed** (+1 new
+  spec)
+- Full `npm run build` → `BUILD_EXIT=0`, **102 × "Compiled successfully",
+  102 × `apps/*/out/index.html`**, 0 error lines
+- `npx prettier --check` on `apps/schola` + spec + README + TEMPLATES +
+  PIPELINE → clean (app + spec formatted with `--write` before the gates)
+- Provenance: `grep -rni -e colorlib -e academix -e "wp/template"
+apps/schola` (excluding `node_modules/`, `.next/`, `out/`) → 0 matches;
+  no `*colorlib*`/`*academix*` filenames; export → 0 for both.
+- Note: TEMPLATES.md shows **224 checked lines / 102 unique names,
+  0 `[~]`, 2704 `[ ]`, total 2928** (`Academix` appears in 3 categories:
+  Astro, Education, Tailwind Css — README's multi-category clause gained
+  the `Academix` clause, the status line moved to 102 / 2928, the
+  checklist's app-name list gained `schola`, and the ported-apps list
+  gained `apps/schola` (iteration 102)). (README's "marked" number equals
+  the measured unique count since the iteration-101 −2 correction.)
+- Note: two components are `'use client'` (Navbar — dark toggle with
+  unmount cleanup + mobile menu; Pricing — billing toggle); Hero,
+  Categories, Courses, Features, Instructors, Testimonials, CtaBand,
+  Footer, BrandIcon, page and layout are server components. DM Sans +
+  Space Grotesk load from Google Fonts via `<link>` tags in `layout.tsx`'s
+  `<head>` (verified in `out/index.html`); `next/font` avoided because its
+  bundler-only loader does not run under vitest.
+- Note: the React app's `document.title` `useEffect` is replaced by the
+  App Router `metadata` export; `layout.test.tsx` asserts it. The page
+  starts in light mode (`useState(false)` in Navbar, matching the
+  reference) and the Navbar unmount removes the `.dark` class (tested).
+- Note: section ids in main: home, categories, courses, null (features),
+  instructors, null (testimonials), pricing, null (CTA band); the footer
+  carries no id. Headings: 1 level-1, 7 level-2, 32 level-3 (1 hero card +
+  8 categories + 5 courses + 6 features + 5 instructors + 3 plans + 4
+  footer columns) — asserted in `page.test.tsx`.
+- Note: no copy deltas vs. the React twin; plain `<img>` elements carry
+  the seeded picsum placeholders (static export, no `next/image` config).
 
 Iteration 101 — `rafter` (2026-12-16), all run for real:
 
@@ -5222,9 +5336,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Academix → `schola`
-2. Agentforge → `cortex`
-3. Ai Summit → `keynote`
+1. Agentforge → `cortex`
+2. Ai Summit → `keynote`
+3. Alex Rivera → `arlo`
 
 ## Open decisions
 
