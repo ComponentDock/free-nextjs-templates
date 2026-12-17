@@ -5,33 +5,105 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 110
-- **Current template:** `dentora` — DONE (Brightsmile / dental clinic
-  landing: sticky navbar with "Book Appointment" pill + dark toggle, hero
-  with "Now Accepting New Patients" badge + 4-stat dl + seeded office
-  photo, id-less 4-metric stats strip, 6-card services grid, 3-dentist
-  team with seeded portraits, 4-card why-us band, before/after results
-  gallery (2 treatments × Before/After), 6-review testimonial carousel
-  with prev/next wrap-around + 6 dots + 5-star rows, 6-plan insurance
-  grid, id-less teal emergency CTA ("Call Now" `tel:` + "Book Online"),
-  5-question FAQ accordion (closed initially, single-open),
-  "Schedule Your Visit" booking form (6 fields, 4 `role="alert"`
+- **Iteration:** 111
+- **Current template:** `parapet` — DONE (Buildcraft / construction
+  company landing: sticky navbar with HardHat-tile "Parapet", 5 anchor
+  links, "Get a Quote" pill + light-default dark toggle with unmount
+  cleanup, hero on a seeded construction photo with `gray-900/80`
+  overlay ("Trusted by 500+ clients since 1998" badge, level-1
+  "Building Tomorrow's Landmarks", 2 CTAs, 4-stat dl), id-less 4-metric
+  stats strip, 6-card services grid, 4-card projects portfolio (year ·
+  type badge + location), before/after results gallery (2 treatments ×
+  Before/After), 4-step numbered process, about band with 4-stat grid,
+  6-review testimonial carousel (prev/next wrap-around + 6 dots +
+  5-star rows), "Request a Free Quote" form (5 fields, 4 `role="alert"`
   validation errors → `role="status"` confirmation) + 4 info cards,
-  dark 4-column footer (Services / Patient Info / Clinic / Contact Us +
-  Facebook / Instagram / X inline-SVG socials, © 2026 Dentora +
-  Component Dock credit), Plus Jakarta Sans via `<link>`, React
-  reference `/root/free-react-templates/apps/dentora`), spec at
-  `openspec/specs/template-dentora/spec.md`, all three `Brightsmile`
-  `TEMPLATES.md` lines (Astro, Dentist, Tailwind Css) flipped `[x]`.
+  5-question FAQ accordion (closed initially, single-open), id-less
+  amber gradient CTA ("Get Free Estimate" + "Call Us Now" `tel:`),
+  dark footer (brand blurb, LinkedIn / X / Facebook
+  inline-SVG socials, Services / Company / Support columns, © 2026
+  Parapet + Component Dock credit), Outfit via `<link>`, React
+  reference `/root/free-react-templates/apps/parapet`), spec at
+  `openspec/specs/template-parapet/spec.md`, all three `Buildcraft`
+  `TEMPLATES.md` lines (Astro, Construction, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 110):** see below
+- **Last gates (iteration 111):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Buildcraft → `parapet`) and implement it spec-first,
+  (Cloudnest → `stratos`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 111 — `parapet` (2026-12-17), all run for real:
+
+- Claim commit `8a35544` (all three `Buildcraft` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-parapet/spec.md` — **17 requirements / 25
+  `#### Scenario:` blocks / 19-item checklist, all checked** (Navbar
+  incl. "Get a Quote" button + dark toggle both directions, Hero incl.
+  badge + h1 + blurb + 2 CTAs + 4-stat dl + seeded construction photo,
+  Stats strip incl. 4 labeled metrics, Services incl. heading + 6 cards,
+  Projects incl. heading + 4 cards with year · type + location, Results
+  incl. heading + 2 treatments with Before/After labels, Process incl.
+  heading + 4 numbered steps, About incl. heading + blurb + 4-stat grid,
+  Testimonials incl. heading + 6 reviews + 5-star rows + prev/next +
+  dots, Contact incl. heading + 5 fields + validation errors + success
+  message + 4 detail cards, FAQ incl. heading + 5 questions closed
+  initially → toggle, Emergency CTA incl. heading + blurb + 2 links,
+  Footer incl. brand blurb + 3 columns + copyright, Document metadata
+  incl. title + Outfit `<link>`, Page composition incl. landmarks +
+  section ids in reference order (`home`, `null`, `services`, `projects`,
+  `results`, `process`, `about`, `testimonials`, `contact`, `faq`,
+  `null`) + heading counts 1/9/26 + anchor sweep with an empty dangling
+  set, Component Dock attribution, no source-site references); spec
+  commit `ba11f87` (openspec validate **111 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/parapet`: sticky
+  navbar (HardHat tile, 5 anchors, pill CTA, dark toggle + unmount
+  cleanup) → hero (badge, "Building Tomorrow's **Landmarks**",
+  `parapet-1` photo + gray-900/80 overlay, 4-stat dl) → id-less stats
+  strip → 6-card services → 4-card projects portfolio (`parapet-2..5`)
+  → before/after results (`parapet-6..9`) → 4-step process → about +
+  4-stat grid → 6-quote testimonial carousel (wrap-around + dots) →
+  quote form (4 errors → success, form replaced) + 4 info cards →
+  5-question single-open FAQ → amber gradient CTA (`tel:5551234567`) →
+  dark footer (brand blurb, LinkedIn/X/Facebook inline-SVG BrandIcons,
+  Services/Company/Support columns, © 2026 Parapet + Component Dock
+  credit). Amber primary scale + named surfaces in `@theme`, `@source`
+  lines, class-based dark variant, Outfit 300–800 via `<link>`, `'use
+client'` on Navbar/Testimonials/Faq/Contact only, title via the
+  `metadata` export (replaces the twin's `document.title` effect).
+- Bookkeeping: all three `Buildcraft` lines → `[x]`, README status
+  **111/2928** (251 checked lines / 111 unique, `Buildcraft` clause in
+  the Astro, Construction and Tailwind Css categories, app-name list +
+  `parapet`, ported-apps list + `apps/parapet` (111)), PIPELINE
+  iteration 111 + gate record below; top backlog advanced to
+  Cloudnest/Creativex 3/Elena Voss.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh parapet` → OK (exact output:
+  `==> OK: parapet passed the per-app gate`), green on run 1 and re-run
+  green after prettier formatting: tsc 0 · eslint 0 · vitest **16
+  files, 28/28**, coverage **100%** (99/99 stmts, 35/35 branches,
+  48/48 funcs, 90/90 lines, 16 files fully covered, "No files with
+  missing coverage") · `next build` static export
+  `apps/parapet/out/index.html` (`<title>Parapet — Astro Template</title>`,
+  `Outfit:wght@300;400;500;600;700;800` + `display=swap`,
+  componentdock.com ×1, `colorlib` 0, `buildcraft` 0, picsum seeds
+  exactly `parapet-1` … `parapet-9` — 9 unique).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1154 files, 2581/2581**, 100%
+  (5656/5656 stmts, 1366/1366 branches, 3240/3240 funcs, 5383/5383
+  lines; 1237 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (790.0s) · `npx openspec validate --specs` **111
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **111 ×
+  Compiled successfully, 111 × apps/\*/out/index.html, 0 error lines** ·
+  prettier clean on `apps/parapet` + spec + README + TEMPLATES +
+  PIPELINE · provenance greps `colorlib`/`buildcraft` over
+  `apps/parapet` (excluding node_modules/.next/out) → 0 files, no bad
+  filenames.
 
 Iteration 110 — `dentora` (2026-12-17), all run for real:
 

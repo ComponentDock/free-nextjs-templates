@@ -44,7 +44,7 @@ under a different name with the monorepo stack: Next.js App Router + React
   Dock credit).
 - **Design tokens:** amber palette in `@theme` — primary scale
   (`#fffbeb 50 / #fef3c7 100 / #fde68a 200 / #fcd34d 300 / #fbbf24 400 /
-  #f59e0b 500 / #d97706 600 / #b45309 700 / #92400e 800 / #78350f 900`),
+#f59e0b 500 / #d97706 600 / #b45309 700 / #92400e 800 / #78350f 900`),
   hero overlay `#0f172a` (slate-900) at 80%, star ratings `#facc15`
   (yellow-400), light surfaces white/`#f9fafb`, dark surfaces
   `#030712`/`#111827`/`#1f2937`, class-based dark mode toggled on
@@ -344,40 +344,40 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh parapet` passes (typecheck, lint, 100%
+- [x] `bash scripts/verify-app.sh parapet` passes (typecheck, lint, 100%
       coverage, build)
-- [ ] `npx openspec validate --specs` passes
-- [ ] Navigation bar — site name "Parapet", section links (Services,
+- [x] `npx openspec validate --specs` passes
+- [x] Navigation bar — site name "Parapet", section links (Services,
       Projects, Process, About, Contact), "Get a Quote" button, dark toggle
-- [ ] Hero — badge "Trusted by 500+ clients since 1998", level-1
+- [x] Hero — badge "Trusted by 500+ clients since 1998", level-1
       "Building Tomorrow's Landmarks", blurb, "Get Free Estimate" +
       "View Our Projects" links, 4-stat dl, seeded construction image
-- [ ] Stats strip — 4 labeled metrics (500+ / 25+ / 98% / 150+)
-- [ ] Services section — heading "What We Build" + 6 cards
-- [ ] Projects section — heading "Our Recent Projects" + 4 cards with
+- [x] Stats strip — 4 labeled metrics (500+ / 25+ / 98% / 150+)
+- [x] Services section — heading "What We Build" + 6 cards
+- [x] Projects section — heading "Our Recent Projects" + 4 cards with
       year · type, location, description
-- [ ] Results section — heading "Project Transformations" + 2 treatments
+- [x] Results section — heading "Project Transformations" + 2 treatments
       with Before/After labels
-- [ ] Process section — heading "How We Build" + 4 numbered steps
-- [ ] About section — heading "Building Excellence Since 1998" + blurb +
+- [x] Process section — heading "How We Build" + 4 numbered steps
+- [x] About section — heading "Building Excellence Since 1998" + blurb +
       4-stat grid
-- [ ] Testimonials section — heading "What Our Clients Say" + 6 reviews +
+- [x] Testimonials section — heading "What Our Clients Say" + 6 reviews +
       5-star rows + prev/next wrap-around + 6 dots
-- [ ] Contact section — heading "Request a Free Quote" + 5 form fields +
+- [x] Contact section — heading "Request a Free Quote" + 5 form fields +
       validation + success message + 4 detail cards
-- [ ] FAQ section — heading "Frequently Asked Questions" + 5 questions
+- [x] FAQ section — heading "Frequently Asked Questions" + 5 questions
       closed initially, toggle expand/collapse
-- [ ] Emergency CTA section — heading "Ready to Start Your Project?" +
+- [x] Emergency CTA section — heading "Ready to Start Your Project?" +
       "Get Free Estimate" / "Call Us Now" links
-- [ ] Footer — 3 link columns (Services, Company, Support), socials
+- [x] Footer — 3 link columns (Services, Company, Support), socials
       (LinkedIn, X, Facebook), copyright line
-- [ ] Document metadata — title "Parapet — Astro Template" + Outfit
+- [x] Document metadata — title "Parapet — Astro Template" + Outfit
       `<link>` font
-- [ ] Page composition — landmarks, section ids in reference order
+- [x] Page composition — landmarks, section ids in reference order
       (`home`, `null`, `services`, `projects`, `results`, `process`,
       `about`, `testimonials`, `contact`, `faq`, `null`), heading counts
       1/9/26, anchor sweep with an empty dangling set
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR
