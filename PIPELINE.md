@@ -5,55 +5,152 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 117
-- **Current template:** `sanctuary` — DONE (Faithcommunity / church landing:
-  fixed header with `data-variant` transparent → solid on scroll (Cross
-  tile + "Sanctuary" wordmark + "Love God. Love People." tagline →
-  `#home`, 6 anchors (About `#about`, Services `#services`, Events
-  `#events`, Ministries `#ministries`, Sermons `#sermons`, Contact
-  `#contact`), "Give" outline pill + "Plan Your Visit" white pill →
-  `#contact`, light-default dark toggle (`aria-label` swap,
-  `sanctuary-dark` persistence + unmount cleanup), hamburger →
-  `#mobile-menu` closing on link/CTA) → dark `bg-gray-900` hero (picsum
-  `sanctuary-1/1600/900` at `opacity-40`, serif H1 "A Place to Belong",
-  welcome sub, white pill "Plan Your Visit" + outline "Watch Online"
-  with Play icon → `#contact`, glass "Join Us This Week" card with
-  Sunday Worship "9:00 AM & 11:00 AM" / Wednesday Bible Study "7:00 PM"
-  / Youth Group "6:30 PM" in gold `#facc15`) → `#services` "Service
-  Times" (3 day-badged cards with gold times + descriptions + "Plan Your
-  Visit") → `#about` ("Our Story" eyebrow, "Who We Are", 3 story
-  paragraphs, "Learn More About Us" → `#services`, white "What We
-  Believe" card with 4 beliefs) → `#events` "Upcoming Events" (featured
-  Easter Sunday Celebration over `sanctuary-2/800/600` under a
-  `bg-primary-900/70` wash + 3 event rows + "View All Events") →
-  `#ministries` "Get Connected" (6 lucide-icon cards with Leader/When
-  rows + "View All Ministries") → `#sermons` "Recent Sermons" (4 cards,
-  picsum `sanctuary-3..6/800/600`, series badge, speaker, date, "View
-  All Sermons") → `#stories` "Stories of Faith" (`bg-primary-50`, 3
-  figures with round `sanctuary-7..9/100/100` avatars) → `#contact`
-  purple CTA banner (`bg-primary-700`, "You're Welcome Here", white pill
-  - outline "Contact Us") → footer (`bg-gray-900`: Cross tile →
-    `#home`, blurb, 3 inline-SVG socials Facebook / Instagram / YouTube →
-    `#home`, **Connect** / **Grow** / **Resources** columns → `#home`,
-    Service Times recap, Contact `info@gracecommunity.church` / `(512)
-555-1234` / "1200 Faith Avenue, Austin, TX 78701", "© 2026 Sanctuary"
-  - Privacy Policy / Terms of Service → `#home`, Component Dock credit).
-    Purple `#9333ea`/`#7e22ce` + gold `#facc15` scales in `@theme`,
-    `@source` lines, class-based dark variant, Lora + Inter via one Google
-    Fonts `<link>`, `<html lang="en">`, `'use client'` on Navbar only,
-    title via the `metadata` export (React reference
-    `/root/free-react-templates/apps/sanctuary`, spec at
-    `openspec/specs/template-sanctuary/spec.md`, all three `Faithcommunity`
-    `TEMPLATES.md` lines (Astro, Church, Tailwind Css) flipped `[x]`).
+- **Iteration:** 118
+- **Current template:** `ticker` — DONE (Financeflow / trading-education
+  landing: sticky header holding the live ticker bar (6 symbols rendered
+  twice = 12 `listitem`s, `.ticker-animate` 32s marquee, `font-mono`
+  prices, green `text-success-500` / red `text-danger-500` changes) +
+  navbar (`CandlestickChart` gradient tile "Ticker" → `#home`, 5 anchors
+  (Courses `#courses`, Mentors `#mentors`, Markets `#markets`, Pricing
+  `#pricing`, About `#faq`), "Sign in" + gradient "Start Trading"
+  `ButtonLink` → `#pricing`, DARK-DEFAULT toggle (`ticker-theme`
+  persistence + unmount cleanup), hamburger → `#mobile-menu` closing on
+  link / Sign in / CTA) → `#home` hero (pulsing "1,247 traders online
+  now" badge, H1 "Learn to Trade from" + amber-gradient "Millionaire
+  Mentors", sub, gradient "Start Trading" → `#pricing` + outline "Meet
+  Our Mentors" → `#mentors`, 4 round `ticker-7..10/96/96` avatars + 5
+  amber stars "4.9/5" + "from 2,847 traders", glass "Live Portfolio"
+  card: "Total Balance $124,723.45", "+18.2% all time" badge, inline SVG
+  area chart with the `ticker-chart-fill` green gradient, "BTC Long
+  +12.4% just now" chip, 156 Traders / 73% Win Rate / 2.4 Profit Factor
+  stats row) → id-less StatsStrip (`border-y bg-gray-100/50`, 156 / 73% /
+  2.4 + captions) → `#markets` "Choose Your Market" (8 icon cards +
+  "Learn more" → `#courses`) → `#courses` "Master the Markets" (5 cards,
+  picsum `ticker-1..5/800/450`, `Play` level badge, instructor · students,
+  5 amber stars + rating, price $67/$79/$99, "Enroll" → `#pricing`) →
+  `#mentors` "Learn from Millionaire Traders" (4 cards
+  `ticker-11..14/200/200` with role, bio, green record chip, 3
+  inline-SVG socials → `#mentors`) → `#testimonials` "Traders Who Changed
+  Their Lives" (3 `figure`s `ticker-15..17/200/200` with `Quote` icon +
+  5 stars + blockquote) → `#pricing` "Invest in Your Trading Future"
+  (Free $0 / Trader $79 "Most Popular" with the primary ring / Elite
+  $149 + dashed "Need a Custom Solution?" card → `#faq`) → `#faq`
+  "Common Questions" (8 `h3`-wrapped accordion buttons with
+  `aria-expanded` + `rotate-180` chevron) → `#cta` "Ready to Start Your
+  Trading Journey?" (`px-10 py-5` gradient button → `#pricing`) → footer
+  (brand → `#home`, blurb, 3 socials → `#home`, Markets / Popular Courses
+  / Company / Legal columns → `#home`, "© 2026 Ticker. All rights
+  reserved." + trading-risk disclaimer + Component Dock credit). Amber
+  primary scale `#ebb25f`…`#713408` (500 `#cc7800`, 600 `#ab5900`, 700
+  `#8f4700`) + success `#2ecb84`/`#1c985a`/`#1e7f4e` + danger `#de3b3d`
+  - paper/ink/night in `@theme`, `@source` lines, class-based dark
+    variant (dark is the DEFAULT; a pre-hydration inline `<script>` in the
+    layout `<head>` restores a persisted "light"), Sora + Inter + JetBrains
+    Mono via one Google Fonts `<link>`, `'use client'` on Navbar + Faq
+    only, title via the `metadata` export (React reference
+    `/root/free-react-templates/apps/ticker`, spec at
+    `openspec/specs/template-ticker/spec.md`, all three `Financeflow`
+    `TEMPLATES.md` lines (Astro, Finance, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 117):** see below
+- **Last gates (iteration 118):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Financeflow → `ticker`) and implement it spec-first,
+  (Flavor 6 → `sapor`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 118 — `ticker` (2026-12-17), all run for real:
+
+- Claim commit `f71270a` (first `Financeflow` `TEMPLATES.md` line → `[~]`;
+  all three flipped `[x]` at bookkeeping; Astro, Finance, Tailwind Css
+  categories) — spec first: `openspec/specs/template-ticker/spec.md` —
+  **16 requirements / 22 `#### Scenario:` blocks / 20-item checklist, all
+  checked** (Ticker bar incl. 12 duplicated listitems + mono prices +
+  green/red change colouring + `.ticker-animate` marquee, Navbar incl.
+  gradient brand tile + 5 anchors + "Sign in" + gradient CTA + dark toggle
+  both directions + mobile drawer close-on-link/Sign in/CTA, Hero incl.
+  live badge + gradient H1 + 2 CTAs + 4 avatars/4.9-5 social proof + Live
+  Portfolio card with the SVG chart + stats row, Stats strip incl. 3
+  figures, Markets incl. 8 cards + 8 "Learn more", Courses incl. 5 cards
+  - 5 "Enroll", Mentors incl. 4 cards + 12 social links, Testimonials
+    incl. 3 figures/blockquotes, Pricing incl. 3 plans + featured Trader +
+    custom-solution card, FAQ incl. 8 questions + expand/collapse
+    rotate behaviour, CTA banner incl. `px-10 py-5` button, Footer incl.
+    brand + socials + 4 columns + copyright + disclaimer, Dark mode incl.
+    dark default + `ticker-theme` persistence + unmount cleanup, Page
+    composition incl. banner/main/contentinfo + section ids `home, null,
+markets, courses, mentors, testimonials, pricing, faq, cta` + heading
+    counts 1/7/33 + anchor sweep with an EMPTY dangling set, Component Dock
+    attribution, no source-site references); spec commit `47b188f`
+    (`openspec validate --specs` **118 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/ticker`
+  (implementation commit `25f4ff2`): sticky header with the live ticker
+  bar (6 symbols ×2 = 12 `listitem`s, `font-mono`, green/red changes) +
+  navbar (CandlestickChart gradient tile "Ticker" → `#home`, 5 anchors,
+  "Sign in" + gradient "Start Trading" → `#pricing`, dark-default toggle
+  with `ticker-theme` persistence + unmount cleanup, hamburger →
+  `#mobile-menu` closing on link/Sign in/CTA) → `#home` hero (live badge,
+  H1 + amber-gradient "Millionaire Mentors", 2 CTAs, 4 avatars + 4.9/5
+  stars, glass "Live Portfolio" card with the green SVG area chart and
+  the 156/73%/2.4 stats row) → id-less stats strip (156/73%/2.4) →
+  `#markets` (8 icon cards + "Learn more" → `#courses`) → `#courses`
+  (5 cards `ticker-1..5/800/450` + level badge + stars + price + "Enroll"
+  → `#pricing`) → `#mentors` (4 cards `ticker-11..14/200/200` + 3
+  inline-SVG socials each) → `#testimonials` (3 figures
+  `ticker-15..17/200/200`) → `#pricing` (Free/Trader "Most Popular"/
+  Elite + dashed custom card → `#faq`) → `#faq` (8 `h3` accordions with
+  `aria-expanded` + `rotate-180`) → `#cta` (gradient `px-10 py-5` button
+  → `#pricing`) → footer (brand → `#home`, blurb, 3 socials → `#home`,
+  4 columns → `#home`, © 2026 Ticker + risk disclaimer + Component Dock
+  credit). Amber scale `#cc7800`/`#ab5900`/`#8f4700` + success/danger +
+  paper/ink/night in `@theme`, `@source` lines, class-based dark variant,
+  Sora + Inter + JetBrains Mono via one Google Fonts `<link>`, `'use
+client'` on Navbar + Faq only, title via the `metadata` export.
+- Documented Next.js deltas: the twin's `document.title` effect → the
+  `metadata` export in `layout.tsx`; the twin's `main.tsx` dark-default
+  bootstrap (`localStorage` read before render) → an equivalent inline
+  `<script>` in the layout `<head>` that runs pre-hydration (no flash,
+  identical semantics); the twin's unguarded `window.localStorage`
+  `useState` initializer (would throw during static-export prerender) →
+  guarded with `typeof window === 'undefined' ||` (dark default in the
+  browser, persisted "light" restores on load); `src/test/setup.ts` is
+  jest-dom plus the twin's in-memory Storage polyfill (jsdom 30 removed
+  `localStorage`, which the persistence tests exercise).
+- Bookkeeping: all three `Financeflow` lines → `[x]`, README
+  **118/2928** (272 checked lines / 118 unique, `Financeflow` clause —
+  all 80 checked multi-category names verified present programmatically,
+  app-name list + `ticker`, ported-apps list + `apps/ticker` (118)),
+  PIPELINE iteration 118 + gate record below; top backlog →
+  Flavor 6/`sapor`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh ticker` → `==> OK: ticker
+passed the per-app gate` (green on run 1): tsc 0 · eslint 0 · vitest
+  **14 files, 36/36**, coverage **100%** (72/72 stmts, 28/28 branches,
+  47/47 funcs, 70/70 lines, 15 files fully covered, "No files with
+  missing coverage") · `next build` static export
+  `apps/ticker/out/index.html` — `<title>Ticker — Trading Education
+Template</title>`, `family=Sora:` / `family=Inter:` /
+  `family=JetBrains+Mono:` each present, componentdock.com ×1, `colorlib`
+  0, `financeflow` 0, exactly 16 unique picsum seeds `ticker-1..5` +
+  `ticker-7..17`.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  (re-run at final tree) · `npx vitest run --coverage` → **1240 files,
+  2849/2849**, 100% (6276/6276 stmts, 1591/1591 branches, 3570/3570
+  funcs, 5958/5958 lines; 1329 fully covered, 1 empty skipped),
+  `VITEST_EXIT=0` (1026.5s) — a whitespace-only `prettier --write`
+  reformat of `page.test.tsx` landed while that run was in flight, so
+  ticker's 14 files / 36 tests were re-run green at the final tree
+  (20.4s) · `npx openspec validate --specs` **118 passed, 0 failed** ·
+  full `npm run build` → `BUILD_EXIT=0`, **118 × Compiled successfully,
+  118 × apps/\*/out/index.html, 0 error lines** · prettier clean on app +
+  spec + README + TEMPLATES + PIPELINE · provenance greps
+  `colorlib`/`financeflow` over `apps/ticker` (excluding
+  node_modules/.next/out) → 0 files, no bad filenames, export
+  `componentdock.com` ×1.
 
 Iteration 117 — `sanctuary` (2026-12-17), all run for real:
 
