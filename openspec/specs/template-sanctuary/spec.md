@@ -42,7 +42,7 @@ export (`output: 'export'`), React 19, Tailwind CSS 4, TypeScript strict.
      time…"), two CTAs — white pill "Plan Your Visit" → `#contact` and
      outline "Watch Online" with a Play icon → `#contact`.
   3. "Join Us This Week" glass card inside the hero (`border-white/20
-     bg-white/10 backdrop-blur-sm`): three columns — Sunday Worship
+bg-white/10 backdrop-blur-sm`): three columns — Sunday Worship
      "9:00 AM & 11:00 AM", Wednesday Bible Study "7:00 PM", Youth Group
      "6:30 PM", times rendered in the gold accent `#facc15`
      (`text-gold`).
@@ -56,13 +56,13 @@ export (`output: 'export'`), React 19, Tailwind CSS 4, TypeScript strict.
      "What We Believe" with 4 beliefs (The Bible, Jesus Christ, Salvation,
      Community) each with a Check chip.
   6. Events `#events` (`bg-white dark:bg-gray-950`): H2 "Upcoming Events"
-     + intro, featured card (picsum `sanctuary-2/800/600` under a
-     `bg-primary-900/70` wash, "Featured Event" badge, "Easter Sunday
-     Celebration" + April 20, 2025 · 9:00 AM & 11:00 AM · Main Sanctuary +
-     description + "Learn More" → `#contact`), then a divided list of 3
-     events (Community Service Day, Marriage Enrichment Workshop,
-     Vacation Bible School) with date/time on the right, "View All Events"
-     → `#events`.
+     - intro, featured card (picsum `sanctuary-2/800/600` under a
+       `bg-primary-900/70` wash, "Featured Event" badge, "Easter Sunday
+       Celebration" + April 20, 2025 · 9:00 AM & 11:00 AM · Main Sanctuary +
+       description + "Learn More" → `#contact`), then a divided list of 3
+       events (Community Service Day, Marriage Enrichment Workshop,
+       Vacation Bible School) with date/time on the right, "View All Events"
+       → `#events`.
   7. Ministries `#ministries` (`bg-white dark:bg-gray-950`): H2 "Get
      Connected" + 6 cards (Children's Ministry, Youth Ministry, Small
      Groups, Worship Team, Outreach & Missions, Care Ministry) with lucide
