@@ -5,26 +5,118 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 106
-- **Current template:** `endpoint` — DONE (Apiforge / API platform
-  landing: sticky navbar with "Get API Key" pill + dark toggle, hero
-  with eyebrow + "Ship Better APIs Faster" + 4-stat row + terminal
-  window, stats band, 6 feature cards, testimonials carousel with
-  prev/next wrap-around, validated contact form + 4 info cards,
-  5-question FAQ accordion (closed initially), CTA band, footer with
-  Component Dock credit, Outfit via `<link>`, React reference
-  `/root/free-react-templates/apps/endpoint`), spec at
-  `openspec/specs/template-endpoint/spec.md`, all three `Apiforge`
-  `TEMPLATES.md` lines (Astro, Startup, Tailwind Css) flipped `[x]`.
+- **Iteration:** 107
+- **Current template:** `forma` — DONE (Atelier / interior design studio
+  landing: sticky navbar with "Book Consultation" pill + dark toggle,
+  serif hero over a seeded photographic background, 6 service cards,
+  6-project portfolio gallery, 4-step process, testimonials carousel
+  with prev/next wrap-around + "n / 3" counter, 6 awards, 5-question
+  FAQ accordion (closed initially), validated contact form + 4 info
+  cards, CTA band, footer with Component Dock credit, DM Sans +
+  Playfair Display via `<link>`, React reference
+  `/root/free-react-templates/apps/forma`), spec at
+  `openspec/specs/template-forma/spec.md`, all three `Atelier`
+  `TEMPLATES.md` lines (Astro, Portfolio, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 106):** see below
+- **Last gates (iteration 107):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Atelier → `forma`) and implement it spec-first,
+  (Barberkraft → `fade`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 107 — `forma` (2026-12-17), all run for real:
+
+- Claim commits `fdaff23` (first `Atelier` `TEMPLATES.md` line
+  `[ ]` → `[~]`) + `2755c6c` (the Portfolio and Tailwind Css `Atelier`
+  lines `[ ]` → `[~]`; all three flipped `[x]` at bookkeeping) — spec
+  first: `openspec/specs/template-forma/spec.md` — **15 requirements /
+  21 `#### Scenario:` blocks / 15-item checklist, all checked**
+  (Navbar incl. "Book Consultation" button + dark toggle both
+  directions + unmount cleanup, Hero incl. eyebrow + h1 + blurb + 2
+  CTAs, Services incl. heading + 6 cards, Portfolio incl. heading + 6
+  captions + 6 seeded lazy images, Process incl. heading + 4 numbered
+  steps, Testimonials incl. heading + carousel prev/next with
+  wrap-around + "n / 3" counter, Awards incl. heading + 6 items, FAQ
+  incl. 5 questions closed initially - toggle expand/collapse, Contact
+  incl. 5 form fields + validation + success message + 4 info cards,
+  CTA band incl. heading + 2 links, Footer incl. 3 columns + socials +
+  copyright, Document metadata incl. title + DM Sans/Playfair Display
+  `<link>` fonts, Page composition incl. landmarks + section ids in
+  reference order (`home`, `services`, `portfolio`, `process`,
+  `testimonials`, `awards`, `faq`, `contact`, `null`) + heading counts
+  1/8/34 + anchor sweep with an empty dangling set, Component Dock
+  attribution, no source-site references with a source-template-name
+  clause); spec commit `3ea55ee` (openspec validate **107 passed, 0
+  failed**); then 13 test files (11 component + page + layout → 26
+  tests); then the section-for-section port from the React twin
+  `apps/forma`:
+- Port: sticky header navbar (gold "F" tile + "Forma" → `#home`,
+  About → `#services` / Portfolio → `#portfolio` / Services →
+  `#services` / Pricing → `#faq` / Blog+Contact → `#contact`,
+  "Book Consultation" pill → `#contact`, light-default dark toggle
+  with unmount cleanup) → `#home` hero (seeded
+  `picsum.photos/seed/forma-hero/1920/1080` background under a
+  gray-950 gradient, eyebrow "Award-Winning Design Studio", serif
+  level-1 "Transforming Spaces Into Extraordinary Experiences" with
+  text-shadow, blurb, primary "Book a Consultation" → `#contact` +
+  outline "View Our Work" → `#portfolio`) → `#services` ("Services"
+  eyebrow + "Comprehensive Design Services", 6 lucide cards:
+  Residential / Commercial / Hospitality / Color & Material / Space
+  Planning / Renovation Management) → `#portfolio` ("Portfolio" eyebrow
+  - "Featured Projects", 6 figures with lazy `picsum.photos/seed/
+forma-port-<n>/800/600` images + category/title captions) →
+    `#process` ("Process" eyebrow + "How We Work", 4 numbered steps
+    01–04 Consult / Design / Refine / Execute) → `#testimonials`
+    ("Testimonials" eyebrow + "What Our Clients Say", 3 quotes Isabella
+    Fontaine / Daniel Okafor / Elena Marchetti with prev/next arrows +
+    "n / 3" counter and wrap-around) → `#awards` ("Recognition" eyebrow +
+    "Awards & Accolades", 6 award items) → `#faq` ("FAQ" eyebrow +
+    "Frequently Asked Questions", 5 questions closed initially,
+    `aria-expanded` toggle expand/collapse) → `#contact` ("Get Started"
+    eyebrow + "Start Your Design Journey", validated form Full Name /
+    Email Address / Phone Number / Project Type (select) / Project
+    Details + Send Message — 4 `role="alert"` errors on invalid submit,
+    `role="status"` "Thanks for reaching out!" on valid submit; aside
+    cards Phone / Email / Studio / Studio Hours) → id-less dark CTA band
+    ("Ready to Transform Your Space?", "Book a Consultation" + outline
+    "View Portfolio" → `#contact`/`#portfolio`) → footer (gold "F" +
+    "Forma" blurb + phone/email, Studio / Services / Resources columns →
+    `#home`, GitHub / X / LinkedIn inline-SVG BrandIcon socials →
+    `#home`, © 2026 Forma. All rights reserved. + Privacy Policy / Terms
+    of Service + Component Dock credit). Tokens from the twin: gold
+    primary scale (`#c49536` 500 / `#a87a2a` 600 / `#d4a854` 400 /
+    `#8c6124` 700) + paper/ink/body/muted/night/carbon/slate named
+    surfaces in `@theme`; DM Sans 400–700 + Playfair Display 400–700 via
+    `<link>`; `'use client'` on Navbar, Testimonials, Contact and Faq
+    only; `Button` + `ButtonLink` from `@free-nextjs-templates/ui`.
+- Bookkeeping: all three `Atelier` lines → `[x]`, README status
+  **107/2928** (239 checked lines / 107 unique, `Atelier` clause in
+  the Astro, Portfolio and Tailwind Css categories; the app-name list
+  gained `forma` and the ported-apps list gained `apps/forma` (107)),
+  PIPELINE iteration 107 + gate record below.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh forma` → OK (exact output:
+  `==> OK: forma passed the per-app gate`), green on run 1: tsc 0 ·
+  eslint 0 · vitest **13 files, 26/26**, coverage **100%** (89/89
+  stmts, 33/33 branches, 40/40 funcs, 81/81 lines, 14 files fully
+  covered) · `next build` static export `apps/forma/out/index.html`
+  (`<title>Forma — Astro Template</title>`, `DM+Sans:wght@400;500;600;700`
+  - `Playfair+Display:wght@400;500;600;700` + `display=swap`,
+    componentdock.com ×1, `colorlib` 0, `atelier` 0).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1099 files, 2472/2472**, 100%
+  (5312/5312 stmts, 1245/1245 branches, 3071/3071 funcs, 5066/5066
+  lines), `VITEST_EXIT=0` · `npx openspec validate --specs` **107
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **107 ×
+  Compiled successfully, 107 × out/index.html, 0 error lines** ·
+  prettier clean on `apps/forma` + spec + README + TEMPLATES + PIPELINE
+  · provenance greps `colorlib`/`atelier` over `apps/forma` → 0, no
+  bad filenames.
 
 Iteration 106 — `endpoint` (2026-12-17), all run for real:
 
@@ -5724,9 +5816,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Atelier → `forma`
-2. Barberkraft → `fade`
-3. Brewhouse → `mocha`
+1. Barberkraft → `fade`
+2. Brewhouse → `mocha`
+3. Brightsmile → `dentora`
 
 ## Open decisions
 
