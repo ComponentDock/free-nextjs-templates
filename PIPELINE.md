@@ -5,57 +5,144 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 115
-- **Current template:** `keyhaven` — DONE (Estatehub / luxury real-estate
-  landing: fixed `bg-white/95`-blur header with green Building2 tile +
-  serif "Keyhaven" wordmark → `#home` + 4 anchors (Properties →
-  `#properties`, Agents → `#agents`, About → `#why-choose`, Contact →
-  `#contact`) + outline "List Your Property" pill → `#properties` +
-  light-default dark toggle (localStorage `keyhaven-dark` persistence via
-  a `typeof window`-guarded `useState` initializer + unmount cleanup) +
-  hamburger → `#mobile-menu` closing on link/CTA, dark `#home` hero
-  (picsum `keyhaven-hero` under a `bg-gradient-to-t` wash, h1 "Find Your
-  _Dream Home_" with the green span, sub, search card with Buy/Rent/Sell
-  tabs `aria-pressed` + hidden `status` input, Location / Property Type /
-  Price Range selects, Search submit prevented client-side, 3 quick stats
-  500+ / $2B+ / 15+), id-less stats strip ($2B+ Total Sales Volume / 500+
-  Properties Sold / 15+ Years Experience / 98% Client Satisfaction),
-  `#properties` "Featured Properties" (View All link + 4 cards
-  `keyhaven-1..4`: Luxury Manhattan Penthouse $8.5M with the New badge and
-  the horizontal `lg:flex` layout, Modern Brooklyn Townhouse $3.2M,
-  Waterfront Hamptons Estate $24.5M, Tribeca Industrial Loft $4.8M — each
-  For Sale badge + price chip + location + beds/baths/sqft), `#why-choose`
-  "Why Choose Keyhaven" (4 icon cards: Trusted Expertise / Exclusive
-  Listings / Personal Service / Best Value), `#agents` "Meet Our Agents"
-  (3 cards Sarah Mitchell / Michael Chen / Jennifer Ross with seeded
-  circular portraits, role, sales line, tag chips, `tel:`/`mailto:` links
-  - "View All Agents"), id-less "What Our Clients Say" (3 quote figures
-    David & Emma Thompson / Robert Chen / Sofia Martinez with property
-    captions and seeded avatars, first figure white/shadowed), id-less green
-    CTA band `bg-primary-700` with the 20px grid overlay ("Ready to Find
-    Your Dream Home?", white "Browse Properties" → `#properties` + outline
-    "Contact Us" → `#contact`), `id="contact"` footer (green tile + serif
-    wordmark → `#home`, blurb, 4 inline-SVG socials Facebook / Instagram /
-    LinkedIn / YouTube, Quick Links (6), Neighborhoods (6), Contact Us
-    (100 Park Avenue Suite 500 / New York NY 10017 / `tel:+155****5678` /
-    `info@keyhaven.example`), legal links Privacy Policy / Terms of Service
-    / Fair Housing, © 2026 Keyhaven + Component Dock credit), green scale
-    `#22c55e` in `@theme`, `@source` lines, class-based dark variant,
-    Playfair Display + Inter via one Google Fonts `<link>`, `<html
-class="scroll-smooth">`, `'use client'` on Navbar + Hero only, title via
-    the `metadata` export (React reference
-    `/root/free-react-templates/apps/keyhaven`), spec at
-    `openspec/specs/template-keyhaven/spec.md`, all three `Estatehub`
-    `TEMPLATES.md` lines (Astro, Real Estate, Tailwind Css) flipped `[x]`.
+- **Iteration:** 116
+- **Current template:** `podium` — DONE (Eventor / tech conference
+  landing: transparent fixed header (Presentation tile + "Podium" wordmark
+  → `#home`, 5 anchors (Speakers → `#speakers`, Schedule → `#schedule`,
+  Tickets → `#tickets`, Sponsors → `#sponsors`, Venue → `#venue`),
+  gradient "Get Tickets" pill → `#tickets`, light-default dark toggle
+  (`aria-label` swap, no persistence — the twin has none) + unmount
+  cleanup, hamburger → `#mobile-menu` closing on link/CTA) → id-less
+  dark aurora hero (`bg-gradient-to-br from-primary-950 via-gray-950
+to-accent-950` + 3 blurred orbs + 1px grid overlay, date badge "March
+  15-17, 2032 • San Francisco, CA", H1 "The Premier Technology Conference"
+  with the gradient "Technology" span, sub, `Countdown` 4 glass boxes
+  ticking every second toward 2032-03-15 09:00 PT with the interval
+  cleared on unmount, "Get Your Tickets" gradient + "View Speakers"
+  outline CTAs, 4 stats 3,000+ Attendees / 50+ Speakers / 3 Days / 20+
+  Workshops, SCROLL indicator with bouncing chevron) → `#speakers` "Learn
+  From the Best" (6 cards Dr. Sarah Chen … James Wright, picsum
+  `podium-1..6` 400×500 under a `bg-gradient-to-t` overlay, talk in
+  `text-primary-400` + name + role + X/LinkedIn inline-SVG links) →
+  `#schedule` "Event Schedule" (3 day tabs `role="tab"` March 15/16/17
+  switching client-side timelines; Day 1 = 9 events with time / type
+  badge / title / speaker / location / "Add to Calendar"; legend chips +
+  "Download Full Schedule (PDF)") → `#tickets` "Get Your Tickets" (Early
+  Bird $299 struck-through $499 "Sold Out" disabled / Regular $499 "Most
+  Popular" brand-bordered / VIP $899 / Team $1899, feature lists + CTA
+  links, 3-item trust strip with icon chips) → `#sponsors` "Proudly
+  Sponsored By" (Platinum TechCorp/CloudScale, Gold DataFlow/SecureNet/
+  DevTools Inc, Silver StartupHub/CodeCraft/InnovateLab, Community
+  Partners TechMedia/DevCommunity as text wordmarks + "Become a Sponsor"
+  callout with 2 CTAs) → `#venue` "Event Venue" (Moscone Center address
+  card + "Directions", 6 CheckCircle2 features, 3 hotels with distances +
+  TECHSUMMIT32 promo note + "Get Directions") → id-less dark CTA banner
+  (eyebrow "Limited tickets remaining", "Don't Miss Out" gradient span,
+  date + venue lines, "Get Tickets Now" → `#tickets`, trust row) →
+  footer (`bg-gray-900`: Podium tile → `#home`, blurb, 4 inline-SVG
+  socials X / LinkedIn / GitHub / YouTube → external URLs, **Event** (5)
+  - **Resources** (5 → `#home`) columns, **Contact** Moscone Center
+    address + `info@podium.example`, "© 2026 Podium. All rights reserved." +
+    Privacy Policy / Terms of Service → `#home`, Component Dock credit).
+    Violet `#8b5cf6` → rose `#f43f5e` scales in `@theme`, `@source` lines,
+    class-based dark variant, Space Grotesk via one Google Fonts `<link>`,
+    `<html lang="en">`, `'use client'` on Navbar + Hero + Countdown +
+    Schedule, title via the `metadata` export (React reference
+    `/root/free-react-templates/apps/podium`), spec at
+    `openspec/specs/template-podium/spec.md`, all three `Eventor`
+    `TEMPLATES.md` lines (Astro, Event, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 115):** see below
+- **Last gates (iteration 116):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Eventor → `podium`) and implement it spec-first,
+  (Faithcommunity → `sanctuary`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 116 — `podium` (2026-12-17), all run for real:
+
+- Claim commit `0bf2092` (all three `Eventor` `TEMPLATES.md` lines →
+  `[~]`; Astro, Event, Tailwind Css categories) — spec first:
+  `openspec/specs/template-podium/spec.md` — **13 requirements / 21
+  `#### Scenario:` blocks / 18-item checklist, all checked** (Navbar incl.
+  wordmark + 5 anchors + "Get Tickets" pill + dark toggle both directions
+  - mobile menu close-on-click, Hero incl. date badge + gradient headline
+  - countdown ticking with unmount cleanup + 2 CTAs + 4 stats + SCROLL
+    indicator, Speakers incl. 6 cards with seeded photos + X/LinkedIn
+    links, Schedule incl. 3 day tabs + Day-1 9-event timeline + legend +
+    download link, Tickets incl. 4 tiers + trust strip, Sponsors incl. 4
+    tiers + "Become a Sponsor" callout with 2 CTAs, Venue incl. address
+    card + 6 features + 3 hotels + TECHSUMMIT32 promo, CTA banner incl.
+    eyebrow + headline + date/venue lines + trust row, Footer incl. brand +
+    4 socials + Event/Resources/Contact + legal + copyright, Dark mode
+    incl. toggle + unmount cleanup, Page composition incl. skip link +
+    banner/main/contentinfo + section ids `null, speakers, schedule,
+tickets, sponsors, venue, null` + heading counts 1/6/23/6 + anchor
+    sweep with dangling set `{"#home"}`, Component Dock attribution, no
+    source-site references); spec commit `6674fc8` (`openspec validate
+--specs` **116 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/podium`: transparent
+  fixed header (Presentation tile + "Podium" → `#home`, 5 anchors,
+  gradient "Get Tickets" pill, dark toggle with `aria-label` swap +
+  unmount cleanup, hamburger → `#mobile-menu` closing on link/CTA) →
+  id-less dark aurora hero (gradient base + 3 blurred orbs + 1px grid
+  overlay, date badge, H1 with the gradient "Technology" span, sub,
+  `Countdown` 4 glass boxes ticking every second toward 2032-03-15 09:00
+  PT with `setInterval` cleared on unmount, 2 CTAs, 4 stats, SCROLL
+  indicator) → `#speakers` 6 speaker cards (picsum `podium-1..6` 400×500,
+  gradient overlay, talk/name/role, X + LinkedIn inline SVGs) →
+  `#schedule` 3 aria-selected day tabs switching client-side timelines
+  (Day 1 = 9 events; time / type badge / title / speaker / location /
+  "Add to Calendar"; legend + "Download Full Schedule (PDF)") → `#tickets`
+  4 pricing tiers (Early Bird disabled "Sold Out" with struck $499,
+  Regular "Most Popular" brand card, VIP, Team) + trust strip →
+  `#sponsors` 4 tiers of text-wordmark cards + "Become a Sponsor" callout
+  → `#venue` address card + 6 features + 3 hotels + promo note + "Get
+  Directions" → id-less dark CTA banner (aurora reuse, "Don't Miss Out",
+  date + venue lines, "Get Tickets Now", trust row) → footer (Podium tile
+  → `#home`, blurb, 4 inline-SVG socials, Event (5) + Resources (5 →
+  `#home`) columns, Contact address + `info@podium.example`, © 2026 Podium
+  - Privacy Policy / Terms of Service → `#home`, Component Dock credit).
+    Violet `#8b5cf6` → rose `#f43f5e` scales in `@theme`, `@source` lines,
+    class-based dark variant, Space Grotesk via one Google Fonts `<link>`,
+    `'use client'` on Navbar + Hero + Countdown + Schedule.
+- Documented Next.js deltas: the twin's `document.title` effect → the
+  `metadata` export in `layout.tsx`; `<html lang="en">` matches the
+  twin's `index.html` (no classes); dark mode keeps the twin's behaviour
+  exactly (toggle + unmount cleanup, no persistence — unlike keyhaven,
+  the twin never persists); `src/test/setup.ts` is jest-dom only (no
+  localStorage polyfill needed); the page's dangling-anchor set is
+  `{"#home"}` because the twin keeps `#home` hrefs while the hero carries
+  no id — ported 1:1, not "fixed".
+- Bookkeeping: all three `Eventor` lines → `[x]`, README **116/2928** (266
+  checked lines / 116 unique, `Eventor` clause — all 78 checked
+  multi-category names verified present, app-name list + `podium`,
+  ported-apps list + `apps/podium` (116)), PIPELINE iteration 116 + gate
+  record below; top backlog → Faithcommunity/`sanctuary`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh podium` → `==> OK: podium
+passed the per-app gate` (green on run 1): tsc 0 · eslint 0 · vitest
+  **12 files, 45/45**, coverage **100%** (90/90 stmts, 24/24 branches,
+  49/49 funcs, 84/84 lines, 13 files fully covered, "No files with
+  missing coverage") · `next build` static export
+  `apps/podium/out/index.html` — `<title>Podium — Tech Conference
+Template</title>`, `family=Space+Grotesk:wght@400;500;600;700&display=swap`,
+  componentdock.com ×1, `colorlib` 0, `eventor` 0, picsum seeds exactly
+  `podium-1..6` — 6 unique.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1214 files, 2773/2773**, 100% (6139/6139
+  stmts, 1531/1531 branches, 3483/3483 funcs, 5827/5827 lines; 1301 fully
+  covered, 1 empty skipped), `VITEST_EXIT=0` (980.6s) · `npx openspec
+validate --specs` **116 passed, 0 failed** · full `npm run build` →
+  `BUILD_EXIT=0`, **116 × Compiled successfully, 116 ×
+  apps/\*/out/index.html, 0 error lines** · prettier clean on app + spec +
+  README + TEMPLATES + PIPELINE · provenance greps `colorlib`/`eventor`
+  over `apps/podium` (excluding node_modules/.next/out) → 0 files, no bad
+  filenames.
 
 Iteration 115 — `keyhaven` (2026-12-17), all run for real:
 
