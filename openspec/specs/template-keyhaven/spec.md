@@ -93,9 +93,10 @@ Tailwind CSS 4 + TypeScript.
   `tel:+155****…` hrefs from the twin are preserved verbatim.
 - **Next.js deltas vs the twin:** title/description come from the
   `metadata` export in `layout.tsx` (no `document.title` effect); the
-  dark-mode preference restore reads `window.localStorage` inside an effect
-  (the twin reads it in a `useState` initializer, which cannot run during
-  static-export prerender); interactive components carry `'use client'`;
+  dark-mode preference restore keeps the twin's `useState` initializer but
+  guards the `window.localStorage` read with `typeof window !== 'undefined'`
+  (the twin's unguarded read would throw during static-export prerender);
+  interactive components carry `'use client'`;
   the page is statically exported (`output: 'export'`); `<html>` keeps the
   twin's `scroll-smooth` class.
 
@@ -390,7 +391,7 @@ Dock (`https://www.componentdock.com/`) instead.
       mount, cleans up on unmount
 - [x] Page composition: skip link, banner/main/contentinfo, title via
       `metadata`, section ids `home, null, properties, why-choose, agents,
-    null, null`, heading counts 1/5/11/3, dangling anchor set `{""}`
+null, null`, heading counts 1/5/11/3, dangling anchor set `{""}`
 - [x] Placeholder images via seeded picsum (`seed/keyhaven-<seed>/<w>/<h>`)
 - [x] Brand green scale `#22c55e` in `@theme`; Playfair Display + Inter via
       Google Fonts `<link>`
