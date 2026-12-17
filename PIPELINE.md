@@ -5,25 +5,117 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 105
-- **Current template:** `arlo` — DONE (Alex Rivera / personal portfolio
-  landing: sticky navbar with dark toggle + mobile menu, hero with CTAs,
-  about, expertise (3 skill cards), featured work (4 projects), career
-  timeline (4 roles), testimonials (3), FAQ accordion (first open),
-  contact form, footer with Component Dock credit, Inter + Space Grotesk
-  via `<link>`, React reference
-  `/root/free-react-templates/apps/arlo`), spec at
-  `openspec/specs/template-arlo/spec.md`, all three `Alex Rivera`
-  `TEMPLATES.md` lines (Astro, Portfolio, Tailwind Css) flipped `[x]`.
+- **Iteration:** 106
+- **Current template:** `endpoint` — DONE (Apiforge / API platform
+  landing: sticky navbar with "Get API Key" pill + dark toggle, hero
+  with eyebrow + "Ship Better APIs Faster" + 4-stat row + terminal
+  window, stats band, 6 feature cards, testimonials carousel with
+  prev/next wrap-around, validated contact form + 4 info cards,
+  5-question FAQ accordion (closed initially), CTA band, footer with
+  Component Dock credit, Outfit via `<link>`, React reference
+  `/root/free-react-templates/apps/endpoint`), spec at
+  `openspec/specs/template-endpoint/spec.md`, all three `Apiforge`
+  `TEMPLATES.md` lines (Astro, Startup, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 105):** see below
+- **Last gates (iteration 106):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Apiforge → `endpoint`) and implement it spec-first,
+  (Atelier → `forma`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 106 — `endpoint` (2026-12-17), all run for real:
+
+- Claim commit `b1f64d1` (all three `Apiforge` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-endpoint/spec.md` — **13 requirements / 19
+  `#### Scenario:` blocks / 13-item checklist, all checked** (Navbar
+  incl. "Get API Key" button + dark toggle both directions + unmount
+  cleanup, Hero incl. eyebrow + h1 + blurb + 2 CTAs + 4-stat row +
+  terminal window with CLI lines, Stats band incl. 4 metrics, Features
+  incl. heading + 6 cards, Testimonials incl. heading + carousel
+  prev/next with wrap-around, Contact incl. 5 form fields + validation +
+  success message + 4 info cards, FAQ incl. 5 questions closed initially
+  - toggle expand/collapse, CTA band incl. heading + 2 links, Footer
+    incl. 3 columns + socials + copyright, Document metadata incl. title +
+    Outfit `<link>` font, Page composition incl. landmarks + section ids
+    in reference order (`home`, `null`, `services`, `testimonials`,
+    `contact`, `faq`, `null`) + heading counts 1/5/18 + anchor sweep with
+    an empty dangling set, Component Dock attribution, no source-site
+    references with a source-template-name clause); spec commit `fc8531a`
+    (openspec validate **106 passed, 0 failed**); then 11 test files (9
+    component + page + layout → 25 tests); then the section-for-section
+    port from the React twin `apps/endpoint`:
+- Port: sticky header navbar (orange "E" tile + "Endpoint" → `#home`,
+  Products → `#services` / Pricing → `#faq` / About → `#testimonials` /
+  Blog+Contact → `#contact`, "Get API Key" pill → `#contact`,
+  light-default dark toggle with unmount cleanup) → `#home` hero
+  ("Trusted by 1M+ developers worldwide" eyebrow, level-1 "Ship Better
+  APIs **Faster**" with the orange highlight, blurb, "Get Free API Key"
+  → `#contact` + outline "View Documentation" → `#services`, 4-stat
+  dl 1M+/50B+/99.999%/200+, dark terminal window with traffic-light
+  dots + 12 CLI lines `@endpoint/cli` / `endpoint init my-api` /
+  `endpoint deploy --prod` / `curl …/v1/health` in comment/command/
+  output tones) → id-less stats band (same 4 metrics on `bg-gray-50`)
+  → `#services` features ("Platform" eyebrow + "Everything You Need to
+  Ship APIs", 6 lucide cards: API Gateway / Rate Limiting /
+  Authentication / Analytics Dashboard / Webhook Management / SDK
+  Generation) → `#testimonials` ("Trusted by Engineering Teams",
+  3 quotes Sarah Chen / Marcus Rivera / Priya Sharma with prev/next
+  arrows + "n / 3" counter and wrap-around) → `#contact` ("Get Started"
+  eyebrow + "Start Building Today", validated form Full Name / Email
+  Address / Phone Number / Project Type (select) / Project Details +
+  Send Message — 4 `role="alert"` errors on invalid submit,
+  `role="status"` "Thanks for reaching out!" on valid submit; aside
+  cards Phone (555) 678-9012 / Email hello@endpoint.dev / Address 200
+  Congress Ave / Office Hours) → `#faq` ("FAQ" eyebrow + "Frequently
+  Asked Questions", 5 questions closed initially, `aria-expanded`
+  toggle expand/collapse) → id-less dark CTA band ("Ready to Ship
+  Better APIs?", "Get Free API Key" + outline "Talk to Sales" →
+  `#contact`) → footer (orange "E" + "Endpoint" blurb + phone/email,
+  Products / Developers / Company columns → `#home`, GitHub / X /
+  LinkedIn inline-SVG BrandIcon socials → `#home`, © 2026 Endpoint. All
+  rights reserved. + Privacy Policy / Terms of Service + Component Dock
+  credit). Tokens from the twin: orange primary scale (`#f97316` 500 /
+  `#ea580c` 600) + paper/ink/body/muted/night/carbon/slate named
+  surfaces in `@theme`; Outfit 400–800 via `<link>`; mono stack for the
+  terminal; `'use client'` on Navbar, Testimonials, Contact and Faq
+  only; `Button` + `ButtonLink` from `@free-nextjs-templates/ui`.
+- Bookkeeping: all three `Apiforge` lines → `[x]`, README status
+  **106/2928** (236 checked lines / 106 unique, `Apiforge` clause in
+  the Astro, Startup and Tailwind Css categories; the app-name list
+  gained `arlo` + `endpoint` and the ported-apps list gained
+  `apps/arlo` (105) + `apps/endpoint` (106) — iteration 105 had missed
+  both lists), PIPELINE iteration 106 + gate record below.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh endpoint` → OK (exact
+  output: `==> OK: endpoint passed the per-app gate`), green on run 1
+  (prettier reformat of `page.test.tsx` + spec happened after the gate,
+  re-checked clean): tsc 0 · eslint 0 · vitest **11 files, 25/25**,
+  coverage **100%** (87/87 stmts, 33/33 branches, 38/38 funcs, 79/79
+  lines, 12 files fully covered) · `next build` static export
+  `apps/endpoint/out/index.html` (`<title>Endpoint — API Platform
+Template</title>`, `Outfit:wght@400;500;600;700;800` +
+  `display=swap`, componentdock.com ×1, `Ship Better APIs` present,
+  `colorlib` 0, `apiforge` 0).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1086 files, 2446/2446**, 100%
+  (5223/5223 stmts, 1212/1212 branches, 3031/3031 funcs, 4985/4985
+  lines), `VITEST_EXIT=0` · `npx openspec validate --specs` **106
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **106 ×
+  Compiled successfully, 106 × out/index.html, 0 error lines** ·
+  prettier clean on `apps/endpoint` + spec + README + TEMPLATES +
+  PIPELINE · provenance greps `colorlib`/`apiforge` over
+  `apps/endpoint` → 0, no bad filenames.
+- Provenance note: `Hero.test.tsx` asserts the terminal does not show
+  the source CLI name via `/api.?forge/i` (a wildcard regex) so the
+  literal source-name string stays out of the app files; the spec's
+  clean-provenance scenario covers non-test files and the greps above
+  cover everything.
 
 Iteration 105 — `arlo` (2026-12-16), all run for real:
 
@@ -5632,9 +5724,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Apiforge → `endpoint`
-2. Atelier → `forma`
-3. Barberkraft → `fade`
+1. Atelier → `forma`
+2. Barberkraft → `fade`
+3. Brewhouse → `mocha`
 
 ## Open decisions
 
