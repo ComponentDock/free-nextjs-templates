@@ -141,7 +141,7 @@ Template</title>`, `family=Lora:…` + `family=Inter:…&display=swap`,
   5888/5888 lines; 1314 fully covered, "No files with missing
   coverage"), `VITEST_EXIT=0` (1130.2s) · `npx openspec validate --specs`
   **117 passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`,
-  **117 × Compiled successfully, 117 × apps/*/out/index.html, 0 error
+  **117 × Compiled successfully, 117 × apps/\*/out/index.html, 0 error
   lines** · prettier clean on app + spec + README + TEMPLATES + PIPELINE ·
   provenance greps `colorlib`/`faithcommunity` over `apps/sanctuary`
   (excluding node_modules/.next/out) → 0 files, no bad filenames.
