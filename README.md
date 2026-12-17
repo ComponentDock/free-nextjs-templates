@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 108 / 2928 marked in `TEMPLATES.md` (242 checked lines — `Ai Summit`
+- **Checklist:** 109 / 2928 marked in `TEMPLATES.md` (245 checked lines — `Ai Summit`
   is listed in the Astro, Event and Tailwind Css categories,
   `Alex Rivera`
   is listed in the Astro, Portfolio and Tailwind Css categories,
@@ -158,7 +158,8 @@ verification gates, self-review). Supporting docs:
   `Webapp` is listed in the App Landing Page and One Page categories,
   `Wordpress App Themes` in the App Landing Page, Bootstrap, Landing Page,
   One Page, Seo and Startup categories, `Zeedapp` in the App Landing Page,
-  Bootstrap, Landing Page and One Page categories)
+  Bootstrap, Landing Page and One Page categories, `Brewhouse` is listed
+  in the Astro, Food Drinks and Tailwind Css categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -175,7 +176,7 @@ verification gates, self-review). Supporting docs:
   `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`,
   `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`,
   `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`,
-  `keynote`, `arlo`, `endpoint`, `forma`, `fade`).
+  `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -230,5 +231,6 @@ verification gates, self-review). Supporting docs:
   (iteration 103), `apps/keynote` (iteration 104), `apps/arlo`
   (iteration 105), `apps/endpoint` (iteration 106), `apps/forma`
   (iteration 107), `apps/fade`
-  (iteration 108).
+  (iteration 108), `apps/mocha`
+  (iteration 109).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

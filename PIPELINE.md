@@ -5,30 +5,126 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 108
-- **Current template:** `fade` — DONE (Barberkraft / barbershop landing:
-  sticky navbar with "Book Now" pill + dark toggle, dark hero with 2 CTAs,
-  filterable service menu (All / Haircuts / Beard / Coloring / Kids, 11
-  cards), 3-barber team, 4 why-us features, 2 transformation figures, 4
-  testimonial quotes, CTA band, 5-question FAQ accordion (closed
-  initially), validated contact form + 4 info cards, 4-column footer with
-  Component Dock credit, Space Grotesk via `<link>`, React reference
-  `/root/free-react-templates/apps/fade`), spec at
-  `openspec/specs/template-fade/spec.md`, all three `Barberkraft`
-  `TEMPLATES.md` lines (Astro, Beauty, Tailwind Css) flipped `[x]`.
-  One documented delta: the twin's why-us heading carries the source
-  template name, so this port rewords it to "The Fade Difference", and the
-  twin's source-domain contact address is rebranded to
-  `hello@fadebarber.com` (provenance clause in the spec).
+- **Iteration:** 109
+- **Current template:** `mocha` — DONE (Brewhouse / coffee shop landing:
+  sticky navbar with "Order Online" pill + dark toggle, split hero with
+  circular seeded image + "Scroll" indicator, 3-category drink menu (9
+  priced drinks + "Popular" badges), 4-stat story band with two
+  paragraphs, 4-step roasting process, dark shop band (3 bean products,
+  "Bestseller" badge, "Add to Cart", "Shop All Coffee"), 3-testimonial
+  quote cards with 5-star rows, newsletter signup ("Join the Club" →
+  `role="status"` confirmation, form kept on empty submit), 4-column
+  footer (Menu / Shop / Company + Hours / Contact / Flagship Location,
+  GitHub / X / LinkedIn inline-SVG socials, © 2026 Mocha + Component Dock
+  credit), DM Sans + Playfair Display via `<link>`, React reference
+  `/root/free-react-templates/apps/mocha`), spec at
+  `openspec/specs/template-mocha/spec.md`, all three `Brewhouse`
+  `TEMPLATES.md` lines (Astro, Food Drinks, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 108):** see below
+- **Last gates (iteration 109):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Brewhouse → `mocha`) and implement it spec-first,
+  (Brightsmile → `dentora`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 109 — `mocha` (2026-12-17), all run for real:
+
+- Claim commit `31a9d0f` (all three `Brewhouse` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-mocha/spec.md` — **13 requirements / 18
+  `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar incl.
+  "Order Online" button + dark toggle both directions + unmount cleanup,
+  Hero incl. eyebrow + h1 + blurb + 2 CTAs, Menu incl. heading + 3
+  categories + 9 priced drinks + "Popular" badge, Story incl. heading +
+  4 stats + 2 paragraphs + link, Process incl. heading + 4 numbered
+  steps, Shop incl. heading + 3 products + prices + "Add to Cart" +
+  "Bestseller" + "Shop All Coffee" link, Testimonials incl. heading + 3
+  attributed quotes + 5-star rows, Newsletter incl. heading + email
+  input + submit confirmation + empty-submit kept, Footer incl. 3 link
+  columns + Hours/Contact/Flagship Location + socials + copyright,
+  Document metadata incl. title + DM Sans/Playfair Display `<link>`
+  fonts, Page composition incl. landmarks + section ids in reference
+  order (`null` hero, `menu`, `story`, `process`, `shop`, `null`
+  testimonials, `join`) + heading counts 1/6/13/12 + anchor sweep with an
+  empty dangling set, Component Dock attribution, no source-site
+  references with a source-template-name clause); spec commit `3ce206a`
+  (openspec validate **109 passed, 0 failed**); then 11 test files (9
+  component + page + layout → 25 tests); then the section-for-section
+  port from the React twin `apps/mocha`:
+- Port: sticky navbar (coffee-cup "Mocha" → `#menu`, Menu → `#menu` /
+  Our Story → `#story` / Process → `#process` / Shop → `#shop`, "Order
+  Online" pill → `#join`, light-default dark toggle with unmount
+  cleanup) → hero (eyebrow "Specialty Coffee Roasters", level-1 "Crafted
+  with Passion & **Precision**", blurb, "View Our Menu" → `#menu` +
+  "Order Online" → `#join`, circular `mocha-hero` picsum image over
+  amber/cream blur circles, "Scroll" indicator) → `#menu` ("Our Menu" +
+  "Handcrafted drinks…", 3 category cards: Espresso Drinks / Pour Overs
+  / Cold Drinks with 9 drinks — Espresso $3.50, Cortado $4.50,
+  Cappuccino $5.00 (Popular), Ethiopian Yirgacheffe $6.00 (Popular),
+  Colombian Huila $5.50, Guatemalan Antigua $5.50, Cold Brew $5.00
+  (Popular), Iced Latte $5.50, Nitro Cold Brew $6.00 — each with
+  description, tags joined by " · " and display-font price) → `#story`
+  (4 stat cards 15+ Years Roasting / 12 Origin Countries / 3 Portland
+  Locations / 50k+ Happy Customers, "From Portland, With Love" + two
+  paragraphs + "Learn More About Us" → `#process`) → `#process` ("From
+  Origin to Cup" + Step 1 Sourcing / Step 2 Roasting / Step 3 Cupping /
+  Step 4 Serving with Sprout / Flame / Coffee / HeartHandshake icons) →
+  dark `#shop` ("Take It Home", 3 products House Blend $18.00
+  "Bestseller" / Single Origin - Ethiopia $22.00 / Decaf Blend $19.00
+  with `mocha-shop-1..3` images, "/ 12oz bag", amber "Add to Cart"
+  buttons, "Shop All Coffee" → `#menu`) → id-less testimonials band
+  ("What People Are Saying", 3 quotes Michael Chen / Sarah Williams /
+  David Park with roles, 5-star rows, initial avatars) → `#join`
+  ("Join the Club" + 10% off pitch, email form → `role="status"`
+  "You're on the list! …", form kept when the email is empty, "Join
+  5,000+ coffee lovers") → footer (coffee "Mocha" + blurb, Menu / Shop /
+  Company columns → `#menu`, Hours / Contact / Flagship Location blocks,
+  GitHub / X / LinkedIn inline-SVG BrandIcon socials → `#menu`, © 2026
+  Mocha + Privacy Policy / Terms of Service + "More templates at
+  Component Dock" credit). Tokens from the twin: primary brown scale
+  (`#fdf8f6 50 … #4a3b34 900 / #362b26 950`, 500 `#a18072`, 600
+  `#846358`, 700 `#6f574d`) + amber `#facc15` badges/stars in `@theme`,
+  `@source` lines for the app root and `packages/ui/src`, DM Sans +
+  Playfair Display via `<link>`; `'use client'` on Navbar and Newsletter
+  only; `Button` + `ButtonLink` + `Badge` from
+  `@free-nextjs-templates/ui`.
+- Bookkeeping: all three `Brewhouse` lines → `[x]`, README status
+  **109/2928** (245 checked lines / 109 unique, `Brewhouse` clause in
+  the Astro, Food Drinks and Tailwind Css categories, app-name list +
+  `mocha`, ported-apps list + `apps/mocha` (109)), PIPELINE iteration
+  109 + gate record below; top backlog advanced to
+  Brightsmile/Buildcraft/Cloudnest.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh mocha` → OK (exact output:
+  `==> OK: mocha passed the per-app gate`), green on run 2 (run 1
+  failed one of my own page tests — the section-id order forgot the
+  id-less hero; fixed at root cause to
+  `null, menu, story, process, shop, null, join` and the spec's page
+  composition clause + checklist updated to match): tsc 0 · eslint 0 ·
+  vitest **11 files, 25/25**, coverage **100%** (55/55 stmts, 16/16
+  branches, 32/32 funcs, 53/53 lines, 12 files fully covered) · `next
+build` static export `apps/mocha/out/index.html`
+  (`<title>Mocha — Astro Template</title>`,
+  `DM+Sans:ital,opsz,wght@…` + `Playfair+Display:ital,wght@…` +
+  `display=swap`, componentdock.com ×1, `colorlib` 0, `brewhouse` 0,
+  picsum seeds exactly `mocha-hero`, `mocha-shop-1`, `mocha-shop-2`,
+  `mocha-shop-3`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1123 files, 2523/2523**, 100%
+  (5456/5456 stmts, 1296/1296 branches, 3143/3143 funcs, 5201/5201
+  lines; 1205 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (582.9s) · `npx openspec validate --specs` **109
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **109 ×
+  Compiled successfully**, 109 × `apps/*/out/index.html` (find count), 0
+  error lines · prettier clean on `apps/mocha` + spec + README +
+  TEMPLATES + PIPELINE · provenance greps `colorlib`/`brewhouse` over
+  `apps/mocha` (excluding node_modules/.next/out) → 0 files, no bad
+  filenames.
 
 Iteration 108 — `fade` (2026-12-17), all run for real:
 
