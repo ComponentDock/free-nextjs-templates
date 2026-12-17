@@ -5,32 +5,140 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 109
-- **Current template:** `mocha` — DONE (Brewhouse / coffee shop landing:
-  sticky navbar with "Order Online" pill + dark toggle, split hero with
-  circular seeded image + "Scroll" indicator, 3-category drink menu (9
-  priced drinks + "Popular" badges), 4-stat story band with two
-  paragraphs, 4-step roasting process, dark shop band (3 bean products,
-  "Bestseller" badge, "Add to Cart", "Shop All Coffee"), 3-testimonial
-  quote cards with 5-star rows, newsletter signup ("Join the Club" →
-  `role="status"` confirmation, form kept on empty submit), 4-column
-  footer (Menu / Shop / Company + Hours / Contact / Flagship Location,
-  GitHub / X / LinkedIn inline-SVG socials, © 2026 Mocha + Component Dock
-  credit), DM Sans + Playfair Display via `<link>`, React reference
-  `/root/free-react-templates/apps/mocha`), spec at
-  `openspec/specs/template-mocha/spec.md`, all three `Brewhouse`
-  `TEMPLATES.md` lines (Astro, Food Drinks, Tailwind Css) flipped `[x]`.
+- **Iteration:** 110
+- **Current template:** `dentora` — DONE (Brightsmile / dental clinic
+  landing: sticky navbar with "Book Appointment" pill + dark toggle, hero
+  with "Now Accepting New Patients" badge + 4-stat dl + seeded office
+  photo, id-less 4-metric stats strip, 6-card services grid, 3-dentist
+  team with seeded portraits, 4-card why-us band, before/after results
+  gallery (2 treatments × Before/After), 6-review testimonial carousel
+  with prev/next wrap-around + 6 dots + 5-star rows, 6-plan insurance
+  grid, id-less teal emergency CTA ("Call Now" `tel:` + "Book Online"),
+  5-question FAQ accordion (closed initially, single-open),
+  "Schedule Your Visit" booking form (6 fields, 4 `role="alert"`
+  validation errors → `role="status"` confirmation) + 4 info cards,
+  dark 4-column footer (Services / Patient Info / Clinic / Contact Us +
+  Facebook / Instagram / X inline-SVG socials, © 2026 Dentora +
+  Component Dock credit), Plus Jakarta Sans via `<link>`, React
+  reference `/root/free-react-templates/apps/dentora`), spec at
+  `openspec/specs/template-dentora/spec.md`, all three `Brightsmile`
+  `TEMPLATES.md` lines (Astro, Dentist, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 109):** see below
+- **Last gates (iteration 110):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Brightsmile → `dentora`) and implement it spec-first,
+  (Buildcraft → `parapet`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
 
-Iteration 109 — `mocha` (2026-12-17), all run for real:
+Iteration 110 — `dentora` (2026-12-17), all run for real:
+
+- Claim commit `01c4f59` (all three `Brightsmile` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-dentora/spec.md` — **14 requirements / 18
+  `#### Scenario:` blocks / 17-item checklist, all checked** (Navbar incl.
+  "Book Appointment" button + dark toggle both directions + unmount
+  cleanup, Hero incl. badge + h1 + blurb + 2 CTAs + 4-stat dl + seeded
+  office image, Stats strip incl. 4 labeled metrics, Services incl.
+  heading + 6 cards, Team incl. heading + 3 dentists with role/bio/
+  education/portraits, Why Us incl. heading + 4 features, Results incl.
+  heading + 2 treatments with Before/After labels, Testimonials incl.
+  heading + 6 reviews + 5-star rows + prev/next + 6 dots + wrap-around,
+  Insurance incl. heading + 6 plans + "In-network provider" + note,
+  Emergency CTA incl. heading + blurb + `tel:`/`#contact` links, FAQ incl.
+  5 questions closed initially - toggle expand/collapse, Contact incl. 6
+  form fields + validation + success message + 4 detail cards, Footer incl.
+  4 columns + socials + copyright, Document metadata incl. title + Plus
+  Jakarta Sans `<link>`, Page composition incl. landmarks + section ids in
+  reference order (`home`, `null`, `services`, `team`, `why-us`,
+  `results`, `testimonials`, `insurance`, `null`, `faq`, `contact`) +
+  heading counts 1/9/26 + anchor sweep with an empty dangling set,
+  Component Dock attribution, no source-site references with a
+  source-template-name clause); spec commit `a1edcd0` (openspec validate
+  **110 passed, 0 failed**); then 15 test files (13 component + page +
+  layout → 30 tests); then the section-for-section port from the React
+  twin `apps/dentora`:
+- Port: sticky navbar (smile-tile "Dentora" → `#home`, Services →
+  `#services` / Team → `#team` / Why Us → `#why-us` / Testimonials →
+  `#testimonials` / FAQ → `#faq` / Contact → `#contact`, "Book
+  Appointment" pill → `#contact`, light-default dark toggle with unmount
+  cleanup) → `#home` hero ("Now Accepting New Patients" badge, level-1
+  "Your Smile Deserves **the Best Care**", blurb, "Book Appointment" →
+  `#contact` + outline "Call (555) 234-5678" → `tel:5552345678`, 4-stat
+  dl 15+/10,000+/4.9★/Same-Day, `dentora-1` office photo) → id-less
+  stats strip (border-y: 10,000+ Happy Patients / 15+ Years Experience /
+  12 Expert Dentists / 99% Satisfaction Rate) → `#services` ("Comprehensive
+  Dental Care", 6 lucide cards General Dentistry / Cosmetic Dentistry /
+  Dental Implants / Orthodontics / Teeth Whitening / Emergency Care) →
+  `#team` ("Meet Our Dentists", 3 cards `dentora-2..4` portraits: Dr.
+  Sarah Mitchell / Dr. James Park / Dr. Maria Santos with role, bio,
+  education) → `#why-us` ("Modern Care You Can Trust", 4 cards Advanced
+  Technology / Gentle Approach / Flexible Scheduling / Insurance Friendly)
+  → `#results` ("See the Difference", 2 figures Teeth Whitening /
+  Cosmetic Veneers each with `dentora-5..8` before/after images +
+  Before/After pill labels) → `#testimonials` ("What Our Patients Say",
+  6-quote carousel: Jennifer Walsh / David Chen / Rachel Thompson /
+  Michael Brooks / Emily Rodriguez / Lisa Nguyen, 5-star rows, initial
+  avatars, prev/next with wrap-around + 6 dot controls with
+  `aria-current`) → `#insurance` ("We Accept Most Insurance Plans", 6
+  plan cards Aetna / Cigna / Delta Dental / MetLife / United Healthcare /
+  Blue Cross Blue Shield, each "In-network provider", note paragraph) →
+  id-less teal gradient emergency CTA ("Dental Emergency? We're Here for
+  You", white "Call Now" → `tel:5552345678` + outline "Book Online" →
+  `#contact`) → `#faq` (5 questions closed initially, `aria-expanded`
+  toggle, single-open) → `#contact` ("Schedule Your Visit", validated
+  form Full Name / Email Address / Phone Number / Service Needed (select)
+  / Preferred Date / Message + Request Appointment — 4 `role="alert"`
+  errors on invalid submit, `role="status"` "Appointment request
+  received! Thank you, {name}…" on valid submit with the form replaced;
+  aside cards Visit Us 789 Dental Way / Call Us / Email Us
+  hello@dentora.com / Office Hours) → footer (smile "Dentora" + blurb,
+  Facebook / Instagram / X inline-SVG BrandIcon socials → `#home`,
+  Services / Patient Info / Clinic / Contact Us columns → `#home`, © 2026
+  Dentora. All rights reserved. + Privacy Policy / Terms of Service /
+  Style Guide + "More templates at Component Dock" credit). Tokens from
+  the twin: teal primary scale (`#f0fdfa 50 … #134e4a 900`, 500
+  `#14b8a6`, 600 `#0d9488`, 700 `#0f766e`, 800 `#115e59`) + paper/ink/
+  body/muted/night/carbon/slate named surfaces + star `#facc15` in
+  `@theme`, `@source` lines for the app root and `packages/ui/src`, class-
+  based `@custom-variant dark`, Plus Jakarta Sans 300–800 via `<link>`;
+  `'use client'` on Navbar, Testimonials, Faq and Contact only;
+  `Button` + `ButtonLink` from `@free-nextjs-templates/ui`; title via the
+  `metadata` export (replaces the twin's `document.title` effect).
+- Bookkeeping: all three `Brightsmile` lines → `[x]`, README status
+  **110/2928** (248 checked lines / 110 unique, `Brightsmile` clause in
+  the Astro, Dentist and Tailwind Css categories, app-name list +
+  `dentora`, ported-apps list + `apps/dentora` (110)), PIPELINE iteration
+  110 + gate record below; top backlog advanced to
+  Buildcraft/Cloudnest/Creativex 3.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh dentora` → OK (exact output:
+  `==> OK: dentora passed the per-app gate`), green on run 2 (run 1
+  failed two of my own test assertions — `Team.test.tsx` used
+  `getByText` for "Columbia University CDM" shared by two dentists and
+  `Footer.test.tsx` counted 3 footer svgs while the logo adds a 4th;
+  fixed at root cause in the tests): tsc 0 · eslint 0 · vitest **15
+  files, 30/30**, coverage **100%** (101/101 stmts, 35/35 branches,
+  49/49 funcs, 92/92 lines, 16 files fully covered, "No files with
+  missing coverage") · `next build` static export
+  `apps/dentora/out/index.html` (`<title>Dentora — Astro Template</title>`,
+  `Plus+Jakarta+Sans:wght@300;400;500;600;700;800` + `display=swap`,
+  componentdock.com ×1, `colorlib` 0, `brightsmile` 0, picsum seeds
+  exactly `dentora-1` … `dentora-8` — 8 unique).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1138 files, 2553/2553**, 100%
+  (5557/5557 stmts, 1331/1331 branches, 3192/3192 funcs, 5293/5293
+  lines; 1221 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (629.6s) · `npx openspec validate --specs` **110
+  passed, 0 failed** · prettier clean on `apps/dentora` + spec + README +
+  TEMPLATES + PIPELINE · provenance greps `colorlib`/`brightsmile` over
+  `apps/dentora` (excluding node_modules/.next/out) → 0 files, no bad
+  filenames.
+  Iteration 109 — `mocha` (2026-12-17), all run for real:
 
 - Claim commit `31a9d0f` (all three `Brewhouse` `TEMPLATES.md` lines
   `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:

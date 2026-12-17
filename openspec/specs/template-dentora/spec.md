@@ -383,9 +383,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh dentora` passes (typecheck, lint, 100%
+- [x] `bash scripts/verify-app.sh dentora` passes (typecheck, lint, 100%
       coverage, build)
-- [ ] `npx openspec validate --specs` passes
+- [x] `npx openspec validate --specs` passes
 - [x] Navigation bar — site name "Dentora", section links (Services, Team,
       Why Us, Testimonials, FAQ, Contact), "Book Appointment" button, dark
       toggle (both directions + unmount cleanup)
