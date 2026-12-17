@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 111 / 2928 marked in `TEMPLATES.md` (251 checked lines — `Ai Summit`
+- **Checklist:** 112 / 2928 marked in `TEMPLATES.md` (254 checked lines — `Ai Summit`
   is listed in the Astro, Event and Tailwind Css categories,
   `Alex Rivera`
   is listed in the Astro, Portfolio and Tailwind Css categories,
@@ -161,7 +161,8 @@ verification gates, self-review). Supporting docs:
   Bootstrap, Landing Page and One Page categories, `Brewhouse` is listed
   in the Astro, Food Drinks and Tailwind Css categories, `Brightsmile` is
   listed in the Astro, Dentist and Tailwind Css categories, `Buildcraft` is
-  listed in the Astro, Construction and Tailwind Css categories)
+  listed in the Astro, Construction and Tailwind Css categories, `Cloudnest` is
+  listed in the Astro, Tailwind Css and Web Hosting categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -179,7 +180,7 @@ verification gates, self-review). Supporting docs:
   `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`,
   `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`,
   `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`,
-  `parapet`).
+  `parapet`, `stratos`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -237,5 +238,6 @@ verification gates, self-review). Supporting docs:
   (iteration 108), `apps/mocha`
   (iteration 109), `apps/dentora`
   (iteration 110), `apps/parapet`
-  (iteration 111).
+  (iteration 111), `apps/stratos`
+  (iteration 112).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

@@ -23,13 +23,13 @@ CSS 4 + TypeScript.
   (`https://preview.colorlib.com/theme/cloudnest/`) returned 404 at the React
   twin's prep time; the ColorLib preview portal hosted the demo at
   `https://cloudnest-colorlib.pages.dev/` (HTTP 200 at prep time, ~59 KB HTML
-  + `/_astro/Base.*.css` ~65 KB parsed for tokens). Re-probed later — the
-  preview host answered HTTP 200 with a 64,602 B page; its stylesheet
-  `https://preview.colorlib.com/theme/cloudnest/_astro/Base.Br5w7dWI.css` is
-  65,014 B and carries 17 of the 18 hex tokens recorded below (DM Sans); the
-  Cloudflare Pages mirror `https://cloudnest-colorlib.pages.dev` went NXDOMAIN
-  after that. ⚠️ `apps/stratos` follows the React twin, whose tokens were
-  measured from the mirror before it disappeared.
+  - `/_astro/Base.*.css` ~65 KB parsed for tokens). Re-probed later — the
+    preview host answered HTTP 200 with a 64,602 B page; its stylesheet
+    `https://preview.colorlib.com/theme/cloudnest/_astro/Base.Br5w7dWI.css` is
+    65,014 B and carries 17 of the 18 hex tokens recorded below (DM Sans); the
+    Cloudflare Pages mirror `https://cloudnest-colorlib.pages.dev` went NXDOMAIN
+    after that. ⚠️ `apps/stratos` follows the React twin, whose tokens were
+    measured from the mirror before it disappeared.
 - **Screenshot analyzed:** `cloudnest-template-1771944017064.jpg` (2400×1892)
   viewed in the browser: modern dark-mode SaaS aesthetic — deep navy hero
   with electric indigo accents, white light sections below, terminal mockup,
@@ -40,7 +40,7 @@ CSS 4 + TypeScript.
      Contact (`#contact`), primary CTA "Get Started Free" (`#cta`),
      dark-mode toggle (light by default, class on `<html>`).
   2. Hero (`section#home.bg-gradient-to-br from-gray-950 via-primary-950 to
-     gray-950`): badge pill with pulsing dot "Trusted by 10,000+ developers
+gray-950`): badge pill with pulsing dot "Trusted by 10,000+ developers
      worldwide", H1 "Deploy at the Speed of Light" (gradient text on "Speed
      of Light"), blurb, buttons "Start Deploying Free" (primary, `#cta`) +
      "View Documentation" (outline, `#services`), left-column stats row
@@ -49,7 +49,7 @@ CSS 4 + TypeScript.
      dots + "stratos — zsh" title bar, `$ stratos login` → `$ stratos deploy`
      → "Deployment successful! URL: https://myapp.stratos.app").
   3. Stats band (`section[aria-label="Company statistics"].border-y
-     bg-gray-50`, id-less): 500K+ Deployments, 40+ Global Regions, 99.99%
+bg-gray-50`, id-less): 500K+ Deployments, 40+ Global Regions, 99.99%
      Uptime SLA, 10K+ Active Teams (static values, no count-up JS).
   4. Features (`section#services.bg-gray-50`): "Products" pill badge, H2
      "Everything You Need to Ship", blurb, 6 cards — App Hosting, Managed
@@ -65,7 +65,7 @@ CSS 4 + TypeScript.
      single-open.
   7. CTA (`section#cta.bg-gradient-to-br from-primary-600 to-primary-800`):
      H2 "Ready to Ship Faster?", blurb, buttons "Get Started Free" (`#services`)
-     + "Talk to Sales" (`#contact`).
+     - "Talk to Sales" (`#contact`).
   8. Footer (`footer#contact.bg-gray-900`): brand tile + blurb "Deploy
      anything, scale everything.", contact (phone, email, address), GitHub /
      X / LinkedIn inline-SVG socials, link columns Products / Developers /

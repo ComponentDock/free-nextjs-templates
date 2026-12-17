@@ -5,36 +5,99 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 111
-- **Current template:** `parapet` — DONE (Buildcraft / construction
-  company landing: sticky navbar with HardHat-tile "Parapet", 5 anchor
-  links, "Get a Quote" pill + light-default dark toggle with unmount
-  cleanup, hero on a seeded construction photo with `gray-900/80`
-  overlay ("Trusted by 500+ clients since 1998" badge, level-1
-  "Building Tomorrow's Landmarks", 2 CTAs, 4-stat dl), id-less 4-metric
-  stats strip, 6-card services grid, 4-card projects portfolio (year ·
-  type badge + location), before/after results gallery (2 treatments ×
-  Before/After), 4-step numbered process, about band with 4-stat grid,
-  6-review testimonial carousel (prev/next wrap-around + 6 dots +
-  5-star rows), "Request a Free Quote" form (5 fields, 4 `role="alert"`
-  validation errors → `role="status"` confirmation) + 4 info cards,
-  5-question FAQ accordion (closed initially, single-open), id-less
-  amber gradient CTA ("Get Free Estimate" + "Call Us Now" `tel:`),
-  dark footer (brand blurb, LinkedIn / X / Facebook
-  inline-SVG socials, Services / Company / Support columns, © 2026
-  Parapet + Component Dock credit), Outfit via `<link>`, React
-  reference `/root/free-react-templates/apps/parapet`), spec at
-  `openspec/specs/template-parapet/spec.md`, all three `Buildcraft`
-  `TEMPLATES.md` lines (Astro, Construction, Tailwind Css) flipped `[x]`.
+- **Iteration:** 112
+- **Current template:** `stratos` — DONE (Cloudnest / cloud platform
+  landing: sticky navbar with Cloud-tile "Stratos", 5 anchors (Products →
+  `#services`, Pricing → `#faq`, About → `#testimonials`, Blog → `#cta`,
+  Contact → `#contact`), "Get Started Free" pill + light-default dark
+  toggle with unmount cleanup, dark hero with pulsing-dot badge
+  ("Trusted by 10,000+ developers worldwide"), level-1 "Deploy at the
+  **Speed of Light**" gradient headline, 2 CTAs, 4-stat dl, terminal
+  mockup (traffic dots + "stratos — zsh", `$ stratos login` →
+  "Deployment successful!"), id-less 4-metric stats band, 6-card
+  features grid (App Hosting … Load Balancing), 3-quote testimonials
+  (seeded `stratos-1..3` avatars), 5-question single-open FAQ, indigo
+  gradient CTA ("Get Started Free" / "Talk to Sales"), dark footer
+  (brand blurb, phone/email/address, GitHub/X/LinkedIn inline-SVG
+  BrandIcons, Products/Developers/Company columns, © 2026 Stratos +
+  Component Dock credit), DM Sans via `<link>`, React reference
+  `/root/free-react-templates/apps/stratos`), spec at
+  `openspec/specs/template-stratos/spec.md`, all three `Cloudnest`
+  `TEMPLATES.md` lines (Astro, Tailwind Css, Web Hosting) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 111):** see below
+- **Last gates (iteration 112):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Cloudnest → `stratos`) and implement it spec-first,
+  (Creativex 3 → `kreativ`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 112 — `stratos` (2026-12-17), all run for real:
+
+- Claim commit `7a8fd7b` (first `Cloudnest` `TEMPLATES.md` line `[ ]` →
+  `[~]`, all three flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-stratos/spec.md` — **11 requirements / 16
+  `#### Scenario:` blocks / 16-item checklist, all checked** (Navbar incl.
+  "Get Started Free" link + dark toggle both directions + unmount cleanup,
+  Hero incl. badge + h1 + blurb + 2 CTAs + 4-stat dl + terminal mockup with
+  "stratos login" / "Deployment successful!" lines, Stats band incl. 4
+  labeled metrics, Features incl. heading + 6 titled cards, Testimonials
+  incl. heading + 3 named quotes + roles, FAQ incl. 5 questions closed
+  initially → single-open toggle, CTA incl. heading + 2 buttons, Footer
+  incl. blurb + contact details + 3 columns + copyright + legal links,
+  Page composition incl. 1 banner / 1 main / 1 contentinfo + section ids
+  in reference order (`home`, `null`, `services`, `testimonials`, `faq`,
+  `cta`) + heading counts 1/4/14 + anchor sweep with an empty dangling
+  set, Document metadata incl. title + DM Sans `<link>` with
+  display=swap, Component Dock attribution, no source-site references);
+  spec commit `954d9e8` (openspec validate **112 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/stratos`: sticky
+  navbar (Cloud tile, 5 anchors, "Get Started Free" pill + light-default
+  dark toggle with unmount cleanup) → dark hero (pulsing-dot badge,
+  "Deploy at the **Speed of Light**" gradient headline, 4-stat dl,
+  terminal mockup with traffic dots + 11 CLI lines) → id-less 4-metric
+  stats band → 6-card features grid (lucide Rocket/Database/Zap/
+  HardDrive/Container/Scale) → 3-quote testimonials (`stratos-1..3`
+  seeded avatars) → 5-question single-open FAQ → indigo gradient CTA →
+  dark footer (phone/email/address, GitHub/X/LinkedIn inline-SVG
+  BrandIcons, Products/Developers/Company columns, © 2026 Stratos +
+  Component Dock credit). Indigo primary scale + sky accent + named
+  surfaces in `@theme`, `@source` lines, class-based dark variant,
+  DM Sans 300–800 via `<link>`, `'use client'` on Navbar/Faq only, title
+  via the `metadata` export (replaces the twin's `document.title`
+  effect).
+- Bookkeeping: all three `Cloudnest` lines → `[x]`, README status
+  **112/2928** (254 checked lines / 112 unique, `Cloudnest` clause in the
+  Astro, Tailwind Css and Web Hosting categories, app-name list +
+  `stratos`, ported-apps list + `apps/stratos` (112)), PIPELINE iteration
+  112 + gate record below; top backlog advanced to Creativex 3/Elena Voss/
+  Estatehub.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh stratos` → OK (exact output:
+  `==> OK: stratos passed the per-app gate`), green on run 1 after adding
+  `'use client'` to Navbar/Faq (first build failed on
+  useState-in-server-component — root cause fixed, no gate weakened):
+  tsc 0 · eslint 0 · vitest **11 files, 26/26**, coverage **100%**
+  (44/44 stmts, 11/11 branches, 26/26 funcs, 43/43 lines, 11 files fully
+  covered, "No files with missing coverage") · `next build` static export
+  `apps/stratos/out/index.html` (`<title>Stratos — Cloud Platform
+Template</title>`, `DM+Sans:ital,opsz,wght@…` + `display=swap`,
+  componentdock.com present, `colorlib` 0, `cloudnest` 0, picsum seeds
+  exactly `stratos-1` … `stratos-3` — 3 unique).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1165 files, 2607/2607**, 100%
+  (5700/5700 stmts, 1377/1377 branches, 3266/3266 funcs, 5426/5426
+  lines; 1248 files fully covered, 1 empty file skipped),
+  `VITEST_EXIT=0` (833.65s) · `npx openspec validate --specs` **112
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **112 ×
+  Compiled successfully, 112 × apps/\*/out/index.html, 0 error lines** ·
+  prettier clean on `apps/stratos` + spec + README + TEMPLATES + PIPELINE
+  · provenance greps `colorlib`/`cloudnest` over `apps/stratos`
+  (excluding node_modules/.next/out) → 0 files, no bad filenames.
 
 Iteration 111 — `parapet` (2026-12-17), all run for real:
 
