@@ -5,51 +5,147 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 114
-- **Current template:** `shutter` — DONE (Elena Voss / photographer
-  portfolio landing: fixed white/95-blur header with Camera-tile serif
-  "Shutter" wordmark + 8 anchors (Portfolio → `#portfolio`, About →
-  `#about`, Services → `#services`, Testimonials → `#testimonials`,
-  Pricing/Blog → `#`, Gallery → `#portfolio`, Contact → `#contact`) +
-  outline "Book a Session" pill → `#contact` + light-default dark toggle
-  with unmount cleanup + hamburger → `#mobile-menu` closing on link/CTA,
-  full-screen hero (picsum mountain photo + dark gradient overlay, h1
-  "Capturing Moments That Last Forever", ghost "View Portfolio" →
-  `#portfolio`), id-less stats band (4 IntersectionObserver + rAF
-  count-up counters: 500+ / 10+ / 50+ / 99%), `#portfolio` "Selected
-  Work" (5 filter tabs with aria-pressed, 8 masonry cards
-  `shutter-p1..p8`, lightbox dialog closing on Escape / backdrop / close
-  button), `#about` "About Elena" (2 bio paragraphs + 4 awards with
-  Award icons), `#services` "Services & Packages" (3 cards: Portrait
-  Session From $350 / Wedding Coverage From $1,500 / Commercial From
-  $800 with icon chips, feature lists, Inquire More → `#contact`),
-  `#results` "The Edit Makes the Shot" ("Editing" pill + 2 draggable
-  before/after sliders `shutter-retouch-1..2` with `role="slider"`,
-  arrow-key support, Before/After labels), `#testimonials` "Kind Words"
-  (6-quote carousel with initials avatars, prev/next round buttons + 6
-  dots with `aria-current`, wraps both ends), `#faq` (5 single-open
-  accordions with `aria-expanded` + rotating plus chip), `#contact`
-  "Let's Create Together" (Call/Email/Studio panel + Call Now / Book a
-  Session pills + 5-field validated form → 5 `role="alert"` errors →
-  `role="status"` success panel), dark `bg-primary-900` footer (blurb, 3
-  inline-SVG socials, Explore legal links, © 2026 Shutter + Component
-  Dock credit), cookie-consent banner + back-to-top button, warm stone
-  `#1c1917` + gold `#f59e0b` scales in `@theme`, Fraunces + DM Sans via
-  one Google Fonts `<link>`, `'use client'` on Navbar/Stats/Portfolio/
-  Testimonials/Faq/Contact/CookieConsent/BackToTop/BeforeAfter, title
-  via the `metadata` export (React reference
-  `/root/free-react-templates/apps/shutter`), spec at
-  `openspec/specs/template-shutter/spec.md`, all three `Elena Voss`
-  `TEMPLATES.md` lines (Astro, Photography, Tailwind Css) flipped `[x]`.
+- **Iteration:** 115
+- **Current template:** `keyhaven` — DONE (Estatehub / luxury real-estate
+  landing: fixed `bg-white/95`-blur header with green Building2 tile +
+  serif "Keyhaven" wordmark → `#home` + 4 anchors (Properties →
+  `#properties`, Agents → `#agents`, About → `#why-choose`, Contact →
+  `#contact`) + outline "List Your Property" pill → `#properties` +
+  light-default dark toggle (localStorage `keyhaven-dark` persistence via
+  a `typeof window`-guarded `useState` initializer + unmount cleanup) +
+  hamburger → `#mobile-menu` closing on link/CTA, dark `#home` hero
+  (picsum `keyhaven-hero` under a `bg-gradient-to-t` wash, h1 "Find Your
+  _Dream Home_" with the green span, sub, search card with Buy/Rent/Sell
+  tabs `aria-pressed` + hidden `status` input, Location / Property Type /
+  Price Range selects, Search submit prevented client-side, 3 quick stats
+  500+ / $2B+ / 15+), id-less stats strip ($2B+ Total Sales Volume / 500+
+  Properties Sold / 15+ Years Experience / 98% Client Satisfaction),
+  `#properties` "Featured Properties" (View All link + 4 cards
+  `keyhaven-1..4`: Luxury Manhattan Penthouse $8.5M with the New badge and
+  the horizontal `lg:flex` layout, Modern Brooklyn Townhouse $3.2M,
+  Waterfront Hamptons Estate $24.5M, Tribeca Industrial Loft $4.8M — each
+  For Sale badge + price chip + location + beds/baths/sqft), `#why-choose`
+  "Why Choose Keyhaven" (4 icon cards: Trusted Expertise / Exclusive
+  Listings / Personal Service / Best Value), `#agents` "Meet Our Agents"
+  (3 cards Sarah Mitchell / Michael Chen / Jennifer Ross with seeded
+  circular portraits, role, sales line, tag chips, `tel:`/`mailto:` links
+  - "View All Agents"), id-less "What Our Clients Say" (3 quote figures
+    David & Emma Thompson / Robert Chen / Sofia Martinez with property
+    captions and seeded avatars, first figure white/shadowed), id-less green
+    CTA band `bg-primary-700` with the 20px grid overlay ("Ready to Find
+    Your Dream Home?", white "Browse Properties" → `#properties` + outline
+    "Contact Us" → `#contact`), `id="contact"` footer (green tile + serif
+    wordmark → `#home`, blurb, 4 inline-SVG socials Facebook / Instagram /
+    LinkedIn / YouTube, Quick Links (6), Neighborhoods (6), Contact Us
+    (100 Park Avenue Suite 500 / New York NY 10017 / `tel:+155****5678` /
+    `info@keyhaven.example`), legal links Privacy Policy / Terms of Service
+    / Fair Housing, © 2026 Keyhaven + Component Dock credit), green scale
+    `#22c55e` in `@theme`, `@source` lines, class-based dark variant,
+    Playfair Display + Inter via one Google Fonts `<link>`, `<html
+class="scroll-smooth">`, `'use client'` on Navbar + Hero only, title via
+    the `metadata` export (React reference
+    `/root/free-react-templates/apps/keyhaven`), spec at
+    `openspec/specs/template-keyhaven/spec.md`, all three `Estatehub`
+    `TEMPLATES.md` lines (Astro, Real Estate, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 114):** see below
+- **Last gates (iteration 115):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Estatehub → `keyhaven`) and implement it spec-first,
+  (Eventor → `podium`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 115 — `keyhaven` (2026-12-17), all run for real:
+
+- Claim commit `5e69e25` (all three `Estatehub` `TEMPLATES.md` lines →
+  `[~]`; Astro, Real Estate, Tailwind Css categories) — spec first:
+  `openspec/specs/template-keyhaven/spec.md` — **13 requirements / 21
+  `#### Scenario:` blocks / 18-item checklist, all checked** (Navbar incl.
+  wordmark + 4 anchors + "List Your Property" pill + dark toggle both
+  directions + mobile menu, Hero incl. headline + green accent span + sub +
+  Buy/Rent/Sell search card + 3 quick stats, Stats strip incl. 4 metrics,
+  Featured properties incl. heading + View All + 4 cards + first-card
+  emphasis, Why-choose incl. 4 feature cards, Agents incl. 3 cards with
+  Call/Email links + View All, Testimonials incl. 3 quote figures, CTA
+  banner incl. heading + 2 links + grid overlay, Footer incl. brand +
+  socials + 3 columns + legal + copyright + `id="contact"`, Dark mode incl.
+  toggle/persistence/unmount cleanup, Page composition incl. landmarks +
+  section ids `home, null, properties, why-choose, agents, null, null` +
+  heading counts 1/5/11/3 + anchor sweep with dangling set `{""}`,
+  Component Dock attribution, no source-site references); spec commit
+  `4bcc875` (`openspec validate --specs` **115 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/keyhaven`: fixed
+  `bg-white/95`-blur header (green Building2 tile + serif "Keyhaven" →
+  `#home` + 4 anchors + "List Your Property" pill + light-default dark
+  toggle with `keyhaven-dark` persistence + unmount cleanup + hamburger →
+  `#mobile-menu` closing on link/CTA) → dark `#home` hero (picsum
+  `keyhaven-hero` under a `bg-gradient-to-t` wash, h1 "Find Your **Dream
+  Home**" with the green span, sub, search card with Buy/Rent/Sell tabs
+  `aria-pressed` + hidden `status` input, Location / Property Type / Price
+  Range selects, Search submit prevented, 3 quick stats 500+ / $2B+ /
+  15+) → id-less stats strip (4 metrics) → `#properties` "Featured
+  Properties" (View All link + 4 cards `keyhaven-1..4`; first card New
+  badge + horizontal `lg:flex`) → `#why-choose` (4 lucide icon cards) →
+  `#agents` "Meet Our Agents" (3 cards `keyhaven-sarah-mitchell` /
+  `keyhaven-michael-chen` / `keyhaven-jennifer-ross` circular portraits +
+  role + sales + tags + `tel:`/`mailto:` links + "View All Agents") →
+  id-less "What Our Clients Say" (3 quote figures with seeded avatars
+  `keyhaven-david-emma-thompson` / `keyhaven-robert-chen` /
+  `keyhaven-sofia-martinez`, first figure white/shadowed) → id-less green
+  CTA band `bg-primary-700` (20px grid overlay, "Browse Properties" →
+  `#properties` + "Contact Us" → `#contact`) → `id="contact"` footer
+  (green tile + serif wordmark → `#home`, blurb, 4 inline-SVG socials
+  Facebook / Instagram / LinkedIn / YouTube, Quick Links (6), Neighborhoods
+  (6), Contact Us address/tel/mailto, Privacy Policy / Terms of Service /
+  Fair Housing, © 2026 Keyhaven + Component Dock credit). Green scale
+  `#22c55e` in `@theme`, `@source` lines, class-based dark variant,
+  Playfair Display + Inter via one Google Fonts `<link>`, `<html
+class="scroll-smooth">`, `'use client'` on Navbar + Hero only, title via
+  the `metadata` export.
+- One documented Next.js delta: the twin's dark-preference restore reads
+  `window.localStorage` unguarded in a `useState` initializer (which would
+  throw during static-export prerender) — guarded here with
+  `typeof window !== 'undefined'`; the twin's `document.title` effect is
+  replaced by the `metadata` export; jsdom 30 removed `localStorage`, so
+  `src/test/setup.ts` carries the twin's in-memory Storage polyfill.
+  (An effect-based restore was tried first and rejected by ESLint's
+  `react-hooks/set-state-in-effect` rule — fixed at the root cause by
+  using the guarded initializer, no gate weakened.)
+- Bookkeeping: all three `Estatehub` lines → `[x]`, README status
+  **115/2928** (263 checked lines / 115 unique, `Estatehub` clause in the
+  Astro, Real Estate and Tailwind Css categories — all 77 checked
+  multi-category names verified present, app-name list + `keyhaven`,
+  ported-apps list + `apps/keyhaven` (115)), PIPELINE iteration 115 +
+  gate record below.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh keyhaven` → `==> OK: keyhaven
+passed the per-app gate` (green on run 2; run 1 failed only ESLint's
+  `react-hooks/set-state-in-effect` on the effect-based dark restore —
+  root cause fixed with the guarded initializer): tsc 0 · eslint 0 ·
+  vitest **11 files, 33/33**, coverage **100%** (68/68 stmts, 22/22
+  branches, 43/43 funcs, 66/66 lines, 12 files fully covered, "No files
+  with missing coverage") · `next build` static export
+  `apps/keyhaven/out/index.html` — `<title>Keyhaven — Real Estate
+Template</title>`, `family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap`,
+  componentdock.com ×1, `colorlib` 0, `estatehub` 0, `scroll-smooth` present,
+  picsum seeds exactly `keyhaven-hero`, `keyhaven-1..4`,
+  `keyhaven-sarah-mitchell`/`michael-chen`/`jennifer-ross`,
+  `keyhaven-david-emma-thompson`/`robert-chen`/`sofia-martinez` — 11
+  unique.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1202 files, 2728/2728**, 100% (6049/6049
+  stmts, 1507/1507 branches, 3434/3434 funcs, 5743/5743 lines; 1288 fully
+  covered, 1 empty skipped), `VITEST_EXIT=0` (894.0s) · `npx openspec
+validate --specs` **115 passed, 0 failed** · full `npm run build` →
+  `BUILD_EXIT=0`, **115 × Compiled successfully, 115 ×
+  apps/\*/out/index.html, 0 error lines** · prettier clean on app + spec +
+  README + TEMPLATES + PIPELINE · provenance greps `colorlib`/`estatehub`
+  over `apps/keyhaven` (excluding node_modules/.next/out) → 0 files, no bad
+  filenames.
 
 Iteration 114 — `shutter` (2026-12-17), all run for real:
 

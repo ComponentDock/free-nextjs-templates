@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 114 / 2928 marked in `TEMPLATES.md` (260 checked lines — `Ai Summit`
+- **Checklist:** 115 / 2928 marked in `TEMPLATES.md` (263 checked lines — `Ai Summit`
   is listed in the Astro, Event and Tailwind Css categories,
   `Alex Rivera`
   is listed in the Astro, Portfolio and Tailwind Css categories,
@@ -164,7 +164,8 @@ verification gates, self-review). Supporting docs:
   listed in the Astro, Construction and Tailwind Css categories, `Cloudnest` is
   listed in the Astro, Tailwind Css and Web Hosting categories, `Creativex 3`
   is listed in the Astro, Creative and Tailwind Css categories, `Elena Voss`
-  is listed in the Astro, Photography and Tailwind Css categories)
+  is listed in the Astro, Photography and Tailwind Css categories, `Estatehub`
+  is listed in the Astro, Real Estate and Tailwind Css categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -182,7 +183,7 @@ verification gates, self-review). Supporting docs:
   `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`,
   `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`,
   `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`,
-  `parapet`, `stratos`, `kreativ`, `shutter`).
+  `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -243,5 +244,6 @@ verification gates, self-review). Supporting docs:
   (iteration 111), `apps/stratos`
   (iteration 112), `apps/kreativ`
   (iteration 113), `apps/shutter`
-  (iteration 114).
+  (iteration 114), `apps/keyhaven`
+  (iteration 115).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
