@@ -5,61 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 116
-- **Current template:** `podium` — DONE (Eventor / tech conference
-  landing: transparent fixed header (Presentation tile + "Podium" wordmark
-  → `#home`, 5 anchors (Speakers → `#speakers`, Schedule → `#schedule`,
-  Tickets → `#tickets`, Sponsors → `#sponsors`, Venue → `#venue`),
-  gradient "Get Tickets" pill → `#tickets`, light-default dark toggle
-  (`aria-label` swap, no persistence — the twin has none) + unmount
-  cleanup, hamburger → `#mobile-menu` closing on link/CTA) → id-less
-  dark aurora hero (`bg-gradient-to-br from-primary-950 via-gray-950
-to-accent-950` + 3 blurred orbs + 1px grid overlay, date badge "March
-  15-17, 2032 • San Francisco, CA", H1 "The Premier Technology Conference"
-  with the gradient "Technology" span, sub, `Countdown` 4 glass boxes
-  ticking every second toward 2032-03-15 09:00 PT with the interval
-  cleared on unmount, "Get Your Tickets" gradient + "View Speakers"
-  outline CTAs, 4 stats 3,000+ Attendees / 50+ Speakers / 3 Days / 20+
-  Workshops, SCROLL indicator with bouncing chevron) → `#speakers` "Learn
-  From the Best" (6 cards Dr. Sarah Chen … James Wright, picsum
-  `podium-1..6` 400×500 under a `bg-gradient-to-t` overlay, talk in
-  `text-primary-400` + name + role + X/LinkedIn inline-SVG links) →
-  `#schedule` "Event Schedule" (3 day tabs `role="tab"` March 15/16/17
-  switching client-side timelines; Day 1 = 9 events with time / type
-  badge / title / speaker / location / "Add to Calendar"; legend chips +
-  "Download Full Schedule (PDF)") → `#tickets` "Get Your Tickets" (Early
-  Bird $299 struck-through $499 "Sold Out" disabled / Regular $499 "Most
-  Popular" brand-bordered / VIP $899 / Team $1899, feature lists + CTA
-  links, 3-item trust strip with icon chips) → `#sponsors` "Proudly
-  Sponsored By" (Platinum TechCorp/CloudScale, Gold DataFlow/SecureNet/
-  DevTools Inc, Silver StartupHub/CodeCraft/InnovateLab, Community
-  Partners TechMedia/DevCommunity as text wordmarks + "Become a Sponsor"
-  callout with 2 CTAs) → `#venue` "Event Venue" (Moscone Center address
-  card + "Directions", 6 CheckCircle2 features, 3 hotels with distances +
-  TECHSUMMIT32 promo note + "Get Directions") → id-less dark CTA banner
-  (eyebrow "Limited tickets remaining", "Don't Miss Out" gradient span,
-  date + venue lines, "Get Tickets Now" → `#tickets`, trust row) →
-  footer (`bg-gray-900`: Podium tile → `#home`, blurb, 4 inline-SVG
-  socials X / LinkedIn / GitHub / YouTube → external URLs, **Event** (5)
-  - **Resources** (5 → `#home`) columns, **Contact** Moscone Center
-    address + `info@podium.example`, "© 2026 Podium. All rights reserved." +
-    Privacy Policy / Terms of Service → `#home`, Component Dock credit).
-    Violet `#8b5cf6` → rose `#f43f5e` scales in `@theme`, `@source` lines,
-    class-based dark variant, Space Grotesk via one Google Fonts `<link>`,
-    `<html lang="en">`, `'use client'` on Navbar + Hero + Countdown +
-    Schedule, title via the `metadata` export (React reference
-    `/root/free-react-templates/apps/podium`), spec at
-    `openspec/specs/template-podium/spec.md`, all three `Eventor`
-    `TEMPLATES.md` lines (Astro, Event, Tailwind Css) flipped `[x]`.
+- **Iteration:** 117
+- **Current template:** `sanctuary` — DONE (Faithcommunity / church landing:
+  fixed header with `data-variant` transparent → solid on scroll (Cross
+  tile + "Sanctuary" wordmark + "Love God. Love People." tagline →
+  `#home`, 6 anchors (About `#about`, Services `#services`, Events
+  `#events`, Ministries `#ministries`, Sermons `#sermons`, Contact
+  `#contact`), "Give" outline pill + "Plan Your Visit" white pill →
+  `#contact`, light-default dark toggle (`aria-label` swap,
+  `sanctuary-dark` persistence + unmount cleanup), hamburger →
+  `#mobile-menu` closing on link/CTA) → dark `bg-gray-900` hero (picsum
+  `sanctuary-1/1600/900` at `opacity-40`, serif H1 "A Place to Belong",
+  welcome sub, white pill "Plan Your Visit" + outline "Watch Online"
+  with Play icon → `#contact`, glass "Join Us This Week" card with
+  Sunday Worship "9:00 AM & 11:00 AM" / Wednesday Bible Study "7:00 PM"
+  / Youth Group "6:30 PM" in gold `#facc15`) → `#services` "Service
+  Times" (3 day-badged cards with gold times + descriptions + "Plan Your
+  Visit") → `#about` ("Our Story" eyebrow, "Who We Are", 3 story
+  paragraphs, "Learn More About Us" → `#services`, white "What We
+  Believe" card with 4 beliefs) → `#events` "Upcoming Events" (featured
+  Easter Sunday Celebration over `sanctuary-2/800/600` under a
+  `bg-primary-900/70` wash + 3 event rows + "View All Events") →
+  `#ministries` "Get Connected" (6 lucide-icon cards with Leader/When
+  rows + "View All Ministries") → `#sermons` "Recent Sermons" (4 cards,
+  picsum `sanctuary-3..6/800/600`, series badge, speaker, date, "View
+  All Sermons") → `#stories` "Stories of Faith" (`bg-primary-50`, 3
+  figures with round `sanctuary-7..9/100/100` avatars) → `#contact`
+  purple CTA banner (`bg-primary-700`, "You're Welcome Here", white pill
+  - outline "Contact Us") → footer (`bg-gray-900`: Cross tile →
+    `#home`, blurb, 3 inline-SVG socials Facebook / Instagram / YouTube →
+    `#home`, **Connect** / **Grow** / **Resources** columns → `#home`,
+    Service Times recap, Contact `info@gracecommunity.church` / `(512)
+555-1234` / "1200 Faith Avenue, Austin, TX 78701", "© 2026 Sanctuary"
+  - Privacy Policy / Terms of Service → `#home`, Component Dock credit).
+    Purple `#9333ea`/`#7e22ce` + gold `#facc15` scales in `@theme`,
+    `@source` lines, class-based dark variant, Lora + Inter via one Google
+    Fonts `<link>`, `<html lang="en">`, `'use client'` on Navbar only,
+    title via the `metadata` export (React reference
+    `/root/free-react-templates/apps/sanctuary`, spec at
+    `openspec/specs/template-sanctuary/spec.md`, all three `Faithcommunity`
+    `TEMPLATES.md` lines (Astro, Church, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 116):** see below
+- **Last gates (iteration 117):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Faithcommunity → `sanctuary`) and implement it spec-first,
+  (Financeflow → `ticker`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 117 — `sanctuary` (2026-12-17), all run for real:
+
+- Claim commit `9830d8d` (all three `Faithcommunity` `TEMPLATES.md` lines →
+  `[~]`; Astro, Church, Tailwind Css categories) — spec first:
+  `openspec/specs/template-sanctuary/spec.md` — **14 requirements / 19
+  `#### Scenario:` blocks / 18-item checklist, all checked** (Navbar incl.
+  wordmark + tagline + 6 anchors + Give/Plan Your Visit pills + solid on
+  scroll both directions + unmount cleanup + dark toggle with persistence
+  - unmount cleanup + mobile drawer close-on-link/CTA, Hero incl. photo +
+    headline + sub + 2 CTAs + "Join Us This Week" card with 3 services in
+    gold, Services incl. 3 cards + CTA, About incl. eyebrow + 3 paragraphs +
+    4 beliefs + link, Events incl. featured Easter card + 3 rows + view-all,
+    Ministries incl. 6 cards with leaders/when + view-all, Sermons incl. 4
+    cards with seeded images + view-all, Stories incl. 3 testimonials with
+    round avatars on `bg-primary-50`, CTA banner incl. headline + 2 actions,
+    Footer incl. brand + 3 socials + Connect/Grow/Resources + service times +
+    contact + legal, Dark mode incl. toggle + persistence + unmount cleanup,
+    Page composition incl. banner/main/contentinfo + section ids
+    `null, services, about, events, ministries, sermons, stories, contact` +
+    heading counts 1/8/26/4 + anchor sweep with dangling set `{"#home"}`,
+    Component Dock attribution, no source-site references); spec commit
+    `bec9a37` (`openspec validate --specs` **117 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/sanctuary`: fixed
+  header (Cross tile + "Sanctuary" + tagline → `#home`, 6 anchors, "Give"
+  outline + "Plan Your Visit" white pills → `#contact`, dark toggle with
+  `sanctuary-dark` persistence + unmount cleanup, hamburger →
+  `#mobile-menu` closing on link/CTA, `data-variant` transparent → solid
+  past `scrollY > 10` with scroll-listener cleanup) → dark `bg-gray-900`
+  hero (picsum `sanctuary-1/1600/900` at `opacity-40`, serif "A Place to
+  Belong", welcome sub, white pill "Plan Your Visit" + outline "Watch
+  Online" with Play icon → `#contact`, glass "Join Us This Week" card —
+  Sunday Worship 9:00 AM & 11:00 AM / Wednesday Bible Study 7:00 PM /
+  Youth Group 6:30 PM, times in `text-gold` `#facc15`) → `#services`
+  "Service Times" (3 day-badged cards, gold times, descriptions, "Plan
+  Your Visit") → `#about` ("Our Story" eyebrow, "Who We Are", 3 story
+  paragraphs, "Learn More About Us" → `#services`, white "What We
+  Believe" card with 4 belief items) → `#events` "Upcoming Events"
+  (featured Easter Sunday Celebration over `sanctuary-2/800/600` under
+  `bg-primary-900/70` + 3 divided event rows + "View All Events") →
+  `#ministries` "Get Connected" (6 cards with lucide icon chips, Leader /
+  When rows, "Learn More" + "View All Ministries") → `#sermons` "Recent
+  Sermons" (4 cards `sanctuary-3..6/800/600`, series badge, speaker,
+  date, "View All Sermons") → `#stories` "Stories of Faith"
+  (`bg-primary-50 dark:bg-gray-900`, 3 figures with round
+  `sanctuary-7..9/100/100` avatars) → `#contact` purple CTA banner
+  (`bg-primary-700`, "You're Welcome Here", white pill + outline "Contact
+  Us") → footer (`bg-gray-900`: Cross tile → `#home`, blurb, 3
+  inline-SVG socials Facebook / Instagram / YouTube → `#home`, Connect /
+  Grow / Resources columns → `#home`, Service Times recap, Contact block,
+  © 2026 Sanctuary + Privacy Policy / Terms of Service → `#home`,
+  Component Dock credit line). Purple `#9333ea`/`#7e22ce` + gold `#facc15`
+  scales in `@theme`, `@source` lines, class-based dark variant, Lora +
+  Inter via one Google Fonts `<link>`, `<html lang="en">`, `'use client'`
+  on Navbar only, title via the `metadata` export.
+- Documented Next.js deltas: the twin's `document.title` effect → the
+  `metadata` export in `layout.tsx`; the twin's unguarded
+  `window.localStorage` `useState` initializer (would throw during
+  static-export prerender) → guarded with `typeof window !== 'undefined'`
+  (browser behaviour identical); `src/test/setup.ts` is jest-dom plus the
+  twin's in-memory Storage polyfill (jsdom 30 has no `localStorage`, which
+  the persistence tests exercise); hero has no id while brand/footer/legal
+  links keep `#home` → dangling set `{"#home"}`, ported 1:1.
+- Bookkeeping: all three `Faithcommunity` lines → `[x]`, README
+  **117/2928** (269 checked lines / 117 unique, `Faithcommunity` clause —
+  all 79 checked multi-category names verified present programmatically,
+  app-name list + `sanctuary`, ported-apps list + `apps/sanctuary` (117)),
+  PIPELINE iteration 117 + gate record below; top backlog →
+  Financeflow/`ticker`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh sanctuary` → `==> OK: sanctuary
+passed the per-app gate` (green on run 1): tsc 0 · eslint 0 · vitest
+  **12 files, 40/40**, coverage **100%** (65/65 stmts, 32/32 branches,
+  40/40 funcs, 61/61 lines, 13 files fully covered, "No files with
+  missing coverage") · `next build` static export
+  `apps/sanctuary/out/index.html` (`<title>Sanctuary — Church
+Template</title>`, `family=Lora:…` + `family=Inter:…&display=swap`,
+  componentdock.com ×1, `colorlib` 0, `faithcommunity` 0, exactly 9 unique
+  picsum seeds `sanctuary-1..9`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  (re-run at final tree) · `npx vitest run --coverage` → **1226 files,
+  2813/2813**, 100% (6204/6204 stmts, 1563/1563 branches, 3523/3523 funcs,
+  5888/5888 lines; 1314 fully covered, "No files with missing
+  coverage"), `VITEST_EXIT=0` (1130.2s) · `npx openspec validate --specs`
+  **117 passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`,
+  **117 × Compiled successfully, 117 × apps/*/out/index.html, 0 error
+  lines** · prettier clean on app + spec + README + TEMPLATES + PIPELINE ·
+  provenance greps `colorlib`/`faithcommunity` over `apps/sanctuary`
+  (excluding node_modules/.next/out) → 0 files, no bad filenames.
 
 Iteration 116 — `podium` (2026-12-17), all run for real:
 
@@ -6517,9 +6602,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Estatehub → `keyhaven`
-2. Eventor → `podium`
-3. Faithcommunity → `sanctuary`
+1. Financeflow → `ticker`
+2. Flavor 6 → `sapor`
+3. Forever Always → `vows`
 
 ## Open decisions
 
