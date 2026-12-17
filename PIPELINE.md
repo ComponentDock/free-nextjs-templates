@@ -5,30 +5,38 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 112
-- **Current template:** `stratos` — DONE (Cloudnest / cloud platform
-  landing: sticky navbar with Cloud-tile "Stratos", 5 anchors (Products →
-  `#services`, Pricing → `#faq`, About → `#testimonials`, Blog → `#cta`,
-  Contact → `#contact`), "Get Started Free" pill + light-default dark
-  toggle with unmount cleanup, dark hero with pulsing-dot badge
-  ("Trusted by 10,000+ developers worldwide"), level-1 "Deploy at the
-  **Speed of Light**" gradient headline, 2 CTAs, 4-stat dl, terminal
-  mockup (traffic dots + "stratos — zsh", `$ stratos login` →
-  "Deployment successful!"), id-less 4-metric stats band, 6-card
-  features grid (App Hosting … Load Balancing), 3-quote testimonials
-  (seeded `stratos-1..3` avatars), 5-question single-open FAQ, indigo
-  gradient CTA ("Get Started Free" / "Talk to Sales"), dark footer
-  (brand blurb, phone/email/address, GitHub/X/LinkedIn inline-SVG
-  BrandIcons, Products/Developers/Company columns, © 2026 Stratos +
-  Component Dock credit), DM Sans via `<link>`, React reference
-  `/root/free-react-templates/apps/stratos`), spec at
-  `openspec/specs/template-stratos/spec.md`, all three `Cloudnest`
-  `TEMPLATES.md` lines (Astro, Tailwind Css, Web Hosting) flipped `[x]`.
+- **Iteration:** 113
+- **Current template:** `kreativ` — DONE (Creativex 3 / creative-agency
+  landing: fixed white/95-blur header with Sparkles-tile "Kreativ" +
+  4 anchors (Work → `#work`, Services → `#services`, About → `#about`,
+  Contact → `#contact`), "Start a Project" pill + light-default dark
+  toggle with unmount cleanup + hamburger → `#mobile-menu` closing on
+  link/CTA, hero with pulsing-dot badge ("Award-Winning Creative
+  Agency"), level-1 "We Create **Bold Digital** Experiences" gradient
+  headline (fuchsia→orange `.text-gradient`), fuchsia/orange glow
+  blobs, 2 CTAs, 4-stat dl (150+/50+/12/8), Scroll indicator,
+  id-less awards strip (Awwwards 2024 / CSS Design Awards 2024 / FWA of
+  the Month 2023 / Webby Honoree 2023), `#services` 4-card
+  "What We Do" grid (Web Design / Mobile Apps / Brand Identity /
+  Digital Marketing with gradient icon tiles + 4-point feature lists +
+  Learn More → `#contact`), `#work` "Selected Work" 3 project cards
+  (`kreativ-1..3` 800×600, hover overlay + always-visible label),
+  id-less testimonials "What Clients Say" 3 quotes (`kreativ-avatar-1..3`),
+  `#contact` "Let's Work Together" (4 info blocks + validated 6-field
+  project form → `role="status"` success panel), gray-50
+  footer (blurb, 4 inline-SVG socials, Navigation/Services/Contact
+  columns, © 2026 Kreativ + Privacy/Terms → `#home`, Component Dock
+  credit), Inter 400–800 via `<link>`, React reference
+  `/root/free-react-templates/apps/kreativ`), spec at
+  `openspec/specs/template-kreativ/spec.md`, all three `Creativex 3`
+  `TEMPLATES.md` lines (Astro, Creative, Tailwind Css) flipped `[x]`.
+  Documented delta: the twin's testimonial quotes name the source
+  design's brand — reworded to "Kreativ" (spec recreation-decisions).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 112):** see below
+- **Last gates (iteration 113):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Creativex 3 → `kreativ`) and implement it spec-first,
+  (Elena Voss → `shutter`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 

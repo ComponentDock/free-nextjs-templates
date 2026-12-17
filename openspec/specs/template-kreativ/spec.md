@@ -440,43 +440,43 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh kreativ` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh kreativ` passes (typecheck + lint +
       100% coverage tests + static-export build)
-- [ ] `npx openspec validate --specs` passes
-- [ ] Header: fixed white/95 blur bar, wordmark "Kreativ" + Sparkles
+- [x] `npx openspec validate --specs` passes
+- [x] Header: fixed white/95 blur bar, wordmark "Kreativ" + Sparkles
       tile → `#home`, nav Work/Services/About/Contact, "Start a Project"
       pill → `#contact`, dark toggle both directions + unmount cleanup,
       mobile hamburger opens/closes `#mobile-menu`
-- [ ] Hero: badge with pulsing dot, gradient headline (fuchsia→orange on
+- [x] Hero: badge with pulsing dot, gradient headline (fuchsia→orange on
       "Bold Digital"), subtext, "View Our Work" primary + "Start a
       Project" outline CTAs, glow blobs, stats row (150+/50+/12/8),
       Scroll indicator
-- [ ] Awards strip: 4 awards with years on `border-y`
-- [ ] Services `#services`: "What We Do" + 4 cards (gradient icon tile,
+- [x] Awards strip: 4 awards with years on `border-y`
+- [x] Services `#services`: "What We Do" + 4 cards (gradient icon tile,
       title, blurb, 4 features, Learn More → `#contact`)
-- [ ] Selected Work `#work`: 3 project cards (`kreativ-1..3` images,
+- [x] Selected Work `#work`: 3 project cards (`kreativ-1..3` images,
       category, title, hover blurb) + "View All Projects"
-- [ ] Testimonials: "What Clients Say" + 3 cards (`kreativ-avatar-1..3`,
+- [x] Testimonials: "What Clients Say" + 3 cards (`kreativ-avatar-1..3`,
       quote naming Kreativ, name, role)
-- [ ] Contact `#contact`: "Let's Work Together", 4 info blocks, form
+- [x] Contact `#contact`: "Let's Work Together", 4 info blocks, form
       (Name, Email, Company, Service select, Budget select, Details,
       Send Message) with 5 `role="alert"` errors + `role="status"`
       success state
-- [ ] Footer: blurb, 4 socials, Navigation/Services/Contact columns,
+- [x] Footer: blurb, 4 socials, Navigation/Services/Contact columns,
       bottom bar with copyright + Privacy/Terms → `#home`, Component
       Dock credit
-- [ ] Document metadata: title "Kreativ — Creative Agency Template",
+- [x] Document metadata: title "Kreativ — Creative Agency Template",
       description mentions Kreativ + Next.js, Inter `<link>` with
       display=swap + 2 preconnects
-- [ ] Page composition: skip link → `#main`, 1 banner / 1 main /
+- [x] Page composition: skip link → `#main`, 1 banner / 1 main /
       1 contentinfo, section ids `null, null, services, work, null,
-    contact`, heading counts 1/4/14/3, dangling anchors exactly
+contact`, heading counts 1/4/14/3, dangling anchors exactly
       `about, home`
-- [ ] Fidelity: fuchsia `#d946ef` + orange `#f97316` tokens, Inter,
+- [x] Fidelity: fuchsia `#d946ef` + orange `#f97316` tokens, Inter,
       grey `#F9FAFB` sections, pill buttons, picsum placeholders seeded
       `kreativ-*`, no copied assets
-- [ ] TEMPLATES.md: mark ALL THREE `Creativex 3` copies `[x]`
-- [ ] `package-lock.json` registers `apps/kreativ`
-- [ ] No references to ColorLib, the source template name, or the
+- [x] TEMPLATES.md: mark ALL THREE `Creativex 3` copies `[x]`
+- [x] `package-lock.json` registers `apps/kreativ`
+- [x] No references to ColorLib, the source template name, or the
       source design's brand in any app file or filename — provenance
       stays in this spec, TEMPLATES.md and the commit text
