@@ -37,8 +37,8 @@ Iteration 110 — `dentora` (2026-12-17), all run for real:
 
 - Claim commit `01c4f59` (all three `Brightsmile` `TEMPLATES.md` lines
   `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
-  `openspec/specs/template-dentora/spec.md` — **14 requirements / 18
-  `#### Scenario:` blocks / 17-item checklist, all checked** (Navbar incl.
+  `openspec/specs/template-dentora/spec.md` — **17 requirements / 25
+  `#### Scenario:` blocks / 19-item checklist, all checked** (Navbar incl.
   "Book Appointment" button + dark toggle both directions + unmount
   cleanup, Hero incl. badge + h1 + blurb + 2 CTAs + 4-stat dl + seeded
   office image, Stats strip incl. 4 labeled metrics, Services incl.
