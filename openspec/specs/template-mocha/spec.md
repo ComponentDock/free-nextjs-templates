@@ -257,8 +257,9 @@ landmark, section ids in the reference order, and a document title.
 - **THEN** the page SHALL compose the Navbar in the banner landmark, all
   sections in the main landmark, and the Footer in the contentinfo
   landmark
-- **AND** the section ids in `main` SHALL be in reference order: `menu`,
-  `story`, `process`, `shop`, `null` (testimonials), `join`
+- **AND** the section ids in `main` SHALL be in reference order: `null`
+  (hero), `menu`, `story`, `process`, `shop`, `null` (testimonials),
+  `join`
 
 #### Scenario: Heading levels
 
@@ -333,8 +334,9 @@ Dock (`https://www.componentdock.com/`) instead.
 - [x] Document metadata — title "Mocha — Astro Template" + DM Sans /
       Playfair Display `<link>` fonts
 - [x] Page composition — landmarks, section ids in reference order
-      (`menu`, `story`, `process`, `shop`, `null`, `join`), heading
-      counts 1/6/13/12, anchor sweep with an empty dangling set
+      (`null` hero, `menu`, `story`, `process`, `shop`, `null`
+      testimonials, `join`), heading counts 1/6/13/12, anchor sweep with
+      an empty dangling set
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
 - [x] No references to the source site (name, domain or URL) in any app
