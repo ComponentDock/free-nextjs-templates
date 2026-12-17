@@ -91,8 +91,8 @@ Tailwind CSS 4 + TypeScript.
     (`family=Fraunces:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700`),
     mapped to `--font-serif` / `--font-sans`.
   - Buttons rounded-full; primary = `bg-accent-500 text-white
-    hover:bg-accent-600`; outline = `border border-primary-900
-    text-primary-900 hover:bg-primary-900 hover:text-white`; hero ghost =
+hover:bg-accent-600`; outline = `border border-primary-900
+text-primary-900 hover:bg-primary-900 hover:text-white`; hero ghost =
     `border border-white/60 … hover:bg-white hover:text-primary-900`.
   - Class-based dark variant `@custom-variant dark (&:where(.dark, .dark *))`;
     sections alternate `bg-white` / `bg-gray-50` (dark: `bg-gray-950` /
@@ -380,29 +380,29 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx tsc --noEmit` passes for `apps/shutter`
-- [ ] `npx eslint .` passes (0 errors)
-- [ ] `bash scripts/verify-app.sh shutter` passes (typecheck + lint + 100%
+- [x] `npx tsc --noEmit` passes for `apps/shutter`
+- [x] `npx eslint .` passes (0 errors)
+- [x] `bash scripts/verify-app.sh shutter` passes (typecheck + lint + 100%
       coverage tests + build)
-- [ ] Navbar: wordmark, 8 links, "Book a Session" button, dark-mode toggle,
+- [x] Navbar: wordmark, 8 links, "Book a Session" button, dark-mode toggle,
       mobile menu
-- [ ] Hero: full-bleed image + overlay, H1, sub-paragraph, "View Portfolio"
+- [x] Hero: full-bleed image + overlay, H1, sub-paragraph, "View Portfolio"
       ghost CTA
-- [ ] Stats: 4 animated counters (500+, 10+, 50+, 99%)
-- [ ] Portfolio: filter tabs (All/Weddings/Portraits/Nature/Editorial), 8
+- [x] Stats: 4 animated counters (500+, 10+, 50+, 99%)
+- [x] Portfolio: filter tabs (All/Weddings/Portraits/Nature/Editorial), 8
       cards, lightbox
-- [ ] About: biography, awards list (4)
-- [ ] Services: 3 package cards with features + "Inquire More"
-- [ ] Results: 2 draggable before/after sliders
-- [ ] Testimonials: carousel with prev/next + dots, 6 quotes
-- [ ] FAQ: 5 accordion items expand/collapse with aria-expanded
-- [ ] Contact: form (Name/Email/Session Type/Preferred Date/Message) with
+- [x] About: biography, awards list (4)
+- [x] Services: 3 package cards with features + "Inquire More"
+- [x] Results: 2 draggable before/after sliders
+- [x] Testimonials: carousel with prev/next + dots, 6 quotes
+- [x] FAQ: 5 accordion items expand/collapse with aria-expanded
+- [x] Contact: form (Name/Email/Session Type/Preferred Date/Message) with
       validation + "Send Inquiry"
-- [ ] Footer: brand, socials, legal links, copyright
-- [ ] Dark mode toggles `.dark`
-- [ ] Placeholder images via seeded picsum (`seed/shutter-<n>/<w>/<h>`)
-- [ ] Brand stone #1c1917 + gold #f59e0b in `@theme`; Fraunces + DM Sans
+- [x] Footer: brand, socials, legal links, copyright
+- [x] Dark mode toggles `.dark`
+- [x] Placeholder images via seeded picsum (`seed/shutter-<n>/<w>/<h>`)
+- [x] Brand stone #1c1917 + gold #f59e0b in `@theme`; Fraunces + DM Sans
       via Google Fonts `<link>`
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR

@@ -5,42 +5,115 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 113
-- **Current template:** `kreativ` — DONE (Creativex 3 / creative-agency
-  landing: fixed white/95-blur header with Sparkles-tile "Kreativ" +
-  4 anchors (Work → `#work`, Services → `#services`, About → `#about`,
-  Contact → `#contact`), "Start a Project" pill + light-default dark
-  toggle with unmount cleanup + hamburger → `#mobile-menu` closing on
-  link/CTA, hero with pulsing-dot badge ("Award-Winning Creative
-  Agency"), level-1 "We Create **Bold Digital** Experiences" gradient
-  headline (fuchsia→orange `.text-gradient`), fuchsia/orange glow
-  blobs, 2 CTAs, 4-stat dl (150+/50+/12/8), Scroll indicator,
-  id-less awards strip (Awwwards 2024 / CSS Design Awards 2024 / FWA of
-  the Month 2023 / Webby Honoree 2023), `#services` 4-card
-  "What We Do" grid (Web Design / Mobile Apps / Brand Identity /
-  Digital Marketing with gradient icon tiles + 4-point feature lists +
-  Learn More → `#contact`), `#work` "Selected Work" 3 project cards
-  (`kreativ-1..3` 800×600, hover overlay + always-visible label),
-  id-less testimonials "What Clients Say" 3 quotes (`kreativ-avatar-1..3`),
-  `#contact` "Let's Work Together" (4 info blocks + validated 6-field
-  project form → `role="status"` success panel), gray-50
-  footer (blurb, 4 inline-SVG socials, Navigation/Services/Contact
-  columns, © 2026 Kreativ + Privacy/Terms → `#home`, Component Dock
-  credit), Inter 400–800 via `<link>`, React reference
-  `/root/free-react-templates/apps/kreativ`), spec at
-  `openspec/specs/template-kreativ/spec.md`, all three `Creativex 3`
-  `TEMPLATES.md` lines (Astro, Creative, Tailwind Css) flipped `[x]`.
-  Documented delta: the twin's testimonial quotes name the source
-  design's brand — reworded to "Kreativ" (spec recreation-decisions).
+- **Iteration:** 114
+- **Current template:** `shutter` — DONE (Elena Voss / photographer
+  portfolio landing: fixed white/95-blur header with Camera-tile serif
+  "Shutter" wordmark + 8 anchors (Portfolio → `#portfolio`, About →
+  `#about`, Services → `#services`, Testimonials → `#testimonials`,
+  Pricing/Blog → `#`, Gallery → `#portfolio`, Contact → `#contact`) +
+  outline "Book a Session" pill → `#contact` + light-default dark toggle
+  with unmount cleanup + hamburger → `#mobile-menu` closing on link/CTA,
+  full-screen hero (picsum mountain photo + dark gradient overlay, h1
+  "Capturing Moments That Last Forever", ghost "View Portfolio" →
+  `#portfolio`), id-less stats band (4 IntersectionObserver + rAF
+  count-up counters: 500+ / 10+ / 50+ / 99%), `#portfolio` "Selected
+  Work" (5 filter tabs with aria-pressed, 8 masonry cards
+  `shutter-p1..p8`, lightbox dialog closing on Escape / backdrop / close
+  button), `#about` "About Elena" (2 bio paragraphs + 4 awards with
+  Award icons), `#services` "Services & Packages" (3 cards: Portrait
+  Session From $350 / Wedding Coverage From $1,500 / Commercial From
+  $800 with icon chips, feature lists, Inquire More → `#contact`),
+  `#results` "The Edit Makes the Shot" ("Editing" pill + 2 draggable
+  before/after sliders `shutter-retouch-1..2` with `role="slider"`,
+  arrow-key support, Before/After labels), `#testimonials` "Kind Words"
+  (6-quote carousel with initials avatars, prev/next round buttons + 6
+  dots with `aria-current`, wraps both ends), `#faq` (5 single-open
+  accordions with `aria-expanded` + rotating plus chip), `#contact`
+  "Let's Create Together" (Call/Email/Studio panel + Call Now / Book a
+  Session pills + 5-field validated form → 5 `role="alert"` errors →
+  `role="status"` success panel), dark `bg-primary-900` footer (blurb, 3
+  inline-SVG socials, Explore legal links, © 2026 Shutter + Component
+  Dock credit), cookie-consent banner + back-to-top button, warm stone
+  `#1c1917` + gold `#f59e0b` scales in `@theme`, Fraunces + DM Sans via
+  one Google Fonts `<link>`, `'use client'` on Navbar/Stats/Portfolio/
+  Testimonials/Faq/Contact/CookieConsent/BackToTop/BeforeAfter, title
+  via the `metadata` export (React reference
+  `/root/free-react-templates/apps/shutter`), spec at
+  `openspec/specs/template-shutter/spec.md`, all three `Elena Voss`
+  `TEMPLATES.md` lines (Astro, Photography, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 113):** see below
+- **Last gates (iteration 114):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Elena Voss → `shutter`) and implement it spec-first,
+  (Estatehub → `keyhaven`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 114 — `shutter` (2026-12-17), all run for real:
+
+- Claim commit `5e034be` (all three `Elena Voss` `TEMPLATES.md` lines →
+  `[~]`; Astro, Photography, Tailwind Css categories) — spec first:
+  `openspec/specs/template-shutter/spec.md` — **11 requirements / 16
+  `#### Scenario:` blocks / 19-item checklist, all checked** (Navbar
+  incl. wordmark + 8 anchors + "Book a Session" pill + dark toggle both
+  directions + mobile menu, Hero incl. headline + sub + ghost CTA +
+  overlay, Stats band incl. 4 animated counters, Portfolio incl.
+  heading + 5 filter tabs + 8 cards + lightbox, About incl. biography +
+  ≥3 awards, Services incl. 3 package cards, Results incl. badge + 2
+  draggable before/after sliders, Testimonials incl. carousel with
+  arrows + dots, FAQ incl. 5 questions with aria-expanded, Contact incl.
+  5-field form with validation → success, Footer incl. brand + socials +
+  legal links + copyright, Dark mode toggling `.dark`, Page composition
+  incl. banner/main/contentinfo + section ids in reference order + heading
+  counts 1/7/10/1 + anchor sweep with dangling set `{"", home}`,
+  Component Dock attribution, no source-site references); spec commit
+  `fc9d6eb` (`openspec validate --specs` **114 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/shutter`: fixed
+  white/95-blur header (Camera tile + serif "Shutter" + 8 anchors +
+  outline pill + dark toggle with unmount cleanup + hamburger →
+  `#mobile-menu`) → full-screen hero (picsum mountain + dark gradient +
+  h1 + ghost "View Portfolio") → id-less stats band (4 IntersectionObserver
+  - rAF counters 500+/10+/50+/99%) → `#portfolio` "Selected Work"
+    (5 aria-pressed tabs, 8 masonry cards `shutter-p1..p8`, lightbox
+    closing on Escape/backdrop/close) → `#about` (2 bio paragraphs + 4
+    awards) → `#services` 3 package cards (From $350 / $1,500 / $800 +
+    Inquire More) → `#results` 2 draggable before/after sliders
+    (`shutter-retouch-1..2`, `role="slider"` + arrow keys) →
+    `#testimonials` 6-quote carousel (prev/next + 6 dots, wraps) → `#faq`
+    5 single-open accordions → `#contact` (Call/Email/Studio panel +
+    validated 5-field form → 5 `role="alert"` → `role="status"` success)
+    → dark `bg-primary-900` footer (3 inline-SVG socials, Explore legal
+    links, © 2026 Shutter + Component Dock credit) + cookie banner +
+    back-to-top. Warm stone `#1c1917` + gold `#f59e0b` scales in
+    `@theme`, `@source` lines, class-based dark variant, Fraunces + DM Sans
+    via one `<link>`, `'use client'` on the 9 interactive components, title
+    via the `metadata` export. Test setup adds the inert
+    `IntersectionObserver` mock (jsdom has none) that the twin also
+    carries.
+- Bookkeeping: all three `Elena Voss` lines → `[x]`, README status
+  **114/2928** (260 checked lines / 114 unique, `Elena Voss` clause in
+  the Astro, Photography and Tailwind Css categories, app-name list +
+  `shutter`, ported-apps list + `apps/shutter` (114)), PIPELINE
+  iteration 114 + gate record below.
+- **Gates:** `bash scripts/verify-app.sh shutter` → `==> OK: shutter
+passed the per-app gate` (run twice, both green: tsc 0 · eslint 0 ·
+  vitest **16 files, 54/54**, coverage **100%** (193/193 stmts, 74/74
+  branches, 82/82 funcs, 171/171 lines, 17 files fully covered, "No
+  files with missing coverage") · `next build` static export
+  `apps/shutter/out/index.html` — `<title>Shutter — Photographer
+Portfolio Template</title>`, Fraunces/DM Sans `<link>`, componentdock.com
+  present, `colorlib`/`elenavoss` 0, all 16 `shutter-*` seeds present).
+- Full repo: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1191 files, 2695/2695**, 100%
+  (5981/5981 stmts, 1485/1485 branches, 3391/3391 funcs, 5677/5677
+  lines; 1276 fully covered, 1 empty skipped), `VITEST_EXIT=0` (812.4s)
+  · `npx openspec validate --specs` **114 passed, 0 failed** · full
+  `npm run build` → `BUILD_EXIT=0`, **114 × Compiled successfully, 114 ×
+  apps/\*/out/index.html, 0 error lines** · prettier clean on app + spec +
+  README + TEMPLATES + PIPELINE · provenance greps `colorlib`/`elenavoss`
+  over `apps/shutter` → 0 matches, no bad filenames.
 
 Iteration 112 — `stratos` (2026-12-17), all run for real:
 
@@ -6261,9 +6334,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Barberkraft → `fade`
-2. Brewhouse → `mocha`
-3. Brightsmile → `dentora`
+1. Estatehub → `keyhaven`
+2. Eventor → `podium`
+3. Faithcommunity → `sanctuary`
 
 ## Open decisions
 
