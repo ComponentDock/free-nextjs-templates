@@ -136,7 +136,7 @@
 - [x] **Atelier** — [colorlib](https://colorlib.com/wp/template/atelier/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/atelier-template.jpg) · [react demo](https://componentdock-demo-forma.surge.sh)
 - [x] **Barberkraft** — [colorlib](https://colorlib.com/wp/template/barberkraft/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/barberkraft-template.jpg) · [react demo](https://componentdock-demo-fade.surge.sh)
 - [x] **Brewhouse** — [colorlib](https://colorlib.com/wp/template/brewhouse/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brewhouse-template-1770211139958.jpg) · [react demo](https://componentdock-demo-mocha.surge.sh)
-- [ ] **Brightsmile** — [colorlib](https://colorlib.com/wp/template/brightsmile/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brightsmile-template-1771943701965.jpg) · [react demo](https://componentdock-demo-dentora.surge.sh)
+- [~] **Brightsmile** — [colorlib](https://colorlib.com/wp/template/brightsmile/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brightsmile-template-1771943701965.jpg) · [react demo](https://componentdock-demo-dentora.surge.sh)
 - [ ] **Buildcraft** — [colorlib](https://colorlib.com/wp/template/buildcraft/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/buildcraft-template-1771943678540.jpg) · [react demo](https://componentdock-demo-parapet.surge.sh)
 - [ ] **Cloudnest** — [colorlib](https://colorlib.com/wp/template/cloudnest/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/cloudnest-template-1771944017064.jpg) · [react demo](https://componentdock-demo-stratos.surge.sh)
 - [ ] **Creativex 3** — [colorlib](https://colorlib.com/wp/template/creativex-3/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/creativex-template-1770211073725.jpg) · [react demo](https://componentdock-demo-kreativ.surge.sh)
@@ -1582,7 +1582,7 @@
 
 ## Dentist (14)
 
-- [ ] **Brightsmile** — [colorlib](https://colorlib.com/wp/template/brightsmile/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brightsmile-template-1771943701965.jpg) · [react demo](https://componentdock-demo-dentora.surge.sh)
+- [~] **Brightsmile** — [colorlib](https://colorlib.com/wp/template/brightsmile/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brightsmile-template-1771943701965.jpg) · [react demo](https://componentdock-demo-dentora.surge.sh)
 - [ ] **Dentacare** — [colorlib](https://colorlib.com/wp/template/dentacare/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/dentacare-free-template.jpg) · [react demo](https://componentdock-demo-smilecraft.surge.sh)
 - [ ] **Dental** — [colorlib](https://colorlib.com/wp/template/dental/) · [react demo](https://componentdock-demo-pearly.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/dental-colorlib-template.jpg)
 - [ ] **Dentamax** — [colorlib](https://colorlib.com/wp/template/dentamax/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/dentamax-free-template.jpg) · [react demo](https://componentdock-demo-toothzen.surge.sh)
@@ -2988,7 +2988,7 @@
 - [x] **Atelier** — [colorlib](https://colorlib.com/wp/template/atelier/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/atelier-template.jpg) · [react demo](https://componentdock-demo-forma.surge.sh)
 - [x] **Barberkraft** — [colorlib](https://colorlib.com/wp/template/barberkraft/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/barberkraft-template.jpg) · [react demo](https://componentdock-demo-fade.surge.sh)
 - [x] **Brewhouse** — [colorlib](https://colorlib.com/wp/template/brewhouse/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brewhouse-template-1770211139958.jpg) · [react demo](https://componentdock-demo-mocha.surge.sh)
-- [ ] **Brightsmile** — [colorlib](https://colorlib.com/wp/template/brightsmile/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brightsmile-template-1771943701965.jpg) · [react demo](https://componentdock-demo-dentora.surge.sh)
+- [~] **Brightsmile** — [colorlib](https://colorlib.com/wp/template/brightsmile/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brightsmile-template-1771943701965.jpg) · [react demo](https://componentdock-demo-dentora.surge.sh)
 - [ ] **Buildcraft** — [colorlib](https://colorlib.com/wp/template/buildcraft/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/buildcraft-template-1771943678540.jpg) · [react demo](https://componentdock-demo-parapet.surge.sh)
 - [ ] **Cloudnest** — [colorlib](https://colorlib.com/wp/template/cloudnest/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/cloudnest-template-1771944017064.jpg) · [react demo](https://componentdock-demo-stratos.surge.sh)
 - [ ] **Creativex 3** — [colorlib](https://colorlib.com/wp/template/creativex-3/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/creativex-template-1770211073725.jpg) · [react demo](https://componentdock-demo-kreativ.surge.sh)
