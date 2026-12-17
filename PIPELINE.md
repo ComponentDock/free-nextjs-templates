@@ -5,27 +5,125 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 107
-- **Current template:** `forma` — DONE (Atelier / interior design studio
-  landing: sticky navbar with "Book Consultation" pill + dark toggle,
-  serif hero over a seeded photographic background, 6 service cards,
-  6-project portfolio gallery, 4-step process, testimonials carousel
-  with prev/next wrap-around + "n / 3" counter, 6 awards, 5-question
-  FAQ accordion (closed initially), validated contact form + 4 info
-  cards, CTA band, footer with Component Dock credit, DM Sans +
-  Playfair Display via `<link>`, React reference
-  `/root/free-react-templates/apps/forma`), spec at
-  `openspec/specs/template-forma/spec.md`, all three `Atelier`
-  `TEMPLATES.md` lines (Astro, Portfolio, Tailwind Css) flipped `[x]`.
+- **Iteration:** 108
+- **Current template:** `fade` — DONE (Barberkraft / barbershop landing:
+  sticky navbar with "Book Now" pill + dark toggle, dark hero with 2 CTAs,
+  filterable service menu (All / Haircuts / Beard / Coloring / Kids, 11
+  cards), 3-barber team, 4 why-us features, 2 transformation figures, 4
+  testimonial quotes, CTA band, 5-question FAQ accordion (closed
+  initially), validated contact form + 4 info cards, 4-column footer with
+  Component Dock credit, Space Grotesk via `<link>`, React reference
+  `/root/free-react-templates/apps/fade`), spec at
+  `openspec/specs/template-fade/spec.md`, all three `Barberkraft`
+  `TEMPLATES.md` lines (Astro, Beauty, Tailwind Css) flipped `[x]`.
+  One documented delta: the twin's why-us heading carries the source
+  template name, so this port rewords it to "The Fade Difference", and the
+  twin's source-domain contact address is rebranded to
+  `hello@fadebarber.com` (provenance clause in the spec).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 107):** see below
+- **Last gates (iteration 108):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Barberkraft → `fade`) and implement it spec-first,
+  (Brewhouse → `mocha`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 108 — `fade` (2026-12-17), all run for real:
+
+- Claim commit `ea062fa` (all three `Barberkraft` `TEMPLATES.md` lines
+  `[ ]` → `[~]`, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-fade/spec.md` — **15 requirements / 22
+  `#### Scenario:` blocks / 17-item checklist, all checked** (Navbar incl.
+  "Book Now" button + dark toggle both directions + unmount cleanup, Hero
+  incl. h1 + blurb + 2 CTAs, Services incl. heading + 5 category filters +
+  11 service cards + filtering scenario, Team incl. 3 barbers, Why Us
+  incl. heading + 4 feature cards, Results incl. 2 transformation cards,
+  Testimonials incl. 4 quotes, CTA band incl. heading + 2 links, FAQ incl.
+  5 questions closed initially - toggle expand/collapse, Contact incl. 5
+  form fields + validation + success message + 4 info cards, Footer incl.
+  4 columns + socials + copyright, Document metadata incl. title + Space
+  Grotesk `<link>`, Page composition incl. landmarks + section ids in
+  reference order (`home`, `services`, `team`, `why-us`, `results`,
+  `testimonials`, `null`, `faq`, `contact`) + heading counts 1/8/33 +
+  anchor sweep with an empty dangling set, Component Dock attribution, no
+  source-site references with a source-template-name clause); spec commit
+  `7d9ec28` (openspec validate **108 passed, 0 failed**); then 13 test
+  files (11 component + page + layout → 26 tests); then the
+  section-for-section port from the React twin `apps/fade`:
+- Port: sticky navbar (scissors "F" tile + "Fade" → `#home`, About →
+  `#home` / Services → `#services` / Barbers → `#team` / Pricing →
+  `#faq` / Blog+Contact → `#contact`, "Book Now" pill → `#contact`,
+  light-default dark toggle with unmount cleanup) → `#home` dark gradient
+  hero ("Brooklyn's premier barbershop" badge, level-1 "Crafting Style,
+  Building Confidence" with the amber highlight, blurb, amber "Book
+  Appointment" → `#contact` + outline "Call (555) 741-2580" →
+  `tel:5557412580`) → `#services` ("Services" eyebrow + "Our Service
+  Menu", rounded-full filter pills All / Haircuts / Beard / Coloring /
+  Kids with `aria-pressed`, 11 cards: Classic Haircut $35 / Skin Fade
+  $40 / Buzz Cut $25 / Long Hair Cut $45 / Beard Trim $25 / Hot Towel
+  Shave $45 / Beard Design $35 / Grey Blending $50 / Full Color $75 /
+  Kids Haircut (Under 12) $25 / Teen Cut (12-17) $30, each with duration
+  - blurb + amber price) → `#team` ("Our Team" + "Meet Your Barbers", 3
+    cards `fade-marcus`/`fade-jake`/`fade-tony` picsum portraits + roles +
+    blurbs) → `#why-us` ("Why Choose Us" + "The Fade Difference", 4 lucide
+    cards Master Craftsmanship / Premium Products / Easy Online Booking /
+    The Right Atmosphere) → `#results` ("Transformations" + "See the
+    Difference", 2 figures `fade-result-1|2` with captions) →
+    `#testimonials` ("Testimonials" + "What Our Clients Say", 4 quote
+    cards Derek Williams / Chris Martinez / Kevin Tran / James Patterson
+    with initial avatars) → id-less CTA band (aria-label "Call to action",
+    "Ready for Your Best Cut Yet?", amber "Book Now" → `#contact` + outline
+    "Call (555) 741-2580") → `#faq` ("FAQ" + "Frequently Asked
+    Questions", 5 questions closed initially, `aria-expanded` toggle) →
+    `#contact` ("Contact" + "Get In Touch", validated form Full Name /
+    Email Address / Phone Number / Service Needed (select) / Message +
+    Send Message — 4 `role="alert"` errors on invalid submit,
+    `role="status"` "Thanks for reaching out!" on valid submit; aside cards
+    Visit Us 123 Main Street Brooklyn / Call Us / Email Us
+    hello@fadebarber.com / Shop Hours) → footer (amber "F" + "Fade" blurb,
+    Services / Info / Shop / Contact Us columns → `#home`, GitHub / X /
+    LinkedIn inline-SVG BrandIcon socials → `#home`, © 2026 Fade. All
+    rights reserved. + Privacy Policy / Terms of Service + "More templates
+    at Component Dock" credit). Tokens from the twin: amber accent scale
+    (`#fbbf24` 400 / `#f59e0b` 500 / `#d97706` 600 / `#b45309` 700) +
+    paper/ink/body/muted/night/carbon/slate named surfaces in `@theme`,
+    `@source` lines for the app root and `packages/ui/src`, Space Grotesk
+    300–700 via `<link>`; `'use client'` on Navbar, Services, Faq and
+    Contact only; `Button` + `ButtonLink` from `@free-nextjs-templates/ui`.
+- One documented delta: the twin's why-us heading and contact addresses
+  carry the source template name — reworded here to "The Fade Difference"
+  and `hello@fadebarber.com` (recorded in the spec's recreation-decisions
+  and provenance clauses).
+- Bookkeeping: all three `Barberkraft` lines → `[x]`, README status
+  **108/2928** (242 checked lines / 108 unique, `Barberkraft` clause in
+  the Astro, Beauty and Tailwind Css categories; the app-name list gained
+  `fade` and the ported-apps list gained `apps/fade` (108)), PIPELINE
+  iteration 108 + gate record below.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh fade` → OK (exact output:
+  `==> OK: fade passed the per-app gate`), green on run 1: tsc 0 ·
+  eslint 0 · vitest **13 files, 26/26**, coverage **100%** (89/89 stmts,
+  35/35 branches, 40/40 funcs, 82/82 lines, 14 files fully covered) ·
+  `next build` static export `apps/fade/out/index.html`
+  (`<title>Fade — Astro Template</title>`,
+  `Space+Grotesk:wght@300;400;500;600;700` + `display=swap`,
+  componentdock.com ×1, `colorlib` 0, `barberkraft` 0, picsum seeds
+  exactly `fade-marcus`, `fade-jake`, `fade-tony`, `fade-result-1`,
+  `fade-result-2`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  · `npx vitest run --coverage` → **1112 files, 2498/2498**, 100%
+  (5401/5401 stmts, 1280/1280 branches, 3111/3111 funcs, 5148/5148
+  lines), `VITEST_EXIT=0` (623s) · `npx openspec validate --specs`
+  **108 passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`,
+  **108 × Compiled successfully**, 108 × `apps/*/out/index.html` (find
+  count), 0 error lines · prettier clean on `apps/fade` + spec +
+  README + TEMPLATES + PIPELINE · provenance greps
+  `colorlib`/`barberkraft` over `apps/fade` (excluding
+  node_modules/.next/out) → 0 files, no bad filenames.
 
 Iteration 107 — `forma` (2026-12-17), all run for real:
 

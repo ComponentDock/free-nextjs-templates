@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 107 / 2928 marked in `TEMPLATES.md` (239 checked lines — `Ai Summit`
+- **Checklist:** 108 / 2928 marked in `TEMPLATES.md` (242 checked lines — `Ai Summit`
   is listed in the Astro, Event and Tailwind Css categories,
   `Alex Rivera`
   is listed in the Astro, Portfolio and Tailwind Css categories,
@@ -65,6 +65,8 @@ verification gates, self-review). Supporting docs:
   is listed in the Astro, Startup and Tailwind Css categories,
   `Atelier`
   is listed in the Astro, Portfolio and Tailwind Css categories,
+  `Barberkraft`
+  is listed in the Astro, Beauty and Tailwind Css categories,
   `Belara`
   is listed in the Architects, Bootstrap and Interior Design categories,
   `Arclabs`
@@ -173,7 +175,7 @@ verification gates, self-review). Supporting docs:
   `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`,
   `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`,
   `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`,
-  `keynote`, `arlo`, `endpoint`, `forma`).
+  `keynote`, `arlo`, `endpoint`, `forma`, `fade`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -227,5 +229,6 @@ verification gates, self-review). Supporting docs:
   (iteration 101), `apps/schola` (iteration 102), `apps/cortex`
   (iteration 103), `apps/keynote` (iteration 104), `apps/arlo`
   (iteration 105), `apps/endpoint` (iteration 106), `apps/forma`
-  (iteration 107).
+  (iteration 107), `apps/fade`
+  (iteration 108).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
