@@ -49,16 +49,11 @@ window`-guarded restore + unmount cleanup, gold "Free Consultation" →
   → `page.tsx`/`layout.tsx`, `index.css` → `globals.css` with `@source`,
   ui package renamed, `'use client'` on the two stateful components, no
   `next/navigation`/`next/link` needed — all plain anchors).
+- **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
+  `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
 - **Last gates (iteration 128):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
   (Logitrans → `freightly`) and implement it spec-first,
-  porting section-for-section from
-  `/root/free-react-templates/apps/<name>`.
-- **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
-  `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 127):** see below
-- **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Legaledge 2 → `verdict`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
