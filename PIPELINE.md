@@ -5,77 +5,138 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 130
-- **Current template:** `sentient` — DONE (Neuralflow / AI platform landing:
-  fixed Navbar (Sparkles tile + "Sentient" wordmark → `#home`, 6 anchors
-  Capabilities `#capabilities` / How It Works `#how-it-works` / Use Cases
-  `#use-cases` / Pricing `#pricing` / Developers `#developers` / Contact
-  `#contact`, Moon/Sun dark toggle persisting `sentient-dark` `'1'`/`'0'`
-  with a `typeof window`-guarded restore + unmount cleanup, "Try Free"
-  pill → `#pricing` (lg+), hamburger → `#mobile-menu` closing on link /
-  CTA) → `#home` hero (dark, faint grid overlay + 3 `animate-glow-pulse`
-  orbs, badge "Powered by GPT-5 Architecture" with ping dot, H1 "Build
-  Intelligent Apps" + typewriter gradient span cycling "in Half the Time"
-  / "at Any Scale" / "with Full Control" (2400 ms) + caret, subcopy, CTAs
-  "Start Building Free" → `#pricing` / "View Documentation" →
-  `#developers` / "Watch Demo" → `#how-it-works`, 4 stats 1M+ / 99.99% /
-  50ms / 10,000+, code window `api_example.py`) → id-less stats strip
-  (IntersectionObserver count-up: 128K+ Active Users / 99.99% Uptime SLA /
-  2.4M+ API Calls Served / 4.9 User Rating, 1600 ms ease-out) →
-  `#capabilities` "AI That Actually Works" (6 cards: NLP, Computer Vision,
-  Predictive Analytics, Voice AI, Code Generation, Custom Models) →
-  `#how-it-works` "From Data to Intelligence in Minutes" (01 Connect Your
-  Data / 02 Train & Fine-tune / 03 Deploy & Scale) → `#use-cases` "AI for
-  Every Industry" (4 picsum cards Healthcare / Finance / E-commerce /
-  Manufacturing, blurb + 3 check bullets) → `#pricing` "Usage-based
-  pricing that scales" (`role="switch"` Monthly/Yearly toggle + "Save
-  20%", Free $0 / Pro $49→$39 "Most Popular" / Enterprise $299→$239 with
-  yearly notes $468 / $2,868 per year, CTA → `#contact`) → `#developers`
-  "Built by Developers, for Developers" (code window `example.py` + 4
-  cards: SDKs in 8 Languages / OpenAPI Spec / Webhooks & Streaming /
-  99.99% Uptime SLA) → `#testimonials` "Trusted by AI-first teams"
-  (`aria-live="polite"` carousel, 6 figures Dr. Sarah Chen → James
-  O'Brien, prev/next wrapping, 6 dots with `aria-current`, picsum
-  avatars) → `#faq` "Frequently Asked Questions" (5-question accordion,
-  `aria-expanded`/`aria-controls="faq-panel-<i>"`, `role="region"`
-  answer, ChevronDown rotates) → `#cta` "The Future of AI is Here"
-  (violet→cyan gradient card, "Start Free" → `#pricing` + "Talk to Sales"
-  → `#contact`) → footer `id="contact"` (gradient top rule, Sparkles
-  brand → `#home` + blurb, 4 inline-SVG socials X/GitHub/LinkedIn/Discord,
-  Product / Resources / Company columns, "Stay Updated" newsletter form:
-  invalid email → `role="alert"` "Please enter a valid email address.",
-  valid → success panel "Thanks for subscribing! Watch your inbox.",
-  © 2026 Sentient + Privacy Policy / Terms of Service / Style Guide,
-  Component Dock credit) + skip link → `#main`, `Reveal` scroll-reveal
-  wrapper (IO with instant-visible fallback). Violet primary scale
-  `#f5f3ff`…`#2e1065` (500 `#8b5cf6`, 600 `#7c3aed`) + cyan accent scale
-  `#ecfeff`…`#083344` (500 `#06b6d4`, 400 `#22d3ee`) + `--animate-glow-pulse`
-  keyframes + `.text-gradient` in `@theme`, `@source` lines +
-  `@custom-variant dark`, Space Grotesk + Inter + JetBrains Mono via one
-  Google Fonts `<link>`, title via `metadata`, `'use client'` on Reveal +
-  Navbar + Hero + StatsStrip + Pricing + Testimonials + Faq + Footer (the
-  eight components with hooks/state/ref callbacks), picsum seeds kept
-  (Use Cases cards + testimonial avatars — this design has photos);
-  React reference `/root/free-react-templates/apps/sentient`, spec at
-  `openspec/specs/template-sentient/spec.md`, all three `Neuralflow`
-  `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`;
-  deltas: `document.title` effect → `metadata`, unguarded
-  `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
-  → `page.tsx`/`layout.tsx` (+ skip link + `id="main"` moved onto
-  `<main>`), `index.css` → `globals.css` with `@source`, ui package
-  renamed, `'use client'` on the eight hook-bearing components, no
-  `next/navigation`/`next/link` needed — all plain anchors; one test
-  delta: Reveal's delay assertion reads `style.transitionDelay` instead of
-  `toHaveStyle` because this jsdom build normalizes `200ms` → `0.2s`).
+- **Iteration:** 131
+- **Current template:** `dealflow` — DONE (Pipelineiq / sales CRM landing:
+  fixed Navbar (Workflow tile + "Dealflow" wordmark → `#home`, 6 anchors
+  Features `#features` / Pricing `#pricing` / Integrations
+  `#integrations` / About `#about` / Blog `#blog` / Contact `#contact`,
+  Moon/Sun dark toggle persisting `dealflow-dark` `'1'`/`'0'` with a
+  `typeof window`-guarded restore + unmount cleanup, "Start Free Trial"
+  pill → `#contact` (lg+), hamburger → `#mobile-menu` closing on link /
+  CTA) → `#home` hero (dark `from-gray-950 via-blue-950/30 to-gray-950`,
+  badge "Trusted by 10,000+ sales teams worldwide", H1 "Close More Deals
+  with AI-Powered CRM" (blue accent span), subcopy, CTAs "Start Free
+  Trial" / "Book a Demo" → `#contact`, 4 stats 10K+ Teams Worldwide /
+  50M+ Deals Tracked / 99.9% Uptime SLA / 4.9/5 User Rating, dashboard
+  mockup: macOS dots + `app.dealflow.app/dashboard` pill + "Revenue
+  Pipeline" $2.4M + "+24% this month" + "Live Demo" badge + 4 flex bar
+  columns Qualified 42 / Proposal 28 / Negotiation 15 / Closed Won $890K
+  - "Revenue Generated") → `#features` "Everything You Need to Sell
+    Smarter" (6 cards: Pipeline Management, Contact Management, Email
+    Automation, Sales Analytics, Team Collaboration, AI Lead Scoring) →
+    `#testimonials` "Trusted by Sales Leaders" (figure/blockquote
+    carousel, 6 quotes Sarah Chen → James Mitchell, prev/next wrapping at
+    both ends, initial avatars) → `#contact` "Talk to Our Sales Team"
+    (eyebrow "Get In Touch", demo request form Full Name / Work Email /
+    Phone / Team Size select 1-5…100+ / message: 3 `role="alert"` errors
+    when required fields are empty → 2 with a bad email → success panel
+    "Thanks, <name>!"; 4 detail cards Phone (555) 234-5678 /
+    sales@dealflow.app / 350 Market Street San Francisco / Office Hours)
+    → `#faq` "Frequently Asked Questions" (6-question accordion,
+    `aria-expanded`/`aria-controls="faq-answer-<i>"`, ChevronDown rotates)
+    → CTA band (id-less, `from-primary-600 to-primary-800`, "Ready to
+    Close More Deals?" + "Start Free Trial" / "Book a Demo" → `#contact`)
+    → footer `bg-gray-900` (Workflow brand → `#home` + blurb, phone +
+    email, Product / Company / Support columns, © 2026 Dealflow + Privacy
+    Policy / Terms of Service / Style Guide, Component Dock credit) +
+    cookie consent banner (Decline / Accept All, region `aria-label="Cookie
+consent"`) + back-to-top round button (appears past `scrollY > 400`) +
+    skip link → `#main`. Blue primary scale `#eff6ff`…`#172554` (500
+    `#3b82f6`, 600 `#2563eb`, 700 `#1d4ed8`) in `@theme`, `@source`
+    lines + `@custom-variant dark`, Inter via one Google Fonts `<link>`,
+    title via `metadata`, `'use client'` on Navbar + Testimonials +
+    Contact + Faq + CookieBanner + BackToTop (the six components with
+    hooks/state/ref callbacks — server components render the rest); no
+    photos in this design (dashboard mockup is divs + Tailwind, no chart
+    library); React reference `/root/free-react-templates/apps/dealflow`,
+    spec at `openspec/specs/template-dealflow/spec.md`, all three
+    `Pipelineiq` `TEMPLATES.md` lines (Astro, Startup, Tailwind Css)
+    flipped `[x]`; deltas: `document.title` effect → `metadata`, the
+    twin's unguarded `window.localStorage` read → `typeof window` guard
+    (static-export prerender runs in Node), `App.tsx`/`main.tsx` →
+    `page.tsx`/`layout.tsx` (+ skip link + `id="main"` moved onto
+    `<main>`), `index.css` → `globals.css` with `@source`, ui package
+    renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`,
+    no `next/navigation`/`next/link` needed — all plain anchors;
+    bookkeeping also backfills the `Neuralflow` multi-category entry that
+    iteration 130 omitted from README (Astro, Startup and Tailwind Css).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 130):** see below
+- **Last gates (iteration 131):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Pipelineiq → `dealflow`) and implement it spec-first,
+  (Saasify → `zenith`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 131 — `dealflow` (2026-12-19), all run for real:
+
+- Claim commit `00a8a35` (all three `Pipelineiq` `TEMPLATES.md` lines →
+  `[~]` early; all three flipped `[x]` at bookkeeping; Astro, Startup,
+  Tailwind Css categories) — spec first:
+  `openspec/specs/template-dealflow/spec.md` — **15 requirements / 22
+  `#### Scenario:` blocks / 9-item checklist, all checked** (Navbar incl.
+  6 anchors + dark toggle with `typeof window` guard + persistence +
+  unmount cleanup + mobile menu closing on link / CTA; Hero incl. badge +
+  H1 + 2 CTAs + 4 stats + dashboard mockup with $2.4M / "Live Demo" /
+  4 chart bars; Features 6 cards; Testimonials 6-quote carousel with
+  wrapping prev/next; Contact eyebrow + form (3 alerts → 2 → success
+  panel) + 4 detail cards; FAQ 6-question accordion with
+  `aria-controls="faq-answer-<i>"`; CTA 2 buttons; Footer 3 columns +
+  contact + legal + Component Dock credit; Cookie banner + back-to-top;
+  Page composition landmarks + section ids `home, features,
+testimonials, contact, faq, null` + `metadata` title + static-export
+  validity; Component Dock attribution; no source-site references); spec
+  commit `cd258cb` (`openspec validate --specs` **131 passed, 0
+  failed**).
+- Feature commit `a8957d7` (app + package-lock + spec prettier
+  format): section-for-section port from the React twin
+  `apps/dealflow` — blue `@theme` scale `#eff6ff`…`#172554` (500
+  `#3b82f6`, 600 `#2563eb`) + `@source` lines + `@custom-variant dark`,
+  Inter via one Google Fonts `<link>`, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` read → `typeof window` guard
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx`; `index.css` → `globals.css` with `@source`;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on Navbar + Testimonials
+  - Contact + Faq + CookieBanner + BackToTop (the six files with
+    hooks/state/ref callbacks); no `next/navigation`/`next/link` needed
+    (all plain anchors); no picsum seeds — this design has no photos.
+- Bookkeeping: all three `Pipelineiq` lines (Astro, Startup, Tailwind
+  Css) → `[x]`, README **131/2928** (311 checked lines / 131 unique —
+  verified programmatically; also backfills the missing `Neuralflow`
+  README multi-category entry from iteration 130 and appends
+  `sentient` + `dealflow` to the ported-names list), PIPELINE iteration
+  131 + this gate record; top backlog → Saasify/`zenith`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh dealflow` → `==> OK: dealflow
+passed the per-app gate` (green on run 1): `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **12 files, 35/35**, coverage **100%**
+  (111/111 stmts, 36/36 branches, 52/52 funcs, 103/103 lines, "No files
+  with missing coverage", 12 files fully covered) · `next build` static
+  export → `apps/dealflow/out/index.html`, `<title>Dealflow — CRM
+Template</title>`, font link `Inter:wght@300;400;500;600;700;800` +
+  `display=swap`, componentdock.com in the export, provenance grep
+  `colorlib|pipelineiq` (case-insensitive) over `apps/dealflow` (src +
+  configs) and `out/index.html` → 0 matches, exported CSS carries
+  `2563eb`.
+- Full repo at HEAD `a8957d7`: `npm run gate` → **GATE_EXIT=0**:
+  `npx tsc --noEmit` 0 · `npx eslint .` 0 · `npx vitest run
+--coverage` → **1405 files, 3378/3378**, 100% (7517/7517 stmts,
+  2098/2098 branches, 4217/4217 funcs, 7111/7111 lines, no files
+  missing coverage) · full `npm run build` → **131 × Compiled
+  successfully, 131/131 `apps/*/out/index.html`, 0 error lines** ·
+  `npx openspec validate --specs` **131 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE (bookkeeping commit is
+  md-only).
+
+**Commits pushed**: `00a8a35` claim · `cd258cb` spec · `a8957d7` feat:
+port Pipelineiq (dealflow) · bookkeeping + this gate record — HEAD ==
+origin/main.
 
 Iteration 130 — `sentient` (2026-12-18), all run for real:
 
@@ -7624,9 +7685,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Financeflow → `ticker`
-2. Flavor 6 → `sapor`
-3. Forever Always → `vows`
+1. Saasify → `zenith`
+2. Serenite → `sooth`
+3. Serenity → `hush`
 
 ## Open decisions
 
