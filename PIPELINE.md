@@ -5,71 +5,157 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 120
-- **Current template:** `vows` — DONE (Forever Always / wedding planner
-  landing: light-default page with a class-based dark toggle — sticky
-  navbar (`Heart` rose badge + serif "Vows" → `#home`, 8 anchors —
-  Services `#services`, Portfolio `#portfolio`, About `#about`,
-  Packages `#packages`, Testimonials `#testimonials`, Blog `#`, Gallery
-  `#`, Contact `#contact` (Blog/Gallery decorative dead links), Sun/Moon
-  toggle persisting `vows-theme` with listener-free class effect +
-  unmount cleanup, desktop "Start Planning" rose pill `ButtonLink` →
-  `#contact`, hamburger → `#mobile-menu` closing on link / CTA) →
-  `#home` hero (blush `from-primary-50 to-white` gradient, 3 floating
-  `animate-hero-float` blur circles, line-`&`-line mark, serif H1 "Your
-  Dream Wedding Begins Here", sub, solid "Start Planning" → `#contact` +
-  outline "View Our Work" → `#portfolio`, 3-col stats 500+ Weddings /
-  12 Years / 5-Star Rated, picsum `vows-venue/1200/600` rounded-2xl
-  photo, wave divider) → id-less stats band (`border-y bg-gray-50`, 4
-  rose stats 500+ / 12+ / 99% / 50+) → `#services` ("What We Do" /
-  "Our Services", 6 icon cards: Full Planning, Day-of Coordination,
-  Design & Decor, Venue Selection, Catering & Cake, Entertainment) →
-  `#portfolio` ("Our Work" / "Our Portfolio", 6 couple cards picsum
-  `vows-portfolio-1..6/600/600` with venue lines) → `#results` ("Venue
-  Styling" pill / "Venue Transformations", 2 before/after cards — after
-  full-bleed + before clipped to `width: 50%`, black/60 Before/After
-  badges, `vows-before-1..2` + `vows-after-1..2/800/600`) → `#about`
-  ("About Us" / "Meet Your Planner", offset rose frame + picsum
-  `vows-planner/600/750` + Isabella Sterling bio/credentials/quote) →
-  `#packages` ("Investment" / "Wedding Packages", 3 cards: Intimate
-  $3,500 / Classic $7,500 `ring-2 ring-primary-600` + "Most Popular"
-  pill + primary "Inquire" / Grand $15,000 — 5 features + Check badge
-  each, "Inquire" → `#contact`) → `#testimonials` ("Love Letters" /
-  "What Our Couples Say", 3 `figure`s with `role="img"` "Rated 5 out of
-  5 stars", Sarah & Michael / Emma & James / Isabella & Alexander with
-  wedding dates) → `#faq` ("FAQ" pill / "Frequently Asked Questions",
-  5-question accordion `h3 > button` `aria-expanded`, chevron
-  `rotate-180`, answer rendered only while open) → `#contact` (rose
-  gradient `from-primary-600 to-primary-800`, white/10 blur circles,
-  serif "Let's Create Your Perfect Day", white "Schedule Consultation"
-  `mailto:` + outline "Call Us" `tel:`) → footer (`bg-gray-900`: brand
-  badge + serif "Vows" → `#home` + blurb, 3 columns Services /
-  Information / Connect all → `#home`, Mailing List "Stay Inspired"
-  (email input + round rose `Send` submit → form replaced by "Thanks
-  for subscribing — wedding inspiration is on its way!"), "© 2026 Vows.
-  All rights reserved." + Privacy Policy / Terms of Service / Style
-  Guide → `#home`, Component Dock credit line). Rose primary scale
-  `#fff1f2`…`#82181a` (500 `#f43f5e`, 600 `#e11d48`, 700 `#be123c`,
-  800 `#9f1239`) + Lora (`--font-sans`) / Playfair Display
-  (`--font-serif`) in `@theme`, `@custom-variant dark` class-based dark
-  mode everywhere, `hero-float` keyframes on `translate`, base
-  `scroll-behavior: smooth`, `<html lang="en" class="scroll-smooth">`,
-  pre-hydration inline script in the layout `<head>` adds `.dark` when
-  `vows-theme === 'dark'`, Playfair Display + Lora via one Google Fonts
-  `<link>`, `'use client'` on Navbar + Faq + Footer only, title via the
+- **Iteration:** 121
+- **Current template:** `jobfield` — DONE (HireHub / job board landing:
+  light-default page with a class-based dark toggle — sticky navbar
+  (`Briefcase` indigo badge + "Jobfield" → `#home`, 6 anchors — Jobs
+  `#jobs`, Companies `#companies`, About `#faq`, Pricing `#`, Blog `#`,
+  Contact `#` (Pricing/Blog/Contact decorative dead links), Sun/Moon
+  toggle persisting `jobfield-theme` with listener-free class effect +
+  unmount cleanup, desktop "Post a Job" indigo `ButtonLink`
+  (`sm:inline-flex`), hamburger → `#mobile-menu` closing on link / CTA)
+  → `#home` hero (indigo→purple `from-primary-600 via-primary-700
+to-purple-800` gradient, 3 floating `animate-hero-float` blur circles,
+  emerald pill "2500+", H1 "Find Your Dream Job", sub, white rounded-2xl
+  search card `role="search"` — keyword + location textboxes + 9-option
+  category select + "Search Jobs" submit (prevented), "Advanced Filters"
+  ghost button, 6 trending links → `#jobs`) → id-less stats band
+  (`border-t border-white/10` same gradient, 4 IntersectionObserver +
+  rAF ease-out count-up counters 2,500+ / 500+ / 50K+ / 4.8 with
+  `data-counter`) → `#jobs` "Latest Opportunities" (6 job cards — first
+  "Featured" `bg-primary-600`, rest "Full-time" emerald, logos picsum
+  `jobfield-1..6/96/96`, title / company / MapPin location · salary ·
+  posted, tag chips, "Apply Now →", "View All Jobs" → `#jobs` +
+  "Browse Categories" → `#categories`) → `#categories` "Explore by
+  Category" (8 cards → `#jobs`, distinct hue icon tiles blue / pink /
+  orange / emerald / red / purple / yellow / teal, counts 840 / 320 /
+  275 / 190 / 210 / 165 / 230 / 310) → `#companies` "Companies Hiring
+  Now" (6 cards `jobfield-7..12/96/96`, industry + location + "N open
+  positions" → `#jobs`, 3 with `animate-ping` "Hiring now" pulse dots,
+  "View All Companies") → `#how-it-works` "Your Path to Success"
+  (`aria-pressed` tabs "For Job Seekers" / "For Employers" switching 3
+  numbered steps each — Create Your Profile / Discover Opportunities /
+  Apply & Get Hired vs Post Your Opening / Review Candidates / Hire Top
+  Talent) → `#testimonials` "Success Stories" (single-card carousel:
+  5 yellow stars `aria-label "Rated 5 out of 5"`, blockquote, avatar
+  picsum `jobfield-13..16/100/100` — only the visible one renders,
+  prev/next wrap-around + 4 dots `aria-current`) → `#faq` (5
+  `h3 > button` `aria-expanded` accordions, single-open, chevron
+  `rotate-180`) → `#alerts` gradient "Never Miss an Opportunity" (white
+  email form submit prevented, "Free forever. Unsubscribe anytime. No
+  spam.") → id-less CTA "Ready to Take the Next Step?" ("Find Jobs Now"
+  → `#jobs` + outline "Post a Job" → `#`) → footer (`bg-gray-900`:
+  Briefcase badge + "Jobfield" → `#home` + blurb, tel `(555) 492-3847` /
+  `hello@jobfield.com` / address, 4 inline-SVG socials (X, LinkedIn,
+  Facebook, Instagram), 4 columns For Job Seekers / For Employers /
+  Resources / Company, bottom bar "© 2026 Jobfield." + Privacy Policy /
+  Terms of Service / Style Guide, Component Dock credit) +
+  cookie-consent dialog (role="region", Decline / Accept All dismiss) +
+  floating back-to-top (visible past `scrollY > 300`, `scrollTo`
+  smooth, scroll-listener cleanup). Indigo primary `#e0e7ff`…`#1e1b4b`
+  (600 `#4f46e5`, 700 `#4338ca`) + emerald accent `#d1fae5`…`#064e3b`
+  in `@theme`, Inter via one Google Fonts `<link>`, `@custom-variant
+dark` class-based dark mode everywhere, `hero-float` keyframes, base
+  `scroll-behavior: smooth`, pre-hydration inline script in the layout
+  `<head>` adds `.dark` when `jobfield-theme === 'dark'`, `'use client'`
+  on the 9 interactive components (Navbar, Hero, Stats, HowItWorks,
+  Testimonials, Faq, JobAlerts, CookieConsent, BackToTop), title via the
   `metadata` export (React reference
-  `/root/free-react-templates/apps/vows`, spec at
-  `openspec/specs/template-vows/spec.md`, all three `Forever Always`
-  `TEMPLATES.md` lines (Astro, Tailwind Css, Wedding) flipped `[x]`).
+  `/root/free-react-templates/apps/jobfield`, spec at
+  `openspec/specs/template-jobfield/spec.md`, all three `Hirehub`
+  `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 120):** see below
+- **Last gates (iteration 121):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hirehub → `jobfield`) and implement it spec-first,
+  (Hopefoundation → `congregate`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 121 — `jobfield` (2026-12-18), all run for real:
+
+- Claim commit `b1809c8` (first `Hirehub` `TEMPLATES.md` line → `[~]`;
+  all three flipped `[x]` at bookkeeping; Astro, Business, Tailwind Css
+  categories) — spec first: `openspec/specs/template-jobfield/spec.md`
+  — **18 requirements / 25 `#### Scenario:` blocks / 24-item checklist,
+  all checked** (Navbar incl. wordmark + 6 links + dark toggle
+  persistence/unmount cleanup + mobile drawer close-on-link/CTA, Hero
+  incl. gradient + floating circles + emerald badge + search form
+  (prevented submit) + Advanced Filters + 6 trending links, Stats row
+  incl. 4 count-up counters + intersection gating, Featured Jobs incl. 6
+  cards + Featured/Full-time badges + 2 section CTAs, Categories incl. 8
+  cards with distinct hue tiles + counts, Companies incl. 6 cards + 3
+  live pulse dots, How It Works incl. aria-pressed tab switching, Testimonials
+  incl. carousel prev/next wrap + 4 dots, FAQ incl. 5 single-open
+  aria-expanded accordions, Job alerts incl. gradient band + email form +
+  microcopy, CTA incl. 2 buttons, Footer incl. contact + 4 socials + 4
+  columns + bottom bar, Dark mode incl. toggle + persistence + restore +
+  unmount cleanup, Extras incl. cookie consent + back-to-top, Page
+  composition incl. banner/main/contentinfo + section ids `home, jobs,
+categories, companies, how-it-works, testimonials, faq, alerts, null`
+  - headings 1/8/32 + anchor sweep EMPTY + 13 seeded images, Theme
+    bootstrap (pre-hydration `jobfield-theme` script), Component Dock
+    attribution, no source-site references); spec commit `95cf944`
+    (`openspec validate --specs` **121 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/jobfield`
+  (implementation commit `cdce80e`): sticky navbar (Briefcase badge +
+  "Jobfield" → `#home`, 6 anchors with dead Pricing/Blog/Contact `#`,
+  Sun/Moon toggle persisting `jobfield-theme` with unmount cleanup,
+  "Post a Job" indigo pill, hamburger → `#mobile-menu` closing on
+  link / CTA) → `#home` hero (gradient + 3 blur circles + emerald
+  "2500+" + H1 + white search card + Advanced Filters + 6 trending) →
+  id-less stats band (4 intersection-driven count-ups) → `#jobs` (6 job
+  cards, first Featured, `jobfield-1..6`) → `#categories` (8 hue tiles)
+  → `#companies` (`jobfield-7..12`, 3 live dots) → `#how-it-works`
+  (2 tabs × 3 steps) → `#testimonials` (carousel `jobfield-13..16`) →
+  `#faq` (5 accordions) → `#alerts` (gradient email band) → id-less CTA
+  → footer (4 columns + 4 inline-SVG socials + Component Dock credit) +
+  cookie-consent + back-to-top. Indigo primary + emerald accent scales
+  in `@theme`, `@source` lines, `@custom-variant dark` (LIGHT default),
+  `hero-float` keyframes, Inter via one Google Fonts `<link>`, `'use
+client'` on 9 interactive components, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; unguarded
+  `window.localStorage` useState read → `typeof window` guard
+  (static-export prerender); `main.tsx` theme bootstrap → inline
+  `<script>` in the layout `<head>`; `index.css` → `globals.css` with
+  `@source` lines; `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; the only image-count delta: the twin's
+  spec counted 16 images, but only the ACTIVE testimonial avatar
+  renders — 13 images / 13 unique seeds in the initial render (spec and
+  page test agree).
+- Bookkeeping: all three `Hirehub` lines → `[x]`, README **121/2928**
+  (281 checked lines / 121 unique / 83 multi-category names — all
+  verified programmatically, `Hirehub` clause = Astro, Business +
+  Tailwind Css, app-name list + `jobfield`, ported-apps list +
+  `apps/jobfield`), PIPELINE iteration 121 + gate record below; top
+  backlog → Hopefoundation/`congregate`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh jobfield` → `==> OK: jobfield
+passed the per-app gate` (green on run 1): tsc 0 · eslint 0 · vitest
+  **16 files, 65/65**, coverage **100%** (137/137 stmts, 51/51
+  branches, 68/68 funcs, 129/129 lines, 17 files fully covered, "No
+  files with missing coverage") · `next build` static export
+  `apps/jobfield/out/index.html` — `<title>Jobfield — Job Board
+Template</title>`, `family=Inter` + `display=swap` links,
+  componentdock.com ×1, `colorlib` 0, `hirehub` 0, `jobfield-theme`
+  bootstrap script present, exactly 13 unique picsum seeds
+  (`jobfield-1..13`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  (both at the final source tree) · `npx vitest run --coverage` →
+  **1280 files, 2989/2989**, 100% (6567/6567 stmts, 1706/1706
+  branches, 3723/3723 funcs, 6234/6234 lines; 1371 fully covered, 1
+  empty skipped, "No files with missing coverage"), `EXIT=0` (818.09s)
+  · `npx openspec validate --specs` **121 passed, 0 failed** · full
+  `npm run build` → `BUILD_EXIT=0`, **121 × Compiled successfully,
+  121/121 `apps/*/out/index.html`, 0 error lines** · prettier clean on
+  `apps/jobfield` + spec + README + TEMPLATES + PIPELINE · provenance
+  greps `colorlib`/`hirehub`/`wp/template` (case-insensitive) over
+  `apps/jobfield` (excluding node_modules/.next/out) → 0 matches, no
+  bad filenames.
 
 Iteration 120 — `vows` (2026-12-18), all run for real:
 

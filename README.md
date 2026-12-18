@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 120 / 2928 marked in `TEMPLATES.md` (278 checked lines — `Ai Summit`
+- **Checklist:** 121 / 2928 marked in `TEMPLATES.md` (281 checked lines — `Ai Summit`
   is listed in the Astro, Event and Tailwind Css categories,
   `Alex Rivera`
   is listed in the Astro, Portfolio and Tailwind Css categories,
@@ -171,7 +171,8 @@ verification gates, self-review). Supporting docs:
   is listed in the Astro, Finance and Tailwind Css categories, `Flavor 6`
   is listed in the Astro, Food Drinks and Tailwind Css categories,
   `Forever Always`
-  is listed in the Astro, Tailwind Css and Wedding categories)
+  is listed in the Astro, Tailwind Css and Wedding categories, `Hirehub`
+  is listed in the Astro, Business and Tailwind Css categories)
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -190,7 +191,7 @@ verification gates, self-review). Supporting docs:
   `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`,
   `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`,
   `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`,
-  `sanctuary`, `ticker`, `sapor`, `vows`).
+  `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`).
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -257,5 +258,6 @@ verification gates, self-review). Supporting docs:
   (iteration 117), `apps/ticker`
   (iteration 118), `apps/sapor`
   (iteration 119), `apps/vows`
-  (iteration 120).
+  (iteration 120), `apps/jobfield`
+  (iteration 121).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
