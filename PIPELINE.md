@@ -81,7 +81,7 @@ Iteration 122 — `congregate` (2026-12-18), all run for real:
   references); spec commit `5b886e2` (`openspec validate --specs`
   **122 passed, 0 failed**).
 - Section-for-section port from the React twin `apps/congregate`
-  (implementation commit below): fixed header (amber `Church` badge +
+  (implementation commit `69a6e48`): fixed header (amber `Church` badge +
   "Congregate" → `#home`, About/Watch/Connect/Give anchors, Moon/Sun
   toggle persisting `congregate-dark`, desktop "Plan Your Visit" pill →
   `#service-times`, hamburger → `#mobile-menu` closing on link/CTA,
