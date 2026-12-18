@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+/* Tailwind v4 only auto-scans within the app folder — point at the app
+   root and at the shared UI package so `packages/ui` classes are kept. */
+@source '../..';
+@source '../../../../packages/ui/src';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Uplift brand palette — measured from the reference design.
+     The primary scale IS the emerald brand color (#059669) so the shared
+     packages/ui Button/ButtonLink render in brand emerald, and Tailwind's
+     built-in gray scale drives the light/dark section rhythm. */
+  --color-primary-50: #ecfdf5;
+  --color-primary-100: #d1fae5;
+  --color-primary-200: #a7f3d0;
+  --color-primary-300: #6ee7b7;
+  --color-primary-400: #34d399;
+  --color-primary-500: #10b981;
+  --color-primary-600: #059669;
+  --color-primary-700: #047857;
+  --color-primary-800: #065f46;
+  --color-primary-900: #064e3b;
+
+  /* Warm orange accent — the highlighted word in the hero headline and
+     secondary highlights (accent-500 #f97316). */
+  --color-accent-400: #fb923c;
+  --color-accent-500: #f97316;
+  --color-accent-600: #ea580c;
+
+  /* Manrope (300–800) — the original's font, via Google Fonts <link> */
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
