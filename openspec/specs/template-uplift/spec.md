@@ -110,7 +110,7 @@ section-for-section lives at `/root/free-react-templates/apps/uplift`.
     (cards), **rounded-xl/round icon tiles**, **rounded-3xl** (hero image,
     impact panel).
   - Section rhythm `py-20 lg:py-28`, container `mx-auto max-w-7xl px-4
-    lg:px-8`.
+lg:px-8`.
 - **Recreation decisions:** brand wordmark "Uplift" (lucide `HandHeart` in
   an emerald round mark) instead of the source's own brand; copy keeps the
   same _kind_ of content. Unsplash images → seeded picsum
@@ -128,8 +128,8 @@ Uplift lives in `apps/uplift` and uses shared components from `packages/ui`
 
 <!-- brand-claim:2026-10-23 -->
 
-| Token                       | Value     | Evidence in the reference                                                                                                                                                |
-| --------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Token                       | Value     | Evidence in the reference                                                                                                                                           |
+| --------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Brand (stated in this prep) | `#059669` | live sheet paints it ×18 — `background-color` on `.btn-primary`; Base.i0ON5Ovl.css (64,542 B, sha256 fd1f2aa6481d) · <https://preview.colorlib.com/theme/hopehand/> |
 
 Recorded so the palette is machine-readable: the prep already states this
