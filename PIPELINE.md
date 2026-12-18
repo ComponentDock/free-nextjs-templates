@@ -5,56 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 122
-- **Current template:** `congregate` — DONE (Hopefoundation / church
-  community landing: light-default page with a class-based dark toggle —
-  fixed header (amber `Church` badge + "Congregate" → `#home`, 4 anchors
-  About `#about`, Watch `#watch`, Connect `#connect`, Give `#give`,
-  Moon/Sun toggle persisting `congregate-dark` with a
-  `typeof window`-guarded restore + unmount cleanup, desktop amber "Plan
-  Your Visit" pill → `#service-times`, hamburger → `#mobile-menu` closing
-  on link / CTA, `data-variant` transparent → solid past `scrollY > 10`
-  with listener cleanup) → `#home` hero (min-h-screen `bg-charcoal-900`,
-  picsum `congregate-1/1920/1080` at `opacity-60` + `bg-black/40` overlay,
-  H1 "Everyone is welcome here.", sub, amber `ButtonLink` "Plan Your
-  Visit" + outlined "Watch Online", uppercase Scroll indicator →
-  `#service-times`) → `#service-times` (`bg-cream-50`, eyebrow "Join Us",
-  Sunday "9:00 AM & 11:00 AM" / Wednesday "7:00 PM" cards + "Our
-  Location" card — 1200 Grace Avenue, Austin, TX 78701 + external "Get
-  Directions") → `#about` "You're Invited" (4 amber-tile feature cards:
-  Welcoming Community / Engaging Worship / Relevant Teaching / Great Kids
-  Programs) → `#watch` "Recent Messages" (4 message cards
-  `congregate-2..5/800/450` with duration badges 38:24 / 35:52 / 32:10 /
-  Christmas + pastor·date meta, "View All Messages" link + amber "Watch
-  Live Every Sunday" CTA) → `#connect` "Ways to Connect" (4
-  `bg-charcoal-50` cards with icon tiles + chevron links) → id-less
-  Stories "Real People. Real Hope." (3 `figure`s on `bg-charcoal-800` —
-  quotes + `congregate-6..8/200/200` round avatars + membership meta) →
-  `#give` CTA "Your story isn't over." (amber "Plan Your Visit" + outline
-  "Watch a Message", `dl` stats 10+ Years Serving Austin / 500+ Weekly
-  Attendance / 50+ Small Groups in `text-amber-500`) → footer
-  (`bg-charcoal-900`: amber `Church` badge + "Congregate" → `#home` +
-  blurb, 3 inline-SVG socials Facebook / Instagram / YouTube in round
-  `bg-white/10` buttons, Visit / Connect / Resources columns → `#home`,
-  contact block `mailto:hello@congregate.church` / tel / address, bottom
-  bar "© 2026 Congregate. All rights reserved." + Privacy Policy / Terms
-  of Use, Component Dock credit). Amber primary scale `#fffbeb`…
-  `#78350f` (500 `#f59e0b`, 600 `#d97706`) + custom charcoal scale
-  `#f7f7f7`…`#1a1a1a` + `cream-50 #fefdfb` in `@theme`, `@custom-variant
-dark` (light default), Outfit 300–800 via one Google Fonts `<link>`,
-  `'use client'` on Navbar only, title via the `metadata` export (React
-  reference `/root/free-react-templates/apps/congregate`, spec at
-  `openspec/specs/template-congregate/spec.md`, all three `Hopefoundation`
-  `TEMPLATES.md` lines (Astro, Charity, Tailwind Css) flipped `[x]`).
+- **Iteration:** 123
+- **Current template:** `uplift` — DONE (Hopehand / nonprofit fundraising
+  landing: light-default page with a class-based dark toggle — fixed header
+  (emerald `HandHeart` round mark + "Uplift" → `#home`, 9 anchors About
+  `#mission`, Mission `#mission`, Programs `#programs`, Impact `#impact`,
+  Stories `#stories`, Get Involved `#get-involved`, Donate `#donate`, Blog
+  dead `#`, Contact `#contact`, Moon/Sun toggle persisting `uplift-dark`
+  with a `typeof window`-guarded restore + unmount cleanup, desktop emerald
+  "Donate Now" pill → `#donate`, hamburger → `#mobile-menu` closing on
+  link / CTA, `data-variant` transparent → solid past `scrollY > 10` with
+  listener cleanup) → `#home` hero (`bg-gradient-to-b from-primary-50`,
+  emerald badge "Together, We Make a Difference", H1 "Change Lives, One
+  **Community** at a Time" with the orange accent span, sub, emerald
+  "Donate Now" + white "See Our Impact", 4 stats 50,000+/120+/15/$10M+,
+  picsum `uplift-1/1200/675` rounded photo) → `#mission` "Building a
+  Better World Together" (3 cause cards: Education / Healthcare /
+  Sustainability) → `#programs` `bg-gray-50` "How We Help" (4 cards:
+  Education for All / Health & Wellness / Economic Empowerment /
+  Environmental Action) → `#impact` "Numbers That Matter"
+  (`rounded-3xl bg-primary-50` panel: $2.4M / 50,000+ / 120+ / 350K) →
+  `#stories` `bg-gray-50` "Lives Transformed" (3 `figure`s with
+  `uplift-2..4/96/96` round avatars — Maria Gonzalez / James Otieno /
+  Sarah Kim) → `#get-involved` "Join Our Mission" (3 cards Volunteer /
+  Fundraise / Partner with emerald icon tiles + ButtonLink CTAs →
+  `#contact` / `#donate` / `#contact`) → `#faq` "Frequently Asked
+  Questions" (5 single-open `h3 > button` accordions `aria-expanded` +
+  `aria-controls`, first open, ChevronDown `rotate-180`) → `#donate`
+  `bg-gray-900` "Every Dollar Makes a Difference" (5 pill chips
+  `$25/$50/$100/$250/Custom`, `$50` preselected `aria-pressed`, emerald
+  "Donate {selected}" mailto `donate@uplift.org?subject=Donation`, trust
+  badges "100% Tax Deductible" + "Charity Navigator 4-Star") → footer
+  `#contact` `bg-gray-900` (emerald `HandHeart` mark + "Uplift" → `#home`
+  - blurb, 3 inline-SVG socials Facebook / Instagram / Twitter → `#home`,
+    Programs / Organization / Support columns → `#home`, "Stay Updated"
+    newsletter whose submit replaces the form with "Thanks for subscribing —
+    talk soon!", "© {year} Uplift Foundation. All rights reserved." + cookie
+    notice, Component Dock credit). Emerald primary scale `#ecfdf5`…
+    `#064e3b` (600 `#059669`) + orange accent `#f97316` in `@theme`,
+    `@source` lines, `@custom-variant dark` (light default), Manrope 300–800
+    via one Google Fonts `<link>`, `'use client'` on Navbar + Faq + Donate +
+    Footer only, title via the `metadata` export (React reference
+    `/root/free-react-templates/apps/uplift`, spec at
+    `openspec/specs/template-uplift/spec.md`, all three `Hopehand`
+    `TEMPLATES.md` lines (Astro, Charity, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 122):** see below
+- **Last gates (iteration 123):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hopehand → `uplift`) and implement it spec-first,
+  (Investpro → `tradewell`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 123 — `uplift` (2026-12-18), all run for real:
+
+- Claim commit `ece7066` (first `Hopehand` `TEMPLATES.md` line → `[~]`;
+  all three flipped `[x]` at bookkeeping; Astro, Charity, Tailwind Css
+  categories) — spec first: `openspec/specs/template-uplift/spec.md` —
+  **14 requirements / 17 `#### Scenario:` blocks / 20-item checklist, all
+  checked** (Navigation incl. emerald HandHeart mark + 9 links + dark
+  toggle persistence/unmount cleanup + mobile drawer close-on-link/CTA +
+  transparent → solid scroll variant, Hero incl. badge + H1 with orange
+  accent span + sub + 2 CTAs + 4 stats + rounded `uplift-1` photo, Mission
+  incl. 3 cause cards, Programs incl. 4 cards on the gray band, Impact
+  incl. 4-stat panel, Stories incl. 3 figures with round avatars, Get
+  Involved incl. 3 cards with their CTA hrefs, FAQ incl. 5 single-open
+  accordions first open, Donate incl. 5 chips `$50` preselected + dynamic
+  mailto CTA + 2 trust badges, Footer incl. brand + 3 socials + 3 columns +
+  newsletter → thank-you + copyright/cookie notice + credit, Dark mode incl.
+  `.dark` toggle + `uplift-dark` persistence + restore + unmount cleanup,
+  Page composition incl. `metadata` title + banner/main/contentinfo +
+  section ids `home, mission, programs, impact, stories, get-involved, faq,
+donate` + headings 1/7/19 + anchor sweep EMPTY + 4 seeded images, Static
+  export, Component Dock attribution, no source-site references); spec
+  commit `715a61a` (`openspec validate --specs` **123 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/uplift`
+  (implementation commit `5f6715e`): fixed header (emerald `HandHeart`
+  round mark + "Uplift" → `#home`, 9 anchors About/Mission → `#mission`,
+  Programs, Impact, Stories, Get Involved, Donate, Blog dead `#`, Contact →
+  `#contact`, Moon/Sun toggle persisting `uplift-dark` with a `typeof
+window`-guarded restore + unmount cleanup, desktop "Donate Now" pill →
+  `#donate`, hamburger → `#mobile-menu` closing on link / CTA,
+  `data-variant` transparent → solid past `scrollY > 10` with listener
+  cleanup) → `#home` hero (`from-primary-50` gradient, emerald badge,
+  H1 "Change Lives, One **Community** at a Time" with the orange accent,
+  emerald "Donate Now" + white "See Our Impact", 4 stats, picsum
+  `uplift-1/1200/675`) → `#mission` "Building a Better World Together" (3
+  cause cards) → `#programs` "How We Help" (4 cards) → `#impact` "Numbers
+  That Matter" (`rounded-3xl bg-primary-50` panel $2.4M / 50,000+ / 120+ /
+  350K) → `#stories` "Lives Transformed" (3 `figure`s `uplift-2..4/96/96`)
+  → `#get-involved` "Join Our Mission" (3 cards + ButtonLink CTAs →
+  `#contact` / `#donate` / `#contact`) → `#faq` (5 `h3 > button`
+  accordions `aria-expanded` + `aria-controls`, first open, ChevronDown
+  `rotate-180`) → `#donate` (5 pill chips `$25/$50/$100/$250/Custom`,
+  `$50` preselected, emerald "Donate {selected}" mailto
+  `donate@uplift.org?subject=Donation`, ShieldCheck + Award badges) →
+  footer `#contact` (emerald mark + blurb, 3 inline-SVG socials Facebook /
+  Instagram / Twitter, Programs / Organization / Support columns, "Stay
+  Updated" newsletter → "Thanks for subscribing — talk soon!", © line +
+  cookie notice, Component Dock credit). Emerald primary scale
+  `#ecfdf5`…`#064e3b` (600 `#059669`) + orange accent `#f97316` in
+  `@theme`, `@source` lines, `@custom-variant dark` (light default),
+  Manrope 300–800 via one Google Fonts `<link>`, `'use client'` on Navbar
+  - Faq + Donate + Footer only, title via the `metadata` export.
+- Documented deltas: `document.title` effect → `metadata`; unguarded
+  `window.localStorage` read → `typeof window` guard (static-export
+  prerender; hydration still restores the persisted preference);
+  `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`; `index.css` →
+  `globals.css` with `@source`; ui package renamed; no pre-hydration
+  script (the twin has none); no `next/navigation`/`next/link` (all plain
+  anchors).
+- Bookkeeping: all three `Hopehand` lines → `[x]`, README **123/2928**
+  (287 checked lines / 123 unique, `Hopehand` clause = Astro, Charity +
+  Tailwind Css — all 85 checked multi-category names verified present
+  programmatically, app-name list + `uplift`, ported-apps list +
+  `apps/uplift`), PIPELINE iteration 123 + gate record below; top backlog
+  → Investpro/`tradewell`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh uplift` → `==> OK: uplift
+passed the per-app gate` (green on run 1): tsc 0 · eslint 0 · vitest
+  **12 files, 41/41**, coverage **100%** (77/77 stmts, 24/24 branches,
+  44/44 funcs, 73/73 lines, 13 files fully covered, "No files with
+  missing coverage") · `next build` static export
+  `apps/uplift/out/index.html` — `<title>Uplift — Nonprofit
+Template</title>`, `family=Manrope:wght@300;400;500;600;700;800` +
+  `display=swap`, componentdock.com ×1, `colorlib` 0, `hopehand` 0,
+  exactly 4 unique picsum seeds (`uplift-1..4`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1303 files, 3070/3070**, 100%
+  (6704/6704 stmts, 1744/1744 branches, 3804/3804 funcs, 6363/6363 lines;
+  1396 fully covered, "No files with missing coverage"), `VITEST_EXIT=0`
+  (761.38s) · `npx openspec validate --specs` **123 passed, 0 failed** ·
+  full `npm run build` → `BUILD_EXIT=0`, **123 × Compiled successfully,
+  123/123 `apps/*/out/index.html`, 0 error lines** · prettier clean on
+  `apps/uplift` + spec + README + TEMPLATES + PIPELINE · provenance greps
+  `colorlib|hopehand|wp/template` (case-insensitive) over `apps/uplift`
+  (excluding node_modules/.next/out) → 0 matches, no bad filenames.
 
 Iteration 122 — `congregate` (2026-12-18), all run for real:
 
