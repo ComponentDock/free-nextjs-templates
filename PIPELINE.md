@@ -5,55 +5,126 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 125
-- **Current template:** `forgefit` — DONE (Ironforge / fitness gym landing:
-  fixed Navbar (Dumbbell tile + "Forgefit" wordmark, 7 anchors About `#home`
-  / Programs / Schedule / Trainers / Pricing / Blog dead `#` / Contact
-  `#contact`, Moon/Sun toggle persisting `forgefit-dark` `'1'`/`'0'` with a
-  `typeof window`-guarded restore + unmount cleanup, "Join Now" pill →
-  `#pricing`, hamburger → `#mobile-menu` closing on link / CTA, scroll
-  listener flipping `data-variant` transparent → solid past 10 px) → `#home`
-  hero (dark picsum gym photo + gray-950 gradient overlay, pulsing "Now Open
-  24/7" badge, H1 "Push Beyond Your **Limits**" orange accent, blurb, 3 CTAs
-  Start Free Trial `#pricing` / View Programs `#programs` / Watch Demo
-  `#trainers` + Play icon, 4 stats 5,000+ / 50+ / 15+ / 24/7) → id-less
-  Counters band (4 count-ups 0→N ease-out cubic 1600 ms, `aria-label="Gym
-statistics"`) → `#programs` "Training Programs for Every Goal" (6 icon
-  cards) → `#schedule` "This Week's Classes" (Mon–Fri × 5 classes, time /
-  name / coach / Beginner-Intermediate-Advanced pills) → `#trainers` "Expert
-  Trainers" (4 cards: Marcus Johnson 12 yrs, Sarah Chen 8 yrs, Diego Reyes
-  10 yrs, Emily Park 7 yrs + Twitter/Instagram icon links) → `#pricing`
-  "Choose Your Plan" (Monthly⇄Yearly `role="switch"` + "Save 20%", Basic
-  $29 / Pro $59 "Most Popular" dark card / Elite $99, yearly notes
-  $276/$564/$948, Pro feature list "Forgefit app access") → id-less
-  Testimonials "Real Results, Real People" (6-quote carousel, prev/next
-  round buttons + dots, active dot is a wide pill) → `#faq` "Frequently
-  Asked Questions" (5 single-open `h3 > button` accordions `aria-expanded`,
-  first open, ChevronDown `rotate-180`) → id-less dark CTA "Your
-  Transformation Starts Today" (Claim Free Week `#pricing` / Talk to a
-  Trainer `#contact`) → footer `#contact` (brand + blurb + 3 inline-SVG
-  socials Twitter/Instagram/YouTube, PROGRAMS / COMPANY / SUPPORT columns,
-  "Stay Updated" newsletter email + Subscribe → confirmation, © + Privacy
-  Policy / Terms of Service / Style Guide, Component Dock credit). Brand
-  orange primary scale `#fff7ed`…`#7c2d12` (600 `#ea580c`) in `@theme` +
-  `@source` lines + `@custom-variant dark` (light default), Space Grotesk +
-  DM Sans via one Google Fonts `<link>`, `'use client'` on Navbar + Counters
-  - Pricing + Testimonials + Faq + Footer, title via the `metadata` export
-    (React reference `/root/free-react-templates/apps/forgefit`, spec at
-    `openspec/specs/template-forgefit/spec.md`, all three `Ironforge`
-    `TEMPLATES.md` lines (Astro, Health Fitness, Tailwind Css) flipped `[x]`;
-    provenance delta: the React twin's source-named pricing feature line is
-    rendered "Forgefit app access" so no app file carries the source template
-    name in any casing).
+- **Iteration:** 126
+- **Current template:** `blastoff` — DONE (Launchpad / startup SaaS landing:
+  fixed Navbar (Rocket tile + "Blastoff" wordmark, 10 anchors About / Features
+  `#features`, How It Works `#how-it-works`, Pricing `#pricing`, Testimonials
+  `#testimonials`, FAQ `#faq`, Integrations `#integrations`, Blog dead `#`,
+  Changelog dead `#`, Contact `#contact`, Moon/Sun toggle persisting
+  `blastoff-dark` `'1'`/`'0'` with a `typeof window`-guarded restore +
+  unmount cleanup, "Get Early Access" → `#waitlist`, hamburger →
+  `#mobile-menu` closing on link / CTA, scroll listener flipping
+  `data-variant` transparent → solid past 10 px) → `#home` hero (indigo
+  gradient `from-primary-50`, Rocket badge "Now in Beta — 2,000+ on the
+  waitlist", H1 "Ship products **10x faster**" indigo accent, blurb, 2 CTAs
+  Join the Waitlist `#waitlist` / See it in action `#how-it-works` + Play
+  icon, 4 stats 2,000+ Beta Users / 99.9% Uptime / $2.5M Raised / 4.9
+  Rating, dashboard picsum mockup) → id-less StatsBand `aria-label="Key
+statistics"` (4 count-ups 0→N, 48 steps × 1400 ms: Active Users 2,000+ /
+  Uptime 99.9% / Funding Raised $2.5M / User Rating 4.9) → `#features`
+  "Everything you need to ship" (6 cards: CI/CD Pipeline, Real-time
+  Analytics, Team Collaboration, Auto-scaling, Security First, Developer
+  API) → `#how-it-works` "From idea to production in minutes" (01 Connect /
+  02 Build / 03 Deploy) → `#integrations` "Works with your favorite tools"
+  (8 tool cards GitHub/GitLab/Slack/AWS/Vercel/Docker/Jira/Figma each with
+  a "Connected" pill) → `#pricing` "Simple, transparent pricing"
+  (Monthly⇄Yearly `role="switch"` + "Save 20%", Hobby $0 / Startup $49
+  "Most Popular" indigo card / Scale $149, yearly $0/$468/$1428) →
+  `#testimonials` "Trusted by fast-moving startups" (6-quote carousel,
+  prev/next round buttons + dots) → `#faq` "Frequently Asked Questions" (4
+  single-open `h3 > button` accordions `aria-expanded`, first open,
+  ChevronDown `rotate-180`) → `#waitlist` indigo gradient "Ready to launch
+  faster?" (Get Early Access ArrowRight → `#contact` + "Join 2,000+
+  developers already on the waitlist" note) → footer `#contact` (brand +
+  blurb + GitHub/LinkedIn inline-SVG socials, Product / Resources / Company
+  columns, "Stay Updated" newsletter email + Subscribe → confirmation, © +
+  Privacy Policy / Terms of Service / Style Guide, Component Dock credit).
+  Brand indigo primary scale `#eef2ff`…`#312e81` (600 `#4f46e5`) in `@theme`
+  - `@source` lines + `@custom-variant dark` (light default), Manrope
+    (300–800) via one Google Fonts `<link>`, `'use client'` on Navbar +
+    StatsBand + Pricing + Testimonials + Faq + Footer, title via the
+    `metadata` export (React reference
+    `/root/free-react-templates/apps/blastoff`, spec at
+    `openspec/specs/template-blastoff/spec.md`, all three `Launchpad`
+    `TEMPLATES.md` lines (Astro, Startup, Tailwind Css) flipped `[x]`;
+    deltas: `document.title` effect → `metadata`, unguarded `localStorage`
+    read → `typeof window` guard, `useCountUp` called inside the twin's
+    `.map` → extracted `CounterCell` child component for ESLint
+    react-hooks rules-of-hooks, identical behaviour).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 125):** see below
+- **Last gates (iteration 126):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Launchpad → `blastoff`) and implement it spec-first,
+  (Learnhub → `coursely`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 126 — `blastoff` (2026-12-18), all run for real:
+
+- Claim commits `59dcd8d` + `3143e21` (first `Launchpad` `TEMPLATES.md`
+  line → `[~]` early; all three category copies — Astro, Startup,
+  Tailwind Css — flipped `[x]` at bookkeeping).
+- Spec first: `openspec/specs/template-blastoff/spec.md` — 14 requirements /
+  20 `#### Scenario:` blocks / 11-item checklist, all checked (Navbar incl.
+  10 anchors, `blastoff-dark` toggle with `typeof window` guard + unmount
+  cleanup, scroll `data-variant` transparent → solid, mobile menu closing
+  on link / CTA; Hero incl. beta badge + indigo accent H1 + 2 CTAs + 4
+  stats + seeded dashboard mockup; StatsBand region "Key statistics" with
+  4 count-ups 0→N; Features 6 cards; HowItWorks 01/02/03; Integrations 8
+  tool cards each with a "Connected" pill; Pricing Monthly⇄Yearly
+  `role="switch"` + "Save 20%" (Hobby $0 / Startup $49 "Most Popular" /
+  Scale $149, yearly $0/$468/$1428); Testimonials 6-quote carousel
+  prev/next wrapping + dots; FAQ 4 single-open accordions, first open;
+  Waitlist gradient CTA + note; Footer newsletter → confirmation + legal +
+  Component Dock credit; Page composition `metadata` title + section ids
+  `home, null, features, how-it-works, integrations, pricing, testimonials,
+faq, waitlist` + static-export validity; no source-site references);
+  spec commit `465f3b0` (`openspec validate --specs` **126 passed, 0
+  failed**).
+- Section-for-section port from the React twin `apps/blastoff` (feature
+  commit `c1d2076`): brand-indigo `@theme` scale `#eef2ff`…`#312e81`
+  (600 `#4f46e5`) + `@source` lines + `@custom-variant dark` (light
+  default), Manrope (300–800) via one Google Fonts `<link>`, `'use client'`
+  on Navbar + StatsBand + Pricing + Testimonials + Faq + Footer, title via
+  the `metadata` export.
+- Documented deltas: `document.title` effect → `metadata`; unguarded
+  `window.localStorage` read → `typeof window` guard (static-export
+  prerender runs in Node); `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`;
+  `index.css` → `globals.css` with `@source`; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; the twin calls
+  `useCountUp` inside `StatsBand`'s `.map` → extracted `CounterCell` child
+  component so the hook sits at component top level (ESLint
+  react-hooks rules-of-hooks) — behaviour identical; no
+  `next/navigation`/`next/link` needed (all plain anchors).
+- Bookkeeping: README **126/2928** (296 checked lines / 126 unique / 88
+  multi-category names — verified programmatically: `Launchpad` clause =
+  Astro, Startup + Tailwind Css, app-name list + `blastoff`, ported list +
+  `apps/blastoff`), PIPELINE iteration 126 + this gate record; top backlog →
+  Learnhub/`coursely`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh blastoff` →
+  `==> OK: blastoff passed the per-app gate`: `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **13 files, 44/44**, coverage **100%** (108/108
+  stmts, 53/53 branches, 59/59 funcs, 98/98 lines, "No files with missing
+  coverage", 14 files fully covered) · `next build` static export →
+  `apps/blastoff/out/index.html`, `<title>Blastoff — Startup Template</title>`,
+  `family=Manrope:wght@300;400;500;600;700;800` + `display=swap`,
+  `componentdock.com` ×1, `picsum.photos/seed/blastoff-1` present.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1343 files, 3193/3193**, 100% (6996/6996
+  stmts, 1883/1883 branches, 3970/3970 funcs, 6631/6631 lines; 1439 fully
+  covered, no files missing coverage, 1 empty file skipped),
+  `VITEST_EXIT=0` (1084.99s) · `npx openspec validate --specs` **126
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`, **126 ×
+  Compiled successfully, 126/126 `apps/*/out/index.html`, 0 error lines** ·
+  `npx prettier --check` clean on every file this run touched (app, spec,
+  TEMPLATES, README, PIPELINE) · provenance greps
+  `colorlib|launchpad` (case-insensitive) over `apps/blastoff` (excluding
+  `node_modules`/`out`/`.next`) → 0 matches, no bad filenames.
 
 Iteration 125 — `forgefit` (2026-12-18), all run for real:
 
