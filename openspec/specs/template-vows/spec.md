@@ -400,7 +400,7 @@ contact` in that order
 
 - **GIVEN** the page is rendered
 - **WHEN** the headings are counted
-- **THEN** there SHALL be 1 `h1`, 8 `h2` and 19 `h3` elements
+- **THEN** there SHALL be 1 `h1`, 8 `h2` and 25 `h3` elements
 - **AND** every `href` starting with `#` SHALL resolve to an element id
   on the page (empty dangling set; bare `#` decorative links excluded)
 
@@ -501,7 +501,7 @@ instead.
 - [x] Placeholder images via seeded picsum (12 unique `vows-*` seeds)
 - [x] Page: banner/main/contentinfo, section ids `home, null, services,
 portfolio, results, about, packages, testimonials, faq, contact`,
-      headings 1/8/19, anchor sweep with an empty dangling set
+      headings 1/8/25, anchor sweep with an empty dangling set
 - [x] `metadata` title "Vows — Wedding Planner Template" + description;
       Playfair Display + Lora via Google Fonts `<link>` in the layout;
       pre-hydration `vows-theme` script
