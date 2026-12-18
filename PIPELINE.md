@@ -5,55 +5,51 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 123
-- **Current template:** `uplift` — DONE (Hopehand / nonprofit fundraising
-  landing: light-default page with a class-based dark toggle — fixed header
-  (emerald `HandHeart` round mark + "Uplift" → `#home`, 9 anchors About
-  `#mission`, Mission `#mission`, Programs `#programs`, Impact `#impact`,
-  Stories `#stories`, Get Involved `#get-involved`, Donate `#donate`, Blog
-  dead `#`, Contact `#contact`, Moon/Sun toggle persisting `uplift-dark`
-  with a `typeof window`-guarded restore + unmount cleanup, desktop emerald
-  "Donate Now" pill → `#donate`, hamburger → `#mobile-menu` closing on
-  link / CTA, `data-variant` transparent → solid past `scrollY > 10` with
-  listener cleanup) → `#home` hero (`bg-gradient-to-b from-primary-50`,
-  emerald badge "Together, We Make a Difference", H1 "Change Lives, One
-  **Community** at a Time" with the orange accent span, sub, emerald
-  "Donate Now" + white "See Our Impact", 4 stats 50,000+/120+/15/$10M+,
-  picsum `uplift-1/1200/675` rounded photo) → `#mission` "Building a
-  Better World Together" (3 cause cards: Education / Healthcare /
-  Sustainability) → `#programs` `bg-gray-50` "How We Help" (4 cards:
-  Education for All / Health & Wellness / Economic Empowerment /
-  Environmental Action) → `#impact` "Numbers That Matter"
-  (`rounded-3xl bg-primary-50` panel: $2.4M / 50,000+ / 120+ / 350K) →
-  `#stories` `bg-gray-50` "Lives Transformed" (3 `figure`s with
-  `uplift-2..4/96/96` round avatars — Maria Gonzalez / James Otieno /
-  Sarah Kim) → `#get-involved` "Join Our Mission" (3 cards Volunteer /
-  Fundraise / Partner with emerald icon tiles + ButtonLink CTAs →
-  `#contact` / `#donate` / `#contact`) → `#faq` "Frequently Asked
-  Questions" (5 single-open `h3 > button` accordions `aria-expanded` +
-  `aria-controls`, first open, ChevronDown `rotate-180`) → `#donate`
-  `bg-gray-900` "Every Dollar Makes a Difference" (5 pill chips
-  `$25/$50/$100/$250/Custom`, `$50` preselected `aria-pressed`, emerald
-  "Donate {selected}" mailto `donate@uplift.org?subject=Donation`, trust
-  badges "100% Tax Deductible" + "Charity Navigator 4-Star") → footer
-  `#contact` `bg-gray-900` (emerald `HandHeart` mark + "Uplift" → `#home`
-  - blurb, 3 inline-SVG socials Facebook / Instagram / Twitter → `#home`,
-    Programs / Organization / Support columns → `#home`, "Stay Updated"
-    newsletter whose submit replaces the form with "Thanks for subscribing —
-    talk soon!", "© {year} Uplift Foundation. All rights reserved." + cookie
-    notice, Component Dock credit). Emerald primary scale `#ecfdf5`…
-    `#064e3b` (600 `#059669`) + orange accent `#f97316` in `@theme`,
-    `@source` lines, `@custom-variant dark` (light default), Manrope 300–800
-    via one Google Fonts `<link>`, `'use client'` on Navbar + Faq + Donate +
-    Footer only, title via the `metadata` export (React reference
-    `/root/free-react-templates/apps/uplift`, spec at
-    `openspec/specs/template-uplift/spec.md`, all three `Hopehand`
-    `TEMPLATES.md` lines (Astro, Charity, Tailwind Css) flipped `[x]`).
+- **Iteration:** 124
+- **Current template:** `tradewell` — DONE (Investpro / fintech investing
+  landing: light-default page with a class-based dark toggle — scrolling
+  ticker bar (8 quotes SPY/QQQ/BTC/ETH/AAPL/TSLA/NVDA/DIA duplicated ×2,
+  `animate-ticker` 40s marquee, green `accent` / red `danger` changes) →
+  sticky header Navbar (gradient `CandlestickChart` tile + "Tradewell" →
+  `#home`, 5 anchors Invest `#invest` / Markets `#markets` / Pricing
+  `#pricing` / Learn `#faq` / About dead `#`, pulsing "Markets Open" pill,
+  "Log in" → `#login`, Moon/Sun toggle persisting `tradewell-theme` with a
+  `typeof window`-guarded restore + unmount cleanup, gradient "Get Started"
+  → `#pricing`, hamburger → `#mobile-menu` closing on link / CTA) → `#home`
+  hero (faint grid overlay, "$0 Commission Trading" badge, H1 "Invest
+  Smarter, **Trade Better**" blue accent span, sub, "Start Investing" +
+  outline "Watch Demo", 5 gradient avatars + 5 stars + "4.9/5 from 50K+
+  reviews", phone mockup — Portfolio $47,382.54, +12.4% YTD pill, inline
+  SVG area chart, AAPL/BTC/NVDA/SPY holdings, floating "Order Filled: Bought
+  5 TSLA" + "Disbursed $42.39 AAPL" cards) → id-less stats strip (12M+ /
+  $180B+ / 5M+ / 50+) → `#invest` "Everything You Need to Invest
+  Confidently" (8 cards) → `#markets` "Trade Multiple Asset Classes" (6
+  cards) → dark navy `bg-primary-950` Security "Your Assets Are Protected &
+  Secure" (6 cards) → `#pricing` "Simple, Transparent Pricing" (Basic /
+  Pro "Most Popular" / Premium, Monthly⇄Yearly `role="switch"` showing
+  "$7.99"/"$23.99" + "Save 20%") → id-less Testimonials "Loved by 12
+  Million+ Investors" (6 figures with metrics) → `#faq` "Frequently Asked
+  Questions" (8 single-open `h3 > button` accordions `aria-expanded`, all
+  closed initially, ChevronDown `rotate-180`) → id-less CTA gradient panel
+  "Ready to Start Building Wealth?" (Get Started Free / View Pricing + 3
+  trust bullets) → footer (gradient brand tile + blurb + phone/mail/
+  address + 4 inline-SVG socials X / LinkedIn / Facebook / Instagram,
+  Products / Company / Resources columns, "© 2026 Tradewell. All rights
+  reserved." + Privacy / Terms / Disclosures, Component Dock credit). Blue
+  primary scale `#dbe3fb`…`#0c1530` (500 `#2f6af0`, 600 `#2452d0`) + green
+  accent `#1cb87a` + red danger `#d93a2b` in `@theme`, `@source` lines,
+  `@custom-variant dark` (light default), ticker / pulse-live / float
+  keyframes, Plus Jakarta Sans + Inter + JetBrains Mono via one Google
+  Fonts `<link>`, `'use client'` on Navbar + Pricing + Faq only, title via
+  the `metadata` export (React reference
+  `/root/free-react-templates/apps/tradewell`, spec at
+  `openspec/specs/template-tradewell/spec.md`, all three `Investpro`
+  `TEMPLATES.md` lines (Astro, Finance, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 123):** see below
+- **Last gates (iteration 124):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Investpro → `tradewell`) and implement it spec-first,
+  (Ironforge → `forgefit`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 

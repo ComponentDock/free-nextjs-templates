@@ -89,7 +89,7 @@ ports section-for-section lives at
   `rounded-xl`, hover shifts to 400→500 with a `shadow-primary-500/40` glow;
   outline/ghost variant for secondary CTAs.
 - **Animations** (in `@theme`): `--animate-ticker` (`ticker-scroll 40s linear
-  infinite`, duplicate list + `translateX(-50%)` for a seamless loop),
+infinite`, duplicate list + `translateX(-50%)` for a seamless loop),
   `--animate-pulse-live` (status dot), `--animate-float` /
   `--animate-float-delayed` (hero notification cards).
 
@@ -340,26 +340,26 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] `bash scripts/verify-app.sh tradewell` passes: typecheck + lint + vitest
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] `bash scripts/verify-app.sh tradewell` passes: typecheck + lint + vitest
       with 100% coverage + static-export build
-- [ ] Section order matches the demo 1:1 (ticker, navbar, hero, stats,
+- [x] Section order matches the demo 1:1 (ticker, navbar, hero, stats,
       features, markets, security, pricing, testimonials, faq, cta, footer)
-- [ ] Design tokens in `@theme`: primary blue (hue 250), accent green
+- [x] Design tokens in `@theme`: primary blue (hue 250), accent green
       (hue 155), danger red (hue 25), Plus Jakarta Sans / Inter / JetBrains
       Mono fonts
-- [ ] Buttons: `bg-gradient-to-br from-primary-500 to-primary-600`,
+- [x] Buttons: `bg-gradient-to-br from-primary-500 to-primary-600`,
       rounded-xl, hover glow shadow
-- [ ] Security section on dark navy (`primary-950`) background
-- [ ] Ticker marquee duplicates the quote list (40s loop) with green/red
+- [x] Security section on dark navy (`primary-950`) background
+- [x] Ticker marquee duplicates the quote list (40s loop) with green/red
       changes
-- [ ] Pricing Monthly/Yearly switch flips prices and shows "Save 20%"
-- [ ] Dark mode toggles `.dark`, persists under `tradewell-theme`, restores a
+- [x] Pricing Monthly/Yearly switch flips prices and shows "Save 20%"
+- [x] Dark mode toggles `.dark`, persists under `tradewell-theme`, restores a
       persisted `'dark'`, cleans up on unmount
-- [ ] Navbar `localStorage` read is `typeof window` guarded (static-export
+- [x] Navbar `localStorage` read is `typeof window` guarded (static-export
       prerender safety)
-- [ ] `TEMPLATES.md` updated by the implementer (`[~]` → `[x]` on ALL THREE
+- [x] `TEMPLATES.md` updated by the implementer (`[~]` → `[x]` on ALL THREE
       `Investpro` lines) — NOT by the prep stream
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
