@@ -5,59 +5,55 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 127
-- **Current template:** `coursely` — DONE (Learnhub / e-learning platform
-  landing: fixed Navbar (GraduationCap tile + "Coursely" wordmark, 5 anchors
-  Courses `#courses`, Categories `#categories`, Instructors `#instructors`,
-  Pricing `#pricing`, About `#why-us`, Moon/Sun toggle persisting
-  `coursely-dark` `'1'`/`'0'` with a `typeof window`-guarded restore +
-  unmount cleanup, "Get Started" → `#pricing`, hamburger → `#mobile-menu`
-  closing on link / CTA, scroll listener flipping `data-variant`
-  transparent → solid past 10 px) → `#home` hero (`from-primary-50`
-  gradient, BadgeCheck pill "Trusted by 50,000+ learners worldwide", H1
-  "Learn Without **Limits**" indigo accent, blurb, 2 CTAs Explore Courses
-  `#courses` / View Pricing `#pricing`, 3 trust badges 4.8 average rating /
-  30-day money-back guarantee / Lifetime access, 4 stats 50K+ Active
-  Students / 500+ Expert Instructors / 2,500+ Quality Courses / 95% Success
-  Rate, "Browse Categories" pill → `#categories`) → `#categories`
-  "Browse by category" (8 link cards Web Development 156 / Data Science 98 /
-  UI/UX Design 124 / Business 87 / Digital Marketing 76 / Mobile
-  Development 64 / Cloud & DevOps 112 / Photography 43, each → `#courses`)
-  → `#courses` "Courses for every skill level" (4 cards over
-  `coursely-1..4/400/225` thumbnails: BESTSELLER / 55% OFF badges +
-  PlayCircle overlay, category pill, rating + reviews, hours + lessons,
-  `coursely-instructor-1..4/32/32` avatar + name, price / strikethrough
-  old price) → `#why-us` "The Best Platform to Learn New Skills" (4 cards:
-  Learn at Your Pace, Expert Instructors, Hands-on Projects, Certificates)
-  → `#instructors` "Learn From the Best" (4 cards
-  `coursely-teacher-1..4/96/96`: Sarah Johnson — Senior Engineer at Google,
-  Michael Chen — ML Engineer at Netflix, Emily Rodriguez — Product Designer
-  at Airbnb, David Kim — Cloud Architect at AWS) → `#testimonials` "What
-  Our Students Say" (3 figures with 5-star rows +
-  `coursely-student-1..3/48/48`: Alex Thompson — Software Engineer at
-  Stripe, Sofia Martinez — Data Scientist at Meta, James Wright — Product
-  Designer at Figma) → `#pricing` "Choose Your Learning Path" (Monthly⇄
-  Yearly `role="switch"` + "Save 20%", Free $0 / Pro $29·mo $232·yr "Most
-  Popular" ring + "Save $58/year" / Team $49·mo $392·yr + "Save
-  $118/year", CTA "Get Started Free" / "Start Learning" → `#courses`) →
-  id-less CTA band (`from-primary-600 to-primary-800`, "Ready to Start
-  Learning?", white "Browse Courses" pill → `#courses` + ArrowRight, note
-  "No credit card required. 7-day free Pro trial. Cancel anytime.") →
-  footer `bg-gray-900` (GraduationCap brand → `#home` + blurb, Categories
-  / Company / Support columns all → `#home`, © {year} Coursely + cookie
-  notice, Component Dock credit). Indigo primary scale
-  `#eef2ff`…`#312e81` (500 `#6366f1`, 600 `#4f46e5`) in `@theme` +
-  `@source` lines + `@custom-variant dark`, `--font-sans` Inter +
-  `--font-display` Plus Jakarta Sans via one Google Fonts `<link>`,
-  `'use client'` on Navbar + Pricing, title via the `metadata` export
-  (React reference `/root/free-react-templates/apps/coursely`, spec at
-  `openspec/specs/template-coursely/spec.md`, all three `Learnhub`
-  `TEMPLATES.md` lines (Astro, Education, Tailwind Css) flipped `[x]`;
+- **Iteration:** 128
+- **Current template:** `verdict` — DONE (Legaledge 2 / law-firm landing:
+  dark top contact bar (phone `(555) 234-5678`, `hello@verdictlaw.com`,
+  `Mon - Fri: 8:00 AM - 6:00 PM`) + sticky Navbar (Shield tile + "Verdict"
+  wordmark → `#home`, 5 anchors Home `#home` / About `#about` / Practice
+  Areas `#services` / Attorneys `#attorneys` / Contact `#contact`, Moon/Sun
+  dark toggle persisting `verdict-dark` `'1'`/`'0'` with a `typeof
+window`-guarded restore + unmount cleanup, gold "Free Consultation" →
+  `#home`, hamburger → `#mobile-menu` closing on link / CTA) → `#home` hero
+  (picsum `verdict-hero/1920/1080` under a navy gradient, badge "Serving
+  clients since 1985", H1 "Trusted Legal **Excellence**" gold italic serif,
+  blurb, 2 CTAs Schedule Consultation `#home` + ArrowRight / Our Practice
+  Areas `#services`, trust indicators AV Rated — Martindale-Hubbell and
+  24/7 Available — For emergencies, right-column glass **Free Case
+  Evaluation** form: 5 fields + 6-option practice-area select + per-field
+  `role="alert"` validation (5 errors empty → 4 after name → `role="status"`
+  "Request received!" replaces the form) → `#services` "Practice Areas" (6
+  cards + "Learn More" → `#services`, "Talk to our team" → `#home`) →
+  `#about` "A Legacy of Legal Excellence" ("1985 / Year Founded" chip, 2
+  paragraphs, 4 value cards, stats 40+ / 500+ / 98% / 25+) → `#attorneys`
+  "Meet Our Attorneys" (4 cards over `verdict-1..4/600/720`: James
+  Morrison — Founding Partner, Sarah Chen — Managing Partner, Michael
+  Thompson — Senior Partner, Elena Rodriguez — Partner) → id-less navy
+  testimonials "What Our Clients Say" (4 `figure`s + "Recognized By Leading
+  Legal Publications" strip: Super Lawyers / Best Lawyers /
+  Martindale-Hubbell / Chambers USA) → id-less CTA "Ready to Discuss Your
+  Legal Matter?" (4 assurances + gold "Request Free Consultation" →
+  `#home`) → `#contact` footer (Shield brand → `#home` + blurb, Practice
+  Areas / Quick Links / Contact Us columns, legal disclaimer, © line +
+  Privacy Policy / Terms of Service → `#home`, Component Dock credit).
+  Navy primary scale `#f0f4f8`…`#0a1929` (900 `#102a43`) + gold accent
+  scale `#fdf3d8`…`#8a6914` (500 `#c9a227`, 400 `#facc15`) in `@theme` +
+  `@source` lines + `@custom-variant dark`, Inter (`--font-sans`) +
+  Playfair Display (`--font-display`) via one Google Fonts `<link>`,
+  `'use client'` on Navbar + EvaluationForm (the two stateful components),
+  title via `metadata` (React reference
+  `/root/free-react-templates/apps/verdict`, spec at
+  `openspec/specs/template-verdict/spec.md`, all three `Legaledge 2`
+  `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`;
   deltas: `document.title` effect → `metadata`, unguarded
   `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
   → `page.tsx`/`layout.tsx`, `index.css` → `globals.css` with `@source`,
   ui package renamed, `'use client'` on the two stateful components, no
   `next/navigation`/`next/link` needed — all plain anchors).
+- **Last gates (iteration 128):** see below
+- **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
+  (Logitrans → `freightly`) and implement it spec-first,
+  porting section-for-section from
+  `/root/free-react-templates/apps/<name>`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
 - **Last gates (iteration 127):** see below
@@ -67,6 +63,68 @@ run; update this file at the end of every run.
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 128 — `verdict` (2026-12-18), all run for real:
+
+- Claim commit `b4ade58` (first `Legaledge 2` `TEMPLATES.md` line → `[~]`
+  early; all three flipped `[x]` at bookkeeping; Astro, Business, Tailwind
+  Css categories) — spec first: `openspec/specs/template-verdict/spec.md` —
+  **13 requirements / 21 `#### Scenario:` blocks / 9-item checklist, all
+  checked** (Top contact bar; Navbar incl. 5 anchors + "Free Consultation"
+  - `verdict-dark` toggle with `typeof window` guard + restore + unmount
+    cleanup + mobile menu closing on link / CTA; Hero incl. badge + gold
+    italic H1 + 2 CTAs + seeded `verdict-hero` background + 2 trust
+    indicators; Case evaluation form incl. 5 fields + 6-option select + 5
+    alerts empty → 4 after name + `role="status"` success; Practice areas 6
+    cards; Legacy chip + 4 value cards + 4 stats; Attorneys 4 cards with
+    portraits; Testimonials 4 figures + recognition strip; CTA 4 assurances;
+    Footer 3 columns + disclaimer + copyright; Page composition `metadata`
+    title + section ids `home, services, about, attorneys, null, null` +
+    static-export validity; Component Dock attribution; no source-site
+    references); spec commit `27f4405` (`openspec validate --specs` **128
+    passed, 0 failed**).
+- Feature commit `e70f4a1` (app + package-lock): section-for-section port
+  from the React twin `apps/verdict` — navy `@theme` scale
+  `#f0f4f8`…`#0a1929` + gold accent scale `#fdf3d8`…`#8a6914` + `@source`
+  lines + `@custom-variant dark`, Playfair Display + Inter via one Google
+  Fonts `<link>`, `'use client'` on Navbar + EvaluationForm, title via
+  `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` read → `typeof window` guard
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx`; `index.css` → `globals.css` with `@source`;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; no `next/navigation`/`next/link` needed
+  (all plain anchors).
+- Bookkeeping: all three `Legaledge 2` lines (Astro, Business, Tailwind
+  Css) → `[x]`, README **128/2928** (302 checked lines / 128 unique / 90
+  multi-category names — verified programmatically: `Legaledge 2` clause =
+  Astro, Business + Tailwind Css, app-name list + `verdict`, ported list +
+  `apps/verdict`), PIPELINE iteration 128 + this gate record; top backlog →
+  Logitrans/`freightly`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh verdict` → `==> OK: verdict passed
+the per-app gate` (green on run 1): `npx tsc --noEmit` 0 · `npx eslint .`
+  0 · vitest **12 files, 45/45**, coverage **100%** (91/91 stmts, 34/34
+  branches, 42/42 funcs, 83/83 lines, "No files with missing coverage", 12
+  files fully covered) · `next build` static export →
+  `apps/verdict/out/index.html`, `<title>Verdict — Law Firm Template</title>`,
+  `Playfair+Display:` + `family=Inter:` + `display=swap`, componentdock.com
+  ×1, picsum seeds exactly `verdict-hero`, `verdict-1..4` — 5 unique,
+  provenance greps `colorlib|legaledge` (case-insensitive) over
+  `apps/verdict` (excluding node_modules/.next/out) → 0 matches, no bad
+  filenames.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1367 files, 3275/3275**, 100% (7151/7151
+  stmts, 1953/1953 branches, 4052/4052 funcs, 6773/6773 lines; no files
+  missing coverage), `VITEST_EXIT=0` · `npx openspec validate --specs`
+  **128 passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`,
+  **128 × Compiled successfully, 128/128 `apps/*/out/index.html`, 0 error
+  lines** · prettier clean on app + spec + README + TEMPLATES + PIPELINE ·
+  provenance greps `colorlib|legaledge` (case-insensitive) over
+  `apps/verdict` → 0 matches, no bad filenames.
 
 Iteration 127 — `coursely` (2026-12-18), all run for real:
 
