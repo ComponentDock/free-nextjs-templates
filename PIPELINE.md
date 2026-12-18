@@ -5,59 +5,136 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 128
-- **Current template:** `verdict` — DONE (Legaledge 2 / law-firm landing:
-  dark top contact bar (phone `(555) 234-5678`, `hello@verdictlaw.com`,
-  `Mon - Fri: 8:00 AM - 6:00 PM`) + sticky Navbar (Shield tile + "Verdict"
-  wordmark → `#home`, 5 anchors Home `#home` / About `#about` / Practice
-  Areas `#services` / Attorneys `#attorneys` / Contact `#contact`, Moon/Sun
-  dark toggle persisting `verdict-dark` `'1'`/`'0'` with a `typeof
-window`-guarded restore + unmount cleanup, gold "Free Consultation" →
-  `#home`, hamburger → `#mobile-menu` closing on link / CTA) → `#home` hero
-  (picsum `verdict-hero/1920/1080` under a navy gradient, badge "Serving
-  clients since 1985", H1 "Trusted Legal **Excellence**" gold italic serif,
-  blurb, 2 CTAs Schedule Consultation `#home` + ArrowRight / Our Practice
-  Areas `#services`, trust indicators AV Rated — Martindale-Hubbell and
-  24/7 Available — For emergencies, right-column glass **Free Case
-  Evaluation** form: 5 fields + 6-option practice-area select + per-field
-  `role="alert"` validation (5 errors empty → 4 after name → `role="status"`
-  "Request received!" replaces the form) → `#services` "Practice Areas" (6
-  cards + "Learn More" → `#services`, "Talk to our team" → `#home`) →
-  `#about` "A Legacy of Legal Excellence" ("1985 / Year Founded" chip, 2
-  paragraphs, 4 value cards, stats 40+ / 500+ / 98% / 25+) → `#attorneys`
-  "Meet Our Attorneys" (4 cards over `verdict-1..4/600/720`: James
-  Morrison — Founding Partner, Sarah Chen — Managing Partner, Michael
-  Thompson — Senior Partner, Elena Rodriguez — Partner) → id-less navy
-  testimonials "What Our Clients Say" (4 `figure`s + "Recognized By Leading
-  Legal Publications" strip: Super Lawyers / Best Lawyers /
-  Martindale-Hubbell / Chambers USA) → id-less CTA "Ready to Discuss Your
-  Legal Matter?" (4 assurances + gold "Request Free Consultation" →
-  `#home`) → `#contact` footer (Shield brand → `#home` + blurb, Practice
-  Areas / Quick Links / Contact Us columns, legal disclaimer, © line +
-  Privacy Policy / Terms of Service → `#home`, Component Dock credit).
-  Navy primary scale `#f0f4f8`…`#0a1929` (900 `#102a43`) + gold accent
-  scale `#fdf3d8`…`#8a6914` (500 `#c9a227`, 400 `#facc15`) in `@theme` +
-  `@source` lines + `@custom-variant dark`, Inter (`--font-sans`) +
-  Playfair Display (`--font-display`) via one Google Fonts `<link>`,
-  `'use client'` on Navbar + EvaluationForm (the two stateful components),
-  title via `metadata` (React reference
-  `/root/free-react-templates/apps/verdict`, spec at
-  `openspec/specs/template-verdict/spec.md`, all three `Legaledge 2`
-  `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`;
-  deltas: `document.title` effect → `metadata`, unguarded
-  `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
-  → `page.tsx`/`layout.tsx`, `index.css` → `globals.css` with `@source`,
-  ui package renamed, `'use client'` on the two stateful components, no
-  `next/navigation`/`next/link` needed — all plain anchors).
+- **Iteration:** 129
+- **Current template:** `freightly` — DONE (Logitrans / logistics landing:
+  sticky Navbar (Truck tile + "Freight**ly**" wordmark → `#home`, 5 anchors
+  Services `#services` / Why Us `#why-us` / Calculator `#calculator` /
+  Testimonials `#testimonials` / Contact `#contact`, phone `1-800-SWIFT-GO`
+  (xl+), Moon/Sun dark toggle persisting `freightly-dark` `'1'`/`'0'` with
+  a `typeof window`-guarded restore + unmount cleanup + removal on unmount,
+  "Get a Quote" pill → `#calculator` (sm+), hamburger → `#mobile-menu`
+  closing on link / CTA, header gains `shadow-sm` + translucent bg when
+  `scrollY > 8`) → `#home` hero (dark `from-primary-900/90 via-primary-950
+to-gray-950` gradient + 64px white grid, H1 "Ship Anywhere, **Anytime**"
+  blue→amber gradient accent, blurb, "Explore Services" pill → `#services`
+  - ArrowRight, 3 trust badges Free tracking / Insured shipments / 24/7
+    support, glass **Track Your Shipment** card: `#tracking-number` input +
+    "Track Package" submit (preventDefault) + "In Transit — Est. delivery:
+    Tomorrow, 2:00 PM" status chip) → `#services` "Complete Logistics
+    Solutions" (6 cards: Air Freight, Ocean Freight, Ground Transport,
+    Warehousing, Customs Brokerage, Express Delivery — icon tile + blurb + 3
+    bullets + "Get Quote" → `#calculator`) → `#why-us` "Shipping Made Simple"
+    (4 cards On-Time Delivery 98.5% / Global Network 150+ / Cargo Insurance
+    100% / 24/7 Support Always + stats Active Routes 2,847 / Deliveries
+    Today 3,247) → `#calculator` "Calculate Your Shipping Cost" (8-city
+    destination select + 4-speed radio fieldset Economy ×1 / Standard ×1.6
+    "Most Popular" / Express ×2.4 / Same Day ×3.2, base 120 →
+    `role="status"` "Estimated Total" $192.00 default, $288.00 Express, none
+    without a destination) → `#testimonials` "Trusted by Industry Leaders" (3
+    `figure`s: Michael Chen / Sarah Martinez / David Okonkwo + certifications
+    ISO 9001 Certified / IATA Member / C-TPAT / WCA Member) → id-less CTA
+    "Ready to Ship?" (4 bullets + "Get a Quote" → `#calculator` + "Call
+    1-800-SWIFT-GO" tel pill) → `#contact` "Let's Discuss Your Shipping
+    Needs" (4 info cards Phone / Email / Headquarters 1250 Logistics Way,
+    Suite 500 — Chicago, IL 60601 / Business Hours + "Send us a message"
+    form: Name, Email, Message with 3 `role="alert"` errors on empty submit →
+    `role="status"` "Message sent!" greeting the sender by name) → footer
+    (Truck brand → `#home` + blurb, Services / Quick Links / Contact
+    columns, © year Freightly + Privacy Policy / Terms of Service → `#home`,
+    Component Dock credit). Blue primary scale `#eff6ff`…`#172554` (500
+    `#3b82f6`, 600 `#2563eb`) + amber accent scale `#fffbeb`…`#78350f`
+    (500 `#f59e0b`, 400 `#fbbf24`) + status green `#00c758` in `@theme` +
+    `@source` lines + `@custom-variant dark`, Inter (`--font-sans`) via one
+    Google Fonts `<link>`, `'use client'` on Navbar + Hero + Calculator +
+    Contact (the four components with handlers/state), title via `metadata`
+    (React reference `/root/free-react-templates/apps/freightly`, spec at
+    `openspec/specs/template-freightly/spec.md`, all three `Logitrans`
+    `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`;
+    deltas: `document.title` effect → `metadata`, unguarded
+    `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
+    → `page.tsx`/`layout.tsx`, `index.css` → `globals.css` with `@source`,
+    ui package renamed, `'use client'` on the four interactive components
+    (Hero needs it: its tracking form has an `onSubmit`), no
+    `next/navigation`/`next/link` needed — all plain anchors, no picsum
+    seeds — this design has no photos).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 128):** see below
+- **Last gates (iteration 129):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Logitrans → `freightly`) and implement it spec-first,
+  (Neuralflow → `sentient`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 129 — `freightly` (2026-12-18), all run for real:
+
+- Claim commit `2bc7303` (all three `Logitrans` `TEMPLATES.md` lines → `[~]`
+  early; all three flipped `[x]` at bookkeeping; Astro, Business, Tailwind
+  Css categories) — spec first: `openspec/specs/template-freightly/spec.md` —
+  **12 requirements / 18 `#### Scenario:` blocks / 9-item checklist, all
+  checked** (Navbar incl. 5 anchors + phone + "Get a Quote" + dark toggle
+  with `typeof window` guard + persistence + unmount cleanup + sticky
+  scroll shadow > 8px + mobile menu closing on link / CTA; Hero incl.
+  gradient H1 "Ship Anywhere, Anytime" + "Explore Services" + 3 trust
+  badges + tracking widget with `preventDefault` submit; Services 6 cards;
+  Features 4 cards + 2 stats; Calculator 4 speeds incl. $192.00 default /
+  $288.00 Express / no readout without a destination; Testimonials 3
+  figures + 4 certifications; CTA 4 bullets + 2 buttons; Contact 4 info
+  cards + 3 `role="alert"` errors → `role="status"` success greeting;
+  Footer 3 columns + copyright; Page composition landmarks + section ids
+  `home, services, why-us, calculator, testimonials, null, contact` +
+  `metadata` title + static-export validity; Component Dock attribution;
+  no source-site references); spec commit `a55d305` (`openspec validate
+--specs` **129 passed, 0 failed**).
+- Feature commit `f74c0ab` (app + package-lock): section-for-section port
+  from the React twin `apps/freightly` — blue `@theme` scale
+  `#eff6ff`…`#172554` (500 `#3b82f6`, 600 `#2563eb`) + amber accent scale
+  `#fffbeb`…`#78350f` (500 `#f59e0b`, 400 `#fbbf24`) + status green
+  `#00c758` + `@source` lines + `@custom-variant dark`, Inter via one
+  Google Fonts `<link>`, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` read → `typeof window` guard
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx`; `index.css` → `globals.css` with `@source`; ui
+  package renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  `'use client'` on Navbar + Hero + Calculator + Contact (Hero needs it too
+  — its tracking form passes `onSubmit`; the first build failed on exactly
+  that and was fixed by adding the directive, not by weakening anything);
+  no `next/navigation`/`next/link` needed (all plain anchors); no picsum
+  seeds — this design has no photos.
+- Bookkeeping: all three `Logitrans` lines (Astro, Business, Tailwind Css)
+  → `[x]`, README **129/2928** (305 checked lines / 129 unique / 91
+  multi-category names — verified programmatically: `Logitrans` clause =
+  Astro, Business + Tailwind Css, app-name list + `freightly`, ported list +
+  `apps/freightly`), PIPELINE iteration 129 + this gate record; top backlog →
+  Neuralflow/`sentient`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh freightly` → `==> OK: freightly
+passed the per-app gate` (green on run 2): `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **11 files, 27/27**, coverage **100%** (101/101
+  stmts, 36/36 branches, 47/47 funcs, 93/93 lines, "No files with missing
+  coverage", 11 files fully covered) · `next build` static export →
+  `apps/freightly/out/index.html`, `<title>Freightly — Logistics
+Template</title>`, `family=Inter:wght@400;500;600;700;800` +
+  `display=swap`, componentdock.com ×2, provenance greps
+  `colorlib|logitrans` (case-insensitive) over `apps/freightly` (src +
+  configs) → 0 matches, exported CSS carries `3b82f6` / `f59e0b` /
+  `00c758`, no bad filenames.
+- Full repo at HEAD `f74c0ab`: `npm run gate` → **GATE_EXIT=0**:
+  `npx tsc --noEmit` 0 · `npx eslint .` 0 · `npx vitest run --coverage` →
+  **1378 files, 3302/3302**, 100% (7252/7252 stmts, 1989/1989 branches,
+  4099/4099 funcs, 6866/6866 lines; no files missing coverage) ·
+  `npx openspec validate --specs` **129 passed, 0 failed** · full
+  `npm run build` → **129 × Compiled successfully, 129/129
+  `apps/*/out/index.html`, 0 error lines** · prettier clean on app + spec +
+  README + TEMPLATES + PIPELINE.
+
+**Commits pushed**: `2bc7303` claim · `a55d305` spec · `f74c0ab` feat: port
+Logitrans (freightly) · bookkeeping + this gate record — HEAD ==
+origin/main.
 
 Iteration 128 — `verdict` (2026-12-18), all run for real:
 

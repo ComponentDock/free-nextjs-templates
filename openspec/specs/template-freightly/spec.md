@@ -38,7 +38,7 @@ lives at `/root/free-react-templates/apps/freightly`.
      closing on link / CTA; header gains `shadow-sm` + translucent bg when
      scrolled (`scrollY > 8`).
   2. Hero (`#home`, `from-primary-900/90 via-primary-950 to-gray-950` +
-     64px grid) — H1 "Ship Anywhere, *Anytime*" (blue→amber gradient
+     64px grid) — H1 "Ship Anywhere, _Anytime_" (blue→amber gradient
      accent), subcopy, "Explore Services" pill → `#services` (ArrowRight),
      3 trust badges (Free tracking / Insured shipments / 24/7 support), and
      the right-hand glass **Track Your Shipment** card: input
@@ -55,8 +55,7 @@ lives at `/root/free-react-templates/apps/freightly`.
   5. Calculator (`#calculator`, bg-gray-50) — eyebrow "Instant Pricing", H2
      "Calculate Your Shipping Cost", destination select (8 cities) +
      4-option radio fieldset (Economy 7–10 days ×1, Standard 3–5 days ×1.6
-     "Most Popular", Express 1–2 days ×2.4, Same Day Today ×3.2; base rate
-     120) + "Calculate Shipping Cost" submit → `role="status"` "Estimated
+     "Most Popular", Express 1–2 days ×2.4, Same Day Today ×3.2; base rate 120) + "Calculate Shipping Cost" submit → `role="status"` "Estimated
      Total" readout ($192.00 default, $288.00 on Express); no readout when
      the destination is empty.
   6. Testimonials (`#testimonials`, bg-white) — eyebrow "Testimonials", H2
@@ -276,7 +275,7 @@ document title via the `metadata` export.
   seven sections in the main landmark, and the Footer in the contentinfo
   landmark
 - **AND** the `main` section ids SHALL be `home, services, why-us,
-  calculator, testimonials, null, contact` in that order
+calculator, testimonials, null, contact` in that order
 
 #### Scenario: Document metadata
 
