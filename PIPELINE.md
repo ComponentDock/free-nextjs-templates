@@ -5,67 +5,143 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 129
-- **Current template:** `freightly` — DONE (Logitrans / logistics landing:
-  sticky Navbar (Truck tile + "Freight**ly**" wordmark → `#home`, 5 anchors
-  Services `#services` / Why Us `#why-us` / Calculator `#calculator` /
-  Testimonials `#testimonials` / Contact `#contact`, phone `1-800-SWIFT-GO`
-  (xl+), Moon/Sun dark toggle persisting `freightly-dark` `'1'`/`'0'` with
-  a `typeof window`-guarded restore + unmount cleanup + removal on unmount,
-  "Get a Quote" pill → `#calculator` (sm+), hamburger → `#mobile-menu`
-  closing on link / CTA, header gains `shadow-sm` + translucent bg when
-  `scrollY > 8`) → `#home` hero (dark `from-primary-900/90 via-primary-950
-to-gray-950` gradient + 64px white grid, H1 "Ship Anywhere, **Anytime**"
-  blue→amber gradient accent, blurb, "Explore Services" pill → `#services`
-  - ArrowRight, 3 trust badges Free tracking / Insured shipments / 24/7
-    support, glass **Track Your Shipment** card: `#tracking-number` input +
-    "Track Package" submit (preventDefault) + "In Transit — Est. delivery:
-    Tomorrow, 2:00 PM" status chip) → `#services` "Complete Logistics
-    Solutions" (6 cards: Air Freight, Ocean Freight, Ground Transport,
-    Warehousing, Customs Brokerage, Express Delivery — icon tile + blurb + 3
-    bullets + "Get Quote" → `#calculator`) → `#why-us` "Shipping Made Simple"
-    (4 cards On-Time Delivery 98.5% / Global Network 150+ / Cargo Insurance
-    100% / 24/7 Support Always + stats Active Routes 2,847 / Deliveries
-    Today 3,247) → `#calculator` "Calculate Your Shipping Cost" (8-city
-    destination select + 4-speed radio fieldset Economy ×1 / Standard ×1.6
-    "Most Popular" / Express ×2.4 / Same Day ×3.2, base 120 →
-    `role="status"` "Estimated Total" $192.00 default, $288.00 Express, none
-    without a destination) → `#testimonials` "Trusted by Industry Leaders" (3
-    `figure`s: Michael Chen / Sarah Martinez / David Okonkwo + certifications
-    ISO 9001 Certified / IATA Member / C-TPAT / WCA Member) → id-less CTA
-    "Ready to Ship?" (4 bullets + "Get a Quote" → `#calculator` + "Call
-    1-800-SWIFT-GO" tel pill) → `#contact` "Let's Discuss Your Shipping
-    Needs" (4 info cards Phone / Email / Headquarters 1250 Logistics Way,
-    Suite 500 — Chicago, IL 60601 / Business Hours + "Send us a message"
-    form: Name, Email, Message with 3 `role="alert"` errors on empty submit →
-    `role="status"` "Message sent!" greeting the sender by name) → footer
-    (Truck brand → `#home` + blurb, Services / Quick Links / Contact
-    columns, © year Freightly + Privacy Policy / Terms of Service → `#home`,
-    Component Dock credit). Blue primary scale `#eff6ff`…`#172554` (500
-    `#3b82f6`, 600 `#2563eb`) + amber accent scale `#fffbeb`…`#78350f`
-    (500 `#f59e0b`, 400 `#fbbf24`) + status green `#00c758` in `@theme` +
-    `@source` lines + `@custom-variant dark`, Inter (`--font-sans`) via one
-    Google Fonts `<link>`, `'use client'` on Navbar + Hero + Calculator +
-    Contact (the four components with handlers/state), title via `metadata`
-    (React reference `/root/free-react-templates/apps/freightly`, spec at
-    `openspec/specs/template-freightly/spec.md`, all three `Logitrans`
-    `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`;
-    deltas: `document.title` effect → `metadata`, unguarded
-    `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
-    → `page.tsx`/`layout.tsx`, `index.css` → `globals.css` with `@source`,
-    ui package renamed, `'use client'` on the four interactive components
-    (Hero needs it: its tracking form has an `onSubmit`), no
-    `next/navigation`/`next/link` needed — all plain anchors, no picsum
-    seeds — this design has no photos).
+- **Iteration:** 130
+- **Current template:** `sentient` — DONE (Neuralflow / AI platform landing:
+  fixed Navbar (Sparkles tile + "Sentient" wordmark → `#home`, 6 anchors
+  Capabilities `#capabilities` / How It Works `#how-it-works` / Use Cases
+  `#use-cases` / Pricing `#pricing` / Developers `#developers` / Contact
+  `#contact`, Moon/Sun dark toggle persisting `sentient-dark` `'1'`/`'0'`
+  with a `typeof window`-guarded restore + unmount cleanup, "Try Free"
+  pill → `#pricing` (lg+), hamburger → `#mobile-menu` closing on link /
+  CTA) → `#home` hero (dark, faint grid overlay + 3 `animate-glow-pulse`
+  orbs, badge "Powered by GPT-5 Architecture" with ping dot, H1 "Build
+  Intelligent Apps" + typewriter gradient span cycling "in Half the Time"
+  / "at Any Scale" / "with Full Control" (2400 ms) + caret, subcopy, CTAs
+  "Start Building Free" → `#pricing` / "View Documentation" →
+  `#developers` / "Watch Demo" → `#how-it-works`, 4 stats 1M+ / 99.99% /
+  50ms / 10,000+, code window `api_example.py`) → id-less stats strip
+  (IntersectionObserver count-up: 128K+ Active Users / 99.99% Uptime SLA /
+  2.4M+ API Calls Served / 4.9 User Rating, 1600 ms ease-out) →
+  `#capabilities` "AI That Actually Works" (6 cards: NLP, Computer Vision,
+  Predictive Analytics, Voice AI, Code Generation, Custom Models) →
+  `#how-it-works` "From Data to Intelligence in Minutes" (01 Connect Your
+  Data / 02 Train & Fine-tune / 03 Deploy & Scale) → `#use-cases` "AI for
+  Every Industry" (4 picsum cards Healthcare / Finance / E-commerce /
+  Manufacturing, blurb + 3 check bullets) → `#pricing` "Usage-based
+  pricing that scales" (`role="switch"` Monthly/Yearly toggle + "Save
+  20%", Free $0 / Pro $49→$39 "Most Popular" / Enterprise $299→$239 with
+  yearly notes $468 / $2,868 per year, CTA → `#contact`) → `#developers`
+  "Built by Developers, for Developers" (code window `example.py` + 4
+  cards: SDKs in 8 Languages / OpenAPI Spec / Webhooks & Streaming /
+  99.99% Uptime SLA) → `#testimonials` "Trusted by AI-first teams"
+  (`aria-live="polite"` carousel, 6 figures Dr. Sarah Chen → James
+  O'Brien, prev/next wrapping, 6 dots with `aria-current`, picsum
+  avatars) → `#faq` "Frequently Asked Questions" (5-question accordion,
+  `aria-expanded`/`aria-controls="faq-panel-<i>"`, `role="region"`
+  answer, ChevronDown rotates) → `#cta` "The Future of AI is Here"
+  (violet→cyan gradient card, "Start Free" → `#pricing` + "Talk to Sales"
+  → `#contact`) → footer `id="contact"` (gradient top rule, Sparkles
+  brand → `#home` + blurb, 4 inline-SVG socials X/GitHub/LinkedIn/Discord,
+  Product / Resources / Company columns, "Stay Updated" newsletter form:
+  invalid email → `role="alert"` "Please enter a valid email address.",
+  valid → success panel "Thanks for subscribing! Watch your inbox.",
+  © 2026 Sentient + Privacy Policy / Terms of Service / Style Guide,
+  Component Dock credit) + skip link → `#main`, `Reveal` scroll-reveal
+  wrapper (IO with instant-visible fallback). Violet primary scale
+  `#f5f3ff`…`#2e1065` (500 `#8b5cf6`, 600 `#7c3aed`) + cyan accent scale
+  `#ecfeff`…`#083344` (500 `#06b6d4`, 400 `#22d3ee`) + `--animate-glow-pulse`
+  keyframes + `.text-gradient` in `@theme`, `@source` lines +
+  `@custom-variant dark`, Space Grotesk + Inter + JetBrains Mono via one
+  Google Fonts `<link>`, title via `metadata`, `'use client'` on Reveal +
+  Navbar + Hero + StatsStrip + Pricing + Testimonials + Faq + Footer (the
+  eight components with hooks/state/ref callbacks), picsum seeds kept
+  (Use Cases cards + testimonial avatars — this design has photos);
+  React reference `/root/free-react-templates/apps/sentient`, spec at
+  `openspec/specs/template-sentient/spec.md`, all three `Neuralflow`
+  `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`;
+  deltas: `document.title` effect → `metadata`, unguarded
+  `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
+  → `page.tsx`/`layout.tsx` (+ skip link + `id="main"` moved onto
+  `<main>`), `index.css` → `globals.css` with `@source`, ui package
+  renamed, `'use client'` on the eight hook-bearing components, no
+  `next/navigation`/`next/link` needed — all plain anchors; one test
+  delta: Reveal's delay assertion reads `style.transitionDelay` instead of
+  `toHaveStyle` because this jsdom build normalizes `200ms` → `0.2s`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 129):** see below
+- **Last gates (iteration 130):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Neuralflow → `sentient`) and implement it spec-first,
+  (Pipelineiq → `dealflow`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 130 — `sentient` (2026-12-18), all run for real:
+
+- Claim commit `9c82606` (all three `Neuralflow` `TEMPLATES.md` lines →
+  `[~]` early; all three flipped `[x]` at bookkeeping; Astro, Business,
+  Tailwind Css categories) — spec first:
+  `openspec/specs/template-sentient/spec.md` — **15 requirements / 22
+  `#### Scenario:` blocks / 9-item checklist, all checked** (Navbar incl.
+  6 anchors + dark toggle with `typeof window` guard + persistence +
+  unmount cleanup + mobile menu closing on link / CTA; Hero incl. badge +
+  typewriter 3 phrases + 3 CTAs + 4 stats + `api_example.py` code window;
+  StatsStrip 4 count-up counters; Capabilities 6 cards; How It Works 3
+  steps; Use Cases 4 picsum cards × 3 bullets; Pricing switch toggle +
+  3 tiers incl. yearly $0/$39/$239; Developers code window + 4 cards;
+  Testimonials 6-figure carousel with wrapping prev/next + 6 dots; FAQ
+  5-question accordion with `aria-controls`/`role="region"`; CTA 2
+  buttons; Footer 3 columns + 4 socials + newsletter validation
+  (`role="alert"` → success panel) + legal links; Page composition
+  landmarks + section ids `home, null, capabilities, how-it-works,
+use-cases, pricing, developers, testimonials, faq, cta` + footer
+  `id="contact"` + `metadata` title + static-export validity; Component
+  Dock attribution; no source-site references); spec commit `375acea`
+  (`openspec validate --specs` **130 passed, 0 failed**).
+- Feature commit `76818ac` (app + package-lock): section-for-section port
+  from the React twin `apps/sentient` — violet `@theme` scale
+  `#f5f3ff`…`#2e1065` (500 `#8b5cf6`, 600 `#7c3aed`) + cyan accent scale
+  `#ecfeff`…`#083344` (500 `#06b6d4`, 400 `#22d3ee`) + glow-pulse
+  keyframes + `.text-gradient`, `@source` lines + `@custom-variant dark`,
+  Space Grotesk + Inter + JetBrains Mono via one Google Fonts `<link>`,
+  title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` read → `typeof window` guard
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx`; `index.css` → `globals.css` with `@source`; ui
+  package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on Reveal + Navbar + Hero +
+  StatsStrip + Pricing + Testimonials + Faq + Footer (the eight files
+  with hooks/state/ref callbacks — server components render the rest);
+  no `next/navigation`/`next/link` needed (all plain anchors); picsum
+  seeds kept (Use Cases + testimonial avatars); Reveal delay test reads
+  the inline style (jsdom normalizes `200ms` → `0.2s`).
+- Bookkeeping: all three `Neuralflow` lines (Astro, Business, Tailwind
+  Css) → `[x]`, README **130/2928** (308 checked lines / 130 unique —
+  verified programmatically), PIPELINE iteration 130 + this gate record;
+  top backlog → Pipelineiq/`dealflow`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh sentient` → `==> OK: sentient
+passed the per-app gate` (green on run 2): `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **15 files, 41/41**, coverage **100%**
+  (154/154 stmts, 73/73 branches, 66/66 funcs, 142/142 lines, "No files
+  with missing coverage", 15 files fully covered) · `next build` static
+  export → `apps/sentient/out/index.html`, `<title>Sentient — AI Platform
+Template</title>`, font link `family=Space+Grotesk` + `Inter:` +
+  `JetBrains+Mono` + `display=swap`, componentdock.com in the export,
+  provenance grep `colorlib|neuralflow` over `src/` + `out/index.html` →
+  0 matches, exported CSS carries `7c3aed`/`06b6d4` + `keyframes
+glow-pulse`.
+- Full repo at HEAD: `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run --coverage` → **1393 files, 3343/3343**, 100%
+  (7406/7406 stmts, 2062/2062 branches, 4165/4165 funcs, 7008/7008 lines,
+  no files missing) · `npx openspec validate --specs` **130 passed, 0
+  failed** · full `npm run build` → **130 × Compiled successfully,
+  130/130 `apps/*/out/index.html`, 0 error lines** · prettier clean on
+  app + spec + README + TEMPLATES + PIPELINE.
 
 Iteration 129 — `freightly` (2026-12-18), all run for real:
 
