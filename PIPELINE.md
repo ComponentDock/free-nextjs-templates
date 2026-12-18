@@ -5,61 +5,155 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 118
-- **Current template:** `ticker` — DONE (Financeflow / trading-education
-  landing: sticky header holding the live ticker bar (6 symbols rendered
-  twice = 12 `listitem`s, `.ticker-animate` 32s marquee, `font-mono`
-  prices, green `text-success-500` / red `text-danger-500` changes) +
-  navbar (`CandlestickChart` gradient tile "Ticker" → `#home`, 5 anchors
-  (Courses `#courses`, Mentors `#mentors`, Markets `#markets`, Pricing
-  `#pricing`, About `#faq`), "Sign in" + gradient "Start Trading"
-  `ButtonLink` → `#pricing`, DARK-DEFAULT toggle (`ticker-theme`
-  persistence + unmount cleanup), hamburger → `#mobile-menu` closing on
-  link / Sign in / CTA) → `#home` hero (pulsing "1,247 traders online
-  now" badge, H1 "Learn to Trade from" + amber-gradient "Millionaire
-  Mentors", sub, gradient "Start Trading" → `#pricing` + outline "Meet
-  Our Mentors" → `#mentors`, 4 round `ticker-7..10/96/96` avatars + 5
-  amber stars "4.9/5" + "from 2,847 traders", glass "Live Portfolio"
-  card: "Total Balance $124,723.45", "+18.2% all time" badge, inline SVG
-  area chart with the `ticker-chart-fill` green gradient, "BTC Long
-  +12.4% just now" chip, 156 Traders / 73% Win Rate / 2.4 Profit Factor
-  stats row) → id-less StatsStrip (`border-y bg-gray-100/50`, 156 / 73% /
-  2.4 + captions) → `#markets` "Choose Your Market" (8 icon cards +
-  "Learn more" → `#courses`) → `#courses` "Master the Markets" (5 cards,
-  picsum `ticker-1..5/800/450`, `Play` level badge, instructor · students,
-  5 amber stars + rating, price $67/$79/$99, "Enroll" → `#pricing`) →
-  `#mentors` "Learn from Millionaire Traders" (4 cards
-  `ticker-11..14/200/200` with role, bio, green record chip, 3
-  inline-SVG socials → `#mentors`) → `#testimonials` "Traders Who Changed
-  Their Lives" (3 `figure`s `ticker-15..17/200/200` with `Quote` icon +
-  5 stars + blockquote) → `#pricing` "Invest in Your Trading Future"
-  (Free $0 / Trader $79 "Most Popular" with the primary ring / Elite
-  $149 + dashed "Need a Custom Solution?" card → `#faq`) → `#faq`
-  "Common Questions" (8 `h3`-wrapped accordion buttons with
-  `aria-expanded` + `rotate-180` chevron) → `#cta` "Ready to Start Your
-  Trading Journey?" (`px-10 py-5` gradient button → `#pricing`) → footer
-  (brand → `#home`, blurb, 3 socials → `#home`, Markets / Popular Courses
-  / Company / Legal columns → `#home`, "© 2026 Ticker. All rights
-  reserved." + trading-risk disclaimer + Component Dock credit). Amber
-  primary scale `#ebb25f`…`#713408` (500 `#cc7800`, 600 `#ab5900`, 700
-  `#8f4700`) + success `#2ecb84`/`#1c985a`/`#1e7f4e` + danger `#de3b3d`
-  - paper/ink/night in `@theme`, `@source` lines, class-based dark
-    variant (dark is the DEFAULT; a pre-hydration inline `<script>` in the
-    layout `<head>` restores a persisted "light"), Sora + Inter + JetBrains
-    Mono via one Google Fonts `<link>`, `'use client'` on Navbar + Faq
-    only, title via the `metadata` export (React reference
-    `/root/free-react-templates/apps/ticker`, spec at
-    `openspec/specs/template-ticker/spec.md`, all three `Financeflow`
-    `TEMPLATES.md` lines (Astro, Finance, Tailwind Css) flipped `[x]`).
+- **Iteration:** 119
+- **Current template:** `sapor` — DONE (Flavor 6 / Italian restaurant
+  landing: fixed navbar (`UtensilsCrossed` red round badge + serif "Sapor"
+  → `#home`, 5 anchors — Home `#home`, Menu `#menu`, About `#about`,
+  Gallery `#gallery`, Contact `#reservations`, desktop "Reserve a Table"
+  `ButtonLink` → `#reservations`, `data-variant` transparent → solid past
+  `scrollY > 10` with listener cleanup, hamburger → `#mobile-menu`
+  closing on link / CTA) → `#home` hero (`min-h-[90vh]`, picsum
+  `sapor-1/1920/1080` at `opacity-60` + `bg-black/50`, eyebrow "Welcome to
+  Sapor" `text-primary-400`, serif H1 "Authentic Italian Cuisine", sub
+  "…since 1985.", primary "Reserve a Table" → `#reservations` + outline
+  "View Our Menu" (`border-2 border-white/60`) → `#menu`, `ArrowDown`
+  "Scroll down" → `#about`) → `#about` ("A Family Tradition of
+  Excellence" + 2 history paragraphs (Rossi family 1985 / time-honored
+  recipes) + `grid-cols-3` stats 40+ Years of Excellence / 50K+ Happy
+  Guests / 4.9 Star Rating in serif `text-primary-600`) → `#menu`
+  ("Our Menu" eyebrow + "Chef's Selections" + sub + 4 dish cards
+  `sm:grid-cols-2 lg:grid-cols-4`: Burrata $18 with the single "Chef's
+  Pick" `Badge`, Spaghetti alla Carbonara $24, Branzino al Forno $38,
+  Tiramisu $12 — picsum `sapor-2..5/800/600`, serif `h3`, price
+  `text-primary-600`) → id-less testimonials ("Reviews & Testimonials" +
+  sub, 2 `figure`s `md:grid-cols-2`: 5-star row `role="img"` aria-label
+  "5 out of 5 stars", blockquote, round avatars `sapor-6..7/100/100`,
+  Sarah M. — Regular Guest / Michael R. — Anniversary Dinner) →
+  `#reservations` (`bg-gray-900` "Make a Reservation" + sub, zod-validated
+  `noValidate` form on `bg-gray-800`: name / email / date / time select
+  (5:00–9:00 PM) / guests select (1–8+) / phone / `sm:col-span-2` notes
+  — 6 field errors on invalid submit clearing on change, valid submit →
+  `role="status"` "Thank you, <name>. Your reservation request has been
+  received…" + form reset; `Button size="lg"` "Request Reservation") →
+  `#gallery` ("A Glimpse of Sapor" + sub, 8 alt-tagged tiles
+  `sapor-10..17/800/600` in `sm:2 lg:3 xl:4` grid) → footer
+  (`bg-gray-900`: brand block badge + serif "Sapor" → `#home` + blurb +
+  `tel:+155****4567` / `mailto:reservations@sapor.com` / 123 Main Street
+  - 3 inline-SVG socials (Facebook/Instagram/YouTube) → `#home`, Quick
+    Links column (5 anchors), Hours column (7 rows, gray weekdays / white
+    times), Newsletter column (input + `Send` `Button` "Subscribe": empty
+    submit no-op, email → `role="status"` "Thanks for subscribing!",
+    copyright bar "© 2026 Sapor. All rights reserved." + Privacy Policy /
+    Terms of Service → `#home`, Component Dock credit line). Red primary
+    scale `#fef2f2`…`#7f1d1d` (500 `#ef4444`, 600 `#dc2626`, 700
+    `#b91c1c`) in `@theme` + `@source` lines, NO dark mode at all (light
+    theme only; no `.dark` variant, no toggle; `<html lang="en"
+class="scroll-smooth">`), Playfair Display + Inter via one Google Fonts
+    `<link>` in the layout `<head>`, `'use client'` on Navbar + Reservation
+  - Footer only, title via the `metadata` export, zod v4 via
+    `z.flattenError` (React reference
+    `/root/free-react-templates/apps/sapor`, spec at
+    `openspec/specs/template-sapor/spec.md`, all three `Flavor 6`
+    `TEMPLATES.md` lines (Astro, Food Drinks, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 118):** see below
+- **Last gates (iteration 119):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Flavor 6 → `sapor`) and implement it spec-first,
+  (Forever Always → `vows`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 119 — `sapor` (2026-12-18), all run for real:
+
+- Claim commit `8bf1ffe` (first `Flavor 6` `TEMPLATES.md` line → `[~]`;
+  all three flipped `[x]` at bookkeeping; Astro, Food Drinks, Tailwind Css
+  categories) — spec first: `openspec/specs/template-sapor/spec.md` —
+  **11 requirements / 15 `#### Scenario:` blocks / 19-item checklist, all
+  checked** (Navbar incl. wordmark + 5 anchors + "Reserve a Table" CTA +
+  `data-variant` transparent → solid + listener cleanup + mobile drawer
+  close-on-link/CTA, Hero incl. photo bg + `bg-black/50` overlay + tagline
+  - serif H1 + sub + 2 CTAs + scroll arrow, About incl. heading + 2
+    history paragraphs + 3 stats (40+/50K+/4.9), Menu incl. eyebrow + 4
+    priced dish cards + exactly one "Chef's Pick" badge, Testimonials incl.
+    2 figures with 5-star `role="img"` rows + authors, Reservation incl.
+    7-field zod form + 6 errors on invalid submit + error clearing on change
+  - `role="status"` confirmation + reset, Gallery incl. 8 alt-tagged
+    tiles, Footer incl. brand + contact + 3 socials + Quick Links + 7-day
+    Hours + Newsletter empty-submit no-op / subscribe status + legal bar,
+    Page composition incl. banner/main/contentinfo + section ids `home,
+about, menu, null, reservations, gallery` + heading counts 1/5/7 +
+    anchor sweep with an EMPTY dangling set + 15 seeded images, Component
+    Dock attribution, no source-site references); spec commit `97f4c00`
+    (`openspec validate --specs` **119 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/sapor`
+  (implementation commit `f78d2eb`): fixed navbar (red `UtensilsCrossed`
+  round badge + serif "Sapor" → `#home`, 5 anchors Home/Menu/About/
+  Gallery/Contact, desktop "Reserve a Table" `ButtonLink` →
+  `#reservations`, `data-variant` transparent → solid past
+  `scrollY > 10` with listener cleanup, hamburger → `#mobile-menu`
+  closing on link/CTA) → `#home` hero (picsum `sapor-1/1920/1080` at
+  `opacity-60` + `bg-black/50`, "Welcome to Sapor" eyebrow, serif H1
+  "Authentic Italian Cuisine", sub, primary + outline CTAs, `ArrowDown`
+  → `#about`) → `#about` (history + `grid-cols-3` stats) → `#menu`
+  ("Chef's Selections", 4 dish cards `sapor-2..5/800/600`, single
+  "Chef's Pick" badge on Burrata) → id-less testimonials (2 figures,
+  5-star rows, `sapor-6..7/100/100` avatars) → `#reservations`
+  (`bg-gray-900`, zod-validated 7-field form: 6 errors on invalid submit,
+  errors clear on change, valid submit → `role="status"` "Thank you,
+  <name>…" + form reset) → `#gallery` (8 tiles `sapor-10..17/800/600`)
+  → footer (`bg-gray-900`: brand + tel/mailto/address + 3 inline-SVG
+  socials → `#home`, Quick Links, Hours 7 rows, Newsletter subscribe
+  behaviour, "© 2026 Sapor. All rights reserved." + Privacy/Terms →
+  `#home`, Component Dock credit). Red primary scale `#fef2f2`…`#7f1d1d`
+  (500 `#ef4444`, 600 `#dc2626`, 700 `#b91c1c`) + Playfair Display /
+  Inter in `@theme`, `@source` lines, NO dark mode anywhere (light theme
+  only, `<html lang="en" class="scroll-smooth">`), fonts via one Google
+  Fonts `<link>`, `'use client'` on Navbar + Reservation + Footer only,
+  title via the `metadata` export.
+- Documented Next.js deltas: the twin's `document.title` effect → the
+  `metadata` export in `layout.tsx`; zod v4 replaces `result.error.flatten()`
+  with `z.flattenError(result.error)` (same messages, matching the
+  `canter` precedent); `src/test/setup.ts` is jest-dom only (no storage —
+  this template persists nothing); no pre-hydration script needed (no
+  dark default).
+- Bookkeeping: all three `Flavor 6` lines → `[x]`, README
+  **119/2928** (275 checked lines / 119 unique, `Flavor 6` clause in the
+  Astro, Food Drinks and Tailwind Css categories — 81 checked
+  multi-category names, app-name list + `sapor`, ported-apps list +
+  `apps/sapor` (119)), PIPELINE iteration 119 + gate record below; top
+  backlog → Forever Always/`vows`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh sapor` → `==> OK: sapor
+passed the per-app gate` (green on run 1; re-run green at the final tree
+  after prettier): tsc 0 · eslint 0 · vitest **10 files, 32/32**,
+  coverage **100%** (89/89 stmts, 40/40 branches, 45/45 funcs, 84/84
+  lines, 11 files fully covered, "No files with missing coverage") ·
+  `next build` static export `apps/sapor/out/index.html` —
+  `<title>Sapor — Restaurant Template</title>`, `family=Playfair+Display:`
+  - `family=Inter:` + `display=swap`, componentdock.com ×1, `colorlib` 0,
+    `flavor-6` 0, exactly 15 unique picsum seeds (`sapor-1..7` +
+    `sapor-10..17`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  (both re-run at the final tree) · `npx vitest run --coverage` →
+  **1250 files, 2881/2881**, 100% (6365/6365 stmts, 1631/1631 branches,
+  3615/3615 funcs, 6042/6042 lines; 1340 fully covered, 1 empty skipped,
+  "No files with missing coverage") — a whitespace-only prettier reformat
+  of `page.test.tsx` + `Reservation.tsx` landed after that run, so
+  sapor's 10 files / 32 tests were re-run green at the final tree ·
+  `npx openspec validate --specs` **119 passed, 0 failed** · full
+  `npm run build` → **0 error lines, 119/119 `apps/*/out/index.html`
+  rebuilt** (every mtime ≥ 01:00, build ran 01:00–01:16) · prettier clean
+  on app + spec + README + TEMPLATES + PIPELINE (prettier 3.10 is
+  non-idempotent on a list-continuation line whose inline code span
+  crossed the line break — fixed by unbreaking the line, no gate
+  weakened) · provenance greps `colorlib`/`tavola`/`wp/template` over
+  `apps/sapor` (excluding node_modules/.next/out) → 0 matches (the single
+  `flavor` hit is the copy phrase "authentic flavors of Italy", present
+  verbatim in the twin), no bad filenames.
 
 Iteration 118 — `ticker` (2026-12-17), all run for real:
 

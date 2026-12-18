@@ -98,7 +98,7 @@ Tailwind CSS 4 + TypeScript.
 - **Design tokens (React twin `apps/sapor/src/index.css`):** primary red
   scale in `@theme` (`#fef2f2`…`#7f1d1d`, 500 `#ef4444`, 600 `#dc2626`,
   700 `#b91c1c`); `--font-serif: 'Playfair Display'…`, `--font-sans:
-  'Inter'…` (Google Fonts `<link>` in the root layout, same as the twin's
+'Inter'…` (Google Fonts `<link>` in the root layout, same as the twin's
   `index.html`); grays are Tailwind defaults; `@source` lines point at the
   app root and `packages/ui/src`. NO dark mode: no `.dark` variant, no
   theme toggle, `<html lang="en">` carries `scroll-smooth` via a base
@@ -290,7 +290,7 @@ main landmark and a contentinfo landmark.
 - **THEN** the page SHALL compose the Navbar in the banner landmark, all
   sections in the main landmark, and the Footer in the contentinfo landmark
 - **AND** the section ids inside main SHALL be `home, about, menu, null
-  (testimonials), reservations, gallery` in that order
+(testimonials), reservations, gallery` in that order
 - **AND** the document metadata title SHALL be "Sapor — Restaurant
   Template"
 
@@ -337,39 +337,38 @@ instead.
 
 ## Verification checklist
 
-- [ ] `npx tsc --noEmit` passes (repo-wide, exit 0)
-- [ ] `npx eslint .` passes (repo-wide, 0 errors)
-- [ ] `npx vitest run` passes with 100% lines/functions/branches/statements
+- [x] `npx tsc --noEmit` passes (repo-wide, exit 0)
+- [x] `npx eslint .` passes (repo-wide, 0 errors)
+- [x] `npx vitest run` passes with 100% lines/functions/branches/statements
       coverage for `apps/sapor/src/**`
-- [ ] `npm run build` succeeds and `apps/sapor/out/index.html` exists
+- [x] `npm run build` succeeds and `apps/sapor/out/index.html` exists
       (static export)
-- [ ] `bash scripts/verify-app.sh sapor` passes end to end
-- [ ] Navbar: wordmark + icon, 5 links, red "Reserve a Table" button,
+- [x] `bash scripts/verify-app.sh sapor` passes end to end
+- [x] Navbar: wordmark + icon, 5 links, red "Reserve a Table" button,
       transparent→solid on scroll + listener cleanup, mobile drawer with
       aria-expanded closing on link/CTA
-- [ ] Hero: min-h-90vh, photo bg + dark overlay, red uppercase tagline,
+- [x] Hero: min-h-90vh, photo bg + dark overlay, red uppercase tagline,
       serif "Authentic Italian Cuisine" headline, sub, 2 CTAs, scroll arrow
-- [ ] About: "A Family Tradition of Excellence" + history + 3 stats
+- [x] About: "A Family Tradition of Excellence" + history + 3 stats
       (40+/50K+/4.9)
-- [ ] Menu: "Chef's Selections" — 4 dish cards with prices + exactly one
+- [x] Menu: "Chef's Selections" — 4 dish cards with prices + exactly one
       "Chef's Pick" badge (Burrata)
-- [ ] Testimonials: "Reviews & Testimonials" — 2 figures with 5-star rows,
+- [x] Testimonials: "Reviews & Testimonials" — 2 figures with 5-star rows,
       quotes, authors
-- [ ] Reservation: bg-gray-900, "Make a Reservation", full 7-field form +
+- [x] Reservation: bg-gray-900, "Make a Reservation", full 7-field form +
       6 validation errors + error clearing + confirmation reset
-- [ ] Gallery: responsive 2/3/4-col grid with 8 alt-tagged tiles
-- [ ] Footer: bg-gray-900, blurb + contact + 3 socials, Quick Links,
+- [x] Gallery: responsive 2/3/4-col grid with 8 alt-tagged tiles
+- [x] Footer: bg-gray-900, blurb + contact + 3 socials, Quick Links,
       Hours (7 days), Newsletter subscribe behaviour, copyright bar
-- [ ] NO dark mode (light theme only; only reservation/footer are dark
+- [x] NO dark mode (light theme only; only reservation/footer are dark
       sections) — no theme toggle anywhere
-- [ ] Placeholder images via seeded picsum (`seed/sapor-<n>/<w>/<h>`,
-      14 unique seeds: hero 1, dishes 2–5, avatars 6–7, gallery 10–17)
-- [ ] Page: banner/main/contentinfo, section ids `home, about, menu, null,
-      reservations, gallery`, headings 1/5/7, anchor sweep empty dangling
-      set
-- [ ] `metadata` title "Sapor — Restaurant Template" + description;
+- [x] Placeholder images via seeded picsum (`seed/sapor-<n>/<w>/<h>`,
+      15 unique seeds: hero 1, dishes 2–5, avatars 6–7, gallery 10–17)
+- [x] Page: banner/main/contentinfo, section ids `home, about, menu, null, reservations, gallery`, headings 1/5/7,
+      anchor sweep with an empty dangling set
+- [x] `metadata` title "Sapor — Restaurant Template" + description;
       Playfair Display + Inter via Google Fonts `<link>` in the layout
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
