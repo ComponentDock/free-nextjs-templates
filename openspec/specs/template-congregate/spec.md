@@ -45,7 +45,7 @@ Tailwind CSS 4 + TypeScript.
      with a white church icon) + wordmark "Congregate" (`font-semibold`);
      center links About, Watch, Connect, Give (`text-sm` dark charcoal, hover
      amber); right: dark-mode toggle (icon-only, `aria-label="Toggle dark
-     mode"`) + amber pill button "Plan Your Visit"
+mode"`) + amber pill button "Plan Your Visit"
      (`rounded-lg bg-amber-500 px-5 py-2.5 text-sm font-semibold text-white
 hover:bg-amber-600`); mobile hamburger revealing a drawer with the same
      links stacked and the full-width "Plan Your Visit" CTA. Fixed header
@@ -56,7 +56,7 @@ hover:bg-amber-600`); mobile hamburger revealing a drawer with the same
      content — H1 `text-4xl sm:text-5xl lg:text-6xl font-bold text-white`
      "Everyone is welcome here.", sub-paragraph `text-charcoal-300`, CTA row —
      "Plan Your Visit" (amber solid, ArrowRight) + "Watch Online" (`border-2
-     border-white/30`, Play), bottom-center scroll indicator ("Scroll" +
+border-white/30`, Play), bottom-center scroll indicator ("Scroll" +
      ArrowDown, `text-white/60 hover:text-white`).
   3. Service Times (`section#service-times.bg-cream-50.py-20.lg:py-28`, dark:
      `dark:bg-charcoal-900`): eyebrow "Join Us", H2 "Service Times", sub
@@ -69,17 +69,17 @@ hover:bg-amber-600`); mobile hamburger revealing a drawer with the same
   4. What to Expect (`section#about.py-20.lg:py-28`): eyebrow "What to
      Expect", H2 "You're Invited", sub paragraph about the best hour of your
      week; 4 feature cards, each with an amber icon tile (`rounded-xl
-     bg-amber-100 text-amber-600`, dark: `dark:bg-amber-900/30
-     dark:text-amber-400`) + H3 + blurb — **Welcoming Community**, **Engaging
+bg-amber-100 text-amber-600`, dark: `dark:bg-amber-900/30
+dark:text-amber-400`) + H3 + blurb — **Welcoming Community**, **Engaging
      Worship**, **Relevant Teaching**, **Great Kids Programs**.
   5. Watch & Listen (`section#watch.bg-charcoal-50.py-20.lg:py-28`, dark:
      `dark:bg-charcoal-900`): eyebrow "Watch & Listen", H2 "Recent Messages"
-     + "View All Messages" link; grid of 4 message cards — image (picsum
-     `congregate-2..5/800/450`), duration badge (`rounded bg-charcoal-900/80
-     text-white`), H3 title, meta — **Unshakeable Peace in the Storm**
-     (38:24), **Unshakeable Faith Over Fear** (35:52), **Unshakeable Built to
-     Last** (32:10), **The Gift of Hope** ("Christmas", Pastor Sarah
-     Mitchell); "Watch Live Every Sunday" amber CTA below.
+     - "View All Messages" link; grid of 4 message cards — image (picsum
+       `congregate-2..5/800/450`), duration badge (`rounded bg-charcoal-900/80
+text-white`), H3 title, meta — **Unshakeable Peace in the Storm**
+       (38:24), **Unshakeable Faith Over Fear** (35:52), **Unshakeable Built to
+       Last** (32:10), **The Gift of Hope** ("Christmas", Pastor Sarah
+       Mitchell); "Watch Live Every Sunday" amber CTA below.
   6. Get Involved (`section#connect.py-20.lg:py-28`): eyebrow "Get
      Involved", H2 "Ways to Connect", sub "No matter where you are in your
      faith journey…"; 4 cards (`bg-charcoal-50 dark:bg-charcoal-800`) with
@@ -101,7 +101,7 @@ hover:bg-amber-600`); mobile hamburger revealing a drawer with the same
      icons (Facebook, Instagram, YouTube — inline SVG) in round `bg-white/10`
      buttons; 3 link columns — **Visit**, **Connect**, **Resources**; contact
      block — email `hello@congregate.church` (mailto), phone `(555)
-     234-5678` (tel), address "1200 Grace Avenue, Austin, TX 78701"; bottom
+234-5678` (tel), address "1200 Grace Avenue, Austin, TX 78701"; bottom
      bar "© 2026 Congregate. All rights reserved." + Privacy Policy / Terms
      of Use; Component Dock credit line below.
 - **Design tokens extracted from the demo CSS (Tailwind v4 utilities —
@@ -153,8 +153,9 @@ Congregate lives in `apps/congregate` and uses shared components from
 ## Design tokens
 
 <!-- brand-claim:2026-10-23 -->
-| Token | Value | Evidence in the reference |
-| --- | --- | --- |
+
+| Token                       | Value     | Evidence in the reference                                                                                                                                                |
+| --------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Brand (stated in this prep) | `#f59e0b` | live sheet paints it ×13 — `outline-color` on `:focus-visible`; Base.CWHfKze-.css (45,227 B, sha256 fb595f78cd33) · <https://preview.colorlib.com/theme/hopefoundation/> |
 
 Recorded so the palette is machine-readable: the prep already states this
@@ -399,37 +400,37 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx tsc --noEmit` passes for the repo
-- [ ] `npx eslint .` passes for the repo
-- [ ] `bash scripts/verify-app.sh congregate` passes (typecheck + lint +
+- [x] `npx tsc --noEmit` passes for the repo
+- [x] `npx eslint .` passes for the repo
+- [x] `bash scripts/verify-app.sh congregate` passes (typecheck + lint +
       100% coverage tests + static-export build)
-- [ ] Full `npx vitest run --coverage` passes with 100% thresholds
-- [ ] Full `npm run build` produces `apps/congregate/out/index.html`
-- [ ] Header: amber logo mark + "Congregate" wordmark, About/Watch/Connect/
+- [x] Full `npx vitest run --coverage` passes with 100% thresholds
+- [x] Full `npm run build` produces `apps/congregate/out/index.html`
+- [x] Header: amber logo mark + "Congregate" wordmark, About/Watch/Connect/
       Give links, dark-mode toggle, amber "Plan Your Visit" button, mobile
       drawer with CTA, transparent → solid scroll variant
-- [ ] Hero: min-h-screen charcoal bg + full-bleed photo + overlay, "Everyone
+- [x] Hero: min-h-screen charcoal bg + full-bleed photo + overlay, "Everyone
       is welcome here." headline, sub-paragraph, amber "Plan Your Visit" +
       outlined "Watch Online" CTAs, Scroll indicator
-- [ ] Service Times: cream section, Sunday (9:00 AM / 11:00 AM) + Wednesday
+- [x] Service Times: cream section, Sunday (9:00 AM / 11:00 AM) + Wednesday
       (7:00 PM) cards, Our Location card + Get Directions
-- [ ] What to Expect: "You're Invited" + 4 feature cards (Welcoming
+- [x] What to Expect: "You're Invited" + 4 feature cards (Welcoming
       Community, Engaging Worship, Relevant Teaching, Great Kids Programs)
-- [ ] Watch & Listen: "Recent Messages" + 4 message cards (image, duration,
+- [x] Watch & Listen: "Recent Messages" + 4 message cards (image, duration,
       title, pastor/date) + View All Messages + Watch Live Every Sunday CTA
-- [ ] Get Involved: "Ways to Connect" + 4 cards (Plan Your Visit, Join a
+- [x] Get Involved: "Ways to Connect" + 4 cards (Plan Your Visit, Join a
       Group, Serve with Us, Next Steps)
-- [ ] Stories: dark section "Real People. Real Hope." + 3 testimonial cards
+- [x] Stories: dark section "Real People. Real Hope." + 3 testimonial cards
       (quote, author, meta, avatar)
-- [ ] CTA: "Your story isn't over." + Plan Your Visit / Watch a Message +
+- [x] CTA: "Your story isn't over." + Plan Your Visit / Watch a Message +
       stats (10+ Years, 500+ Weekly, 50+ Small Groups)
-- [ ] Footer: charcoal-900, brand + blurb + contact, 3 link columns, social
+- [x] Footer: charcoal-900, brand + blurb + contact, 3 link columns, social
       icons, bottom bar
-- [ ] Dark mode toggles `.dark`, persists under `congregate-dark`, and flips
+- [x] Dark mode toggles `.dark`, persists under `congregate-dark`, and flips
       cream sections to charcoal-900
-- [ ] Placeholder images via seeded picsum (`seed/congregate-<n>/<w>/<h>`)
-- [ ] Outfit loaded via Google Fonts `<link>` in the root layout
-- [ ] Footer credits Component Dock with a link to
+- [x] Placeholder images via seeded picsum (`seed/congregate-<n>/<w>/<h>`)
+- [x] Outfit loaded via Google Fonts `<link>` in the root layout
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR

@@ -5,74 +5,138 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 121
-- **Current template:** `jobfield` — DONE (HireHub / job board landing:
-  light-default page with a class-based dark toggle — sticky navbar
-  (`Briefcase` indigo badge + "Jobfield" → `#home`, 6 anchors — Jobs
-  `#jobs`, Companies `#companies`, About `#faq`, Pricing `#`, Blog `#`,
-  Contact `#` (Pricing/Blog/Contact decorative dead links), Sun/Moon
-  toggle persisting `jobfield-theme` with listener-free class effect +
-  unmount cleanup, desktop "Post a Job" indigo `ButtonLink`
-  (`sm:inline-flex`), hamburger → `#mobile-menu` closing on link / CTA)
-  → `#home` hero (indigo→purple `from-primary-600 via-primary-700
-to-purple-800` gradient, 3 floating `animate-hero-float` blur circles,
-  emerald pill "2500+", H1 "Find Your Dream Job", sub, white rounded-2xl
-  search card `role="search"` — keyword + location textboxes + 9-option
-  category select + "Search Jobs" submit (prevented), "Advanced Filters"
-  ghost button, 6 trending links → `#jobs`) → id-less stats band
-  (`border-t border-white/10` same gradient, 4 IntersectionObserver +
-  rAF ease-out count-up counters 2,500+ / 500+ / 50K+ / 4.8 with
-  `data-counter`) → `#jobs` "Latest Opportunities" (6 job cards — first
-  "Featured" `bg-primary-600`, rest "Full-time" emerald, logos picsum
-  `jobfield-1..6/96/96`, title / company / MapPin location · salary ·
-  posted, tag chips, "Apply Now →", "View All Jobs" → `#jobs` +
-  "Browse Categories" → `#categories`) → `#categories` "Explore by
-  Category" (8 cards → `#jobs`, distinct hue icon tiles blue / pink /
-  orange / emerald / red / purple / yellow / teal, counts 840 / 320 /
-  275 / 190 / 210 / 165 / 230 / 310) → `#companies` "Companies Hiring
-  Now" (6 cards `jobfield-7..12/96/96`, industry + location + "N open
-  positions" → `#jobs`, 3 with `animate-ping` "Hiring now" pulse dots,
-  "View All Companies") → `#how-it-works` "Your Path to Success"
-  (`aria-pressed` tabs "For Job Seekers" / "For Employers" switching 3
-  numbered steps each — Create Your Profile / Discover Opportunities /
-  Apply & Get Hired vs Post Your Opening / Review Candidates / Hire Top
-  Talent) → `#testimonials` "Success Stories" (single-card carousel:
-  5 yellow stars `aria-label "Rated 5 out of 5"`, blockquote, avatar
-  picsum `jobfield-13..16/100/100` — only the visible one renders,
-  prev/next wrap-around + 4 dots `aria-current`) → `#faq` (5
-  `h3 > button` `aria-expanded` accordions, single-open, chevron
-  `rotate-180`) → `#alerts` gradient "Never Miss an Opportunity" (white
-  email form submit prevented, "Free forever. Unsubscribe anytime. No
-  spam.") → id-less CTA "Ready to Take the Next Step?" ("Find Jobs Now"
-  → `#jobs` + outline "Post a Job" → `#`) → footer (`bg-gray-900`:
-  Briefcase badge + "Jobfield" → `#home` + blurb, tel `(555) 492-3847` /
-  `hello@jobfield.com` / address, 4 inline-SVG socials (X, LinkedIn,
-  Facebook, Instagram), 4 columns For Job Seekers / For Employers /
-  Resources / Company, bottom bar "© 2026 Jobfield." + Privacy Policy /
-  Terms of Service / Style Guide, Component Dock credit) +
-  cookie-consent dialog (role="region", Decline / Accept All dismiss) +
-  floating back-to-top (visible past `scrollY > 300`, `scrollTo`
-  smooth, scroll-listener cleanup). Indigo primary `#e0e7ff`…`#1e1b4b`
-  (600 `#4f46e5`, 700 `#4338ca`) + emerald accent `#d1fae5`…`#064e3b`
-  in `@theme`, Inter via one Google Fonts `<link>`, `@custom-variant
-dark` class-based dark mode everywhere, `hero-float` keyframes, base
-  `scroll-behavior: smooth`, pre-hydration inline script in the layout
-  `<head>` adds `.dark` when `jobfield-theme === 'dark'`, `'use client'`
-  on the 9 interactive components (Navbar, Hero, Stats, HowItWorks,
-  Testimonials, Faq, JobAlerts, CookieConsent, BackToTop), title via the
-  `metadata` export (React reference
-  `/root/free-react-templates/apps/jobfield`, spec at
-  `openspec/specs/template-jobfield/spec.md`, all three `Hirehub`
-  `TEMPLATES.md` lines (Astro, Business, Tailwind Css) flipped `[x]`).
+- **Iteration:** 122
+- **Current template:** `congregate` — DONE (Hopefoundation / church
+  community landing: light-default page with a class-based dark toggle —
+  fixed header (amber `Church` badge + "Congregate" → `#home`, 4 anchors
+  About `#about`, Watch `#watch`, Connect `#connect`, Give `#give`,
+  Moon/Sun toggle persisting `congregate-dark` with a
+  `typeof window`-guarded restore + unmount cleanup, desktop amber "Plan
+  Your Visit" pill → `#service-times`, hamburger → `#mobile-menu` closing
+  on link / CTA, `data-variant` transparent → solid past `scrollY > 10`
+  with listener cleanup) → `#home` hero (min-h-screen `bg-charcoal-900`,
+  picsum `congregate-1/1920/1080` at `opacity-60` + `bg-black/40` overlay,
+  H1 "Everyone is welcome here.", sub, amber `ButtonLink` "Plan Your
+  Visit" + outlined "Watch Online", uppercase Scroll indicator →
+  `#service-times`) → `#service-times` (`bg-cream-50`, eyebrow "Join Us",
+  Sunday "9:00 AM & 11:00 AM" / Wednesday "7:00 PM" cards + "Our
+  Location" card — 1200 Grace Avenue, Austin, TX 78701 + external "Get
+  Directions") → `#about` "You're Invited" (4 amber-tile feature cards:
+  Welcoming Community / Engaging Worship / Relevant Teaching / Great Kids
+  Programs) → `#watch` "Recent Messages" (4 message cards
+  `congregate-2..5/800/450` with duration badges 38:24 / 35:52 / 32:10 /
+  Christmas + pastor·date meta, "View All Messages" link + amber "Watch
+  Live Every Sunday" CTA) → `#connect` "Ways to Connect" (4
+  `bg-charcoal-50` cards with icon tiles + chevron links) → id-less
+  Stories "Real People. Real Hope." (3 `figure`s on `bg-charcoal-800` —
+  quotes + `congregate-6..8/200/200` round avatars + membership meta) →
+  `#give` CTA "Your story isn't over." (amber "Plan Your Visit" + outline
+  "Watch a Message", `dl` stats 10+ Years Serving Austin / 500+ Weekly
+  Attendance / 50+ Small Groups in `text-amber-500`) → footer
+  (`bg-charcoal-900`: amber `Church` badge + "Congregate" → `#home` +
+  blurb, 3 inline-SVG socials Facebook / Instagram / YouTube in round
+  `bg-white/10` buttons, Visit / Connect / Resources columns → `#home`,
+  contact block `mailto:hello@congregate.church` / tel / address, bottom
+  bar "© 2026 Congregate. All rights reserved." + Privacy Policy / Terms
+  of Use, Component Dock credit). Amber primary scale `#fffbeb`…
+  `#78350f` (500 `#f59e0b`, 600 `#d97706`) + custom charcoal scale
+  `#f7f7f7`…`#1a1a1a` + `cream-50 #fefdfb` in `@theme`, `@custom-variant
+dark` (light default), Outfit 300–800 via one Google Fonts `<link>`,
+  `'use client'` on Navbar only, title via the `metadata` export (React
+  reference `/root/free-react-templates/apps/congregate`, spec at
+  `openspec/specs/template-congregate/spec.md`, all three `Hopefoundation`
+  `TEMPLATES.md` lines (Astro, Charity, Tailwind Css) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 121):** see below
+- **Last gates (iteration 122):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hopefoundation → `congregate`) and implement it spec-first,
+  (Hopehand → `uplift`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 122 — `congregate` (2026-12-18), all run for real:
+
+- Claim commit `4538887` (first `Hopefoundation` `TEMPLATES.md` line → `[~]`;
+  all three flipped `[x]` at bookkeeping; Astro, Charity, Tailwind Css
+  categories) — spec first: `openspec/specs/template-congregate/spec.md`
+  — **13 requirements / 15 `#### Scenario:` blocks / 19-item checklist,
+  all checked** (Navigation incl. wordmark + 4 links + dark toggle
+  persistence/unmount cleanup + mobile drawer close-on-link/CTA +
+  transparent → solid scroll variant, Hero incl. charcoal photo bg +
+  overlay + headline + sub + 2 CTAs + Scroll indicator, Service Times
+  incl. cream section + Sunday/Wednesday cards + Our Location card with
+  external directions link, What to Expect incl. 4 amber-tile feature
+  cards, Watch & Listen incl. 4 message cards with duration badges +
+  pastor/date meta + view-all + live CTA, Get Involved incl. 4 cards with
+  chevron links, Stories incl. 3 testimonial figures with round avatars,
+  CTA incl. 2 buttons + 3 stats, Footer incl. brand + blurb + 3 socials +
+  3 columns + contact + bottom bar, Dark mode incl. `.dark` toggle +
+  `congregate-dark` persistence + restore + unmount cleanup, Page
+  composition incl. `metadata` title + banner/main/contentinfo + section
+  ids `home, service-times, about, watch, connect, null, give` +
+  headings 1/6/19 + anchor sweep EMPTY + 8 seeded images, Static export
+  (`out/index.html`), Component Dock attribution, no source-site
+  references); spec commit `5b886e2` (`openspec validate --specs`
+  **122 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/congregate`
+  (implementation commit below): fixed header (amber `Church` badge +
+  "Congregate" → `#home`, About/Watch/Connect/Give anchors, Moon/Sun
+  toggle persisting `congregate-dark`, desktop "Plan Your Visit" pill →
+  `#service-times`, hamburger → `#mobile-menu` closing on link/CTA,
+  `data-variant` transparent → solid past `scrollY > 10`) → `#home` hero
+  (picsum `congregate-1/1920/1080` + `bg-black/40`, H1 "Everyone is
+  welcome here.", amber `ButtonLink` + outlined "Watch Online", Scroll
+  indicator) → `#service-times` (`bg-cream-50`, Sunday / Wednesday /
+  Our Location cards) → `#about` "You're Invited" (4 feature cards) →
+  `#watch` "Recent Messages" (4 cards `congregate-2..5`, "Watch Live
+  Every Sunday") → `#connect` "Ways to Connect" (4 cards) → id-less
+  Stories "Real People. Real Hope." (3 figures `congregate-6..8`) →
+  `#give` "Your story isn't over." (2 CTAs + `dl` stats 10+/500+/50+)
+  → footer (brand + 3 inline-SVG socials + Visit/Connect/Resources +
+  contact + bottom bar + Component Dock credit). Amber primary scale +
+  custom charcoal scale + cream-50 in `@theme`, `@source` lines,
+  `@custom-variant dark` (light default), Outfit 300–800 via one Google
+  Fonts `<link>`, `'use client'` on Navbar only, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; unguarded
+  `window.localStorage` useState read → `typeof window` guard
+  (static-export prerender; hydration still restores the persisted
+  preference); `App.tsx` + `main.tsx` → `page.tsx` + `layout.tsx`;
+  `index.css` → `globals.css` with `@source` lines;
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; NO
+  pre-hydration theme script (the twin has none — ported 1:1); no
+  `next/navigation`/`next/link` usage (all plain anchors).
+- Bookkeeping: all three `Hopefoundation` lines → `[x]`, README
+  **122/2928** (284 checked lines / 122 unique — all verified
+  programmatically, `Hopefoundation` clause = Astro, Charity + Tailwind
+  Css, app-name list + `congregate`, ported-apps list +
+  `apps/congregate`), PIPELINE iteration 122 + gate record below; top
+  backlog → Hopehand/`uplift`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh congregate` → `==> OK:
+congregate passed the per-app gate` (green on run 1): tsc 0 · eslint 0 ·
+  vitest **11 files, 40/40**, coverage **100%** (60/60 stmts, 14/14
+  branches, 37/37 funcs, 56/56 lines, 12 files fully covered, "No
+  files with missing coverage") · `next build` static export
+  `apps/congregate/out/index.html` — title `Congregate — Church
+Community Template`, `family=Outfit` + `display=swap`, componentdock.com
+  ×2, `colorlib` 0, `hopefoundation` 0, exactly 8 unique picsum seeds
+  (`congregate-1..8`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1291 files, 3029/3029**, 100%
+  (6627/6627 stmts, 1720/1720 branches, 3760/3760 funcs, 6290/6290
+  lines; 1383 fully covered, 1 empty skipped, "No files with missing
+  coverage"), `VITEST_EXIT=0` (811.67s) · `npx openspec validate
+--specs` **122 passed, 0 failed** · full `npm run build` →
+  `BUILD_EXIT=0`, **122 × Compiled successfully, 122/122
+  `apps/*/out/index.html`, 0 error lines** · prettier clean on
+  `apps/congregate` + spec + README + TEMPLATES + PIPELINE · provenance
+  greps `colorlib|hopefoundation|wp/template` (case-insensitive) over
+  `apps/congregate` (excluding node_modules/.next/out) → 0 matches, no
+  bad filenames.
 
 Iteration 121 — `jobfield` (2026-12-18), all run for real:
 
