@@ -358,8 +358,7 @@ Component Dock (`https://www.componentdock.com/`) instead.
       back-to-top — no extra dependencies
 - [x] No photos in this design (dashboard mockup is divs + Tailwind);
       icons from lucide-react; shared components from packages/ui
-- [x] Dark-mode toggle (`dealflow-dark`, `typeof window`-guarded restore
-      + unmount cleanup) with `dark:` variants on light bands
+- [x] Dark-mode toggle (`dealflow-dark`, `typeof window`-guarded restore + unmount cleanup) with `dark:` variants on light bands
 - [x] Document title via `metadata` export; static export produces
       `out/index.html`
 - [x] Footer credits Component Dock with a link to
