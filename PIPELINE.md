@@ -5,65 +5,158 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 119
-- **Current template:** `sapor` — DONE (Flavor 6 / Italian restaurant
-  landing: fixed navbar (`UtensilsCrossed` red round badge + serif "Sapor"
-  → `#home`, 5 anchors — Home `#home`, Menu `#menu`, About `#about`,
-  Gallery `#gallery`, Contact `#reservations`, desktop "Reserve a Table"
-  `ButtonLink` → `#reservations`, `data-variant` transparent → solid past
-  `scrollY > 10` with listener cleanup, hamburger → `#mobile-menu`
-  closing on link / CTA) → `#home` hero (`min-h-[90vh]`, picsum
-  `sapor-1/1920/1080` at `opacity-60` + `bg-black/50`, eyebrow "Welcome to
-  Sapor" `text-primary-400`, serif H1 "Authentic Italian Cuisine", sub
-  "…since 1985.", primary "Reserve a Table" → `#reservations` + outline
-  "View Our Menu" (`border-2 border-white/60`) → `#menu`, `ArrowDown`
-  "Scroll down" → `#about`) → `#about` ("A Family Tradition of
-  Excellence" + 2 history paragraphs (Rossi family 1985 / time-honored
-  recipes) + `grid-cols-3` stats 40+ Years of Excellence / 50K+ Happy
-  Guests / 4.9 Star Rating in serif `text-primary-600`) → `#menu`
-  ("Our Menu" eyebrow + "Chef's Selections" + sub + 4 dish cards
-  `sm:grid-cols-2 lg:grid-cols-4`: Burrata $18 with the single "Chef's
-  Pick" `Badge`, Spaghetti alla Carbonara $24, Branzino al Forno $38,
-  Tiramisu $12 — picsum `sapor-2..5/800/600`, serif `h3`, price
-  `text-primary-600`) → id-less testimonials ("Reviews & Testimonials" +
-  sub, 2 `figure`s `md:grid-cols-2`: 5-star row `role="img"` aria-label
-  "5 out of 5 stars", blockquote, round avatars `sapor-6..7/100/100`,
-  Sarah M. — Regular Guest / Michael R. — Anniversary Dinner) →
-  `#reservations` (`bg-gray-900` "Make a Reservation" + sub, zod-validated
-  `noValidate` form on `bg-gray-800`: name / email / date / time select
-  (5:00–9:00 PM) / guests select (1–8+) / phone / `sm:col-span-2` notes
-  — 6 field errors on invalid submit clearing on change, valid submit →
-  `role="status"` "Thank you, <name>. Your reservation request has been
-  received…" + form reset; `Button size="lg"` "Request Reservation") →
-  `#gallery` ("A Glimpse of Sapor" + sub, 8 alt-tagged tiles
-  `sapor-10..17/800/600` in `sm:2 lg:3 xl:4` grid) → footer
-  (`bg-gray-900`: brand block badge + serif "Sapor" → `#home` + blurb +
-  `tel:+155****4567` / `mailto:reservations@sapor.com` / 123 Main Street
-  - 3 inline-SVG socials (Facebook/Instagram/YouTube) → `#home`, Quick
-    Links column (5 anchors), Hours column (7 rows, gray weekdays / white
-    times), Newsletter column (input + `Send` `Button` "Subscribe": empty
-    submit no-op, email → `role="status"` "Thanks for subscribing!",
-    copyright bar "© 2026 Sapor. All rights reserved." + Privacy Policy /
-    Terms of Service → `#home`, Component Dock credit line). Red primary
-    scale `#fef2f2`…`#7f1d1d` (500 `#ef4444`, 600 `#dc2626`, 700
-    `#b91c1c`) in `@theme` + `@source` lines, NO dark mode at all (light
-    theme only; no `.dark` variant, no toggle; `<html lang="en"
-class="scroll-smooth">`), Playfair Display + Inter via one Google Fonts
-    `<link>` in the layout `<head>`, `'use client'` on Navbar + Reservation
-  - Footer only, title via the `metadata` export, zod v4 via
-    `z.flattenError` (React reference
-    `/root/free-react-templates/apps/sapor`, spec at
-    `openspec/specs/template-sapor/spec.md`, all three `Flavor 6`
-    `TEMPLATES.md` lines (Astro, Food Drinks, Tailwind Css) flipped `[x]`).
+- **Iteration:** 120
+- **Current template:** `vows` — DONE (Forever Always / wedding planner
+  landing: light-default page with a class-based dark toggle — sticky
+  navbar (`Heart` rose badge + serif "Vows" → `#home`, 8 anchors —
+  Services `#services`, Portfolio `#portfolio`, About `#about`,
+  Packages `#packages`, Testimonials `#testimonials`, Blog `#`, Gallery
+  `#`, Contact `#contact` (Blog/Gallery decorative dead links), Sun/Moon
+  toggle persisting `vows-theme` with listener-free class effect +
+  unmount cleanup, desktop "Start Planning" rose pill `ButtonLink` →
+  `#contact`, hamburger → `#mobile-menu` closing on link / CTA) →
+  `#home` hero (blush `from-primary-50 to-white` gradient, 3 floating
+  `animate-hero-float` blur circles, line-`&`-line mark, serif H1 "Your
+  Dream Wedding Begins Here", sub, solid "Start Planning" → `#contact` +
+  outline "View Our Work" → `#portfolio`, 3-col stats 500+ Weddings /
+  12 Years / 5-Star Rated, picsum `vows-venue/1200/600` rounded-2xl
+  photo, wave divider) → id-less stats band (`border-y bg-gray-50`, 4
+  rose stats 500+ / 12+ / 99% / 50+) → `#services` ("What We Do" /
+  "Our Services", 6 icon cards: Full Planning, Day-of Coordination,
+  Design & Decor, Venue Selection, Catering & Cake, Entertainment) →
+  `#portfolio` ("Our Work" / "Our Portfolio", 6 couple cards picsum
+  `vows-portfolio-1..6/600/600` with venue lines) → `#results` ("Venue
+  Styling" pill / "Venue Transformations", 2 before/after cards — after
+  full-bleed + before clipped to `width: 50%`, black/60 Before/After
+  badges, `vows-before-1..2` + `vows-after-1..2/800/600`) → `#about`
+  ("About Us" / "Meet Your Planner", offset rose frame + picsum
+  `vows-planner/600/750` + Isabella Sterling bio/credentials/quote) →
+  `#packages` ("Investment" / "Wedding Packages", 3 cards: Intimate
+  $3,500 / Classic $7,500 `ring-2 ring-primary-600` + "Most Popular"
+  pill + primary "Inquire" / Grand $15,000 — 5 features + Check badge
+  each, "Inquire" → `#contact`) → `#testimonials` ("Love Letters" /
+  "What Our Couples Say", 3 `figure`s with `role="img"` "Rated 5 out of
+  5 stars", Sarah & Michael / Emma & James / Isabella & Alexander with
+  wedding dates) → `#faq` ("FAQ" pill / "Frequently Asked Questions",
+  5-question accordion `h3 > button` `aria-expanded`, chevron
+  `rotate-180`, answer rendered only while open) → `#contact` (rose
+  gradient `from-primary-600 to-primary-800`, white/10 blur circles,
+  serif "Let's Create Your Perfect Day", white "Schedule Consultation"
+  `mailto:` + outline "Call Us" `tel:`) → footer (`bg-gray-900`: brand
+  badge + serif "Vows" → `#home` + blurb, 3 columns Services /
+  Information / Connect all → `#home`, Mailing List "Stay Inspired"
+  (email input + round rose `Send` submit → form replaced by "Thanks
+  for subscribing — wedding inspiration is on its way!"), "© 2026 Vows.
+  All rights reserved." + Privacy Policy / Terms of Service / Style
+  Guide → `#home`, Component Dock credit line). Rose primary scale
+  `#fff1f2`…`#82181a` (500 `#f43f5e`, 600 `#e11d48`, 700 `#be123c`,
+  800 `#9f1239`) + Lora (`--font-sans`) / Playfair Display
+  (`--font-serif`) in `@theme`, `@custom-variant dark` class-based dark
+  mode everywhere, `hero-float` keyframes on `translate`, base
+  `scroll-behavior: smooth`, `<html lang="en" class="scroll-smooth">`,
+  pre-hydration inline script in the layout `<head>` adds `.dark` when
+  `vows-theme === 'dark'`, Playfair Display + Lora via one Google Fonts
+  `<link>`, `'use client'` on Navbar + Faq + Footer only, title via the
+  `metadata` export (React reference
+  `/root/free-react-templates/apps/vows`, spec at
+  `openspec/specs/template-vows/spec.md`, all three `Forever Always`
+  `TEMPLATES.md` lines (Astro, Tailwind Css, Wedding) flipped `[x]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 119):** see below
+- **Last gates (iteration 120):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Forever Always → `vows`) and implement it spec-first,
+  (Hirehub → `jobfield`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 120 — `vows` (2026-12-18), all run for real:
+
+- Claim commit `c28c9b7` (first `Forever Always` `TEMPLATES.md` line →
+  `[~]`; all three flipped `[x]` at bookkeeping; Astro, Tailwind Css,
+  Wedding categories) — spec first: `openspec/specs/template-vows/spec.md`
+  — **16 requirements / 20 `#### Scenario:` blocks / 23-item checklist,
+  all checked** (Navbar incl. wordmark + 8 links + rose CTA + dark toggle
+  persistence/unmount cleanup + mobile drawer close-on-link/CTA, Hero
+  incl. blush gradient + floating circles + serif H1 + sub + 2 CTAs +
+  stats row + venue photo + wave divider, Stats band incl. 4 rose stats,
+  Services incl. 6 cards, Portfolio incl. 6 couple cards, Transformations
+  incl. 2 before/after pairs with badges, Planner incl. portrait/name/bio/
+  credentials, Packages incl. 3 prices + Most Popular badge + 5 features
+  each, Testimonials incl. 3 figures with 5-star rows, FAQ incl. 5
+  questions with aria-expanded expand/collapse, Contact CTA incl. gradient
+  band + 2 buttons, Footer incl. 3 columns + newsletter subscribe
+  behaviour + copyright bar, Page composition incl. banner/main/
+  contentinfo + section ids `home, null, services, portfolio, results,
+about, packages, testimonials, faq, contact` + headings 1/8/25 +
+  anchor sweep EMPTY + 12 seeded images, Theme bootstrap incl. pre-
+  hydration `vows-theme` script, Component Dock attribution, no
+  source-site references); spec commit `434787a` (`openspec validate
+--specs` **120 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/vows`
+  (implementation commit below): sticky navbar (Heart rose badge + serif
+  "Vows" → `#home`, 8 anchors with Blog/Gallery dead `#`, Sun/Moon dark
+  toggle persisting `vows-theme` with unmount cleanup, "Start Planning"
+  pill → `#contact`, hamburger → `#mobile-menu` closing on link/CTA) →
+  `#home` hero (blush gradient, 3 `animate-hero-float` blur circles,
+  line-`&`-line mark, serif H1, 2 CTAs, 500+/12/5-Star stats, picsum
+  `vows-venue/1200/600`, wave divider) → id-less stats band (500+/12+/
+  99%/50+) → `#services` (6 icon cards) → `#portfolio` (6 couples
+  `vows-portfolio-1..6`) → `#results` (2 before/after cards, before
+  clipped `width: 50%`, `vows-before/after-1..2`) → `#about` (offset
+  frame + `vows-planner/600/750` + Isabella Sterling) → `#packages`
+  (Intimate $3,500 / Classic $7,500 `ring-2 ring-primary-600` +
+  "Most Popular" / Grand $15,000, 5 features + Check each, "Inquire") →
+  `#testimonials` (3 figures, `role="img"` "Rated 5 out of 5 stars") →
+  `#faq` (5 `h3 > button` accordions `aria-expanded` + `rotate-180`,
+  answer rendered only while open) → `#contact` (rose gradient,
+  "Let's Create Your Perfect Day", white + outline pills) → footer
+  (`bg-gray-900`: brand + 3 columns → `#home`, "Stay Inspired"
+  newsletter (round `Send` submit → form replaced by "Thanks for
+  subscribing — wedding inspiration is on its way!"), "© 2026 Vows." +
+  Privacy/Terms/Style Guide → `#home`, Component Dock credit). Rose
+  scale `#fff1f2`…`#82181a` (600 `#e11d48`) + Lora/Playfair Display in
+  `@theme`, `@custom-variant dark` (class-based dark mode everywhere,
+  LIGHT default), `hero-float` keyframes, `'use client'` on Navbar +
+  Faq + Footer only, title via `metadata`.
+- Documented Next.js deltas: `document.title` effect → `metadata`;
+  unguarded `window.localStorage` useState read → `typeof window`
+  guard (static-export prerender runs in Node); `main.tsx` pre-render
+  theme bootstrap → inline `<script>` in the layout `<head>`; the twin's
+  missing `#home` target → `id="home"` added on the hero so the anchor
+  sweep is empty; `src/test/setup.ts` = jest-dom + the in-memory
+  `Storage` polyfill (jsdom 30+ removed localStorage).
+- Bookkeeping: all three `Forever Always` lines → `[x]`, README
+  **120/2928** (278 checked lines / 120 unique / 82 multi-category names
+  — all verified programmatically, `Forever Always` clause = Astro,
+  Tailwind Css + Wedding, app-name list + `vows`, ported-apps list +
+  `apps/vows`), PIPELINE iteration 120 + gate record below; top backlog →
+  Hirehub/`jobfield`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh vows` → `==> OK: vows passed
+the per-app gate` (green on run 1): tsc 0 · eslint 0 · vitest **14
+  files, 43/43**, coverage **100%** (65/65 stmts, 24/24 branches, 40/40
+  funcs, 63/63 lines, 14 files fully covered, "No files with missing
+  coverage") · `next build` static export `apps/vows/out/index.html` —
+  `<title>Vows — Wedding Planner Template</title>`, `family=Lora:` +
+  `family=Playfair+Display:` + `display=swap`, componentdock.com ×1,
+  `colorlib` 0, exactly 12 unique picsum seeds (`vows-venue`,
+  `vows-portfolio-1..6`, `vows-before-1..2`, `vows-after-1..2`,
+  `vows-planner`).
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0
+  (both inside the per-app gate at the final source tree) · `npx vitest
+run --coverage` → **1264 files, 2924/2924**, 100% (6430/6430 stmts,
+  1655/1655 branches, 3655/3655 funcs, 6105/6105 lines; 1354 fully
+  covered, 1 empty skipped, "No files with missing coverage") · `npx
+openspec validate --specs` **120 passed, 0 failed** · full `npm run
+build` → **0 error lines, 120/120 `apps/*/out/index.html` rebuilt**
+  (every mtime ≥ 03:00, build ran 03:10:47–03:26:49, exit 0) · prettier
+  clean on app + spec + README + TEMPLATES + PIPELINE · provenance greps
+  `colorlib|wp/template|tavola` (case-insensitive) over `apps/vows`
+  (excluding node_modules/.next/out) → 0 matches, no bad filenames.
 
 Iteration 119 — `sapor` (2026-12-18), all run for real:
 
