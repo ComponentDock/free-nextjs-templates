@@ -18,7 +18,7 @@ run; update this file at the end of every run.
   Start Free Trial `#pricing` / View Programs `#programs` / Watch Demo
   `#trainers` + Play icon, 4 stats 5,000+ / 50+ / 15+ / 24/7) → id-less
   Counters band (4 count-ups 0→N ease-out cubic 1600 ms, `aria-label="Gym
-  statistics"`) → `#programs` "Training Programs for Every Goal" (6 icon
+statistics"`) → `#programs` "Training Programs for Every Goal" (6 icon
   cards) → `#schedule` "This Week's Classes" (Mon–Fri × 5 classes, time /
   name / coach / Beginner-Intermediate-Advanced pills) → `#trainers` "Expert
   Trainers" (4 cards: Marcus Johnson 12 yrs, Sarah Chen 8 yrs, Diego Reyes
@@ -38,13 +38,13 @@ run; update this file at the end of every run.
   orange primary scale `#fff7ed`…`#7c2d12` (600 `#ea580c`) in `@theme` +
   `@source` lines + `@custom-variant dark` (light default), Space Grotesk +
   DM Sans via one Google Fonts `<link>`, `'use client'` on Navbar + Counters
-  + Pricing + Testimonials + Faq + Footer, title via the `metadata` export
-  (React reference `/root/free-react-templates/apps/forgefit`, spec at
-  `openspec/specs/template-forgefit/spec.md`, all three `Ironforge`
-  `TEMPLATES.md` lines (Astro, Health Fitness, Tailwind Css) flipped `[x]`;
-  provenance delta: the React twin's source-named pricing feature line is
-  rendered "Forgefit app access" so no app file carries the source template
-  name in any casing).
+  - Pricing + Testimonials + Faq + Footer, title via the `metadata` export
+    (React reference `/root/free-react-templates/apps/forgefit`, spec at
+    `openspec/specs/template-forgefit/spec.md`, all three `Ironforge`
+    `TEMPLATES.md` lines (Astro, Health Fitness, Tailwind Css) flipped `[x]`;
+    provenance delta: the React twin's source-named pricing feature line is
+    rendered "Forgefit app access" so no app file carries the source template
+    name in any casing).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
 - **Last gates (iteration 125):** see below
@@ -54,6 +54,68 @@ run; update this file at the end of every run.
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 125 — `forgefit` (2026-12-18), all run for real:
+
+- Claim commit `33f239a` (first `Ironforge` `TEMPLATES.md` line → `[~]`,
+  claimed early; all three lines flipped `[x]` at bookkeeping); spec commit
+  `f34f43d` — `openspec/specs/template-forgefit/spec.md`, 14 requirements /
+  18 `#### Scenario:` blocks / 13-item checklist, all checked;
+  `npx openspec validate --specs` **125 passed, 0 failed**.
+- Feature commit `5e15dd0`: section-for-section port from the React twin
+  `apps/forgefit` — fixed Navbar (Dumbbell brand, 7 anchors, Moon/Sun dark
+  toggle persisting `forgefit-dark` with `typeof window`-guarded restore +
+  unmount cleanup, scroll listener `data-variant` transparent → solid,
+  hamburger → `#mobile-menu` closing on link / CTA) → `#home` hero (dark
+  picsum photo + gray-950 gradient, pulsing "Now Open 24/7" badge, orange
+  accent H1, 3 CTAs, 4 stats) → count-up Counters (ease-out cubic 1600 ms) →
+  `#programs` 6 cards → `#schedule` Mon–Fri × 5 classes with level pills →
+  `#trainers` 4 cards → `#pricing` Monthly⇄Yearly switch + "Save 20%"
+  (Basic $29 / Pro $59 "Most Popular" / Elite $99, yearly $276/$564/$948) →
+  testimonial carousel (6 quotes, prev/next + dots) → `#faq` 5 single-open
+  accordions → dark CTA → footer (3 inline-SVG socials, PROGRAMS/COMPANY/
+  SUPPORT columns, newsletter → confirmation, legal links, Component Dock
+  credit). Brand orange `#ea580c` scale in `@theme` + `@source` lines +
+  `@custom-variant dark`, Space Grotesk + DM Sans via one Google Fonts
+  `<link>`, `'use client'` on Navbar + Counters + Pricing + Testimonials +
+  Faq + Footer, title via the `metadata` export.
+- Documented deltas vs the React twin: `document.title` effect → `metadata`;
+  unguarded `window.localStorage` read → `typeof window` guard;
+  `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`; `index.css` →
+  `globals.css`; `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  provenance delta — the React twin's source-named pricing feature line is
+  rendered "Forgefit app access" (rule 6 beats section-for-section).
+- Bookkeeping: all three `Ironforge` lines (Astro, Health Fitness, Tailwind
+  Css) → `[x]`, README **125/2928** (293 checked lines / 125 unique / 87
+  multi-category names — verified programmatically, `Ironforge` clause = Astro
+  - Health Fitness + Tailwind Css, app-name list + `forgefit`, ported list +
+    `apps/forgefit`), PIPELINE iteration 125 + this gate record; top backlog →
+    Launchpad/`blastoff`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh forgefit` →
+  `==> OK: forgefit passed the per-app gate` (run twice, both green: after
+  implementation and again after prettier formatting): `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **13 files, 40/40**, coverage **100%** (110/110
+  stmts, 52/52 branches, 57/57 funcs, 99/99 lines, "No files with missing
+  coverage", 14 files fully covered) · `next build` →
+  `apps/forgefit/out/index.html`, `<title>Forgefit — Fitness Template</title>`,
+  `Space+Grotesk:` + `DM+Sans:` + `display=swap` in the built HTML,
+  `componentdock.com` ×1, `picsum.photos` seeded placeholders.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1330 files, 3149/3149**, 100% (6888/6888
+  stmts, 1830/1830 branches, 3911/3911 funcs, 6533/6533 lines; 1425 fully
+  covered, no files missing coverage, 1 empty file skipped),
+  `VITEST_EXIT=0` (928.83s) · `npx openspec validate --specs` **125 passed,
+  0 failed** · full `npm run build` → `BUILD_EXIT=0`, **125 × Compiled
+  successfully, 125/125 `apps/*/out/index.html`, 0 error lines** · prettier
+  clean on every file this run touched (app + spec + README + TEMPLATES +
+  PIPELINE); repo-wide `npx prettier --check .` flags 33 files — 32 are
+  pre-existing from earlier iterations (untouched this run) + PIPELINE.md
+  which this run reformatted to clean · provenance greps
+  `colorlib|ironforge` (case-insensitive) over `apps/forgefit` (excluding
+  `node_modules`/`out`/`.next`) → 0 matches, no bad filenames.
 
 Iteration 124 — `tradewell` (2026-12-18), all run for real:
 
