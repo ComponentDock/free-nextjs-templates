@@ -55,6 +55,100 @@ run; update this file at the end of every run.
 
 ## Gate results
 
+Iteration 124 — `tradewell` (2026-12-18), all run for real:
+
+- Claim commit `688de27` (first `Investpro` `TEMPLATES.md` line → `[~]`;
+  all three flipped `[x]` at bookkeeping; Astro, Finance, Tailwind Css
+  categories) — spec first: `openspec/specs/template-tradewell/spec.md` —
+  **15 requirements / 20 `#### Scenario:` blocks / 13-item checklist, all
+  checked** (Market ticker incl. 8 quotes duplicated ×2 + green/red change
+  colouring + marquee, Navigation bar incl. gradient wordmark + 5 anchors +
+  "Markets Open" pill + Log in + Get Started + dark toggle persistence/
+  unmount cleanup + mobile drawer close-on-link/CTA, Hero incl. badge +
+  accent H1 + sub + 2 CTAs + avatar/star social proof + phone mockup with
+  portfolio value, SVG chart, 4 holdings and 2 floating notification cards,
+  Stats incl. 4 cards, Features incl. 8 cards, Markets incl. 6 cards,
+  Security incl. 6 cards on the navy `primary-950` band, Pricing incl. 3
+  tiers + Monthly⇄Yearly `role="switch"` with "Save 20%", Testimonials
+  incl. 6 figures with metrics, FAQ incl. 8 single-open accordions closed
+  initially, CTA incl. headline + 2 buttons + 3 trust bullets, Footer incl.
+  brand + contact + 4 socials + 3 columns + copyright + legal links, Page
+  composition incl. `metadata` title + banner/main/contentinfo + section
+  ids `home, null, invest, markets, null, pricing, null, faq, null` +
+  static-export validity, Component Dock attribution, no source-site
+  references); spec commit `bb10d03` (`openspec validate --specs`
+  **124 passed, 0 failed**).
+- Section-for-section port from the React twin `apps/tradewell`
+  (implementation commit `d3a3368`): ticker bar (SPY…DIA ×2, 40s
+  `animate-ticker` marquee, `accent`/`danger` colouring) → sticky header
+  (gradient `CandlestickChart` tile "Tradewell" → `#home`, Invest/Markets/
+  Pricing/Learn anchors + dead About `#`, pulsing "Markets Open", "Log in"
+  → `#login`, Moon/Sun toggle persisting `tradewell-theme` with a `typeof
+window`-guarded restore + unmount cleanup, gradient "Get Started" →
+  `#pricing`, hamburger → `#mobile-menu` closing on link / CTA) → `#home`
+  hero (grid overlay, "$0 Commission Trading" badge, "Invest Smarter,
+  **Trade Better**", "Start Investing" + outline "Watch Demo", 5 gradient
+  avatars + 5 stars + "4.9/5 from 50K+ reviews", phone mockup —
+  $47,382.54 balance, `role="img"` SVG area chart, AAPL/BTC/NVDA/SPY
+  holdings, "Order Filled: Bought 5 TSLA" + "Disbursed $42.39 AAPL"
+  floating cards) → id-less stats (12M+ / $180B+ / 5M+ / 50+) → `#invest`
+  "Everything You Need to Invest Confidently" (8 cards) → `#markets`
+  "Trade Multiple Asset Classes" (6 cards) → navy `bg-primary-950`
+  Security "Your Assets Are Protected & Secure" (6 cards) → `#pricing`
+  "Simple, Transparent Pricing" (Basic / Pro "Most Popular" / Premium,
+  Monthly⇄Yearly switch flipping $9.99→$7.99 + $29.99→$23.99 and showing
+  "Save 20%") → id-less Testimonials "Loved by 12 Million+ Investors" (6
+  `figure`s with metric pills) → `#faq` (8 `h3 > button` accordions
+  `aria-expanded`, all closed, ChevronDown `rotate-180`) → id-less CTA
+  gradient panel "Ready to Start Building Wealth?" (Get Started Free /
+  View Pricing + 3 trust bullets) → footer (brand + phone/mail/address +
+  4 inline-SVG socials X / LinkedIn / Facebook / Instagram, Products /
+  Company / Resources columns, "© 2026 Tradewell. All rights reserved." +
+  Privacy / Terms / Disclosures, Component Dock credit). Blue primary
+  scale `#dbe3fb`…`#0c1530` (500 `#2f6af0`, 600 `#2452d0`) + green accent
+  - red danger in `@theme`, `@source` lines, `@custom-variant dark` (light
+    default), ticker / pulse-live / float keyframes, Plus Jakarta Sans +
+    Inter + JetBrains Mono via one Google Fonts `<link>`, `'use client'` on
+    Navbar + Pricing + Faq only, title via the `metadata` export.
+- Documented deltas: `document.title` effect → `metadata`; unguarded
+  `window.localStorage` `useState` read → `typeof window` guard
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx`; `index.css` → `globals.css` with `@source`;
+  ui package renamed; no pre-hydration script (the twin has none);
+  `'use client'` added to Navbar/Pricing/Faq (first build failed on
+  `useState` in server components — fixed at the root cause, no gate
+  weakened); no `next/navigation`/`next/link` (all plain anchors).
+- Bookkeeping: all three `Investpro` lines → `[x]`, README **124/2928**
+  (290 checked lines / 124 unique / 86 multi-category names — all verified
+  programmatically, `Investpro` clause = Astro, Finance + Tailwind Css,
+  app-name list + `tradewell`, ported-apps list + `apps/tradewell`),
+  PIPELINE iteration 124 + gate record below; top backlog →
+  Ironforge/`forgefit`.
+
+**Gates (run for real)**
+
+- Per-app gate `bash scripts/verify-app.sh tradewell` → `==> OK: tradewell
+passed the per-app gate` (run 1 failed the build on `useState` in server
+  components — `'use client'` added at the root cause; run 2 green, re-run
+  green at the final tree after the prettier reformat of `Navbar.tsx`):
+  tsc 0 · eslint 0 · vitest **14 files, 39/39**, coverage **100%** (74/74
+  stmts, 34/34 branches, 50/50 funcs, 71/71 lines, "No files with missing
+  coverage") · `next build` static export `apps/tradewell/out/index.html` —
+  `<title>Tradewell — Investing Template</title>`, `family=Inter:` /
+  `family=JetBrains+Mono:` / `family=Plus+Jakarta+Sans:` + `display=swap`,
+  componentdock.com ×1, `colorlib` 0, `investpro` 0.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1317 files, 3109/3109**, 100%
+  (6778/6778 stmts, 1778/1778 branches, 3854/3854 funcs, 6434/6434 lines;
+  1411 fully covered, "No files with missing coverage"), `VITEST_EXIT=0`
+  (886.69s) · `npx openspec validate --specs` **124 passed, 0 failed** ·
+  full `npm run build` → `BUILD_EXIT=0`, **124 × Compiled successfully,
+  124/124 `apps/*/out/index.html`, 0 error lines** · prettier clean on
+  `apps/tradewell` + spec + README + TEMPLATES + PIPELINE · provenance
+  greps `colorlib|investpro|wp/template` (case-insensitive) over
+  `apps/tradewell` (excluding node_modules/.next/out) → 0 matches, no bad
+  filenames.
+
 Iteration 123 — `uplift` (2026-12-18), all run for real:
 
 - Claim commit `ece7066` (first `Hopehand` `TEMPLATES.md` line → `[~]`;
