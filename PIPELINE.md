@@ -5,61 +5,130 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 126
-- **Current template:** `blastoff` — DONE (Launchpad / startup SaaS landing:
-  fixed Navbar (Rocket tile + "Blastoff" wordmark, 10 anchors About / Features
-  `#features`, How It Works `#how-it-works`, Pricing `#pricing`, Testimonials
-  `#testimonials`, FAQ `#faq`, Integrations `#integrations`, Blog dead `#`,
-  Changelog dead `#`, Contact `#contact`, Moon/Sun toggle persisting
-  `blastoff-dark` `'1'`/`'0'` with a `typeof window`-guarded restore +
-  unmount cleanup, "Get Early Access" → `#waitlist`, hamburger →
-  `#mobile-menu` closing on link / CTA, scroll listener flipping
-  `data-variant` transparent → solid past 10 px) → `#home` hero (indigo
-  gradient `from-primary-50`, Rocket badge "Now in Beta — 2,000+ on the
-  waitlist", H1 "Ship products **10x faster**" indigo accent, blurb, 2 CTAs
-  Join the Waitlist `#waitlist` / See it in action `#how-it-works` + Play
-  icon, 4 stats 2,000+ Beta Users / 99.9% Uptime / $2.5M Raised / 4.9
-  Rating, dashboard picsum mockup) → id-less StatsBand `aria-label="Key
-statistics"` (4 count-ups 0→N, 48 steps × 1400 ms: Active Users 2,000+ /
-  Uptime 99.9% / Funding Raised $2.5M / User Rating 4.9) → `#features`
-  "Everything you need to ship" (6 cards: CI/CD Pipeline, Real-time
-  Analytics, Team Collaboration, Auto-scaling, Security First, Developer
-  API) → `#how-it-works` "From idea to production in minutes" (01 Connect /
-  02 Build / 03 Deploy) → `#integrations` "Works with your favorite tools"
-  (8 tool cards GitHub/GitLab/Slack/AWS/Vercel/Docker/Jira/Figma each with
-  a "Connected" pill) → `#pricing` "Simple, transparent pricing"
-  (Monthly⇄Yearly `role="switch"` + "Save 20%", Hobby $0 / Startup $49
-  "Most Popular" indigo card / Scale $149, yearly $0/$468/$1428) →
-  `#testimonials` "Trusted by fast-moving startups" (6-quote carousel,
-  prev/next round buttons + dots) → `#faq` "Frequently Asked Questions" (4
-  single-open `h3 > button` accordions `aria-expanded`, first open,
-  ChevronDown `rotate-180`) → `#waitlist` indigo gradient "Ready to launch
-  faster?" (Get Early Access ArrowRight → `#contact` + "Join 2,000+
-  developers already on the waitlist" note) → footer `#contact` (brand +
-  blurb + GitHub/LinkedIn inline-SVG socials, Product / Resources / Company
-  columns, "Stay Updated" newsletter email + Subscribe → confirmation, © +
-  Privacy Policy / Terms of Service / Style Guide, Component Dock credit).
-  Brand indigo primary scale `#eef2ff`…`#312e81` (600 `#4f46e5`) in `@theme`
-  - `@source` lines + `@custom-variant dark` (light default), Manrope
-    (300–800) via one Google Fonts `<link>`, `'use client'` on Navbar +
-    StatsBand + Pricing + Testimonials + Faq + Footer, title via the
-    `metadata` export (React reference
-    `/root/free-react-templates/apps/blastoff`, spec at
-    `openspec/specs/template-blastoff/spec.md`, all three `Launchpad`
-    `TEMPLATES.md` lines (Astro, Startup, Tailwind Css) flipped `[x]`;
-    deltas: `document.title` effect → `metadata`, unguarded `localStorage`
-    read → `typeof window` guard, `useCountUp` called inside the twin's
-    `.map` → extracted `CounterCell` child component for ESLint
-    react-hooks rules-of-hooks, identical behaviour).
+- **Iteration:** 127
+- **Current template:** `coursely` — DONE (Learnhub / e-learning platform
+  landing: fixed Navbar (GraduationCap tile + "Coursely" wordmark, 5 anchors
+  Courses `#courses`, Categories `#categories`, Instructors `#instructors`,
+  Pricing `#pricing`, About `#why-us`, Moon/Sun toggle persisting
+  `coursely-dark` `'1'`/`'0'` with a `typeof window`-guarded restore +
+  unmount cleanup, "Get Started" → `#pricing`, hamburger → `#mobile-menu`
+  closing on link / CTA, scroll listener flipping `data-variant`
+  transparent → solid past 10 px) → `#home` hero (`from-primary-50`
+  gradient, BadgeCheck pill "Trusted by 50,000+ learners worldwide", H1
+  "Learn Without **Limits**" indigo accent, blurb, 2 CTAs Explore Courses
+  `#courses` / View Pricing `#pricing`, 3 trust badges 4.8 average rating /
+  30-day money-back guarantee / Lifetime access, 4 stats 50K+ Active
+  Students / 500+ Expert Instructors / 2,500+ Quality Courses / 95% Success
+  Rate, "Browse Categories" pill → `#categories`) → `#categories`
+  "Browse by category" (8 link cards Web Development 156 / Data Science 98 /
+  UI/UX Design 124 / Business 87 / Digital Marketing 76 / Mobile
+  Development 64 / Cloud & DevOps 112 / Photography 43, each → `#courses`)
+  → `#courses` "Courses for every skill level" (4 cards over
+  `coursely-1..4/400/225` thumbnails: BESTSELLER / 55% OFF badges +
+  PlayCircle overlay, category pill, rating + reviews, hours + lessons,
+  `coursely-instructor-1..4/32/32` avatar + name, price / strikethrough
+  old price) → `#why-us` "The Best Platform to Learn New Skills" (4 cards:
+  Learn at Your Pace, Expert Instructors, Hands-on Projects, Certificates)
+  → `#instructors` "Learn From the Best" (4 cards
+  `coursely-teacher-1..4/96/96`: Sarah Johnson — Senior Engineer at Google,
+  Michael Chen — ML Engineer at Netflix, Emily Rodriguez — Product Designer
+  at Airbnb, David Kim — Cloud Architect at AWS) → `#testimonials` "What
+  Our Students Say" (3 figures with 5-star rows +
+  `coursely-student-1..3/48/48`: Alex Thompson — Software Engineer at
+  Stripe, Sofia Martinez — Data Scientist at Meta, James Wright — Product
+  Designer at Figma) → `#pricing` "Choose Your Learning Path" (Monthly⇄
+  Yearly `role="switch"` + "Save 20%", Free $0 / Pro $29·mo $232·yr "Most
+  Popular" ring + "Save $58/year" / Team $49·mo $392·yr + "Save
+  $118/year", CTA "Get Started Free" / "Start Learning" → `#courses`) →
+  id-less CTA band (`from-primary-600 to-primary-800`, "Ready to Start
+  Learning?", white "Browse Courses" pill → `#courses` + ArrowRight, note
+  "No credit card required. 7-day free Pro trial. Cancel anytime.") →
+  footer `bg-gray-900` (GraduationCap brand → `#home` + blurb, Categories
+  / Company / Support columns all → `#home`, © {year} Coursely + cookie
+  notice, Component Dock credit). Indigo primary scale
+  `#eef2ff`…`#312e81` (500 `#6366f1`, 600 `#4f46e5`) in `@theme` +
+  `@source` lines + `@custom-variant dark`, `--font-sans` Inter +
+  `--font-display` Plus Jakarta Sans via one Google Fonts `<link>`,
+  `'use client'` on Navbar + Pricing, title via the `metadata` export
+  (React reference `/root/free-react-templates/apps/coursely`, spec at
+  `openspec/specs/template-coursely/spec.md`, all three `Learnhub`
+  `TEMPLATES.md` lines (Astro, Education, Tailwind Css) flipped `[x]`;
+  deltas: `document.title` effect → `metadata`, unguarded
+  `window.localStorage` read → `typeof window` guard, `App.tsx`/`main.tsx`
+  → `page.tsx`/`layout.tsx`, `index.css` → `globals.css` with `@source`,
+  ui package renamed, `'use client'` on the two stateful components, no
+  `next/navigation`/`next/link` needed — all plain anchors).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 126):** see below
+- **Last gates (iteration 127):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Learnhub → `coursely`) and implement it spec-first,
+  (Legaledge 2 → `verdict`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 127 — `coursely` (2026-12-18), all run for real:
+
+- Claim commits `6697980` (first `Learnhub` `TEMPLATES.md` line → `[~]`
+  early) + spec commit `e5d3b3d` — `openspec/specs/template-coursely/spec.md`
+  — **13 requirements / 19 `#### Scenario:` blocks / 11-item checklist, all
+  checked** (Navbar incl. 5 anchors + `coursely-dark` toggle with
+  `typeof window` guard + unmount cleanup + scroll `data-variant`
+  transparent → solid + mobile menu closing on link / CTA; Hero incl.
+  badge + "Learn Without Limits" indigo accent + 2 CTAs + 3 trust badges +
+  4 stats + "Browse Categories"; Categories 8 link cards with counts;
+  Courses 4 cards with BESTSELLER / 55% OFF badges + ratings + hours /
+  lessons + instructor avatars + price / old price; WhyUs 4 cards;
+  Instructors 4 cards; Testimonials 3 figures with 5-star rows; Pricing
+  Monthly⇄Yearly `role="switch"` + "Save 20%" — Free $0 / Pro $29·mo
+  $232·yr "Most Popular" / Team $49·mo $392·yr; CTA gradient band; Footer
+  3 columns + cookie notice + Component Dock credit; Page composition
+  `metadata` title + section ids `home, categories, courses, why-us,
+instructors, testimonials, pricing, null` + static-export validity; no
+  source-site references); `npx openspec validate --specs` **127 passed, 0
+  failed**.
+- Feature commit `78f5ee2` (app + package-lock): section-for-section port
+  from the React twin `apps/coursely` — brand-indigo `@theme` scale
+  `#eef2ff`…`#312e81` (500 `#6366f1`, 600 `#4f46e5`) + `@source` lines +
+  `@custom-variant dark`, Inter (`--font-sans`) + Plus Jakarta Sans
+  (`--font-display`) via one Google Fonts `<link>`, `'use client'` on
+  Navbar + Pricing (the two stateful components), title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; unguarded
+  `window.localStorage` read → `typeof window` guard (static-export
+  prerender runs in Node); `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`;
+  `index.css` → `globals.css` with `@source`; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; no
+  `next/navigation`/`next/link` needed (all plain anchors).
+- Bookkeeping: README **127/2928** (299 checked lines / 127 unique / 89
+  multi-category names — verified programmatically: `Learnhub` clause =
+  Astro, Education + Tailwind Css, app-name list + `coursely`, ported list
+  - `apps/coursely`), PIPELINE iteration 127 + this gate record; top
+    backlog → Legaledge 2/`verdict`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh coursely` →
+  `==> OK: coursely passed the per-app gate`: `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **12 files, 37/37**, coverage **100%**
+  (64/64 stmts, 36/36 branches, 40/40 funcs, 59/59 lines, "No files with
+  missing coverage", 12 files fully covered) · `next build` static export →
+  `apps/coursely/out/index.html`, `<title>Coursely — Learning
+Template</title>`, `Plus+Jakarta+Sans:` + `Inter:` + `display=swap`,
+  componentdock.com ×2, `picsum.photos/seed/coursely` ×30, provenance
+  greps `colorlib|learnhub` (case-insensitive) over `apps/coursely`
+  (excluding node_modules/.next/out) → 0 matches, no bad filenames.
+- Full repo at HEAD: `npx tsc --noEmit` exit 0 · `npx eslint .` exit 0 ·
+  `npx vitest run --coverage` → **1355 files, 3230/3230**, 100% (7060/7060
+  stmts, 1919/1919 branches, 4010/4010 funcs, 6690/6690 lines; 1451 fully
+  covered, no files missing coverage, 1 empty file skipped),
+  `VITEST_EXIT=0` (1151.56s) · `npx openspec validate --specs` **127
+  passed, 0 failed** · full `npm run build` → `BUILD_EXIT=0`,
+  **127 × Compiled successfully, 127/127 `apps/*/out/index.html`,
+  0 error lines** · `npx prettier --check` clean on
+  README + PIPELINE + TEMPLATES + spec + every file this run touched ·
+  provenance greps `colorlib|learnhub` (case-insensitive) over
+  `apps/coursely` → 0 matches.
 
 Iteration 126 — `blastoff` (2026-12-18), all run for real:
 

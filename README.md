@@ -57,127 +57,97 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 126 / 2928 marked in `TEMPLATES.md` (296 checked lines — `Ai Summit`
-  is listed in the Astro, Event and Tailwind Css categories,
-  `Alex Rivera`
-  is listed in the Astro, Portfolio and Tailwind Css categories,
-  `Apiforge`
-  is listed in the Astro, Startup and Tailwind Css categories,
-  `Atelier`
-  is listed in the Astro, Portfolio and Tailwind Css categories,
-  `Barberkraft`
-  is listed in the Astro, Beauty and Tailwind Css categories,
-  `Belara`
-  is listed in the Architects, Bootstrap and Interior Design categories,
-  `Arclabs`
-  is listed in the Architects, Bootstrap and Business categories, `Architect`
-  is listed in the Architects and Construction categories, `Archlab`
-  is listed in the Architects and Construction categories, `Archi`
-  is listed in the Architects and Interior Design categories, `Ararat`
+- **Checklist:** 127 / 2928 marked in `TEMPLATES.md` (299 checked lines — `Dogger`
+  is listed in the Animal and One Page categories, `Doglife`
+  is listed in the Animal, Business and One Page categories, `Farmie`
+  is listed in the Animal and Business categories, `Horse Club`
+  is listed in the Animal and Business categories, `Leopet`
+  is listed in the Animal and Bootstrap categories, `Pawpal`
+  is listed in the Animal, Astro and Tailwind Css categories, `Petsitting`
+  is listed in the Animal and Bootstrap 5 categories, `Petvet`
+  is listed in the Animal and Business categories, `Appli`
+  is listed in the App Landing Page, Bootstrap and Landing Page categories, `Appru`
+  is listed in the App Landing Page, Bootstrap and Startup categories, `Apps`
+  is listed in the App Landing Page and Landing Page categories, `Appson`
+  is listed in the App Landing Page and One Page categories, `Appy`
+  is listed in the App Landing Page, Bootstrap and Business categories, `Bold`
+  is listed in the App Landing Page and Landing Page categories, `Bulkapp`
+  is listed in the App Landing Page, Bootstrap and Landing Page categories, `Chimper`
+  is listed in the App Landing Page, Business and Landing Page categories, `Colid`
+  is listed in the App Landing Page, Business, Creative and Landing Page categories, `Crafted`
+  is listed in the App Landing Page, Business and Landing Page categories, `Ecobit`
+  is listed in the App Landing Page and Business categories, `Favison`
+  is listed in the App Landing Page, Bootstrap and Business categories, `Gaas`
+  is listed in the App Landing Page, Bootstrap, Business and Landing Page categories, `Itkol`
+  is listed in the App Landing Page, Business and Landing Page categories, `Landing Page Wordpress Themes`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page and One Page categories, `Massive`
+  is listed in the App Landing Page and One Page categories, `Mosh`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page and Startup categories, `Nexus`
+  is listed in the App Landing Page, Bootstrap and Landing Page categories, `One Page Wordpress Themes`
+  is listed in the App Landing Page, Landing Page, One Page and Startup categories, `Prantokon`
+  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories, `Racks`
+  is listed in the App Landing Page, Bootstrap, Business and Startup categories, `Raptor`
+  is listed in the App Landing Page, Bootstrap, Landing Page and Web Hosting categories, `Sasu`
+  is listed in the App Landing Page and Business categories, `Sierra`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page and Startup categories, `Standout`
+  is listed in the App Landing Page and Business categories, `Susan`
+  is listed in the App Landing Page and Landing Page categories, `Transcend`
+  is listed in the App Landing Page, Business, Landing Page, One Page and Portfolio categories, `Unapp`
+  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories, `Webapp`
+  is listed in the App Landing Page and One Page categories, `Wordpress App Themes`
+  is listed in the App Landing Page, Bootstrap, Landing Page, One Page, Seo and Startup categories, `Zeedapp`
+  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories, `Ararat`
   is listed in the Architects and Business categories, `Arcade`
-  is listed in the Architects, Business and Construction categories, `Appy`
-  is listed in the App Landing Page, Bootstrap and Business categories,
-  `Constructed`
+  is listed in the Architects, Business and Construction categories, `Archi`
+  is listed in the Architects and Interior Design categories, `Architect`
+  is listed in the Architects and Construction categories, `Archlab`
+  is listed in the Architects and Construction categories, `Arclabs`
+  is listed in the Architects, Bootstrap and Business categories, `Belara`
+  is listed in the Architects, Bootstrap 5 and Interior Design categories, `Constructed`
   is listed in the Architects and Bootstrap 5 categories, `Construction`
   is listed in the Architects and Construction categories, `Dreamrs`
-  is listed in the Architects, Interior Design and Real Estate categories,
-  `Heaven`
-  is listed in the Architects, Bootstrap, Business and Interior Design
-  categories,
-  `Interior Design`
-  is listed in the Architects, Business and Interior Design categories,
-  `Kd`
-  is listed in the Architects, Business and Interior Design categories,
-  `Layal`
-  is listed in the Architects and Creative categories,
-  `Loaft`
-  is listed in the Architects and Interior Design categories,
-  `Marga`
-  is listed in the Architects, Bootstrap and Business categories,
-  `Maxitechture`
-  is listed in the Architects, Business and Landing Page categories,
-  `Mosaic`
-  is listed in the Architects, Business and Interior Design categories,
-  `Reshape`
-  is listed in the Architects and Interior Design categories,
-  `Sparsh`
-  is listed in the Architects and Interior Design categories,
-  `Square`
-  is listed in the Architects, Business, Interior Design and One Page
-  categories,
-  `Tough`
-  is listed in the Architects, Interior Design and Portfolio categories,
-  `Woodrox`
-  is listed in the Architects and Interior Design categories,
-  `Academix`
-  is listed in the Astro, Education and Tailwind Css categories,
-  `Agentforge`
-  is listed in the Astro, Startup and Tailwind Css categories,
-  `Appson`
-  is listed in the App Landing Page and One Page categories, `Appli`
-  is listed in the App Landing Page, Bootstrap and Landing Page categories,
-  `Appru` in the App Landing Page, Bootstrap and Startup categories, `Apps`
-  in the App Landing Page and Landing Page categories, `Bold`
-  is listed in the App Landing Page and Landing Page categories, `Bulkapp`
-  is listed in the App Landing Page, Bootstrap and Landing Page categories,
-  `Chimper`
-  is listed in the App Landing Page, Business and Landing Page categories,
-  `Colid`
-  is listed in the App Landing Page, Business, Creative and Landing Page
-  categories, `Crafted`
-  is listed in the App Landing Page, Business and Landing Page categories,
-  `Dogger`
-  is listed in the Animal and One Page categories, `Doglife` in the Animal,
-  Business and One Page categories, `Ecobit` in the App Landing Page and
-  Business categories, `Favison` in the App Landing Page, Bootstrap and
-  Business categories, `Farmie` and `Horse Club` in the Animal
-  and Business categories, `Gaas` in the App Landing Page, Bootstrap,
-  Business and Landing Page categories, `Interior` is listed in the
-  Architects and Interior Design categories, `Itkol` in the App Landing Page,
-  Business and Landing Page categories, `Landing Page Wordpress Themes`
-  is listed in the App Landing Page, Bootstrap, Business, Landing Page
-  and One Page categories, `Leopet` in the Animal and Bootstrap categories,
-  `Massive` is listed in the App Landing Page and One Page categories,
-  `Mosh` is listed in the App Landing Page, Bootstrap, Business, Landing Page
-  and Startup categories, `Nexus` in the App Landing Page, Bootstrap and
-  Landing Page categories, `One Page Wordpress Themes` in the App Landing
-  Page, Landing Page, One Page and Startup categories,
-  `Pawpal` in the Animal, Astro and Tailwind Css categories, `Petsitting` in
-  the Animal and Bootstrap 5 categories, `Petvet` in the Animal and Business
-  categories, `Prantokon` in the App Landing Page, Bootstrap, Landing Page
-  and One Page categories, `Racks` in the App Landing Page, Bootstrap,
-  Business and Startup categories, `Raptor` in the App Landing Page,
-  Bootstrap, Landing Page and Web Hosting categories, `Sasu` in the App
-  Landing Page and Business categories, `Sierra` in the App Landing
-  Page, Bootstrap, Business, Landing Page and Startup categories,
-  `Standout` in the App Landing Page and Business categories, `Susan` in the
-  App Landing Page and Landing Page categories, `Transcend` in the App
-  Landing Page, Business, Landing Page, One Page and Portfolio categories,
-  `Unapp` in the App Landing Page, Bootstrap, Landing Page and One Page
-  categories,
-  `Webapp` is listed in the App Landing Page and One Page categories,
-  `Wordpress App Themes` in the App Landing Page, Bootstrap, Landing Page,
-  One Page, Seo and Startup categories, `Zeedapp` in the App Landing Page,
-  Bootstrap, Landing Page and One Page categories, `Brewhouse` is listed
-  in the Astro, Food Drinks and Tailwind Css categories, `Brightsmile` is
-  listed in the Astro, Dentist and Tailwind Css categories, `Buildcraft` is
-  listed in the Astro, Construction and Tailwind Css categories, `Cloudnest` is
-  listed in the Astro, Tailwind Css and Web Hosting categories, `Creativex 3`
+  is listed in the Architects, Interior Design and Real Estate categories, `Heaven`
+  is listed in the Architects, Bootstrap, Business and Interior Design categories, `Interior`
+  is listed in the Architects and Interior Design categories, `Interior Design`
+  is listed in the Architects, Business and Interior Design categories, `Kd`
+  is listed in the Architects, Business and Interior Design categories, `Layal`
+  is listed in the Architects and Creative categories, `Loaft`
+  is listed in the Architects and Interior Design categories, `Marga`
+  is listed in the Architects, Bootstrap and Business categories, `Maxitechture`
+  is listed in the Architects, Business and Landing Page categories, `Mosaic`
+  is listed in the Architects, Business and Interior Design categories, `Reshape`
+  is listed in the Architects and Interior Design categories, `Sparsh`
+  is listed in the Architects and Interior Design categories, `Square`
+  is listed in the Architects, Business, Interior Design and One Page categories, `Tough`
+  is listed in the Architects, Interior Design and Portfolio categories, `Woodrox`
+  is listed in the Architects and Interior Design categories, `Academix`
+  is listed in the Astro, Education and Tailwind Css categories, `Agentforge`
+  is listed in the Astro, Startup and Tailwind Css categories, `Ai Summit`
+  is listed in the Astro, Event and Tailwind Css categories, `Alex Rivera`
+  is listed in the Astro, Portfolio and Tailwind Css categories, `Apiforge`
+  is listed in the Astro, Startup and Tailwind Css categories, `Atelier`
+  is listed in the Astro, Portfolio and Tailwind Css categories, `Barberkraft`
+  is listed in the Astro, Beauty and Tailwind Css categories, `Brewhouse`
+  is listed in the Astro, Food Drinks and Tailwind Css categories, `Brightsmile`
+  is listed in the Astro, Dentist and Tailwind Css categories, `Buildcraft`
+  is listed in the Astro, Construction and Tailwind Css categories, `Cloudnest`
+  is listed in the Astro, Tailwind Css and Web Hosting categories, `Creativex 3`
   is listed in the Astro, Creative and Tailwind Css categories, `Elena Voss`
   is listed in the Astro, Photography and Tailwind Css categories, `Estatehub`
   is listed in the Astro, Real Estate and Tailwind Css categories, `Eventor`
   is listed in the Astro, Event and Tailwind Css categories, `Faithcommunity`
   is listed in the Astro, Church and Tailwind Css categories, `Financeflow`
   is listed in the Astro, Finance and Tailwind Css categories, `Flavor 6`
-  is listed in the Astro, Food Drinks and Tailwind Css categories,
-  `Forever Always`
+  is listed in the Astro, Food Drinks and Tailwind Css categories, `Forever Always`
   is listed in the Astro, Tailwind Css and Wedding categories, `Hirehub`
   is listed in the Astro, Business and Tailwind Css categories, `Hopefoundation`
   is listed in the Astro, Charity and Tailwind Css categories, `Hopehand`
   is listed in the Astro, Charity and Tailwind Css categories, `Investpro`
   is listed in the Astro, Finance and Tailwind Css categories, `Ironforge`
   is listed in the Astro, Health Fitness and Tailwind Css categories, `Launchpad`
-  is listed in the Astro, Startup and Tailwind Css categories)
+  is listed in the Astro, Startup and Tailwind Css categories, `Learnhub`
+  is listed in the Astro, Education and Tailwind Css categories)
+
   (`drift`, `orbit`,
   `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`,
   `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`,
@@ -197,7 +167,8 @@ verification gates, self-review). Supporting docs:
   `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`,
   `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`,
   `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`,
-  `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`).
+  `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`).
+
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
 - **Templates ported:** `apps/expando` (bootstrap), `apps/drift` (iteration 2),
@@ -269,5 +240,6 @@ verification gates, self-review). Supporting docs:
   (iteration 122), `apps/uplift`
   (iteration 123), `apps/tradewell`
   (iteration 124), `apps/forgefit`
-  (iteration 125), `apps/blastoff` (iteration 126).
+  (iteration 125), `apps/blastoff` (iteration 126),
+  `apps/coursely` (iteration 127).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
