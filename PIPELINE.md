@@ -5,51 +5,51 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 124
-- **Current template:** `tradewell` — DONE (Investpro / fintech investing
-  landing: light-default page with a class-based dark toggle — scrolling
-  ticker bar (8 quotes SPY/QQQ/BTC/ETH/AAPL/TSLA/NVDA/DIA duplicated ×2,
-  `animate-ticker` 40s marquee, green `accent` / red `danger` changes) →
-  sticky header Navbar (gradient `CandlestickChart` tile + "Tradewell" →
-  `#home`, 5 anchors Invest `#invest` / Markets `#markets` / Pricing
-  `#pricing` / Learn `#faq` / About dead `#`, pulsing "Markets Open" pill,
-  "Log in" → `#login`, Moon/Sun toggle persisting `tradewell-theme` with a
-  `typeof window`-guarded restore + unmount cleanup, gradient "Get Started"
-  → `#pricing`, hamburger → `#mobile-menu` closing on link / CTA) → `#home`
-  hero (faint grid overlay, "$0 Commission Trading" badge, H1 "Invest
-  Smarter, **Trade Better**" blue accent span, sub, "Start Investing" +
-  outline "Watch Demo", 5 gradient avatars + 5 stars + "4.9/5 from 50K+
-  reviews", phone mockup — Portfolio $47,382.54, +12.4% YTD pill, inline
-  SVG area chart, AAPL/BTC/NVDA/SPY holdings, floating "Order Filled: Bought
-  5 TSLA" + "Disbursed $42.39 AAPL" cards) → id-less stats strip (12M+ /
-  $180B+ / 5M+ / 50+) → `#invest` "Everything You Need to Invest
-  Confidently" (8 cards) → `#markets` "Trade Multiple Asset Classes" (6
-  cards) → dark navy `bg-primary-950` Security "Your Assets Are Protected &
-  Secure" (6 cards) → `#pricing` "Simple, Transparent Pricing" (Basic /
-  Pro "Most Popular" / Premium, Monthly⇄Yearly `role="switch"` showing
-  "$7.99"/"$23.99" + "Save 20%") → id-less Testimonials "Loved by 12
-  Million+ Investors" (6 figures with metrics) → `#faq` "Frequently Asked
-  Questions" (8 single-open `h3 > button` accordions `aria-expanded`, all
-  closed initially, ChevronDown `rotate-180`) → id-less CTA gradient panel
-  "Ready to Start Building Wealth?" (Get Started Free / View Pricing + 3
-  trust bullets) → footer (gradient brand tile + blurb + phone/mail/
-  address + 4 inline-SVG socials X / LinkedIn / Facebook / Instagram,
-  Products / Company / Resources columns, "© 2026 Tradewell. All rights
-  reserved." + Privacy / Terms / Disclosures, Component Dock credit). Blue
-  primary scale `#dbe3fb`…`#0c1530` (500 `#2f6af0`, 600 `#2452d0`) + green
-  accent `#1cb87a` + red danger `#d93a2b` in `@theme`, `@source` lines,
-  `@custom-variant dark` (light default), ticker / pulse-live / float
-  keyframes, Plus Jakarta Sans + Inter + JetBrains Mono via one Google
-  Fonts `<link>`, `'use client'` on Navbar + Pricing + Faq only, title via
-  the `metadata` export (React reference
-  `/root/free-react-templates/apps/tradewell`, spec at
-  `openspec/specs/template-tradewell/spec.md`, all three `Investpro`
-  `TEMPLATES.md` lines (Astro, Finance, Tailwind Css) flipped `[x]`).
+- **Iteration:** 125
+- **Current template:** `forgefit` — DONE (Ironforge / fitness gym landing:
+  fixed Navbar (Dumbbell tile + "Forgefit" wordmark, 7 anchors About `#home`
+  / Programs / Schedule / Trainers / Pricing / Blog dead `#` / Contact
+  `#contact`, Moon/Sun toggle persisting `forgefit-dark` `'1'`/`'0'` with a
+  `typeof window`-guarded restore + unmount cleanup, "Join Now" pill →
+  `#pricing`, hamburger → `#mobile-menu` closing on link / CTA, scroll
+  listener flipping `data-variant` transparent → solid past 10 px) → `#home`
+  hero (dark picsum gym photo + gray-950 gradient overlay, pulsing "Now Open
+  24/7" badge, H1 "Push Beyond Your **Limits**" orange accent, blurb, 3 CTAs
+  Start Free Trial `#pricing` / View Programs `#programs` / Watch Demo
+  `#trainers` + Play icon, 4 stats 5,000+ / 50+ / 15+ / 24/7) → id-less
+  Counters band (4 count-ups 0→N ease-out cubic 1600 ms, `aria-label="Gym
+  statistics"`) → `#programs` "Training Programs for Every Goal" (6 icon
+  cards) → `#schedule` "This Week's Classes" (Mon–Fri × 5 classes, time /
+  name / coach / Beginner-Intermediate-Advanced pills) → `#trainers` "Expert
+  Trainers" (4 cards: Marcus Johnson 12 yrs, Sarah Chen 8 yrs, Diego Reyes
+  10 yrs, Emily Park 7 yrs + Twitter/Instagram icon links) → `#pricing`
+  "Choose Your Plan" (Monthly⇄Yearly `role="switch"` + "Save 20%", Basic
+  $29 / Pro $59 "Most Popular" dark card / Elite $99, yearly notes
+  $276/$564/$948, Pro feature list "Forgefit app access") → id-less
+  Testimonials "Real Results, Real People" (6-quote carousel, prev/next
+  round buttons + dots, active dot is a wide pill) → `#faq` "Frequently
+  Asked Questions" (5 single-open `h3 > button` accordions `aria-expanded`,
+  first open, ChevronDown `rotate-180`) → id-less dark CTA "Your
+  Transformation Starts Today" (Claim Free Week `#pricing` / Talk to a
+  Trainer `#contact`) → footer `#contact` (brand + blurb + 3 inline-SVG
+  socials Twitter/Instagram/YouTube, PROGRAMS / COMPANY / SUPPORT columns,
+  "Stay Updated" newsletter email + Subscribe → confirmation, © + Privacy
+  Policy / Terms of Service / Style Guide, Component Dock credit). Brand
+  orange primary scale `#fff7ed`…`#7c2d12` (600 `#ea580c`) in `@theme` +
+  `@source` lines + `@custom-variant dark` (light default), Space Grotesk +
+  DM Sans via one Google Fonts `<link>`, `'use client'` on Navbar + Counters
+  + Pricing + Testimonials + Faq + Footer, title via the `metadata` export
+  (React reference `/root/free-react-templates/apps/forgefit`, spec at
+  `openspec/specs/template-forgefit/spec.md`, all three `Ironforge`
+  `TEMPLATES.md` lines (Astro, Health Fitness, Tailwind Css) flipped `[x]`;
+  provenance delta: the React twin's source-named pricing feature line is
+  rendered "Forgefit app access" so no app file carries the source template
+  name in any casing).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 124):** see below
+- **Last gates (iteration 125):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Ironforge → `forgefit`) and implement it spec-first,
+  (Launchpad → `blastoff`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
