@@ -5,60 +5,140 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 137
-- **Current template:** `moda` — DONE (Shopper / fashion e-commerce landing:
-  announcement bar ("Free shipping on orders over $100 | Use code **LUXE20**
-  for 20% off") → sticky white header (fuchsia `ShoppingBag` tile + "Moda" →
-  `#home`, 5 flat anchors Shop → `#featured`, Categories → `#categories`,
-  New Arrivals → `#new-arrivals`, Sale → `#sale`, About → `#about`, icon
-  cluster Search / Moon-Sun dark toggle persisting `moda-dark` with a
-  `typeof window`-guarded restore + unmount cleanup / Account / Cart badge
-  "2", hamburger → mobile drawer `#mobile-menu` closing on Escape, link or
-  CTA) → `#home` hero (picsum `moda-hero/1920/1080` + left-to-right
-  gray-900 gradient, "Spring/Summer 2032 Collection" pill, H1 "Elevate
-  Your **Everyday** Style" with the word in `text-primary-400`, primary
-  "Shop Collection" + glass "Browse Categories" CTAs, 3 stats 50K+ / 4.9 /
-  500+, 2 floating trust chips Free Shipping + Secure Checkout, bottom
-  Scroll indicator) → trust bar (4 icon features Free Shipping / Secure
-  Payment / Easy Returns / 24-7 Support) → `#featured` "Featured
-  Products" (8 portrait `aspect-[3/4]` cards: badge New / Bestseller /
-  discount, star rating, strikethrough old price, 3 swatch dots, hover
-  Add to Cart) → `#categories` (6 image cards 124 / 86 / 52 / 38 / 64 /
-  28 + Shop Now) → `#new-arrivals` ("Just Dropped", 4 cards + New
-  badges) → `#sale` Season Sale fuchsia gradient (live `#sale-countdown`
-  4 boxes ticking from 02:14:36:48, "Shop All Sale", 4 cards -25% /
-  -18% / -17% / -19%) → `#about` testimonials (3 quotes, 5-star rows,
-  Verified badges, Trustpilot / SSL Secured / Verified Reviews trust
-  row) → dark newsletter ("Get 20% Off Your First Order", email
-  validation → role=status success, 4-feature row) → footer (mini
-  newsletter validation, brand + Shop / Help / About columns, "© 2026
-  Moda. All rights reserved." + Privacy / Terms + VISA / AMEX /
-  Mastercard chips, Component Dock credit) + CookieBanner
-  (`moda-cookie-consent`) + BackToTop (scroll > 400) — fuchsia primary
-  scale `#fdf4ff`…`#4a044e` (600 `#c026d3`) + orange accent scale
-  (`#f97316`) in `@theme` + `@source` lines + `@custom-variant dark`,
-  Outfit + Inter via one Google Fonts `<link>`, title via `metadata`,
-  `'use client'` on exactly 7 components (Navbar, Reveal, SeasonSale,
-  Newsletter, Footer, CookieBanner, BackToTop) — AnnouncementBar, Hero,
-  TrustBar, FeaturedProducts, Categories, NewArrivals and Testimonials
-  stay server components; no `next/navigation`/`next/link` (all plain
-  anchors); 22 unique picsum seeds (`moda-hero`, `moda-2..13`,
-  `moda-cat-1..6`, `moda-t-*`); React reference
-  `/root/free-react-templates/apps/moda`, spec at
-  `openspec/specs/template-moda/spec.md` with an 11-item "Next.js port
-  deltas" section, all three `Shopper` TEMPLATES.md rows (Astro,
-  Ecommerce, Tailwind Css) flipped `[x]`.
+- **Iteration:** 138
+- **Current template:** `helios` — DONE (Solarshift / solar energy company
+  landing: sticky white header (green `SunMedium` tile + "Helios" →
+  `#home`, 6 flat anchors About/Products/Services (dropdown:
+  Residential Solar, Commercial Solar, Battery Storage)/Pricing/Blog/
+  Contact, Moon/Sun toggle persisting `helios-dark` with a
+  `typeof window`-guarded restore + unmount cleanup, "Get Free Quote" →
+  `#contact`, hamburger → `#mobile-menu` closing on Escape/link/CTA) →
+  `#home` hero (green-tinted gradient + 2 blurred blobs, "Go Solar Today"
+  leaf pill, H1 "Power Your Home With **Clean Energy**", sub, primary
+  CTA + `tel:` phone link, "Join 10,000+ homeowners" social proof,
+  savings calculator card: state dropdown ×5 rates, $50–$500 monthly-bill
+  slider, 4 estimate tiles Annual Savings / CO2 Offset / Payback Period /
+  Total Cost, "Get Free Assessment") → stats bar (10K+ / $50M+ / 98% / 50) → `#services` 6 cards → `#products` 3 cards (picsum
+  `helios-p-sunpower/lg/canadian` + 3 spec cells) → green Impact band
+  (4 IntersectionObserver + rAF count-up counters, final value without
+  the observer) → `#pricing` financing 3 plans (Best Value / Most
+  Popular / Zero Risk badges, 4 bullets, Learn More) → Process 4 numbered
+  steps → `#testimonials` 6-figure carousel (wrapping arrows + dots) →
+  green CTA banner → `#faq` 5 single-open accordions → `#contact` quote
+  form (Name/Email/Service/Message validation → role=status thank-you)
+  - Office Hours aside → dark footer (brand + 4 inline-SVG socials,
+    Solutions/Resources/Company columns, Contact Us, © 2026 Helios +
+    Privacy/Terms, Component Dock credit) + BackToTop (scroll > 400) —
+    green `@theme` scale `#f0fdf4`…`#052e16` (600 `#16a34a`) + amber accent
+    (`#f59e0b`) + `@source` lines + `@custom-variant dark`, Manrope
+    (300–800) via one Google Fonts link, title via `metadata`, `'use
+client'` on exactly 8 components (Navbar, Reveal, SavingsCalculator,
+    Impact, Testimonials, Faq, QuoteForm, BackToTop) — Hero, StatsBar,
+    Services, Products, Financing, Process, CtaBanner and Footer stay
+    server components; no `next/navigation`/`next/link` (all plain
+    anchors); 3 unique picsum seeds (`helios-p-*`); React reference
+    `/root/free-react-templates/apps/helios`, spec at
+    `openspec/specs/template-helios/spec.md` with a 10-item "Next.js port
+    deltas" section; the two helios TEMPLATES.md rows (Astro, Tailwind Css)
+    flipped `[x]` — the Business `Solarshift` row stays `[ ]` (the React
+    pipeline ported that one as `sunflux`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 137):** see below
+- **Last gates (iteration 138):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Solarshift → `helios`) and implement it spec-first,
+  (Solestyle → `treadly`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 138 — `helios` (2026-12-19), all run for real:
+
+- Claim commit `f2a8448` (both helios `Solarshift` TEMPLATES.md rows —
+  Astro, Tailwind Css — flipped `[~]` early; the Business `Solarshift`
+  row stays `[ ]`: the React pipeline ported that one as `sunflux`, a
+  different app) — spec first: `openspec/specs/template-helios/spec.md`
+  — **16 requirements / 27 `#### Scenario:` blocks / 10-item checklist,
+  all checked** (Navbar incl. 6 flat anchors + Services dropdown with
+  `aria-expanded` + sticky translucent bar + dark toggle persisting
+  `helios-dark` with a `typeof window` guard + unmount cleanup + mobile
+  drawer closing on Escape / link / CTA; Hero incl. leaf pill + accent
+  word + 2 CTAs + phone link + social proof + savings calculator (state
+  dropdown ×5 rates, $50–$500 slider, 4 estimate tiles, Get Free
+  Assessment); Stats bar 4 metrics; Services 6 cards; Products 3 cards
+  with 3 spec cells; Impact 4 counters with IntersectionObserver + rAF +
+  no-observer fallback; Financing 3 plans with Best Value / Most Popular
+  / Zero Risk badges + 4 bullets each; Process 4 numbered steps;
+  Testimonials 6-figure carousel with wrapping arrows + dots; CTA
+  banner; FAQ 5 single-open accordions with `aria-expanded` /
+  `aria-controls`; Quote form with 3-field validation → `role="alert"`
+  errors → `role="status"` thank-you + Office Hours aside; Footer
+  columns + contact + copyright + credit; Page extras incl. skip link,
+  back-to-top (> 400px), section order + `metadata` title; Component
+  Dock attribution; no source-site references) plus a 10-item "Next.js
+  port deltas" section; spec commit `acfeb0f` (`openspec validate
+--specs` **138 passed, 0 failed**).
+- Feature commit `aa05e51` (app + `package-lock.json`):
+  section-for-section port from the React twin `apps/helios` — green
+  `@theme` scale `#f0fdf4`…`#052e16` (600 `#16a34a`) + amber accent
+  `#f59e0b` scale + `@source` lines + `@custom-variant dark`, Manrope
+  (300–800) via one Google Fonts `<link>`, title via `metadata`.
+- Documented deltas (10): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` read (Navbar
+  `helios-dark`) → `typeof window` guard (static-export prerender runs
+  in Node); `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (+ skip link
+  - `id="main"`); `index.css` → `globals.css` with `@source`; ui package
+    renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+    `'use client'` on exactly 8 components (Navbar, Reveal,
+    SavingsCalculator, Impact, Testimonials, Faq, QuoteForm, BackToTop) —
+    Hero, StatsBar, Services, Products, Financing, Process, CtaBanner and
+    Footer stay server components (they import the client `Reveal`, a
+    legal server→client boundary); no `next/navigation`/`next/link` (all
+    plain anchors, `tel:`/`mailto:` included); `App.test.tsx` →
+    `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`);
+    `src/test/setup.ts` = jest-dom + the in-memory Storage polyfill;
+    test-only — `Reveal`'s delay asserted on the inline
+    `style.transitionDelay` (jsdom normalizes `200ms` → `0.2s`) and
+    `page.test.tsx` clears `localStorage` + the root `.dark` class per
+    render for determinism.
+- Bookkeeping: both helios `Solarshift` lines (Astro, Tailwind Css) →
+  `[x]`, README **138/2928** (330 checked lines / 138 unique / 100
+  multi-category names — verified programmatically: `Solarshift` clause
+  = Astro + Tailwind Css, ported-names + `helios`, ported-apps +
+  `apps/helios` (iteration 138)), PIPELINE iteration 138 + this gate
+  record; top backlog → Solestyle/`treadly`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh helios` → `==> OK: helios passed
+the per-app gate` (run 1 failed eslint on two unused `_element` params
+  in `Reveal.test.tsx` and run 2 failed the Reveal delay assertion on
+  jsdom's `200ms` → `0.2s` normalization — both fixed at the root cause;
+  run 3 green, re-run green at the final tree after the prettier
+  format): `npx tsc --noEmit` 0 · `npx eslint .` 0 · vitest **18 files,
+  55/55**, coverage **100%** (218/218 stmts, 83/83 branches, 93/93
+  funcs, 204/204 lines, "No files with missing coverage", 18 files
+  fully covered) · `next build` → `apps/helios/out/index.html`,
+  `<title>Helios — Solar Energy Template</title>`,
+  `Manrope:wght@300;400;500;600;700;800` + `display=swap`, provenance
+  grep `colorlib|solarshift` (case-insensitive) over `apps/helios` (src
+  - configs + `out/`) → 0 matches, exported CSS carries `16a34a`,
+    `componentdock.com` present in `out/index.html`, exactly 3 unique
+    picsum seeds (`helios-p-sunpower`, `helios-p-lg`, `helios-p-canadian`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run --coverage` → **1510 files, 3700/3700**, 100%
+  (8619/8619 stmts, 2559/2559 branches, 4702/4702 funcs, 8125/8125
+  lines, 1606 fully covered, 1 empty skipped, "No files with missing
+  coverage") · full build → **138 × Compiled successfully, 138/138
+  `apps/*/out/index.html` rebuilt (mtime < 45 min), 0 error lines** ·
+  `npx openspec validate --specs` **138 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE + spec + app.
+
+**Commits pushed**: `f2a8448` claim · `acfeb0f` spec · `aa05e51` feat:
+port Solarshift (helios) · bookkeeping + this gate record — HEAD ==
+origin/main.
 
 Iteration 137 — `moda` (2026-12-19), all run for real:
 
