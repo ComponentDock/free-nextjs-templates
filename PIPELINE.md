@@ -5,62 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 140
-- **Current template:** `gleam` — DONE (Sparkleclean / cleaning services
-  landing: sticky white/95 header (Sparkles tile + "Gleam" → `#home`,
-  5 flat anchors About/Services/Pricing/Blog/Contact, Moon/Sun toggle
-  persisting `gleam-dark` with a `typeof window`-guarded restore +
-  unmount cleanup, "Get Free Quote" pill → `#quote`, hamburger →
-  `#mobile-menu` closing on Escape / link / CTA) → `#home` split hero
-  (pill "Instant Quote", H1 "Professional Cleaning, Guaranteed
-  Spotless", blurb, "Get Free Quote" → `#quote` + `tel:` "Call (555)
-  867-5309", 4-item trust stats dl, right column = the `#quote`
-  "Instant Quote" calculator card: Property Type select, 500–5000 sq ft
-  slider (default 1500), Bedrooms stepper 0–9 (default 3), Frequency
-  toggle One-Time/Weekly/Bi-Weekly/Monthly, estimated price $315
-  default via `propertyFactor × (size × 0.18 + bedrooms × 15) ×
-frequencyFactor`, "Book Now") → 4-item trust row (Fully Insured /
-  Background Checked / Eco-Friendly / Satisfaction Guaranteed) →
-  count-up StatsBand (5000+ / 200+ / 8+ / 100%, IntersectionObserver +
-  rAF + no-observer fallback) → `#services` 6 cards (Regular, Deep,
-  Move-In/Out, Commercial, Post-Construction, Green) → `#pricing`
-  "Choose Your Clean" (frequency toggle + "Showing {frequency}
-  pricing", 4 packages: Basic $99 / Deep $199 "Most Popular" / Move-In
-  /Out $299 / Commercial "Custom", each with feature list + Book/Get
-  Quote button) → BeforeAfter "See the Difference" (2 clip-path
-  comparison sliders — Kitchen Deep Clean, Bathroom Restoration,
-  picsum `gleam-1..4`, "Drag to compare") → `#testimonials` 6 quote
-  figures with initials avatars → teal-900 CTA band ("Ready for a
-  Spotless Space?", 20% first-time discount, Get Free Quote + Call
-  Now) → `#faq` 5 single-open accordions (`aria-expanded` /
-  `aria-controls`, first open) → `#contact` form (6 fields +
-  "Request Cleaning" → `role="status"` confirmation) + 4 info cards +
-  "Interactive map coming soon" → dark gray-950 footer (brand +
-  contact list, Services/Resources/Company columns, © 2026 Gleam +
-  Privacy/Terms/Style Guide, Component Dock credit) + cookie consent
-  (`gleam-cookie-consent`, Decline/Accept All, guarded restore) +
-  back-to-top (> 300px); teal `@theme` scale `#f0fdfa`…`#042f2e`
-  (600 `#0d9488`, 900 `#134e4a`) + `@source` lines +
-  `@custom-variant dark`, Inter (300–800) via one Google Fonts link,
-  title via `metadata`; `'use client'` on exactly 10 components
-  (Reveal, Navbar, QuoteCalculator, Pricing, BeforeAfter, StatsBand,
-  Faq, Contact, CookieConsent, BackToTop); React reference
-  `/root/free-react-templates/apps/gleam`, spec at
-  `openspec/specs/template-gleam/spec.md` with a 10-item "Next.js port
-  deltas" section; the Astro-category Sparkleclean TEMPLATES.md row
-  flipped `[x]` — the two other Sparkleclean rows (Business, Tailwind
-  Css) stay `[ ]` (the React pipeline ported those as `sudsy`).
+- **Iteration:** 141
+- **Current template:** `movere` — DONE (Swiftmove / moving company
+  landing: sticky white/95 header (Truck tile + "Movere" → `#home`, 8
+  flat anchors About/Services/How It Works/Areas/Pricing/Testimonials/
+  Quote/Contact, Moon/Sun toggle persisting `movere-dark` with a
+  `typeof window`-guarded restore + unmount cleanup, "Free Quote" pill
+  → `#quote`, hamburger → `#mobile-menu` closing on Escape / link /
+  CTA) → `#home` split hero (`from-primary-50` gradient, pill
+  "Licensed & Insured in All 50 States", H1 "Moving Made" + typewriter
+  span rotating Fast & Reliable / Safe & Secure / Smooth & Easy on a
+  2600 ms interval in the #2563eb → #f97316 text-gradient, 2 CTAs
+  incl. `tel:`, 4-item stats row, picsum `movere-1` photo + "Fully
+  Insured" floating badge + blurred circles) → `#about` count-up
+  StatsBand (25000+ / 98% / 120+ / 15+, IntersectionObserver + rAF +
+  no-observer fallback) → `#services` 6 Reveal cards →
+  `#how-it-works` 4 numbered steps 01–04 → `#areas` Local Moves (6
+  cities with ~hr drive) + Long Distance (6 Chicago routes with ~miles)
+  → `#pricing` 3 tiers (Studio / 1BR $299, 2-3 Bedrooms $599 "Most
+  Popular" ring-2 ring-primary-600 + floating pill, 4+ Bedrooms $999,
+  "Get Exact Quote" ×3 + disclaimer) → `#testimonials` 6-slide
+  carousel (prev/next wrap + 6 dots, initials avatars) → `#quote`
+  zod-validated form (Full Name / Email / Phone / Move Date / Moving
+  From / Moving To + Home Size select + 3 service checkboxes +
+  textarea → per-field errors → "Quote Request Received" panel) +
+  sidebar (Why Choose Movere? / Prefer to Call? / Business Hours) →
+  `#faq` 5 single-open accordions (first open) → gradient CTA band
+  (from-primary-600 to-primary-800, Get Free Quote + Call Now) →
+  footer `#contact` (brand blurb + address/phone/email + 4 inline-SVG
+  socials + SERVICES/COMPANY/SUPPORT columns + © 2026 Movere + legal
+  row + Component Dock credit); blue primary `#eff6ff`…`#172554`
+  (600 `#2563eb`) + orange accent `#fff7ed`…`#7c2d12` (500 `#f97316`)
+  - `.text-gradient`, Outfit (300–800) via one Google Fonts link, title
+    via `metadata`; `'use client'` on exactly 7 components (Navbar,
+    Hero, StatsBand, Reveal, Testimonials, QuoteForm, Faq) — Services,
+    HowItWorks, ServiceAreas, Pricing, CtaBand and Footer stay server
+    components; React reference `/root/free-react-templates/apps/movere`,
+    spec at `openspec/specs/template-movere/spec.md` with a 10-item
+    "Next.js port deltas" section; all three Swiftmove TEMPLATES.md rows
+    (Astro, Tailwind Css, Transportation) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 140):** see below
+- **Last gates (iteration 141):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Swiftmove → `movere`) and implement it spec-first,
+  (The Grand Azure → `seacliff`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 141 — `movere` (2026-12-19), all run for real:
+
+- Claim commit `57a5336` (all three `Swiftmove` TEMPLATES.md rows —
+  Astro, Tailwind Css, Transportation — flipped `[~]` early; all three
+  flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-movere/spec.md` — **15 requirements / 22
+  `#### Scenario:` blocks / 25-item checklist, all checked**
+  (Navbar incl. 8 flat anchors + "Free Quote" → `#quote` + dark toggle
+  persisting `movere-dark` with a `typeof window`-guarded restore +
+  unmount cleanup + mobile menu closing on Escape / link / CTA; Hero
+  incl. badge + typewriter span (3 words, 2600 ms) in the blue→orange
+  text-gradient + 2 CTAs (`tel:`) + 4-item stats row + seeded photo +
+  "Fully Insured" badge + interval-cleanup scenario; StatsBand 4
+  counters with count-up / no-restart / disconnect / no-observer
+  fallback scenarios; Services 6 cards; How It Works 4 numbered steps;
+  Service Areas 2 lists (cities + routes); Pricing 3 tiers with
+  $299/$599/$999 + "Most Popular" ring; Testimonials 6 slides +
+  wrapping carousel navigation scenario; Quote form incl. required
+  fields + checkboxes + zod validation → per-field errors →
+  "Quote Request Received" + correction-clears-error scenarios; FAQ 5
+  single-open accordions with expand/collapse scenario; CTA 2 buttons;
+  Footer columns + contact + 4 socials + legal + copyright; Page
+  composition incl. banner/main/contentinfo + skip link + H2 order +
+  `metadata` title; Component Dock attribution; no source-site
+  references) plus a 10-item "Next.js port deltas" section; spec commit
+  `b245616` (`openspec validate --specs` **141 passed, 0 failed**).
+- Feature commit `6f3c85f` (app + `package-lock.json`): section-for-
+  section port from the React twin `apps/movere` — blue primary
+  `@theme` scale `#eff6ff`…`#172554` (600 `#2563eb`) + orange accent
+  scale `#fff7ed`…`#7c2d12` (500 `#f97316`) + `.text-gradient` +
+  `@source` lines + `@custom-variant dark`, Outfit (300–800) via one
+  Google Fonts link, title via `metadata`.
+- Documented deltas (10): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage.getItem(DARK_KEY)` `useState`
+  read (Navbar `movere-dark`) → `typeof window !== 'undefined' &&`
+  guard (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx` (the twin HAS a skip link and `main#main` —
+  both kept 1:1); `index.css` → `globals.css` with the Tailwind v4
+  `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on exactly 7 components
+  (Navbar, Hero, StatsBand, Reveal, Testimonials, QuoteForm, Faq) —
+  Services, HowItWorks, ServiceAreas, Pricing, CtaBand and Footer stay
+  server components (they import the client `Reveal` / `ButtonLink` /
+  `Badge`, a legal server→client boundary); zod v4:
+  `result.error.flatten()` → `z.flattenError(result.error)` (matching
+  `apps/canter`); no `next/navigation`/`next/link` (all plain anchors
+  incl. `tel:`); `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`); test-only —
+  `Reveal`'s delay asserted on the inline `style.transitionDelay`
+  (`'200ms'`, jsdom normalizes `200ms` → `0.2s`) and `page.test.tsx`
+  clears `localStorage` + the root `.dark` class per render.
+- Bookkeeping: all three `Swiftmove` lines (Astro, Tailwind Css,
+  Transportation) → `[x]`, README **141/2928** (335 checked lines / 141
+  unique — verified programmatically; `Swiftmove` clause = Astro,
+  Tailwind Css + Transportation added to the multi-category
+  enumeration, now 101, ported-names + `movere`, ported-apps +
+  `apps/movere` (iteration 141)), PIPELINE iteration 141 + this gate
+  record; top backlog → The Grand Azure/`seacliff`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh movere` (run 1 failed branches
+  98.76% — Navbar's `typeof window === 'undefined' ? false : …` ternary
+  left the prerender-only branch uncovered; fixed at the root cause by
+  switching to the repo-standard `typeof window !== 'undefined' && …`
+  guard, run 2 green): `npx tsc --noEmit` 0 · `npx eslint .` 0 ·
+  vitest **15 files, 47/47**, coverage **100%** (176/176 stmts,
+  81/81 branches, 78/78 funcs, 165/165 lines, "No files with missing
+  coverage", 15 files fully covered) · `next build` →
+  `apps/movere/out/index.html`, `<title>Movere — Moving Company
+Template</title>`, `Outfit:wght@300;400;500;600;700;800` +
+  `display=swap`, provenance grep `colorlib|swiftmove`
+  (case-insensitive) over `apps/movere` (src + configs + `out/`) → 0,
+  exported CSS carries `2563eb` + `f97316`, `componentdock.com`
+  present in `out/index.html`, exactly 1 unique picsum seed
+  (`movere-1`).
+
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1558 files,
+  3848/3848**, 100% (9075/9075 stmts, 2740/2740 branches, 4908/4908
+  funcs, 8561/8561 lines, "No files with missing coverage") · full
+  build → **141 × Compiled successfully, 141/141 `apps/*/out/index.html`,
+  0 error lines** · `npx openspec validate --specs` **141 passed, 0
+  failed** · prettier clean on README + TEMPLATES + PIPELINE + spec +
+  app.
+
+**Commits pushed**: `57a5336` claim · `b245616` spec · `6f3c85f` feat:
+port Swiftmove (movere) · bookkeeping + this gate record — HEAD ==
+origin/main.
 
 Iteration 140 — `gleam` (2026-12-19), all run for real:
 
