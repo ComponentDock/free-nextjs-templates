@@ -71,9 +71,9 @@ same copy, same sections — the App-Router deltas are documented in the
      (50K+ Happy Customers, 4.9/5 Average Rating, 15K+ 5-Star Reviews,
      98% Would Recommend).
   9. **AppCta** (solid `bg-primary-600`): "Ready to Step Up Your Game?"
-     + offer copy, "Get 15% Off" and "Google Play" links → `#newsletter`,
-     a phone mockup (rounded frame + notch + picsum screen + Smartphone
-     icon).
+     - offer copy, "Get 15% Off" and "Google Play" links → `#newsletter`,
+       a phone mockup (rounded frame + notch + picsum screen + Smartphone
+       icon).
   10. **Newsletter** (`#newsletter`, `gray-100` band): "Join the Treadly
       Club" pill + heading + offer, email form with regex validation →
       `role="alert"` error or `role="status"` confirmation ("You're in!").

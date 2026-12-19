@@ -5,54 +5,135 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 138
-- **Current template:** `helios` — DONE (Solarshift / solar energy company
-  landing: sticky white header (green `SunMedium` tile + "Helios" →
-  `#home`, 6 flat anchors About/Products/Services (dropdown:
-  Residential Solar, Commercial Solar, Battery Storage)/Pricing/Blog/
-  Contact, Moon/Sun toggle persisting `helios-dark` with a
-  `typeof window`-guarded restore + unmount cleanup, "Get Free Quote" →
-  `#contact`, hamburger → `#mobile-menu` closing on Escape/link/CTA) →
-  `#home` hero (green-tinted gradient + 2 blurred blobs, "Go Solar Today"
-  leaf pill, H1 "Power Your Home With **Clean Energy**", sub, primary
-  CTA + `tel:` phone link, "Join 10,000+ homeowners" social proof,
-  savings calculator card: state dropdown ×5 rates, $50–$500 monthly-bill
-  slider, 4 estimate tiles Annual Savings / CO2 Offset / Payback Period /
-  Total Cost, "Get Free Assessment") → stats bar (10K+ / $50M+ / 98% / 50) → `#services` 6 cards → `#products` 3 cards (picsum
-  `helios-p-sunpower/lg/canadian` + 3 spec cells) → green Impact band
-  (4 IntersectionObserver + rAF count-up counters, final value without
-  the observer) → `#pricing` financing 3 plans (Best Value / Most
-  Popular / Zero Risk badges, 4 bullets, Learn More) → Process 4 numbered
-  steps → `#testimonials` 6-figure carousel (wrapping arrows + dots) →
-  green CTA banner → `#faq` 5 single-open accordions → `#contact` quote
-  form (Name/Email/Service/Message validation → role=status thank-you)
-  - Office Hours aside → dark footer (brand + 4 inline-SVG socials,
-    Solutions/Resources/Company columns, Contact Us, © 2026 Helios +
-    Privacy/Terms, Component Dock credit) + BackToTop (scroll > 400) —
-    green `@theme` scale `#f0fdf4`…`#052e16` (600 `#16a34a`) + amber accent
-    (`#f59e0b`) + `@source` lines + `@custom-variant dark`, Manrope
-    (300–800) via one Google Fonts link, title via `metadata`, `'use
-client'` on exactly 8 components (Navbar, Reveal, SavingsCalculator,
-    Impact, Testimonials, Faq, QuoteForm, BackToTop) — Hero, StatsBar,
-    Services, Products, Financing, Process, CtaBanner and Footer stay
-    server components; no `next/navigation`/`next/link` (all plain
-    anchors); 3 unique picsum seeds (`helios-p-*`); React reference
-    `/root/free-react-templates/apps/helios`, spec at
-    `openspec/specs/template-helios/spec.md` with a 10-item "Next.js port
-    deltas" section; the two helios TEMPLATES.md rows (Astro, Tailwind Css)
-    flipped `[x]` — the Business `Solarshift` row stays `[ ]` (the React
-    pipeline ported that one as `sunflux`).
+- **Iteration:** 139
+- **Current template:** `treadly` — DONE (Solestyle / sneaker store
+  landing: dark promo strip "Free shipping on orders over $75 · Use code
+  **TREAD20** for 20% off" → sticky translucent header (footprints tile +
+  "Treadly" → `#home`, desktop links Shop/Categories → `#shop`, New
+  Arrivals → `#new-arrivals`, Sale → `#featured`, About →
+  `#testimonials`, Moon/Sun toggle persisting `treadly-dark` with a
+  `typeof window`-guarded restore + unmount cleanup, Wishlist →
+  `#featured`, My Account → `#shop`, cart link "Cart, 2 items" with an
+  orange 2-badge, hamburger → `#mobile-menu` closing on Escape / link /
+  My Account) → `#home` dark hero (pill "Up to 40% Off", H1 "Step Into
+  **Your Best**", blurb, "Shop Now" → `#shop` + outline "Browse
+  Categories" → `#featured`, 3-item trust row, circular picsum
+  `treadly-hero` over an orange blurred gradient) → `#shop` category
+  grid (heading + View All, 6 cards Running 48 / Sneakers 86 /
+  Basketball 32 / Casual 64 / Boots 28 / Sandals 24, each picsum image +
+  count pill + blurb + "Shop Now" → `#shop`) → `#featured` Featured
+  Collection (7 product cards $179–$249 with 5-star rows, "Best Seller"
+  badge on Velocity Runner Pro, "View All Featured") → 4-item service
+  bar (Free Shipping / 60-Day Returns / Size Guarantee / Secure
+  Checkout) → `#new-arrivals` 4 cards all badged "New" →
+  `#testimonials` dark band (3 quote figures Marcus/Emily/David with 5
+  star rows + picsum avatars, then 50K+ / 4.9/5 / 15K+ / 98% stats row)
+  → orange `bg-primary-600` App CTA ("Ready to Step Up Your Game?",
+  Get 15% Off + Google Play → `#newsletter`, phone mockup with notch +
+  picsum `treadly-app`) → `#newsletter` gray band ("Join the Treadly
+  Club", email regex validation → `role="alert"` error or
+  `role="status"` "You're in!") → dark footer (brand + blurb + 4
+  inline-SVG socials Facebook/X/Instagram/LinkedIn, Shop/Help/About
+  columns, © 2026 Treadly + Privacy/Terms, Component Dock credit) —
+  orange `@theme` scale `#fff7ed`…`#431407` (600 `#ea580c`, 500
+  `#f97316`) + `@source` lines + `@custom-variant dark`,
+  `--font-display: Outfit` + `--font-sans: Inter` (400–800) via one
+  Google Fonts link, title via `metadata`, `'use client'` on exactly 3
+  components (Navbar, Reveal, Newsletter) — PromoBar, Hero,
+  CategoryGrid, FeaturedProducts, ProductCard, ServiceBar, NewArrivals,
+  Testimonials, AppCta and Footer stay server components; no
+  `next/navigation`/`next/link` (all plain anchors); 19 unique picsum
+  seeds (`treadly-*`); React reference
+  `/root/free-react-templates/apps/treadly`, spec at
+  `openspec/specs/template-treadly/spec.md` with a 10-item "Next.js port
+  deltas" section; the Astro-category Solestyle TEMPLATES.md row flipped
+  `[x]` — the two other Solestyle rows (Ecommerce, Tailwind Css) stay
+  `[ ]` (the React pipeline ported those as `lacecraft`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 138):** see below
+- **Last gates (iteration 139):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Solestyle → `treadly`) and implement it spec-first,
+  (Sparkleclean → `gleam`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 139 — `treadly` (2026-12-19), all run for real:
+
+- Claim commit `2c5f3e6` (Astro-category Solestyle TEMPLATES.md row flipped
+  `[~]` early; the two other Solestyle rows — Ecommerce, Tailwind Css — stay
+  `[ ]`: the React pipeline ported those as `lacecraft`) — spec first:
+  `openspec/specs/template-treadly/spec.md` — **13 requirements / 21
+  `#### Scenario:` blocks / 10-item checklist, all checked** (PromoBar with
+  the TREAD20 code; Navbar with 5 anchors + dark toggle persisting
+  `treadly-dark` under a `typeof window` guard + unmount cleanup + mobile
+  drawer closing on Escape / link / My Account + "Cart, 2 items" badge;
+  Hero pill + accent H1 + 2 CTAs + 3-item trust row + circular picsum;
+  CategoryGrid 6 cards with counts; FeaturedProducts 7 cards with the Best
+  Seller badge and rounded star rows; ServiceBar 4 items; NewArrivals 4
+  "New"-badged cards; Testimonials 3 figures + 4-stat row; AppCta orange
+  band with phone mockup; Newsletter regex validation → `role="alert"` →
+  `role="status"`; Footer 3 columns + 4 inline-SVG socials + Component Dock
+  credit; full-page order + `metadata` title; clean provenance) plus a
+  10-item "Next.js port deltas" section; spec commit `3d28621`
+  (`openspec validate --specs` **139 passed, 0 failed**).
+- Feature commit `9f45334` (app + `package-lock.json`): section-for-section
+  port from the React twin `apps/treadly` — orange `@theme` scale
+  `#fff7ed`…`#431407` (600 `#ea580c`, 500 `#f97316`) + `@source` lines +
+  `@custom-variant dark`, `--font-display: Outfit` + `--font-sans: Inter`
+  (400–800) via one Google Fonts link, title via `metadata`.
+- Documented deltas (10): `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` `useState` read (Navbar `treadly-dark`) →
+  `typeof window` guard (static-export prerender runs in Node);
+  `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (no skip link and no
+  `main` id — the twin has neither, so neither is added); `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use client'`
+  on exactly 3 components (Navbar, Reveal, Newsletter) — PromoBar, Hero,
+  CategoryGrid, FeaturedProducts, ProductCard, ServiceBar, NewArrivals,
+  Testimonials, AppCta and Footer stay server components; no
+  `next/navigation`/`next/link` (all plain anchors); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`);
+  `src/test/setup.ts` = jest-dom + the twin's in-memory Storage polyfill;
+  test-only — `Reveal`'s delay asserted on the inline
+  `style.transitionDelay` (`'200ms'`, jsdom normalizes `200ms` → `0.2s`) and
+  `page.test.tsx` clears `localStorage` + the root `.dark` class per render.
+- Bookkeeping: Solestyle (Astro) → `[x]`, README **139/2928** (331 checked
+  lines / 139 unique — verified programmatically: `Solestyle` has a single
+  checked row so it joins no multi-category clause, ported-names + `treadly`,
+  ported-apps + `apps/treadly` (iteration 139)), PIPELINE iteration 139 +
+  this gate record; top backlog → Sparkleclean/`gleam`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh treadly` → `==> OK: treadly passed
+the per-app gate` (run 1 failed tsc on `container.firstElementChild`
+  typing in `Reveal.test.tsx`, run 2 failed eslint on two unused `_element`
+  params in the `MockIntersectionObserver` — both fixed at the root cause,
+  mirroring the helios fixes; run 3 green): `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **15 files, 36/36**, coverage **100%**
+  (101/101 stmts, 39/39 branches, 49/49 funcs, 98/98 lines, "No files with
+  missing coverage", 15 files fully covered) · `next build` →
+  `apps/treadly/out/index.html`, `<title>Treadly — Sneaker Store</title>`,
+  `Inter:wght@400;500;600;700` + `Outfit:wght@400;500;600;700;800` +
+  `display=swap`, provenance grep `colorlib|solestyle` (case-insensitive)
+  over `apps/treadly` (src + configs + `out/`) → 0 matches, exported CSS
+  carries `ea580c`, `componentdock.com` present in `out/index.html`,
+  exactly 19 unique picsum seeds (`treadly-*`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` → **1525 files, 3736/3736**, 100% (8720/8720 stmts,
+  2598/2598 branches, 4751/4751 funcs, 8223/8223 lines, "No files with
+  missing coverage") · full build → **139 × Compiled successfully,
+  139/139 `apps/*/out/index.html`, 0 error lines** ·
+  `npx openspec validate --specs` **139 passed, 0 failed** · prettier clean
+  on README + TEMPLATES + PIPELINE + spec + app.
+
+**Commits pushed**: `2c5f3e6` claim · `3d28621` spec · `9f45334` feat: port
+Solestyle (treadly) · bookkeeping + this gate record — HEAD == origin/main,
+tree clean, 0 unpushed.
 
 Iteration 138 — `helios` (2026-12-19), all run for real:
 
