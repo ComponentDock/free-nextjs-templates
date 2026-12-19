@@ -11,7 +11,7 @@ run; update this file at the end of every run.
   "Aegis" → `#home`, 5 flat anchors Solutions → `#solutions`, Pricing →
   `#contact`, About → `#home`, Blog → `#faq`, Contact → `#contact`,
   Moon/Sun dark toggle persisting `aegis-theme` with a `typeof
-  window`-guarded restore + unmount cleanup, "Get Protected" pill →
+window`-guarded restore + unmount cleanup, "Get Protected" pill →
   `#contact` (sm+), hamburger → mobile drawer closing on link / CTA) →
   `#home` hero (`from-gray-50 via-primary-50/40 to-white`: "Trusted by
   2,000+ Security Teams Worldwide" badge, H1 "Stop Threats Before They
@@ -56,7 +56,7 @@ run; update this file at the end of every run.
   Business, Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
   `metadata`, the twin's unguarded `window.localStorage` `useState` reads
   (Navbar `aegis-theme`, CookieBanner `aegis-cookie-consent`) → `typeof
-  window` guards (static-export prerender runs in Node), `App.tsx`/
+window` guards (static-export prerender runs in Node), `App.tsx`/
   `main.tsx` → `page.tsx`/`layout.tsx` (+ skip link + `id="main"`),
   `index.css` → `globals.css` with `@source`, ui package renamed
   `@free-react-templates/ui` → `@free-nextjs-templates/ui`, `App.test.tsx`
@@ -108,7 +108,7 @@ Iteration 136 — `aegis` (2026-12-19), all run for real:
   `page.tsx`/`layout.tsx` (+ skip link + `id="main"`); `index.css` →
   `globals.css` with `@source`; ui package renamed
   `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use
-  client'` on exactly 8 components (Navbar, Typewriter, StatsBand,
+client'` on exactly 8 components (Navbar, Typewriter, StatsBand,
   Testimonials, Contact, Faq, CookieBanner, BackToTop) — Hero, Defense,
   Cta, Footer and BrandIcon stay server components; no
   `next/navigation`/`next/link` (all plain anchors); no picsum seeds —
