@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 141 / 2928 marked in `TEMPLATES.md` (335 checked lines — `Dogger`
+- **Checklist:** 142 / 2928 marked in `TEMPLATES.md` (336 checked lines — `Dogger`
   is listed in the Animal and One Page categories, `Doglife`
   is listed in the Animal, Business and One Page categories, `Farmie`
   is listed in the Animal and Business categories, `Horse Club`
@@ -160,7 +160,7 @@ verification gates, self-review). Supporting docs:
   is listed in the Astro and Tailwind Css categories, `Swiftmove`
   is listed in the Astro, Tailwind Css and Transportation categories)
 
-  (`drift`, `orbit`, `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`, `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`, `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`, `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`, `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`, `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`, `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`, `trestle`, `keystone`, `foundry`, `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`, `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`, `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`, `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`, `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`, `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`, `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`, `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`, `verdict`, `freightly`, `sentient`, `dealflow`, `zenith`, `sooth`, `hush`, `coverly`, `aegis`, `moda`, `helios`, `treadly`, `gleam`, `movere`).
+  (`drift`, `orbit`, `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`, `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`, `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`, `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`, `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`, `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`, `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`, `trestle`, `keystone`, `foundry`, `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`, `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`, `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`, `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`, `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`, `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`, `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`, `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`, `verdict`, `freightly`, `sentient`, `dealflow`, `zenith`, `sooth`, `hush`, `coverly`, `aegis`, `moda`, `helios`, `treadly`, `gleam`, `movere`, `seacliff`).
 
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
@@ -243,5 +243,5 @@ verification gates, self-review). Supporting docs:
   `apps/coverly` (iteration 135), `apps/aegis` (iteration 136),
   `apps/moda` (iteration 137), `apps/helios` (iteration 138),
   `apps/treadly` (iteration 139), `apps/gleam` (iteration 140),
-  `apps/movere` (iteration 141).
+  `apps/movere` (iteration 141), `apps/seacliff` (iteration 142).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

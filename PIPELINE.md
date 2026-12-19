@@ -5,56 +5,159 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 141
-- **Current template:** `movere` — DONE (Swiftmove / moving company
-  landing: sticky white/95 header (Truck tile + "Movere" → `#home`, 8
-  flat anchors About/Services/How It Works/Areas/Pricing/Testimonials/
-  Quote/Contact, Moon/Sun toggle persisting `movere-dark` with a
-  `typeof window`-guarded restore + unmount cleanup, "Free Quote" pill
-  → `#quote`, hamburger → `#mobile-menu` closing on Escape / link /
-  CTA) → `#home` split hero (`from-primary-50` gradient, pill
-  "Licensed & Insured in All 50 States", H1 "Moving Made" + typewriter
-  span rotating Fast & Reliable / Safe & Secure / Smooth & Easy on a
-  2600 ms interval in the #2563eb → #f97316 text-gradient, 2 CTAs
-  incl. `tel:`, 4-item stats row, picsum `movere-1` photo + "Fully
-  Insured" floating badge + blurred circles) → `#about` count-up
-  StatsBand (25000+ / 98% / 120+ / 15+, IntersectionObserver + rAF +
-  no-observer fallback) → `#services` 6 Reveal cards →
-  `#how-it-works` 4 numbered steps 01–04 → `#areas` Local Moves (6
-  cities with ~hr drive) + Long Distance (6 Chicago routes with ~miles)
-  → `#pricing` 3 tiers (Studio / 1BR $299, 2-3 Bedrooms $599 "Most
-  Popular" ring-2 ring-primary-600 + floating pill, 4+ Bedrooms $999,
-  "Get Exact Quote" ×3 + disclaimer) → `#testimonials` 6-slide
-  carousel (prev/next wrap + 6 dots, initials avatars) → `#quote`
-  zod-validated form (Full Name / Email / Phone / Move Date / Moving
-  From / Moving To + Home Size select + 3 service checkboxes +
-  textarea → per-field errors → "Quote Request Received" panel) +
-  sidebar (Why Choose Movere? / Prefer to Call? / Business Hours) →
-  `#faq` 5 single-open accordions (first open) → gradient CTA band
-  (from-primary-600 to-primary-800, Get Free Quote + Call Now) →
-  footer `#contact` (brand blurb + address/phone/email + 4 inline-SVG
-  socials + SERVICES/COMPANY/SUPPORT columns + © 2026 Movere + legal
-  row + Component Dock credit); blue primary `#eff6ff`…`#172554`
-  (600 `#2563eb`) + orange accent `#fff7ed`…`#7c2d12` (500 `#f97316`)
-  - `.text-gradient`, Outfit (300–800) via one Google Fonts link, title
-    via `metadata`; `'use client'` on exactly 7 components (Navbar,
-    Hero, StatsBand, Reveal, Testimonials, QuoteForm, Faq) — Services,
-    HowItWorks, ServiceAreas, Pricing, CtaBand and Footer stay server
-    components; React reference `/root/free-react-templates/apps/movere`,
-    spec at `openspec/specs/template-movere/spec.md` with a 10-item
-    "Next.js port deltas" section; all three Swiftmove TEMPLATES.md rows
-    (Astro, Tailwind Css, Transportation) flipped `[x]`.
+- **Iteration:** 142
+- **Current template:** `seacliff` — DONE (The Grand Azure / luxury
+  resort hotel landing: loading overlay (`role="status"`, `load`
+  store via `useSyncExternalStore`) → sticky white/80 header (Diamond
+  tile + "Seacliff", 9 flat anchors — About/Rooms/Amenities/Dining
+  linked, Gallery/Rates/Blog/Experiences/Contact dead `#` —
+  `seacliff-dark` toggle with a `typeof window`-guarded restore +
+  unmount cleanup + pre-hydration bootstrap script, "Book Now" pill →
+  `#booking`, hamburger → `#mobile-menu` closing on Escape / link /
+  CTA) → `#home` full-viewport hero (picsum `seacliff-1` + navy
+  `from-primary-900/70 via-primary-900/50 to-primary-900/80` overlay,
+  gold hairline, H1 "Experience" + typewriter span Unforgettable
+  Moments / Pure Elegance / True Comfort on a 2200 ms interval, Miami
+  Beach blurb, floating booking widget Check-in / Check-out / Guests
+  select + gold "Check Availability", Scroll → `#rooms`) → count-up
+  Stats band (10,000+ / 150+ / 4.9 / 25+ on 30 ms intervals with
+  cleanup) → `#rooms` 3 room cards ($299 Deluxe Ocean Room / $499
+  Premium Suite / $899 Presidential Villa, 4 feature rows, "Book This
+  Room") → `#amenities` 6 icon cards → `#dining` 3 venues (The Azure /
+  Coral Bar / Sunrise Cafe with hours) → `#gallery` 6 captioned tiles →
+  `#testimonials` 5-slide carousel (prev/next wrap, gold initials
+  avatar) → `#faq` 5 single-open accordions → gradient CTA band
+  (from-primary-700 to-primary-900, Book Your Stay + View Offers) →
+  gray-900 footer (brand + address/phone/email + 3 inline-SVG socials +
+  Hotel/Explore/Guest Services columns + "Stay Updated" newsletter →
+  `role="status"` + legal row + © 2026 Seacliff + Component Dock
+  credit) + cookie-consent dialog (`seacliff-cookie-consent`) +
+  back-to-top (> 300 px); navy primary `#eff6ff`…`#020617` (700
+  `#1e3a8a`, 600 `#1e40af`, 900 `#0f172a`) + gold accent `#fef3c7`…`#78350f`
+  (500 `#f59e0b`, 400 `#fbbf24`), Playfair Display (400–800) + Plus
+  Jakarta Sans (300–800) via one Google Fonts link, title via
+  `metadata`; `'use client'` on exactly 10 components (Navbar,
+  Preloader, Hero, Stats, Reveal, Testimonials, Faq, Footer,
+  CookieConsent, BackToTop) — Rooms, Amenities, Dining, Gallery, Cta
+  and BrandIcon stay server components; React reference
+  `/root/free-react-templates/apps/seacliff`, spec at
+  `openspec/specs/template-seacliff/spec.md` with a 12-item "Next.js
+  port deltas" section; The Grand Azure (Astro) TEMPLATES.md row
+  flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 141):** see below
+- **Last gates (iteration 142):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (The Grand Azure → `seacliff`) and implement it spec-first,
+  (The Hustle Hour → `airwave`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 142 — `seacliff` (2026-12-19), all run for real:
+
+- Claim commit `a1fb4f8` (the first `The Grand Azure` TEMPLATES.md row
+  — Astro category, line 172 — flipped `[~]` early; flipped `[x]` at
+  bookkeeping; the two other `The Grand Azure` rows stay `[ ]`: the
+  React pipeline ported those as `azurepeak`) — spec first:
+  `openspec/specs/template-seacliff/spec.md` — **17 requirements / 27
+  `#### Scenario:` blocks / 28-item checklist, all checked**
+  (Navbar incl. 9 flat anchors (About/Rooms/Amenities/Dining linked,
+  Gallery/Rates/Blog/Experiences/Contact dead `#`) + "Book Now" →
+  `#booking` + dark toggle persisting `seacliff-dark` with a `typeof
+window`-guarded restore + unmount cleanup + mobile menu closing on
+  Escape / link / CTA; Preloader incl. overlay while loading +
+  dismissal on `load` / already-complete + server-snapshot scenario;
+  Hero incl. H1 "Experience" + typewriter span (3 phrases, 2200 ms) +
+  Miami Beach blurb + booking widget (Check-in / Check-out / Guests)
+  - Scroll → `#rooms` + interval-cleanup scenario; Stats band 4
+    count-up counters (10,000+ / 150+ / 4.9 / 25+) with cleanup;
+    Rooms 3 cards ($299/$499/$899); Amenities 6 cards; Dining 3 venues
+    with hours; Gallery 6 captioned images; Testimonials 5 slides +
+    wrapping carousel navigation scenario; FAQ 5 single-open accordions
+    with expand/collapse + single-open scenarios; CTA 2 buttons; Footer
+    columns + contact + newsletter confirmation scenario; Cookie consent
+    incl. persisted-choice scenario; Back-to-top incl. visibility +
+    scroll-action scenarios; Page chrome incl. banner/main/contentinfo +
+    skip link → `#main` + `metadata` title; Component Dock
+    attribution; no source-site references) plus a 12-item "Next.js
+    port deltas" section; spec commit `1b94b6b` (`openspec validate
+--specs` **142 passed, 0 failed**).
+- Feature commit `c7f6f29` (app + `package-lock.json`): section-for-
+  section port from the React twin `apps/seacliff` — navy primary
+  `@theme` scale `#eff6ff`…`#020617` (700 `#1e3a8a`, 600 `#1e40af`,
+  900 `#0f172a`) + gold accent scale `#fef3c7`…`#78350f` (500
+  `#f59e0b`, 400 `#fbbf24`) + `@source` lines + `@custom-variant
+dark`, Playfair Display (400–800) + Plus Jakarta Sans (300–800) via
+  one Google Fonts link, title via `metadata`.
+- Documented deltas (12): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` reads (Navbar
+  `seacliff-dark`, CookieConsent `seacliff-cookie-consent`) → `typeof
+window` guards (static-export prerender runs in Node);
+  `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (the twin HAS a skip
+  link and `main#main` — both kept 1:1); `index.css` → `globals.css`
+  with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use
+client'` on exactly 10 components (Navbar, Preloader, Hero, Stats,
+  Reveal, Testimonials, Faq, Footer, CookieConsent, BackToTop) —
+  Rooms, Amenities, Dining, Gallery, Cta and BrandIcon stay server
+  components; the twin's `Preloader` (`document.readyState` read
+  during render + `load`-listener state) → `useSyncExternalStore` over
+  the document `readyState` with `getServerSnapshot() === true` (the
+  export ships no overlay; test sets `readyState` to `complete` before
+  dispatching `load` because the store re-reads on change); the twin's
+  pre-hydration `<script>` → the same inline script via
+  `dangerouslySetInnerHTML` in the layout `<head>` (repo pattern,
+  `apps/jobfield`); no `next/navigation`/`next/link` (all plain
+  anchors); `App.test.tsx` → `page.test.tsx` + `layout.test.tsx`
+  (title asserted via `metadata`); test-only — `Reveal`'s delay
+  asserted on the inline `style.transitionDelay` (`'200ms'`, jsdom
+  normalizes `200ms` → `0.2s`) and `page.test.tsx` clears
+  `localStorage` + the root `.dark` class per render; `src/test/
+setup.ts` = jest-dom + the twin's in-memory Storage polyfill.
+- Bookkeeping: the first `The Grand Azure` line (Astro) → `[x]`, README
+  **142/2928** (336 checked lines / 142 unique / 101 multi-category
+  names — verified programmatically; `The Grand Azure` has a single
+  checked row so it joins no multi-category clause, ported-names +
+  `seacliff`, ported-apps + `apps/seacliff` (iteration 142)), PIPELINE
+  iteration 142 + this gate record; top backlog → The Hustle
+  Hour/`airwave`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh seacliff` (run 1 failed eslint on
+  two unused `_element` params in `Reveal.test.tsx`'s
+  `MockIntersectionObserver` — fixed at the root cause by dropping the
+  unused params, mirroring the helios/treadly fixes; run 2 green; the
+  final tree re-verified by the full-repo gate below after the prettier
+  format of `CookieConsent.tsx`): `npx tsc --noEmit` 0 · `npx eslint
+.` 0 · vitest **18 files, 55/55**, coverage **100%** (160/160 stmts,
+  48/48 branches, 73/73 funcs, 149/149 lines, "No files with missing
+  coverage", 18 files fully covered) · `next build` →
+  `apps/seacliff/out/index.html`, `<title>Seacliff — Luxury Resort
+Hotel</title>`, `Playfair+Display:wght@400;500;600;700;800` +
+  `Plus+Jakarta+Sans:wght@300;400;500;600;700;800` +
+  `display=swap`, provenance grep `colorlib|grandazure|grand-azure|the
+grand azure` (case-insensitive) over `apps/seacliff` (src + configs +
+  `out/`, excluding node_modules/.next) → 0 matches and no bad
+  filenames, exported CSS carries `1e3a8a` + `f59e0b`,
+  `componentdock.com` present in `out/index.html`, exactly 13 unique
+  picsum seeds (`seacliff-1..13`).
+
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1576 files,
+  3903/3903**, 100% (9235/9235 stmts, 2788/2788 branches, 4981/4981
+  funcs, 8710/8710 lines, "No files with missing coverage") · full
+  build → **142 × Compiled successfully, 142/142
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **142 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec.
+
+**Commits pushed**: `a1fb4f8` claim · `1b94b6b` spec · `c7f6f29` feat:
+port The Grand Azure (seacliff) · bookkeeping + this gate record — HEAD
+== origin/main.
 
 Iteration 141 — `movere` (2026-12-19), all run for real:
 
