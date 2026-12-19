@@ -36,10 +36,10 @@ same copy, same sections — the App-Router deltas are documented in the
   2. **Hero** (`#home`, split, light): H1 "Professional Cleaning,
      Guaranteed Spotless", blurb (insured, background-checked,
      eco-friendly cleaners in Austin), CTAs "Get Free Quote" → `#quote`
-     + "Call (555) 867-5309" (`tel:` outline button), trust stats row
-     (5000+ Homes Cleaned, 4.9★ Star Rating, 100% Satisfaction, 200+
-     5-Star Reviews); right column = **QuoteCalculator** card
-     (`#quote`).
+     - "Call (555) 867-5309" (`tel:` outline button), trust stats row
+       (5000+ Homes Cleaned, 4.9★ Star Rating, 100% Satisfaction, 200+
+       5-Star Reviews); right column = **QuoteCalculator** card
+       (`#quote`).
   3. **QuoteCalculator** (`#quote`): "Instant Quote" / "Get your
      estimated price in seconds" — Property Type select (House /
      Apartment / Condo / Office), Home Size range slider (500–5000 sq ft,
@@ -47,7 +47,7 @@ same copy, same sections — the App-Router deltas are documented in the
      (One-Time / Weekly / Bi-Weekly / Monthly), "Estimated Price"
      display ($315 for the defaults), "Book Now" button. Documented
      formula: `propertyFactor × (size × 0.18 + bedrooms × 15) ×
-     frequencyFactor`.
+frequencyFactor`.
   4. **TrustRow** (bordered `gray-50` band): 4 circular-icon items —
      Fully Insured, Background Checked, Eco-Friendly, Satisfaction
      Guaranteed, each with icon + title + blurb (Reveal-wrapped).
