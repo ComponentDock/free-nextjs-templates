@@ -5,61 +5,147 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 139
-- **Current template:** `treadly` — DONE (Solestyle / sneaker store
-  landing: dark promo strip "Free shipping on orders over $75 · Use code
-  **TREAD20** for 20% off" → sticky translucent header (footprints tile +
-  "Treadly" → `#home`, desktop links Shop/Categories → `#shop`, New
-  Arrivals → `#new-arrivals`, Sale → `#featured`, About →
-  `#testimonials`, Moon/Sun toggle persisting `treadly-dark` with a
-  `typeof window`-guarded restore + unmount cleanup, Wishlist →
-  `#featured`, My Account → `#shop`, cart link "Cart, 2 items" with an
-  orange 2-badge, hamburger → `#mobile-menu` closing on Escape / link /
-  My Account) → `#home` dark hero (pill "Up to 40% Off", H1 "Step Into
-  **Your Best**", blurb, "Shop Now" → `#shop` + outline "Browse
-  Categories" → `#featured`, 3-item trust row, circular picsum
-  `treadly-hero` over an orange blurred gradient) → `#shop` category
-  grid (heading + View All, 6 cards Running 48 / Sneakers 86 /
-  Basketball 32 / Casual 64 / Boots 28 / Sandals 24, each picsum image +
-  count pill + blurb + "Shop Now" → `#shop`) → `#featured` Featured
-  Collection (7 product cards $179–$249 with 5-star rows, "Best Seller"
-  badge on Velocity Runner Pro, "View All Featured") → 4-item service
-  bar (Free Shipping / 60-Day Returns / Size Guarantee / Secure
-  Checkout) → `#new-arrivals` 4 cards all badged "New" →
-  `#testimonials` dark band (3 quote figures Marcus/Emily/David with 5
-  star rows + picsum avatars, then 50K+ / 4.9/5 / 15K+ / 98% stats row)
-  → orange `bg-primary-600` App CTA ("Ready to Step Up Your Game?",
-  Get 15% Off + Google Play → `#newsletter`, phone mockup with notch +
-  picsum `treadly-app`) → `#newsletter` gray band ("Join the Treadly
-  Club", email regex validation → `role="alert"` error or
-  `role="status"` "You're in!") → dark footer (brand + blurb + 4
-  inline-SVG socials Facebook/X/Instagram/LinkedIn, Shop/Help/About
-  columns, © 2026 Treadly + Privacy/Terms, Component Dock credit) —
-  orange `@theme` scale `#fff7ed`…`#431407` (600 `#ea580c`, 500
-  `#f97316`) + `@source` lines + `@custom-variant dark`,
-  `--font-display: Outfit` + `--font-sans: Inter` (400–800) via one
-  Google Fonts link, title via `metadata`, `'use client'` on exactly 3
-  components (Navbar, Reveal, Newsletter) — PromoBar, Hero,
-  CategoryGrid, FeaturedProducts, ProductCard, ServiceBar, NewArrivals,
-  Testimonials, AppCta and Footer stay server components; no
-  `next/navigation`/`next/link` (all plain anchors); 19 unique picsum
-  seeds (`treadly-*`); React reference
-  `/root/free-react-templates/apps/treadly`, spec at
-  `openspec/specs/template-treadly/spec.md` with a 10-item "Next.js port
-  deltas" section; the Astro-category Solestyle TEMPLATES.md row flipped
-  `[x]` — the two other Solestyle rows (Ecommerce, Tailwind Css) stay
-  `[ ]` (the React pipeline ported those as `lacecraft`).
+- **Iteration:** 140
+- **Current template:** `gleam` — DONE (Sparkleclean / cleaning services
+  landing: sticky white/95 header (Sparkles tile + "Gleam" → `#home`,
+  5 flat anchors About/Services/Pricing/Blog/Contact, Moon/Sun toggle
+  persisting `gleam-dark` with a `typeof window`-guarded restore +
+  unmount cleanup, "Get Free Quote" pill → `#quote`, hamburger →
+  `#mobile-menu` closing on Escape / link / CTA) → `#home` split hero
+  (pill "Instant Quote", H1 "Professional Cleaning, Guaranteed
+  Spotless", blurb, "Get Free Quote" → `#quote` + `tel:` "Call (555)
+  867-5309", 4-item trust stats dl, right column = the `#quote`
+  "Instant Quote" calculator card: Property Type select, 500–5000 sq ft
+  slider (default 1500), Bedrooms stepper 0–9 (default 3), Frequency
+  toggle One-Time/Weekly/Bi-Weekly/Monthly, estimated price $315
+  default via `propertyFactor × (size × 0.18 + bedrooms × 15) ×
+frequencyFactor`, "Book Now") → 4-item trust row (Fully Insured /
+  Background Checked / Eco-Friendly / Satisfaction Guaranteed) →
+  count-up StatsBand (5000+ / 200+ / 8+ / 100%, IntersectionObserver +
+  rAF + no-observer fallback) → `#services` 6 cards (Regular, Deep,
+  Move-In/Out, Commercial, Post-Construction, Green) → `#pricing`
+  "Choose Your Clean" (frequency toggle + "Showing {frequency}
+  pricing", 4 packages: Basic $99 / Deep $199 "Most Popular" / Move-In
+  /Out $299 / Commercial "Custom", each with feature list + Book/Get
+  Quote button) → BeforeAfter "See the Difference" (2 clip-path
+  comparison sliders — Kitchen Deep Clean, Bathroom Restoration,
+  picsum `gleam-1..4`, "Drag to compare") → `#testimonials` 6 quote
+  figures with initials avatars → teal-900 CTA band ("Ready for a
+  Spotless Space?", 20% first-time discount, Get Free Quote + Call
+  Now) → `#faq` 5 single-open accordions (`aria-expanded` /
+  `aria-controls`, first open) → `#contact` form (6 fields +
+  "Request Cleaning" → `role="status"` confirmation) + 4 info cards +
+  "Interactive map coming soon" → dark gray-950 footer (brand +
+  contact list, Services/Resources/Company columns, © 2026 Gleam +
+  Privacy/Terms/Style Guide, Component Dock credit) + cookie consent
+  (`gleam-cookie-consent`, Decline/Accept All, guarded restore) +
+  back-to-top (> 300px); teal `@theme` scale `#f0fdfa`…`#042f2e`
+  (600 `#0d9488`, 900 `#134e4a`) + `@source` lines +
+  `@custom-variant dark`, Inter (300–800) via one Google Fonts link,
+  title via `metadata`; `'use client'` on exactly 10 components
+  (Reveal, Navbar, QuoteCalculator, Pricing, BeforeAfter, StatsBand,
+  Faq, Contact, CookieConsent, BackToTop); React reference
+  `/root/free-react-templates/apps/gleam`, spec at
+  `openspec/specs/template-gleam/spec.md` with a 10-item "Next.js port
+  deltas" section; the Astro-category Sparkleclean TEMPLATES.md row
+  flipped `[x]` — the two other Sparkleclean rows (Business, Tailwind
+  Css) stay `[ ]` (the React pipeline ported those as `sudsy`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 139):** see below
+- **Last gates (iteration 140):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Sparkleclean → `gleam`) and implement it spec-first,
+  (Swiftmove → `movere`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 140 — `gleam` (2026-12-19), all run for real:
+
+- Claim commit `3c5f7a5` (Astro-category Sparkleclean TEMPLATES.md row
+  flipped `[~]` early; the two other Sparkleclean rows — Business,
+  Tailwind Css — stay `[ ]`: the React pipeline ported those as
+  `sudsy`) — spec first: `openspec/specs/template-gleam/spec.md` —
+  **16 requirements / 24 `#### Scenario:` blocks / 13-item checklist,
+  all checked** (Navbar incl. 5 flat anchors + "Get Free Quote" →
+  `#quote` + dark toggle persisting `gleam-dark` with a `typeof
+window`-guarded restore + unmount cleanup + mobile drawer closing on
+  Escape / link / CTA; Hero incl. accent H1 + 2 CTAs (`tel:`) + 4-item
+  trust stats + embedded calculator; QuoteCalculator incl. property
+  select / 500–5000 slider / bedroom stepper / frequency toggle / $315
+  default formula with $378 / $405 / $236 update scenarios; TrustRow
+  4 items; StatsBand 4 counters with IO+rAF + no-observer fallback;
+  Services 6 cards; Pricing incl. 4 packages with "Most Popular" +
+  frequency toggle `aria-pressed` + "Showing … pricing"; BeforeAfter 2
+  clip-path comparison sliders; Testimonials 6 figures with initials
+  avatars; CtaBand 20% first-time discount + 2 links; FAQ 5 single-open
+  accordions; Contact form → `role="status"` + 4 info cards; Footer
+  columns + copyright + Component Dock attribution; Page chrome incl.
+  skip link → `#main`, landmarks, H2 order, section ids `home,
+services, pricing, testimonials, faq, contact`, cookie consent
+  persistence, back-to-top; Document metadata (`Gleam — Cleaning
+Services` + Inter 300–800 font link); no source-site references)
+  plus a 10-item "Next.js port deltas" section; spec commit `9d388db`
+  (`openspec validate --specs` **140 passed, 0 failed**).
+- Feature commit `f487933` (app + `package-lock.json` + spec prettier
+  format): section-for-section port from the React twin `apps/gleam` —
+  teal `@theme` scale `#f0fdfa`…`#042f2e` (600 `#0d9488`, 900
+  `#134e4a`) + `@source` lines + `@custom-variant dark`, Inter
+  (300–800) via one Google Fonts link, title via `metadata`.
+- Documented deltas (10): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` reads (Navbar
+  `gleam-dark`, CookieConsent `gleam-cookie-consent`) → `typeof
+window` guards (static-export prerender runs in Node);
+  `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (the twin HAS a skip
+  link and `main#main` — both kept 1:1); `index.css` → `globals.css`
+  with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use
+client'` on exactly 10 components (Reveal, Navbar, QuoteCalculator,
+  Pricing, BeforeAfter, StatsBand, Faq, Contact, CookieConsent,
+  BackToTop) — Hero, TrustRow, Services, Testimonials, CtaBand and
+  Footer stay server components (they import the client
+  `Reveal`/`QuoteCalculator`, a legal server→client boundary); no
+  `next/navigation`/`next/link` (all plain anchors incl. `tel:`);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`); `src/test/setup.ts` = jest-dom + the twin's
+  in-memory Storage polyfill; test-only — `Reveal`'s delay asserted on
+  the inline `style.transitionDelay` (`'200ms'`, jsdom normalizes
+  `200ms` → `0.2s`) and `page.test.tsx` clears `localStorage` + the
+  root `.dark` class per render.
+- Bookkeeping: Sparkleclean (Astro) → `[x]`, README **140/2928** (332
+  checked lines / 140 unique — verified programmatically;
+  `Sparkleclean` has a single checked row so it joins no multi-category
+  clause, ported-names + `gleam`, ported-apps + `apps/gleam`
+  (iteration 140)), PIPELINE iteration 140 + this gate record; top
+  backlog → Swiftmove/`movere`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh gleam` → `==> OK: gleam passed
+the per-app gate` (green on run 1, zero fixes): `npx tsc --noEmit` 0
+  · `npx eslint .` 0 · vitest **18 files, 65/65**, coverage **100%**
+  (179/179 stmts, 61/61 branches, 79/79 funcs, 173/173 lines, "No
+  files with missing coverage", 18 files fully covered) · `next build`
+  → `apps/gleam/out/index.html`, `<title>Gleam — Cleaning
+Services</title>`, `Inter:wght@300;400;500;600;700;800` +
+  `display=swap`, provenance grep `colorlib|sparkleclean`
+  (case-insensitive) over `apps/gleam` (src + configs + `out/`) → 0
+  matches, exported CSS carries `0d9488`, `componentdock.com` present
+  in `out/index.html`, exactly 4 unique picsum seeds (`gleam-1..4`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1543 files,
+  3801/3801**, 100% (8899/8899 stmts, 2659/2659 branches, 4830/4830
+  funcs, 8396/8396 lines, "No files with missing coverage") · full
+  build → **140 × Compiled successfully, 140/140 `apps/*/out/index.html`,
+  0 error lines** · `npx openspec validate --specs` **140 passed, 0
+  failed** · prettier clean on README + TEMPLATES + PIPELINE + spec +
+  app.
+
+**Commits pushed**: `3c5f7a5` claim · `9d388db` spec · `f487933` feat:
+port Sparkleclean (gleam) · bookkeeping + this gate record — HEAD ==
+origin/main, tree clean, 0 unpushed.
 
 Iteration 139 — `treadly` (2026-12-19), all run for real:
 
