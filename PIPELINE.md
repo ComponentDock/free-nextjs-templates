@@ -5,70 +5,140 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 131
-- **Current template:** `dealflow` — DONE (Pipelineiq / sales CRM landing:
-  fixed Navbar (Workflow tile + "Dealflow" wordmark → `#home`, 6 anchors
-  Features `#features` / Pricing `#pricing` / Integrations
-  `#integrations` / About `#about` / Blog `#blog` / Contact `#contact`,
-  Moon/Sun dark toggle persisting `dealflow-dark` `'1'`/`'0'` with a
-  `typeof window`-guarded restore + unmount cleanup, "Start Free Trial"
-  pill → `#contact` (lg+), hamburger → `#mobile-menu` closing on link /
-  CTA) → `#home` hero (dark `from-gray-950 via-blue-950/30 to-gray-950`,
-  badge "Trusted by 10,000+ sales teams worldwide", H1 "Close More Deals
-  with AI-Powered CRM" (blue accent span), subcopy, CTAs "Start Free
-  Trial" / "Book a Demo" → `#contact`, 4 stats 10K+ Teams Worldwide /
-  50M+ Deals Tracked / 99.9% Uptime SLA / 4.9/5 User Rating, dashboard
-  mockup: macOS dots + `app.dealflow.app/dashboard` pill + "Revenue
-  Pipeline" $2.4M + "+24% this month" + "Live Demo" badge + 4 flex bar
-  columns Qualified 42 / Proposal 28 / Negotiation 15 / Closed Won $890K
-  - "Revenue Generated") → `#features` "Everything You Need to Sell
-    Smarter" (6 cards: Pipeline Management, Contact Management, Email
-    Automation, Sales Analytics, Team Collaboration, AI Lead Scoring) →
-    `#testimonials` "Trusted by Sales Leaders" (figure/blockquote
-    carousel, 6 quotes Sarah Chen → James Mitchell, prev/next wrapping at
-    both ends, initial avatars) → `#contact` "Talk to Our Sales Team"
-    (eyebrow "Get In Touch", demo request form Full Name / Work Email /
-    Phone / Team Size select 1-5…100+ / message: 3 `role="alert"` errors
-    when required fields are empty → 2 with a bad email → success panel
-    "Thanks, <name>!"; 4 detail cards Phone (555) 234-5678 /
-    sales@dealflow.app / 350 Market Street San Francisco / Office Hours)
-    → `#faq` "Frequently Asked Questions" (6-question accordion,
-    `aria-expanded`/`aria-controls="faq-answer-<i>"`, ChevronDown rotates)
-    → CTA band (id-less, `from-primary-600 to-primary-800`, "Ready to
-    Close More Deals?" + "Start Free Trial" / "Book a Demo" → `#contact`)
-    → footer `bg-gray-900` (Workflow brand → `#home` + blurb, phone +
-    email, Product / Company / Support columns, © 2026 Dealflow + Privacy
-    Policy / Terms of Service / Style Guide, Component Dock credit) +
-    cookie consent banner (Decline / Accept All, region `aria-label="Cookie
-consent"`) + back-to-top round button (appears past `scrollY > 400`) +
-    skip link → `#main`. Blue primary scale `#eff6ff`…`#172554` (500
-    `#3b82f6`, 600 `#2563eb`, 700 `#1d4ed8`) in `@theme`, `@source`
-    lines + `@custom-variant dark`, Inter via one Google Fonts `<link>`,
-    title via `metadata`, `'use client'` on Navbar + Testimonials +
-    Contact + Faq + CookieBanner + BackToTop (the six components with
-    hooks/state/ref callbacks — server components render the rest); no
-    photos in this design (dashboard mockup is divs + Tailwind, no chart
-    library); React reference `/root/free-react-templates/apps/dealflow`,
-    spec at `openspec/specs/template-dealflow/spec.md`, all three
-    `Pipelineiq` `TEMPLATES.md` lines (Astro, Startup, Tailwind Css)
-    flipped `[x]`; deltas: `document.title` effect → `metadata`, the
-    twin's unguarded `window.localStorage` read → `typeof window` guard
-    (static-export prerender runs in Node), `App.tsx`/`main.tsx` →
-    `page.tsx`/`layout.tsx` (+ skip link + `id="main"` moved onto
-    `<main>`), `index.css` → `globals.css` with `@source`, ui package
-    renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`,
-    no `next/navigation`/`next/link` needed — all plain anchors;
-    bookkeeping also backfills the `Neuralflow` multi-category entry that
-    iteration 130 omitted from README (Astro, Startup and Tailwind Css).
+- **Iteration:** 132
+- **Current template:** `zenith` — DONE (Saasify / violet SaaS product
+  landing: sticky translucent Navbar (Rocket tile + "Zenith" wordmark →
+  `#home`, 8 flat anchors Features `#features` / Pricing `#pricing` /
+  Testimonials `#testimonials` / Resources / Documentation / Blog / Help
+  Center / Contact — the source's Resources dropdown flattened for a
+  single-page recreation, Moon/Sun dark toggle persisting `zenith-dark`
+  `'1'`/`'0'` with a `typeof window`-guarded restore + unmount cleanup,
+  "Get Started" fill → `#pricing` (lg+), hamburger → `#mobile-menu`
+  closing on link / CTA) → `#home` hero (`from-primary-50 to-white`
+  violet wash + two `aria-hidden` blur orbs, pulsing-dot pill "New with
+  AI-powered automation", H1 "Build better products," + gradient-clipped
+  "faster than ever" (`.text-gradient` `linear-gradient(90deg, #a78bfa,
+#7c3aed)`), 18px blurb, CTAs "Start free trial" (arrow) / "Watch demo"
+  (play), 4 stats 10k+ Active users / 99.9% Uptime SLA / 50+
+  Integrations / 4.9★ User rating over a `border-t` hairline, dashboard
+  preview `role="img"` "Product dashboard preview" — dark sidebar
+  Overview…Settings + `$24,563` Total Revenue / `1,234` Active Users /
+  `98.5%` Uptime tiles + "Monthly growth" bars) → `#features` "Everything
+  you need to ship faster" (6 cards Workflow Automation, Real-time
+  Collaboration, Advanced Analytics, Enterprise Security, API &
+  Integrations, 24/7 Support) → `#pricing` "Simple, transparent pricing"
+  (`role="switch"` monthly/annual with "Save 20%" chip; Starter $29→$23,
+  Pro $79→$63 marked "Most Popular", Enterprise $199→$159; "Billed
+  monthly" ↔ "Billed annually ($276/$756/$1908 per year)") →
+  `#testimonials` "Loved by teams worldwide" (3 cards, `role="img"` "5
+  out of 5 stars", Sarah Chen / Marcus Johnson / Emily Rodriguez) →
+  `#cta` band (`from-primary-600 to-primary-800` + two `aria-hidden`
+  white orbs, "Ready to transform your workflow?" + "Start free trial" /
+  "Contact sales") → footer `bg-gray-900` (brand + blurb + 3 social
+  tiles Twitter/GitHub/LinkedIn, Product / Company / Legal uppercase
+  columns, "Stay Updated" newsletter → "Thanks for subscribing!", © 2026
+  Zenith + Privacy Policy / Terms of Service, Component Dock credit) +
+  `Reveal` scroll-reveal wrapper (IntersectionObserver, instantly visible
+  when the API is unavailable, `delay` as `transition-delay`) + skip link
+  → `#main`. Violet primary scale `#f5f3ff`…`#2e1065` (600 `#7c3aed`,
+  500 `#8b5cf6`) in `@theme`, `@source` lines + `@custom-variant dark`,
+  `--shadow-soft`/`--shadow-soft-lg`, Inter via one Google Fonts
+  `<link>`, title via `metadata`, `'use client'` on Navbar + Pricing +
+  Footer + Reveal (the four hook-bearing components — Hero, Features,
+  Testimonials and CtaBanner stay server components); no photos in this
+  design (dashboard mockup is divs + Tailwind, no chart library); React
+  reference `/root/free-react-templates/apps/zenith`, spec at
+  `openspec/specs/template-zenith/spec.md`, both `Saasify`
+  `TEMPLATES.md` lines (Astro, Tailwind Css) flipped `[x]`; deltas:
+  `document.title` effect → `metadata`, the twin's unguarded
+  `window.localStorage` read → `typeof window` guard (static-export
+  prerender runs in Node), `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`
+  (+ skip link + `id="main"` moved onto `<main>`), `index.css` →
+  `globals.css` with `@source`, ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`, no
+  `next/navigation`/`next/link` needed — all plain anchors; one
+  test-only adjustment vs the twin: `Reveal`'s delay is asserted on the
+  inline `style.transitionDelay` because jsdom's _computed_ style
+  normalizes `200ms` → `0.2s` (a `toHaveStyle('transition-delay:
+200ms')` port fails on a false mismatch).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 131):** see below
+- **Last gates (iteration 132):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Saasify → `zenith`) and implement it spec-first,
+  (Serenite → `sooth`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 132 — `zenith` (2026-12-19), all run for real:
+
+- Claim commit `4279309` (the Astro `Saasify` line → `[~]` early; both
+  the Astro and the Tailwind Css lines flipped `[x]` at bookkeeping) —
+  spec first: `openspec/specs/template-zenith/spec.md` — **12
+  requirements / 26 `#### Scenario:` blocks / 7-item checklist, all
+  checked** (Navbar incl. 8 flat anchors + sticky `bg-white/80`
+  backdrop-blur + dark toggle with `typeof window` guard / persistence /
+  unmount cleanup / icon swap + mobile menu closing on link or CTA;
+  Hero incl. pill badge + gradient-clipped H1 + 2 CTAs + 4 stats +
+  `role="img"` dashboard preview with $24,563 / 1,234 / 98.5%; Features
+  6 cards + 3-col responsive grid; Pricing 3 tiers + `role="switch"`
+  billing with $23/$63/$159 and the three annual notes + "Most
+  Popular"; Testimonials 3 cards with `role="img"` star rows; CTA band;
+  Footer columns + newsletter in-place confirmation + copyright bar;
+  Reveal fallback / intersect / delay / cleanup; Page composition
+  landmarks + section ids `home, features, pricing, testimonials, cta`
+  - `metadata` title; Component Dock attribution; no source-site
+    references); spec commit `06bb485` (`openspec validate --specs`
+    **132 passed, 0 failed**).
+- Feature commit `a48c70d` (app + `package-lock.json`): section-for-section
+  port from the React twin `apps/zenith` — violet `@theme` scale
+  `#f5f3ff`…`#2e1065` (600 `#7c3aed`, 500 `#8b5cf6`) + `@source` lines
+  - `@custom-variant dark` + `.text-gradient`, `--shadow-soft` /
+    `--shadow-soft-lg`, Inter via one Google Fonts `<link>`, title via
+    `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` read → `typeof window` guard
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx`; `index.css` → `globals.css` with `@source`;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on Navbar + Pricing +
+  Footer + Reveal (the four files with hooks/state/ref callbacks) —
+  Hero, Features, Testimonials and CtaBanner stay server components; no
+  `next/navigation`/`next/link` (all plain anchors); no picsum — this
+  design has no photos. One test-only adjustment vs the twin: `Reveal`'s
+  delay is asserted on the inline `style.transitionDelay` because
+  jsdom's computed style normalizes `200ms` → `0.2s` (the ported
+  `toHaveStyle('transition-delay: 200ms')` fails on a false mismatch).
+- Bookkeeping: both `Saasify` lines (Astro, Tailwind Css) → `[x]`, README
+  **132/2928** (313 checked lines / 132 unique — verified
+  programmatically; also adds the missing `Saasify` entry to the README
+  multi-category enumeration, now 94/94, and appends `zenith` to the
+  ported-names list), PIPELINE iteration 132 + this gate record; top
+  backlog → Serenite/`sooth`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh zenith` → `==> OK: zenith passed
+the per-app gate` (green on run 1 after one test-only fix): `npx tsc
+--noEmit` 0 · `npx eslint .` 0 · vitest **10 files, 37/37**, coverage
+  **100%** (73/73 stmts, 45/45 branches, 39/39 funcs, 71/71 lines, "No
+  files with missing coverage", 10 files fully covered) · `next build`
+  → `apps/zenith/out/index.html`, `<title>Zenith — SaaS Template</title>`,
+  font link `Inter:wght@300;400;500;600;700;800&display=swap`,
+  provenance grep `colorlib|saasify` over `apps/zenith` (src + configs)
+  → 0 matches, exported CSS carries `#7c3aed`, `componentdock.com`
+  present in `out/index.html`.
+- Full repo (HEAD `a48c70d`; the docs bookkeeping was edited while the
+  chain ran and does not affect any gate): `npm run gate` →
+  **GATE_EXIT=0**: tsc 0 ·
+  eslint 0 · `npx vitest run --coverage` → **1415 files, 3415/3415**,
+  100% (7590/7590 stmts, 2143/2143 branches, 4256/4256 funcs, 7182/7182
+  lines, no files missing, 1511 files fully covered) · full `npm run
+build` → **132 × Compiled successfully, 132/132 `apps/*/out/index.html`
+  on disk, 0 error lines** · `npx openspec validate --specs` **132
+  passed, 0 failed** · prettier clean on README + TEMPLATES + spec +
+  `apps/zenith`.
 
 Iteration 131 — `dealflow` (2026-12-19), all run for real:
 
@@ -7685,9 +7755,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Saasify → `zenith`
-2. Serenite → `sooth`
-3. Serenity → `hush`
+1. Serenite → `sooth`
+2. Serenity → `hush`
+3. Shieldguard → `coverly`
 
 ## Open decisions
 

@@ -68,9 +68,9 @@ lives at `/root/free-react-templates/apps/zenith`.
      `role="switch"` monthly/annual toggle with a "Save 20%" chip, three
      tiers (Starter `$29` → `$23`, Pro `$79` → `$63` marked "Most
      Popular", Enterprise `$199` → `$159`), each with description, price
-     + `/month`, billing note ("Billed monthly" ↔ "Billed annually
-     ($276/$756/$1908 per year)"), a check list (6/6/5 items) and a
-     full-width CTA ("Get started" ×2 outline, "Contact sales").
+     - `/month`, billing note ("Billed monthly" ↔ "Billed annually
+       ($276/$756/$1908 per year)"), a check list (6/6/5 items) and a
+       full-width CTA ("Get started" ×2 outline, "Contact sales").
   5. Testimonials (`#testimonials`, `bg-gray-50`) — H2 "Loved by teams
      worldwide" + subtext, three white cards: `role="img"`
      "5 out of 5 stars" row, quote, initial avatar (S/M/E), name and
@@ -442,18 +442,19 @@ credit line, the recreation SHALL credit Component Dock
 ## Verification checklist
 
 - [x] App exists and ships from `apps/zenith` (package
-  `@free-nextjs-templates/zenith`); no deploy target invented — the Next
-  demo URL is an open pipeline decision
+      `@free-nextjs-templates/zenith`); no deploy target invented — the Next
+      demo URL is an open pipeline decision
 - [x] Footer links `https://www.componentdock.com/`
 - [x] No references to the source site (name, domain or URL) in any app
-  file or filename — provenance stays in this spec, `TEMPLATES.md` and
-  the commit text
+      file or filename — provenance stays in this spec, `TEMPLATES.md` and
+      the commit text
 - [x] Requirements describe what the app renders (navbar + dark mode,
-  hero + stats + dashboard, six features, three tiers with billing
-  switch, three testimonials, CTA band, footer + newsletter, reveal,
-  page composition, credit)
+      hero + stats + dashboard, six features, three tiers with billing
+      switch, three testimonials, CTA band, footer + newsletter, reveal,
+      page composition, credit)
 - [x] Spec is the structural twin of the React twin's spec for the same
-  design, with Next.js deltas recorded explicitly
+      design, with Next.js deltas recorded explicitly
 - [x] `openspec validate --specs` passes for `template-zenith`
-- [ ] Typecheck / lint / 100% coverage / build — per-app gate, run by
-  the implementer on any app change
+- [x] Typecheck / lint / 100% coverage / build — per-app gate, run by
+      the implementer on any app change (green: `scripts/verify-app.sh
+zenith`, 2026-12-19)
