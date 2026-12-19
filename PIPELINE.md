@@ -5,81 +5,152 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 133
-- **Current template:** `sooth` — DONE (Serenite / luxury spa & wellness
-  landing: sticky translucent Navbar (Sparkles tile + "Sooth" wordmark →
-  `#home`, 6 flat anchors About / Services `#services` / Specialists
-  `#specialists` / Gallery `#gallery` / Packages `#packages` / Contact
-  `#contact`, Moon/Sun dark toggle persisting `sooth-theme`
-  `'dark'`/`'light'` with a `typeof window`-guarded restore + unmount
-  cleanup + icon swap, "Book Now" fill → `#contact` (sm+), hamburger →
-  mobile menu closing on link / CTA) → `#home` hero (blush
-  `from-primary-50 via-white` wash + rose/gold `aria-hidden` blur orbs,
-  `h-px w-16 bg-accent-400` gold hairline, H1 "Indulge in Pure" +
-  rotating italic gradient phrase `.text-gradient` `linear-gradient(90deg,
-#f43f5e, #f59e0b)` cycling "Peace & Harmony" / "Rest & Renewal" /
-  "Calm & Balance" every 3.5s with cleanup, blurb, CTAs "Book Your
-  Treatment" / "View Services" / "Watch Demo" → YouTube iframe modal
-  (Escape / backdrop / close button), 3-col `divide-x` stats dl 15+ Years
-  of Excellence / 50+ Luxury Treatments / 5-Star Client Rated) → stats
-  band (`border-y`, 4 rAF count-up counters 20K+ Treatments Given / 15+
-  Specialists / 10+ Years Experience / 4.9 Client Rating, final figure
-  derived during render when `requestAnimationFrame` is unavailable) →
-  `#services` "Treatments & Services" 6 cards (Facial $85, Massage $95,
-  Body $120, Hair $65, Nail $45, Wellness $150 — icon, blurb, "from $X",
-  Learn More) → `#specialists` "Our Expert Team" 4 picsum portraits
-  (Isabella Laurent / Marcus Chen / Sofia Ramirez / Amara Johnson) →
-  `#gallery` "A Glimpse of Sooth" 6 captioned picsum photos with hover
-  zoom + lightbox (Escape / backdrop / close) → `#results` "Visible
-  Results" 2 before/after comparison sliders (range input → `clip-path`
-  inset, keyboard accessible) → `#packages` "Signature Packages" 3 cards
-  (Refresher $149 / Indulgence $249 "Most Popular" / Ultimate Retreat
-  $449, rose check lists, Book Package) → `#testimonials` "What Our
-  Clients Say" 6-slide carousel (prev/next round arrows + 6 dot
-  indicators, `role="img"` 5-star rows, wraps both ways) → `#faq` 5
-  accordions (`aria-expanded`, first open) → `#contact` CTA band
-  (`from-primary-600 to-primary-800`, "Give the Gift of Relaxation" +
-  Purchase Gift Card / Book a Visit) → footer `bg-gray-900` (brand +
-  Instagram/Facebook/Pinterest inline SVGs, SERVICES / VISIT US / CONNECT
-  columns, "Stay Updated" newsletter → "Thank you for subscribing!", ©
-  Sooth Spa + Privacy Policy / Terms of Service / Style Guide, Component
-  Dock credit) + `CookieConsent` dialog (Decline / Accept All persisted to
-  `sooth-cookie-consent`, `typeof window`-guarded initial read) +
-  `BackToTop` (appears past `scrollY > 300`, smooth scrollTo) + `Reveal`
-  scroll-reveal (IntersectionObserver, instantly visible when the API is
-  unavailable, `delay` as `transition-delay`) + skip link → `#main`. Rose
-  primary scale `#fff1f2`…`#4c0519` (600 `#e11d48`) + gold accent scale
-  in `@theme`, `@source` lines + `@custom-variant dark`, `--shadow-soft` /
-  `--shadow-soft-lg`, Lora (body) + Playfair Display (headings) via one
-  Google Fonts `<link>`, title via `metadata`, `'use client'` on the 12
-  hook/state components (Navbar, Hero, StatsBand, Gallery, Results,
-  Testimonials, Faq, Footer, CookieConsent, BackToTop, Reveal,
-  VideoModal — Services, Specialists, Packages, ContactCta stay server
-  components); picsum.photos seeded placeholders (`sooth-team-*`,
-  `sooth-gallery-*`, `sooth-before/after-*`); React reference
-  `/root/free-react-templates/apps/sooth`, spec at
-  `openspec/specs/template-sooth/spec.md` with a "Next.js port deltas"
-  section, all three `Serenite` `TEMPLATES.md` lines (Astro, Beauty,
-  Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
-  `metadata`, unguarded `window.localStorage` reads → `typeof window`
-  guards (static-export prerender runs in Node), `App.tsx`/`main.tsx` →
-  `page.tsx`/`layout.tsx` (+ skip link + `id="main"` on `<main>`),
-  `index.css` → `globals.css` with `@source`, ui package renamed
-  `@free-react-templates/ui` → `@free-nextjs-templates/ui`, no
-  `next/navigation`/`next/link` needed — all plain anchors; one
-  test-only adjustment vs the twin: `Reveal`'s delay is asserted on the
-  inline `style.transitionDelay` because jsdom's _computed_ style
-  normalizes `200ms` → `0.2s` (a `toHaveStyle('transition-delay: 200ms')`
-  port fails on a false mismatch).
+- **Iteration:** 134
+- **Current template:** `hush` — DONE (Serenity / contemplative spiritual
+  retreat landing: fixed Navbar (round Mountain mark + serif "Hush" +
+  "A Sanctuary for the Soul" tagline → `#home`, 5 flat anchors Retreats →
+  `#retreats`, Spiritual Direction → `#directors`, Sacred Spaces →
+  `#spaces`, Resources → `#resources` and Connect → `#connect` (the last
+  two targets are dangling in the twin too — ported 1:1), Moon/Sun dark
+  toggle persisting `hush-theme` with a `typeof window`-guarded restore +
+  unmount cleanup + icon swap, "Book a Retreat" pill → `#retreats` (sm+),
+  hamburger → mobile menu closing on link / CTA, header solid
+  `bg-white/95` + shadow past `scrollY > 24`) → `#home` hero (full-bleed
+  picsum `hush-hero/1920/1080` under a black gradient wash, Psalm 46:10
+  quote + attribution, serif H1 "Find Rest for Your Soul", subtext,
+  "Explore Retreats" pill + ArrowRight / "Begin Spiritual Direction"
+  border-2 ghost, "Enter the Stillness" → `#rhythm` scroll cue) →
+  `#rhythm` dark `bg-primary-900` band "A Rhythm of Prayer" (4 glass
+  cards: Lauds 6:30 AM, Midday Prayer 12:00 PM, Vespers 5:30 PM,
+  Compline 8:30 PM — icon + blurb each) → `#about` (4 stat cards 35+
+  Years of Ministry / 12,000+ Retreat Guests / 80 Acres of Silence / 4
+  Daily Prayer Offices + "Our Story" eyebrow + H2 "A Place Set Apart" +
+  two founding paragraphs + picsum `hush-about`) → `#practices`
+  `bg-stone-100` "Ancient Paths to the Present" (6 icon cards: Centering
+  Prayer, Lectio Divina, Walking Meditation, Labyrinth Walk, Examen,
+  Silent Sitting) → `#retreats` "Step Away. Go Deeper." (3 cards: Spring
+  Silence Retreat featured `bg-primary-900` with "Featured" + "4 spots
+  left" badges, April 14–19, 2025 · 5 nights, Sr. Margaret Anne OSB,
+  $795; Introduction to Contemplative Prayer $495; Day of Rest $95 — each
+  with dates, duration, blurb, leader, "/ person" price and "Book This
+  Retreat" → `#connect`) → `#spaces` "80 Acres of Sanctuary" (4 cards:
+  The Chapel, The Labyrinth, Prayer Garden, Forest Trails) → `#directors`
+  "Companions for the Journey" (4 picsum `hush-director-1..4` portraits —
+  Sr. Margaret Anne / Fr. David Brennan / Dr. Sarah Chen / Brother Thomas
+  with role, specialties, availability) → id-less "Transformed by
+  Stillness" (3 quote figures: Michael Torres, Jennifer Walsh, Ruth
+  Alvarado — icon + blockquote + name + context) → id-less closing CTA
+  (picsum `hush-cta/1920/800` under `bg-primary-950/70`, "Begin Your
+  Journey Inward" + "Book a Retreat" / "Contact Us") → footer
+  `bg-stone-900` ("Join Us in Prayer" strip with the four office times,
+  brand + blurb + contact details, EXPERIENCE / EXPLORE / CONNECT columns
+  - Daily Office recap column, scripture bottom bar + © Hush Retreat,
+    Component Dock credit) + `Reveal` scroll-reveal (IntersectionObserver,
+    instantly visible when unavailable, `delay` inline style) + skip link →
+    `#main`. Sage primary `@theme` scale #e3e7e2…#1d211c (600 `#4d5b4a`) +
+    warm stone neutrals (#faf9f7…#594d44) + `--shadow-soft` /
+    `--shadow-soft-lg`, Cormorant Garamond (headings) + Inter (body) via
+    one Google Fonts `<link>`, title via `metadata`, `@custom-variant
+dark`, `'use client'` on exactly 2 components (Navbar, Reveal) — the
+    other 10 sections stay server components; picsum.photos seeded
+    placeholders (`hush-hero`, `hush-about`, `hush-director-1..4`,
+    `hush-cta`); React reference `/root/free-react-templates/apps/hush`,
+    spec at `openspec/specs/template-hush/spec.md` with a "Next.js port
+    deltas" section, all three `Serenity` `TEMPLATES.md` lines (Astro,
+    Tailwind Css, Travel) flipped `[x]`; deltas: `document.title` effect →
+    `metadata`, the twin's unguarded `window.localStorage.getItem` `useState`
+    read → `typeof window` guard (static-export prerender runs in Node),
+    `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (+ skip link +
+    `id="main"`), `index.css` → `globals.css` with `@source`, ui package
+    renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`, no
+    `next/navigation`/`next/link` needed — all plain anchors; `Footer`'s
+    `new Date().getFullYear()` is evaluated at build time inside the static
+    export; one test-only adjustment vs the twin: `Reveal`'s delay is
+    asserted on the inline `style.transitionDelay` because jsdom's
+    computed style normalizes `50ms` → `0.05s`, and the page/layout tests
+    assert the `metadata` title instead of `document.title`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 133):** see below
+- **Last gates (iteration 134):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Serenity → `hush`) and implement it spec-first,
+  (Shieldguard → `coverly`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
+- **Carried:** Next demo deploy target is still an open decision — no
+  deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 134 — `hush` (2026-12-19), all run for real:
+
+- Claim commit `e42de82` (all three `Serenity` TEMPLATES.md lines — Astro,
+  Tailwind Css, Travel — flipped `[~]` early) — spec first:
+  `openspec/specs/template-hush/spec.md` — **14 requirements / 17
+  `#### Scenario:` blocks / 13-item checklist, all checked** (Navbar incl.
+  5 flat anchors + sticky scroll-solid header + dark toggle with
+  `typeof window` guard / persistence / unmount cleanup / icon swap +
+  mobile menu closing on link or CTA; Hero incl. Psalm 46:10 quote +
+  serif H1 + 2 CTAs + "Enter the Stillness" → `#rhythm`; Daily Office 4
+  cards; About 4 stats + founding story + image; Practices 6 cards;
+  Retreats 3 cards incl. featured $795; Sacred Spaces 4 cards; Spiritual
+  Direction 4 director cards; Testimonials 3 quotes; Closing CTA; Footer
+  strip + 3 columns + contact + bottom bar; Page composition with
+  section order + `metadata` title; Component Dock attribution; no
+  source-site references) plus a "Next.js port deltas" section; spec
+  commit `5409173` (`openspec validate --specs` **134 passed, 0
+  failed**).
+- Feature commit `5385a74` (app + `package-lock.json`): section-for-section
+  port from the React twin `apps/hush` — sage `@theme` scale
+  `#e3e7e2`…`#1d211c` (600 `#4d5b4a`) + warm stone neutrals
+  (#faf9f7…#594d44) + `@source` lines + `@custom-variant dark` +
+  `--shadow-soft` / `--shadow-soft-lg`, Cormorant Garamond + Inter via
+  one Google Fonts `<link>`, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage.getItem` `useState` read → `typeof
+window` guard (static-export prerender runs in Node); `App.tsx`/
+  `main.tsx` → `page.tsx`/`layout.tsx` (+ skip link + `id="main"` on
+  `<main>`); `index.css` → `globals.css` with `@source`; ui package
+  renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  `'use client'` on Navbar + Reveal only — Hero, DailyOffice, About,
+  Practices, Retreats, SacredSpaces, Directors, Testimonials, ClosingCta
+  and Footer stay server components; no `next/navigation`/`next/link`
+  (all plain anchors; the twin's dangling `#resources` / `#connect`
+  anchors ported 1:1); picsum seeds kept (`hush-hero`, `hush-about`,
+  `hush-director-1..4`, `hush-cta` — 7 unique). Two test-only
+  adjustments vs the twin: `Reveal`'s delay is asserted on the inline
+  `style.transitionDelay` (jsdom normalizes `50ms` → `0.05s`), and the
+  title is asserted via the `metadata` export instead of
+  `document.title`.
+- Bookkeeping: all three `Serenity` lines (Astro, Tailwind Css, Travel)
+  → `[x]`, README **134/2928** (319 checked lines / 134 unique —
+  verified programmatically; also adds the `Serenity` multi-category
+  clause, now 96, and appends `hush` to the ported-names +
+  iteration-134 list), PIPELINE iteration 134 + this gate record; top
+  backlog → Shieldguard/`coverly`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh hush` → `==> OK: hush passed the
+per-app gate` (green on run 1, zero fixes; re-run green after the
+  prettier format of `page.test.tsx`): `npx tsc --noEmit` 0 · `npx
+eslint .` 0 · vitest **14 files, 35/35**, coverage **100%** (80/80
+  stmts, 49/49 branches, 42/42 funcs, 76/76 lines, "No files with
+  missing coverage", 14 files fully covered) · `next build` →
+  `apps/hush/out/index.html`, `<title>Hush — Retreat Template</title>`,
+  font links `Cormorant+Garamond:` + `Inter:` + `display=swap`,
+  provenance grep `colorlib|serenity` (case-insensitive) over
+  `apps/hush` (src + configs) → 0 files, exported CSS carries `#4d5b4a`
+  / `#2d332c`, `componentdock.com` in `out/index.html`, exactly 7 unique
+  picsum seeds (`hush-hero`, `hush-about`, `hush-director-1..4`,
+  `hush-cta`).
+
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run --coverage` → **1447 files, 3507/3507**, 100%
+  (7865/7865 stmts, 2271/2271 branches, 4385/4385 funcs, 7431/7431 lines,
+  no files missing coverage, 1543 fully covered) · full `npm run build` →
+  **134 × Compiled successfully, 134/134 `apps/*/out/index.html` on
+  disk, 0 error lines** · `npx openspec validate --specs` **134 passed, 0
+  failed** · prettier clean on README + TEMPLATES + PIPELINE + spec.
 
 Iteration 133 — `sooth` (2026-12-19), all run for real:
 
