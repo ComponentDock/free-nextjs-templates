@@ -415,21 +415,22 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] App exists and ships from `apps/sooth` (package
+- [x] App exists and ships from `apps/sooth` (package
       `@free-nextjs-templates/sooth`); no deploy target invented — the Next
       demo URL is an open pipeline decision
-- [ ] Footer links `https://www.componentdock.com/`
-- [ ] No references to the source site (name, domain or URL) in any app
+- [x] Footer links `https://www.componentdock.com/`
+- [x] No references to the source site (name, domain or URL) in any app
       file or filename — provenance stays in this spec, `TEMPLATES.md` and
       the commit text
-- [ ] Requirements describe what the app renders (navbar + dark mode,
+- [x] Requirements describe what the app renders (navbar + dark mode,
       hero + rotating headline + video modal + stats, animated stats band,
       six services, four specialists, gallery + lightbox, before/after
       results, three packages, testimonial carousel, FAQ accordion, CTA
       band, footer + newsletter, cookie consent, back-to-top, reveal, page
       composition, credit)
-- [ ] Spec is the structural twin of the React twin's spec for the same
+- [x] Spec is the structural twin of the React twin's spec for the same
       design, with Next.js deltas recorded explicitly
-- [ ] `openspec validate --specs` passes for `template-sooth`
-- [ ] Typecheck / lint / 100% coverage / build — per-app gate, run by
-      the implementer on any app change (`scripts/verify-app.sh sooth`)
+- [x] `openspec validate --specs` passes for `template-sooth`
+- [x] Typecheck / lint / 100% coverage / build — per-app gate, run by
+      the implementer on any app change (`scripts/verify-app.sh sooth`,
+      green 2026-12-19)

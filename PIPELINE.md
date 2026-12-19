@@ -5,71 +5,148 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 132
-- **Current template:** `zenith` — DONE (Saasify / violet SaaS product
-  landing: sticky translucent Navbar (Rocket tile + "Zenith" wordmark →
-  `#home`, 8 flat anchors Features `#features` / Pricing `#pricing` /
-  Testimonials `#testimonials` / Resources / Documentation / Blog / Help
-  Center / Contact — the source's Resources dropdown flattened for a
-  single-page recreation, Moon/Sun dark toggle persisting `zenith-dark`
-  `'1'`/`'0'` with a `typeof window`-guarded restore + unmount cleanup,
-  "Get Started" fill → `#pricing` (lg+), hamburger → `#mobile-menu`
-  closing on link / CTA) → `#home` hero (`from-primary-50 to-white`
-  violet wash + two `aria-hidden` blur orbs, pulsing-dot pill "New with
-  AI-powered automation", H1 "Build better products," + gradient-clipped
-  "faster than ever" (`.text-gradient` `linear-gradient(90deg, #a78bfa,
-#7c3aed)`), 18px blurb, CTAs "Start free trial" (arrow) / "Watch demo"
-  (play), 4 stats 10k+ Active users / 99.9% Uptime SLA / 50+
-  Integrations / 4.9★ User rating over a `border-t` hairline, dashboard
-  preview `role="img"` "Product dashboard preview" — dark sidebar
-  Overview…Settings + `$24,563` Total Revenue / `1,234` Active Users /
-  `98.5%` Uptime tiles + "Monthly growth" bars) → `#features` "Everything
-  you need to ship faster" (6 cards Workflow Automation, Real-time
-  Collaboration, Advanced Analytics, Enterprise Security, API &
-  Integrations, 24/7 Support) → `#pricing` "Simple, transparent pricing"
-  (`role="switch"` monthly/annual with "Save 20%" chip; Starter $29→$23,
-  Pro $79→$63 marked "Most Popular", Enterprise $199→$159; "Billed
-  monthly" ↔ "Billed annually ($276/$756/$1908 per year)") →
-  `#testimonials` "Loved by teams worldwide" (3 cards, `role="img"` "5
-  out of 5 stars", Sarah Chen / Marcus Johnson / Emily Rodriguez) →
-  `#cta` band (`from-primary-600 to-primary-800` + two `aria-hidden`
-  white orbs, "Ready to transform your workflow?" + "Start free trial" /
-  "Contact sales") → footer `bg-gray-900` (brand + blurb + 3 social
-  tiles Twitter/GitHub/LinkedIn, Product / Company / Legal uppercase
-  columns, "Stay Updated" newsletter → "Thanks for subscribing!", © 2026
-  Zenith + Privacy Policy / Terms of Service, Component Dock credit) +
-  `Reveal` scroll-reveal wrapper (IntersectionObserver, instantly visible
-  when the API is unavailable, `delay` as `transition-delay`) + skip link
-  → `#main`. Violet primary scale `#f5f3ff`…`#2e1065` (600 `#7c3aed`,
-  500 `#8b5cf6`) in `@theme`, `@source` lines + `@custom-variant dark`,
-  `--shadow-soft`/`--shadow-soft-lg`, Inter via one Google Fonts
-  `<link>`, title via `metadata`, `'use client'` on Navbar + Pricing +
-  Footer + Reveal (the four hook-bearing components — Hero, Features,
-  Testimonials and CtaBanner stay server components); no photos in this
-  design (dashboard mockup is divs + Tailwind, no chart library); React
-  reference `/root/free-react-templates/apps/zenith`, spec at
-  `openspec/specs/template-zenith/spec.md`, both `Saasify`
-  `TEMPLATES.md` lines (Astro, Tailwind Css) flipped `[x]`; deltas:
-  `document.title` effect → `metadata`, the twin's unguarded
-  `window.localStorage` read → `typeof window` guard (static-export
-  prerender runs in Node), `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`
-  (+ skip link + `id="main"` moved onto `<main>`), `index.css` →
-  `globals.css` with `@source`, ui package renamed
+- **Iteration:** 133
+- **Current template:** `sooth` — DONE (Serenite / luxury spa & wellness
+  landing: sticky translucent Navbar (Sparkles tile + "Sooth" wordmark →
+  `#home`, 6 flat anchors About / Services `#services` / Specialists
+  `#specialists` / Gallery `#gallery` / Packages `#packages` / Contact
+  `#contact`, Moon/Sun dark toggle persisting `sooth-theme`
+  `'dark'`/`'light'` with a `typeof window`-guarded restore + unmount
+  cleanup + icon swap, "Book Now" fill → `#contact` (sm+), hamburger →
+  mobile menu closing on link / CTA) → `#home` hero (blush
+  `from-primary-50 via-white` wash + rose/gold `aria-hidden` blur orbs,
+  `h-px w-16 bg-accent-400` gold hairline, H1 "Indulge in Pure" +
+  rotating italic gradient phrase `.text-gradient` `linear-gradient(90deg,
+#f43f5e, #f59e0b)` cycling "Peace & Harmony" / "Rest & Renewal" /
+  "Calm & Balance" every 3.5s with cleanup, blurb, CTAs "Book Your
+  Treatment" / "View Services" / "Watch Demo" → YouTube iframe modal
+  (Escape / backdrop / close button), 3-col `divide-x` stats dl 15+ Years
+  of Excellence / 50+ Luxury Treatments / 5-Star Client Rated) → stats
+  band (`border-y`, 4 rAF count-up counters 20K+ Treatments Given / 15+
+  Specialists / 10+ Years Experience / 4.9 Client Rating, final figure
+  derived during render when `requestAnimationFrame` is unavailable) →
+  `#services` "Treatments & Services" 6 cards (Facial $85, Massage $95,
+  Body $120, Hair $65, Nail $45, Wellness $150 — icon, blurb, "from $X",
+  Learn More) → `#specialists` "Our Expert Team" 4 picsum portraits
+  (Isabella Laurent / Marcus Chen / Sofia Ramirez / Amara Johnson) →
+  `#gallery` "A Glimpse of Sooth" 6 captioned picsum photos with hover
+  zoom + lightbox (Escape / backdrop / close) → `#results` "Visible
+  Results" 2 before/after comparison sliders (range input → `clip-path`
+  inset, keyboard accessible) → `#packages` "Signature Packages" 3 cards
+  (Refresher $149 / Indulgence $249 "Most Popular" / Ultimate Retreat
+  $449, rose check lists, Book Package) → `#testimonials` "What Our
+  Clients Say" 6-slide carousel (prev/next round arrows + 6 dot
+  indicators, `role="img"` 5-star rows, wraps both ways) → `#faq` 5
+  accordions (`aria-expanded`, first open) → `#contact` CTA band
+  (`from-primary-600 to-primary-800`, "Give the Gift of Relaxation" +
+  Purchase Gift Card / Book a Visit) → footer `bg-gray-900` (brand +
+  Instagram/Facebook/Pinterest inline SVGs, SERVICES / VISIT US / CONNECT
+  columns, "Stay Updated" newsletter → "Thank you for subscribing!", ©
+  Sooth Spa + Privacy Policy / Terms of Service / Style Guide, Component
+  Dock credit) + `CookieConsent` dialog (Decline / Accept All persisted to
+  `sooth-cookie-consent`, `typeof window`-guarded initial read) +
+  `BackToTop` (appears past `scrollY > 300`, smooth scrollTo) + `Reveal`
+  scroll-reveal (IntersectionObserver, instantly visible when the API is
+  unavailable, `delay` as `transition-delay`) + skip link → `#main`. Rose
+  primary scale `#fff1f2`…`#4c0519` (600 `#e11d48`) + gold accent scale
+  in `@theme`, `@source` lines + `@custom-variant dark`, `--shadow-soft` /
+  `--shadow-soft-lg`, Lora (body) + Playfair Display (headings) via one
+  Google Fonts `<link>`, title via `metadata`, `'use client'` on the 12
+  hook/state components (Navbar, Hero, StatsBand, Gallery, Results,
+  Testimonials, Faq, Footer, CookieConsent, BackToTop, Reveal,
+  VideoModal — Services, Specialists, Packages, ContactCta stay server
+  components); picsum.photos seeded placeholders (`sooth-team-*`,
+  `sooth-gallery-*`, `sooth-before/after-*`); React reference
+  `/root/free-react-templates/apps/sooth`, spec at
+  `openspec/specs/template-sooth/spec.md` with a "Next.js port deltas"
+  section, all three `Serenite` `TEMPLATES.md` lines (Astro, Beauty,
+  Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
+  `metadata`, unguarded `window.localStorage` reads → `typeof window`
+  guards (static-export prerender runs in Node), `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx` (+ skip link + `id="main"` on `<main>`),
+  `index.css` → `globals.css` with `@source`, ui package renamed
   `@free-react-templates/ui` → `@free-nextjs-templates/ui`, no
   `next/navigation`/`next/link` needed — all plain anchors; one
   test-only adjustment vs the twin: `Reveal`'s delay is asserted on the
   inline `style.transitionDelay` because jsdom's _computed_ style
-  normalizes `200ms` → `0.2s` (a `toHaveStyle('transition-delay:
-200ms')` port fails on a false mismatch).
+  normalizes `200ms` → `0.2s` (a `toHaveStyle('transition-delay: 200ms')`
+  port fails on a false mismatch).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 132):** see below
+- **Last gates (iteration 133):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Serenite → `sooth`) and implement it spec-first,
+  (Serenity → `hush`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
 ## Gate results
+
+Iteration 133 — `sooth` (2026-12-19), all run for real:
+
+- Claim commit `00036cd` (all three `Serenite` lines — Astro, Beauty,
+  Tailwind Css — flipped `[~]` early) — spec first:
+  `openspec/specs/template-sooth/spec.md` — **14 requirements / 18
+  `#### Scenario:` blocks / 7-item checklist, all checked** (Navbar incl.
+  6 flat anchors + sticky translucent bar + dark toggle with
+  `typeof window` guard / persistence / unmount cleanup / icon swap +
+  mobile menu closing on link or CTA; Hero incl. gold hairline +
+  rotating gradient phrase (3.5s interval) + 2 CTAs + Watch Demo →
+  YouTube modal + 3-stat dl; animated stats band with rAF count-up +
+  no-rAF fallback; 6 service cards; 4 specialist portraits; gallery +
+  lightbox; 2 before/after range-input sliders; 3 packages with "Most
+  Popular"; 6-slide testimonial carousel with arrows + dots; 5-item FAQ
+  accordion; CTA band; footer columns + newsletter in-place confirmation
+  - credit; cookie consent + back-to-top + reveal; page composition with
+    `metadata` title; Component Dock attribution; no source-site
+    references) plus a "Next.js port deltas" section; spec commit
+    `a02f5b7` (`openspec validate --specs` **133 passed, 0 failed**).
+- Feature commit `d317412` (app + `package-lock.json`): section-for-section
+  port from the React twin `apps/sooth` — rose `@theme` scale
+  `#fff1f2`…`#4c0519` (600 `#e11d48`) + gold accent scale + `@source`
+  lines + `@custom-variant dark` + `.text-gradient`, `--shadow-soft` /
+  `--shadow-soft-lg`, Lora + Playfair Display via one Google Fonts
+  `<link>`, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` reads → `typeof window` guards
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx` (+ skip link + `id="main"` on `<main>`);
+  `index.css` → `globals.css` with `@source`; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use
+client'` on the 12 hook/state components (Navbar, Hero, StatsBand,
+  Gallery, Results, Testimonials, Faq, Footer, CookieConsent, BackToTop,
+  Reveal, VideoModal) — Services, Specialists, Packages and ContactCta
+  stay server components; no `next/navigation`/`next/link` (all plain
+  anchors); picsum.photos seeded placeholders kept. One test-only
+  adjustment vs the twin: `Reveal`'s delay is asserted on the inline
+  `style.transitionDelay` because jsdom's computed style normalizes
+  `200ms` → `0.2s` (the ported `toHaveStyle('transition-delay: 200ms')`
+  fails on a false mismatch).
+- Bookkeeping: all three `Serenite` lines (Astro, Beauty, Tailwind Css)
+  → `[x]`, README **133/2928** (316 checked lines / 133 unique —
+  verified programmatically; also adds the missing `Serenite` entry to
+  the README multi-category enumeration, now 95, and appends `sooth` to
+  the ported-names list), PIPELINE iteration 133 + this gate record; top
+  backlog → Serenity/`hush`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh sooth` → `==> OK: sooth passed
+the per-app gate` (green on run 1, no fixes needed): `npx tsc
+--noEmit` 0 · `npx eslint .` 0 · vitest **18 files, 57/57**, coverage
+  **100%** (195/195 stmts, 79/79 branches, 87/87 funcs, 173/173 lines,
+  "No files with missing coverage", 18 files fully covered) · `next
+build` → `apps/sooth/out/index.html`, `<title>Sooth — Spa Template
+  </title>`, font link `Playfair+Display` + `Lora`, provenance grep
+  `colorlib|serenite` (case-insensitive) over `apps/sooth` (src + configs)
+  → 0 matches, exported CSS carries `#e11d48`, `componentdock.com`
+  present in `out/index.html`.
+- Full repo (working tree incl. this bookkeeping): `npm run gate` →
+  **GATE_EXIT=0**: tsc 0 · eslint 0 · `npx vitest run --coverage` →
+  **1433 files, 3472/3472**, 100% (7785/7785 stmts, 2222/2222 branches,
+  4343/4343 funcs, 7355/7355 lines) · full `npm run build` → **133 ×
+  Compiled successfully, 133/133 `apps/*/out/index.html` on disk, 0 error
+  lines** · `npx openspec validate --specs` **133 passed, 0 failed** ·
+  prettier clean on README + TEMPLATES + PIPELINE + spec.
 
 Iteration 132 — `zenith` (2026-12-19), all run for real:
 
