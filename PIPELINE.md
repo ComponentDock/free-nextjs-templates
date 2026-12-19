@@ -5,81 +5,152 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 134
-- **Current template:** `hush` — DONE (Serenity / contemplative spiritual
-  retreat landing: fixed Navbar (round Mountain mark + serif "Hush" +
-  "A Sanctuary for the Soul" tagline → `#home`, 5 flat anchors Retreats →
-  `#retreats`, Spiritual Direction → `#directors`, Sacred Spaces →
-  `#spaces`, Resources → `#resources` and Connect → `#connect` (the last
-  two targets are dangling in the twin too — ported 1:1), Moon/Sun dark
-  toggle persisting `hush-theme` with a `typeof window`-guarded restore +
-  unmount cleanup + icon swap, "Book a Retreat" pill → `#retreats` (sm+),
-  hamburger → mobile menu closing on link / CTA, header solid
-  `bg-white/95` + shadow past `scrollY > 24`) → `#home` hero (full-bleed
-  picsum `hush-hero/1920/1080` under a black gradient wash, Psalm 46:10
-  quote + attribution, serif H1 "Find Rest for Your Soul", subtext,
-  "Explore Retreats" pill + ArrowRight / "Begin Spiritual Direction"
-  border-2 ghost, "Enter the Stillness" → `#rhythm` scroll cue) →
-  `#rhythm` dark `bg-primary-900` band "A Rhythm of Prayer" (4 glass
-  cards: Lauds 6:30 AM, Midday Prayer 12:00 PM, Vespers 5:30 PM,
-  Compline 8:30 PM — icon + blurb each) → `#about` (4 stat cards 35+
-  Years of Ministry / 12,000+ Retreat Guests / 80 Acres of Silence / 4
-  Daily Prayer Offices + "Our Story" eyebrow + H2 "A Place Set Apart" +
-  two founding paragraphs + picsum `hush-about`) → `#practices`
-  `bg-stone-100` "Ancient Paths to the Present" (6 icon cards: Centering
-  Prayer, Lectio Divina, Walking Meditation, Labyrinth Walk, Examen,
-  Silent Sitting) → `#retreats` "Step Away. Go Deeper." (3 cards: Spring
-  Silence Retreat featured `bg-primary-900` with "Featured" + "4 spots
-  left" badges, April 14–19, 2025 · 5 nights, Sr. Margaret Anne OSB,
-  $795; Introduction to Contemplative Prayer $495; Day of Rest $95 — each
-  with dates, duration, blurb, leader, "/ person" price and "Book This
-  Retreat" → `#connect`) → `#spaces` "80 Acres of Sanctuary" (4 cards:
-  The Chapel, The Labyrinth, Prayer Garden, Forest Trails) → `#directors`
-  "Companions for the Journey" (4 picsum `hush-director-1..4` portraits —
-  Sr. Margaret Anne / Fr. David Brennan / Dr. Sarah Chen / Brother Thomas
-  with role, specialties, availability) → id-less "Transformed by
-  Stillness" (3 quote figures: Michael Torres, Jennifer Walsh, Ruth
-  Alvarado — icon + blockquote + name + context) → id-less closing CTA
-  (picsum `hush-cta/1920/800` under `bg-primary-950/70`, "Begin Your
-  Journey Inward" + "Book a Retreat" / "Contact Us") → footer
-  `bg-stone-900` ("Join Us in Prayer" strip with the four office times,
-  brand + blurb + contact details, EXPERIENCE / EXPLORE / CONNECT columns
-  - Daily Office recap column, scripture bottom bar + © Hush Retreat,
-    Component Dock credit) + `Reveal` scroll-reveal (IntersectionObserver,
-    instantly visible when unavailable, `delay` inline style) + skip link →
-    `#main`. Sage primary `@theme` scale #e3e7e2…#1d211c (600 `#4d5b4a`) +
-    warm stone neutrals (#faf9f7…#594d44) + `--shadow-soft` /
-    `--shadow-soft-lg`, Cormorant Garamond (headings) + Inter (body) via
-    one Google Fonts `<link>`, title via `metadata`, `@custom-variant
-dark`, `'use client'` on exactly 2 components (Navbar, Reveal) — the
-    other 10 sections stay server components; picsum.photos seeded
-    placeholders (`hush-hero`, `hush-about`, `hush-director-1..4`,
-    `hush-cta`); React reference `/root/free-react-templates/apps/hush`,
-    spec at `openspec/specs/template-hush/spec.md` with a "Next.js port
-    deltas" section, all three `Serenity` `TEMPLATES.md` lines (Astro,
-    Tailwind Css, Travel) flipped `[x]`; deltas: `document.title` effect →
-    `metadata`, the twin's unguarded `window.localStorage.getItem` `useState`
-    read → `typeof window` guard (static-export prerender runs in Node),
-    `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (+ skip link +
-    `id="main"`), `index.css` → `globals.css` with `@source`, ui package
-    renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`, no
-    `next/navigation`/`next/link` needed — all plain anchors; `Footer`'s
-    `new Date().getFullYear()` is evaluated at build time inside the static
-    export; one test-only adjustment vs the twin: `Reveal`'s delay is
-    asserted on the inline `style.transitionDelay` because jsdom's
-    computed style normalizes `50ms` → `0.05s`, and the page/layout tests
-    assert the `metadata` title instead of `document.title`.
+- **Iteration:** 135
+- **Current template:** `coverly` — DONE (Shieldguard / insurance company
+  landing: sticky header (rounded `bg-primary-600` Shield tile +
+  "ShieldGuard" → `#home`, 10 flat anchors About → `#home`, Coverage →
+  `#coverage`, Why Us → `#why-us`, Process → `#process`, Testimonials →
+  `#testimonials`, Pricing → `#calculator`, Blog → `#faq`, FAQ → `#faq`,
+  Services → `#coverage`, Contact → `#contact`, Moon/Sun dark toggle
+  persisting `coverly-theme` with a `typeof window`-guarded restore +
+  unmount cleanup + icon swap, "Get a Quote" pill → `#contact` (sm+),
+  hamburger → mobile drawer closing on link / CTA) → `#home` hero
+  (`bg-gradient-to-b from-primary-50 to-white`: "Trusted by 50,000+
+  Families" pill, H1 "Protection You Can <Typewriter>" whose `text-gradient`
+  tail cycles Count On / Depend On / Trust In / Rely On character-by-
+  character, blurb, "Get Free Quote" `rounded-lg` + `shadow-lg
+shadow-primary-600/25` and "Call (555) 567-8901" ghost, 4-stat dl
+  50,000+ / 98% / A+ / 24/7, 3 green trust badges) → aria-label
+  "Key numbers" stats band (4 counters $2.5M+ Claims Paid / 50K+ Active
+  Policies / 99% Claims Approval / 30+ Years Trusted — count up via
+  IntersectionObserver + rAF, instant final value when the observer is
+  unavailable) → `#coverage` (kicker + "Insurance for Every Need" + 6
+  icon cards Auto / Home / Life / Health / Business / Umbrella, each with
+  "Learn More" → `#contact`) → `#why-us` ("Why ShieldGuard" + 4
+  accent-icon cards) → `#process` ("Getting Covered is Easy" + 01/02/03
+  steps) → `#calculator` (GREEN "Savings" kicker, Coverage Type select +
+  Current Monthly Premium number input + Age Range select, invalid →
+  `role="alert"` error, valid → `role="status"` "Estimated Annual Savings
+  / Up to $N/year" (20% of annual premium rounded to $10) + disclaimer) →
+  `#testimonials` (3-of-6 quote carousel, initials avatars, round prev /
+  next wrapping both ways with "N / 4") → `#faq` (6 `h3 > button`
+  accordions `aria-expanded`, first open, single-open, ChevronDown
+  `rotate-180`) → `#contact` (kicker + "Request Your Free Quote", 5-field
+  form with 3 `role="alert"` errors on empty submit → "Request received!"
+  panel greeting by name, Contact Information card (555) 567-8901 /
+  info@shieldguard.com / Mon-Fri 8am-6pm + Sat 9am-1pm + "Licensed in All
+  50 States") → footer `bg-gray-900` (ShieldGuard brand → `#home` +
+  blurb, Coverage / Resources / Company / Contact Us columns, "©
+  {year} ShieldGuard. All rights reserved." + Privacy Policy / Terms of
+  Service / Style Guide → `#home`, Component Dock credit) — blue primary
+  `@theme` scale #eff6ff…#172554 (600 `#2563eb`) + green accent scale
+  #f0fdf4…#052e16 (600 `#16a34a`) + `.text-gradient` + `@source` lines +
+  `@custom-variant dark`, Manrope (`--font-sans`) via one Google Fonts
+  `<link>`, title via `metadata`, `'use client'` on exactly 7 components
+  (Navbar, Typewriter, StatsBand, Calculator, Testimonials, Faq,
+  Contact) — Hero, Coverage, WhyUs, Process and Footer stay server
+  components; no `next/navigation`/`next/link` (all plain anchors); no
+  picsum — this design has no photography (icon/badge-driven, lucide-react
+  icons); React reference `/root/free-react-templates/apps/coverly`, spec
+  at `openspec/specs/template-coverly/spec.md` with a "Next.js port
+  deltas" section, all three `Shieldguard` `TEMPLATES.md` rows (Astro,
+  Finance, Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
+  `metadata`, the twin's unguarded `window.localStorage.getItem`
+  `coverly-theme` `useState` read → `typeof window` guard (static-export
+  prerender runs in Node), `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`
+  (+ skip link + `id="main"`), `index.css` → `globals.css` with `@source`,
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; the brand "ShieldGuard" is the site's own
+  name in the React twin (its spec mandates it) and is ported 1:1 — the
+  only forbidden provenance token is `colorlib` (grep over `apps/coverly`
+  → 0); one test-only addition vs the twin: `beforeEach` clears
+  `localStorage` + the root `.dark` class in the Navbar test for
+  determinism.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 134):** see below
+- **Last gates (iteration 135):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Shieldguard → `coverly`) and implement it spec-first,
+  (Shieldnet → `aegis`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 135 — `coverly` (2026-12-19), all run for real:
+
+- Claim commit `1355cd1` (all three `Shieldguard` TEMPLATES.md lines —
+  Astro, Finance, Tailwind Css — flipped `[~]` early) — spec first:
+  `openspec/specs/template-coverly/spec.md` — **14 requirements / 26
+  `#### Scenario:` blocks / 12-item checklist, all checked** (Navbar incl.
+  10 flat anchors + sticky `bg-white/80` blur bar + dark toggle with
+  `typeof window` guard / persistence / unmount cleanup + mobile drawer
+  closing on link or CTA; Hero incl. badge + `text-gradient` typewriter
+  tail cycling Count On / Depend On / Trust In / Rely On + 2 CTAs + 4
+  stats + 3 trust badges; Stats band incl. 4 counters with the
+  IntersectionObserver/rAF + no-observer fallback; Coverage 6 cards; Why
+  Us 4 cards; Process 3 steps; Calculator incl. green kicker + validation
+  alert + `role="status"` estimate; Testimonials incl. 3-of-6 carousel
+  wrapping both ways; FAQ 6 single-open accordions; Contact incl. 5-field
+  form + 3 alert errors + success panel + info card; Footer columns +
+  copyright + legal; Page composition incl. section ids `home, null,
+coverage, why-us, process, calculator, testimonials, faq, contact` +
+  `metadata` title; Component Dock attribution; no source-site
+  references) plus a "Next.js port deltas" section; spec commit
+  `a74147c` (`openspec validate --specs` **135 passed, 0 failed**).
+- Feature commit `0c8f057` (app + `package-lock.json`): section-for-
+  section port from the React twin `apps/coverly` — blue `@theme` scale
+  `#eff6ff`…`#172554` (600 `#2563eb`) + green accent scale
+  `#f0fdf4`…`#052e16` (600 `#16a34a`) + `.text-gradient` + `@source`
+  lines + `@custom-variant dark`, Manrope via one Google Fonts `<link>`,
+  title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage.getItem('coverly-theme')` `useState`
+  read → `typeof window` guard (static-export prerender runs in Node);
+  `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx` (+ skip link +
+  `id="main"`); `index.css` → `globals.css` with `@source`; ui package
+  renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  `'use client'` on 7 components (Navbar, Typewriter, StatsBand,
+  Calculator, Testimonials, Faq, Contact) — Hero, Coverage, WhyUs,
+  Process and Footer stay server components; no `next/navigation`/
+  `next/link` (all plain anchors); no picsum seeds — this design has no
+  photography (icon/badge-driven, lucide-react icons). Provenance note:
+  the brand "ShieldGuard" is the site's own name in the React twin (its
+  spec mandates it) and is ported 1:1 — the forbidden token is
+  `colorlib` only (grep over `apps/coverly` → 0). One test-only addition
+  vs the twin: the Navbar test clears `localStorage` + the root `.dark`
+  class in `beforeEach` for determinism.
+- Bookkeeping: all three `Shieldguard` lines (Astro, Finance, Tailwind
+  Css) → `[x]`, README **135/2928** (322 checked lines / 135 unique /
+  97 multi-category names — verified programmatically: `Shieldguard`
+  clause = Astro, Finance + Tailwind Css, app-name list + `coverly`,
+  ported-apps list + `apps/coverly`), PIPELINE iteration 135 + this gate
+  record; top backlog → Shieldnet/`aegis`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh coverly` → `==> OK: coverly passed
+the per-app gate` (run 1 failed typecheck on a misplaced `beforeEach`
+  import in `Navbar.test.tsx` — fixed at the root cause; run 2 green, and
+  re-run green at the final tree after the prettier format): `npx tsc
+--noEmit` 0 · `npx eslint .` 0 · vitest **14 files, 39/39**, coverage
+  **100%** (184/184 stmts, 73/73 branches, 75/75 funcs, 166/166 lines,
+  "No files with missing coverage", 14 files fully covered) · `next
+build` → `apps/coverly/out/index.html`, `<title>Coverly — Insurance
+Template</title>` + `metadata` description, font link `Manrope:` +
+  `display=swap`, provenance grep `colorlib` (case-insensitive) over
+  `apps/coverly` (src + configs + `out/index.html`) → 0 matches,
+  exported CSS carries `#2563eb`, `componentdock.com` present in
+  `out/index.html`, no picsum seeds (icon-driven design).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run --coverage` → **1461 files, 3546/3546**, 100%
+  (8049/8049 stmts, 2344/2344 branches, 4460/4460 funcs, 7597/7597
+  lines, no files missing coverage, 1557 fully covered, 1 empty skipped)
+  · full `npm run build` → **135 × Compiled successfully, 135/135
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **135 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec.
 
 Iteration 134 — `hush` (2026-12-19), all run for real:
 
