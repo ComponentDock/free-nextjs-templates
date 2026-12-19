@@ -564,6 +564,12 @@ reference; the following conversions are the only permitted deviations:
 10. `src/test/setup.ts` is jest-dom plus the twin's in-memory Storage
     polyfill (jsdom 30 removed `localStorage`, which the persistence and
     cookie tests exercise).
+11. Test-only: `Reveal`'s delay is asserted on the inline
+    `style.transitionDelay` (`'200ms'`) because jsdom's computed style
+    normalizes `200ms` → `0.2s` (the ported `toHaveStyle` fails on a
+    false mismatch), and `Newsletter`'s test email is
+    `reader@example.com` (provenance: the twin's example domain carried
+    the source template's name).
 
 ## Verification checklist
 
