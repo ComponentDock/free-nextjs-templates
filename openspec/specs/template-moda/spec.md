@@ -573,24 +573,24 @@ reference; the following conversions are the only permitted deviations:
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh moda` (typecheck + lint + vitest 100%
+- [x] `bash scripts/verify-app.sh moda` (typecheck + lint + vitest 100%
       coverage + static-export build) passes
-- [ ] Sections render in the exact order: Announcement → Header → Hero →
+- [x] Sections render in the exact order: Announcement → Header → Hero →
       Trust bar → Featured Products → Shop by Category → New Arrivals →
       Season Sale → Testimonials → Newsletter → Footer (then
       CookieBanner + BackToTop)
-- [ ] Design tokens match the reference: fuchsia `#C026D3` primary,
+- [x] Design tokens match the reference: fuchsia `#C026D3` primary,
       orange `#F97316` accent, gray scale, Outfit + Inter via one Google
       Fonts link, `rounded-lg` CTAs, `aspect-[3/4]` product images
-- [ ] Countdown ticks down client-side; newsletter forms validate email
+- [x] Countdown ticks down client-side; newsletter forms validate email
       with inline error/success states; dark mode persists via
       `localStorage`
-- [ ] Images are picsum placeholders (never copied assets); logo
+- [x] Images are picsum placeholders (never copied assets); logo
       recreated as text; icons from lucide-react; payment chips as text
       chips, no new dependencies
-- [ ] `apps/moda` package registered in `package-lock.json`
+- [x] `apps/moda` package registered in `package-lock.json`
       (`grep -c "free-nextjs-templates/moda" package-lock.json`)
-- [ ] TEMPLATES.md Shopper items (Astro, Ecommerce, Tailwind Css)
+- [x] TEMPLATES.md Shopper items (Astro, Ecommerce, Tailwind Css)
       flipped to `[x]`
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/

@@ -5,73 +5,143 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 136
-- **Current template:** `aegis` — DONE (Shieldnet / cybersecurity threat
-  protection landing: sticky blur header (rose `ShieldCheck` tile +
-  "Aegis" → `#home`, 5 flat anchors Solutions → `#solutions`, Pricing →
-  `#contact`, About → `#home`, Blog → `#faq`, Contact → `#contact`,
-  Moon/Sun dark toggle persisting `aegis-theme` with a `typeof
-window`-guarded restore + unmount cleanup, "Get Protected" pill →
-  `#contact` (sm+), hamburger → mobile drawer closing on link / CTA) →
-  `#home` hero (`from-gray-50 via-primary-50/40 to-white`: "Trusted by
-  2,000+ Security Teams Worldwide" badge, H1 "Stop Threats Before They
-  <Typewriter>" cycling Strike / Spread / Escalate / Damage, blurb,
-  "Start Free Trial" + "Watch Demo", 4-stat dl 10M+ / 500B+ / 0.001% /
-  24/7, dark "Threat Dashboard" DOM mockup — green "All Systems
-  Protected" header, tiles Threats Blocked 2,847 ↑12% / Active Endpoints
-  14,329 / Risk Score Low 12-100, Recent Detections feed ×3 with
-  Critical / Medium / Resolved) → aria-label "Key numbers" stats band (4
-  counters Endpoints Protected 10M+ / Events Analyzed Daily 500B+ / False
-  Positive Rate 0.001% / SOC Coverage 24-7 — IntersectionObserver + rAF,
-  instant final value when the observer is unavailable) → `#solutions`
-  "Complete Cyber Defense" (kicker + blurb + 6 icon cards Endpoint
-  Detection & Response / Cloud Security / Identity Protection / Threat
-  Intelligence / Vulnerability Management / Incident Response) →
-  `#testimonials` "Trusted by Security Leaders" (6 quotes 3-per-page,
-  4 dots, prev/next wrapping both ways, initials avatars + 5-star rows) →
-  `#contact` "Talk to a Security Expert" (5-field form, 3 `role="alert"`
-  errors → "Message sent!" panel greeting by name; Contact Information
-  card (555) 567-8901 / security@aegis.io / 1200 Cyber Defense Blvd +
-  office hours Mon-Fri / Sat / Sun Closed + OpenStreetMap iframe) →
-  `#faq` (5 `h3 > button` single-open accordions, first open, ChevronDown
-  `rotate-180`) → `bg-gradient-to-br from-primary-600 to-primary-800`
-  CTA ("Ready to Secure Your Organization?" + Start Free Trial / Talk to
-  Expert) → footer `bg-gray-900` (brand + blurb + 3 inline-SVG socials
-  Twitter / LinkedIn / GitHub via `BrandIcon`, Solutions / Resources /
-  Company columns, contact block, "© {year} Aegis." + Privacy Policy /
-  Terms of Service / Style Guide, Component Dock credit) + CookieBanner
-  (Decline / Accept All persisting `aegis-cookie-consent`) + BackToTop
-  (scroll > 400, smooth scrollTo) — rose primary scale `#fff1f2`…
-  `#4c0519` (600 `#e11d48`) in `@theme` + `@source` lines +
-  `@custom-variant dark`, Inter (`--font-sans`, 300–800) via one Google
-  Fonts `<link>`, title via `metadata`, `'use client'` on exactly 8
-  components (Navbar, Typewriter, StatsBand, Testimonials, Contact, Faq,
-  CookieBanner, BackToTop) — Hero, Defense, Cta, Footer and BrandIcon
+- **Iteration:** 137
+- **Current template:** `moda` — DONE (Shopper / fashion e-commerce landing:
+  announcement bar ("Free shipping on orders over $100 | Use code **LUXE20**
+  for 20% off") → sticky white header (fuchsia `ShoppingBag` tile + "Moda" →
+  `#home`, 5 flat anchors Shop → `#featured`, Categories → `#categories`,
+  New Arrivals → `#new-arrivals`, Sale → `#sale`, About → `#about`, icon
+  cluster Search / Moon-Sun dark toggle persisting `moda-dark` with a
+  `typeof window`-guarded restore + unmount cleanup / Account / Cart badge
+  "2", hamburger → mobile drawer `#mobile-menu` closing on Escape, link or
+  CTA) → `#home` hero (picsum `moda-hero/1920/1080` + left-to-right
+  gray-900 gradient, "Spring/Summer 2032 Collection" pill, H1 "Elevate
+  Your **Everyday** Style" with the word in `text-primary-400`, primary
+  "Shop Collection" + glass "Browse Categories" CTAs, 3 stats 50K+ / 4.9 /
+  500+, 2 floating trust chips Free Shipping + Secure Checkout, bottom
+  Scroll indicator) → trust bar (4 icon features Free Shipping / Secure
+  Payment / Easy Returns / 24-7 Support) → `#featured` "Featured
+  Products" (8 portrait `aspect-[3/4]` cards: badge New / Bestseller /
+  discount, star rating, strikethrough old price, 3 swatch dots, hover
+  Add to Cart) → `#categories` (6 image cards 124 / 86 / 52 / 38 / 64 /
+  28 + Shop Now) → `#new-arrivals` ("Just Dropped", 4 cards + New
+  badges) → `#sale` Season Sale fuchsia gradient (live `#sale-countdown`
+  4 boxes ticking from 02:14:36:48, "Shop All Sale", 4 cards -25% /
+  -18% / -17% / -19%) → `#about` testimonials (3 quotes, 5-star rows,
+  Verified badges, Trustpilot / SSL Secured / Verified Reviews trust
+  row) → dark newsletter ("Get 20% Off Your First Order", email
+  validation → role=status success, 4-feature row) → footer (mini
+  newsletter validation, brand + Shop / Help / About columns, "© 2026
+  Moda. All rights reserved." + Privacy / Terms + VISA / AMEX /
+  Mastercard chips, Component Dock credit) + CookieBanner
+  (`moda-cookie-consent`) + BackToTop (scroll > 400) — fuchsia primary
+  scale `#fdf4ff`…`#4a044e` (600 `#c026d3`) + orange accent scale
+  (`#f97316`) in `@theme` + `@source` lines + `@custom-variant dark`,
+  Outfit + Inter via one Google Fonts `<link>`, title via `metadata`,
+  `'use client'` on exactly 7 components (Navbar, Reveal, SeasonSale,
+  Newsletter, Footer, CookieBanner, BackToTop) — AnnouncementBar, Hero,
+  TrustBar, FeaturedProducts, Categories, NewArrivals and Testimonials
   stay server components; no `next/navigation`/`next/link` (all plain
-  anchors); no picsum — this design has no photography (icon/DOM-driven,
-  lucide-react icons); React reference
-  `/root/free-react-templates/apps/aegis`, spec at
-  `openspec/specs/template-aegis/spec.md` with a "Next.js port deltas"
-  section (10 deltas), all three `Shieldnet` TEMPLATES.md rows (Astro,
-  Business, Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
-  `metadata`, the twin's unguarded `window.localStorage` `useState` reads
-  (Navbar `aegis-theme`, CookieBanner `aegis-cookie-consent`) → `typeof
-window` guards (static-export prerender runs in Node), `App.tsx`/
-  `main.tsx` → `page.tsx`/`layout.tsx` (+ skip link + `id="main"`),
-  `index.css` → `globals.css` with `@source`, ui package renamed
-  `@free-react-templates/ui` → `@free-nextjs-templates/ui`, `App.test.tsx`
-  → `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`).
+  anchors); 22 unique picsum seeds (`moda-hero`, `moda-2..13`,
+  `moda-cat-1..6`, `moda-t-*`); React reference
+  `/root/free-react-templates/apps/moda`, spec at
+  `openspec/specs/template-moda/spec.md` with an 11-item "Next.js port
+  deltas" section, all three `Shopper` TEMPLATES.md rows (Astro,
+  Ecommerce, Tailwind Css) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 136):** see below
+- **Last gates (iteration 137):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Shopper → `moda`) and implement it spec-first,
+  (Solarshift → `helios`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 137 — `moda` (2026-12-19), all run for real:
+
+- Claim commit `53a786c` (all three `Shopper` TEMPLATES.md rows — Astro,
+  Ecommerce, Tailwind Css — flipped `[~]` early) — spec first:
+  `openspec/specs/template-moda/spec.md` — **14 requirements / 28
+  `#### Scenario:` blocks / 9-item checklist, all checked** (Announcement
+  bar incl. LUXE20 promo; Header incl. brand + 5 flat anchors + icon
+  cluster + sticky bar + mobile drawer with `aria-expanded` / Escape /
+  link close + dark toggle persisting `moda-dark` with a `typeof
+window` guard + unmount cleanup; Hero incl. pill badge + accent word +
+  2 CTAs + 3 stats + 2 trust chips + Scroll indicator; Trust bar 4
+  features; Featured products incl. 8 cards with badges / ratings /
+  strikethrough prices / 24 swatches / Add to Cart; Categories 6 cards;
+  New arrivals 4 cards; Season sale incl. gradient + ticking countdown
+  (all-`00` after the deadline) + 4 discounted cards; Testimonials 3
+  quotes + trust row; Newsletter incl. validation → success + 4
+  features; Footer incl. mini-newsletter validation + 3 columns +
+  copyright + payment chips; Page extras incl. skip link, back-to-top,
+  cookie consent persistence, scroll reveal, landmarks + section order +
+  `metadata` title; Component Dock attribution; no source-site
+  references) plus an 11-item "Next.js port deltas" section; spec commit
+  `64fff69` (`openspec validate --specs` **137 passed, 0 failed**).
+- Feature commit `7144c8c` (app + `package-lock.json`): section-for-
+  section port from the React twin `apps/moda` — fuchsia `@theme` scale
+  `#fdf4ff`…`#4a044e` (600 `#c026d3`) + orange accent scale
+  (`#f97316`) + `@source` lines + `@custom-variant dark`, Outfit + Inter
+  via one Google Fonts `<link>`, title via `metadata`.
+- Documented deltas (11): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` reads (Navbar
+  `moda-dark`, CookieBanner `moda-cookie-consent`) → `typeof window`
+  guards (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx` (+ skip link + `id="main"`); `index.css` →
+  `globals.css` with `@source`; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use
+client'` on exactly 7 components (Navbar, Reveal, SeasonSale,
+  Newsletter, Footer, CookieBanner, BackToTop) — AnnouncementBar, Hero,
+  TrustBar, FeaturedProducts, Categories, NewArrivals and Testimonials
+  stay server components (they import the client `Reveal`, a legal
+  server→client boundary); no `next/navigation`/`next/link` (all plain
+  anchors); `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title
+  asserted via `metadata`); test-only — `Reveal`'s delay asserted on the
+  inline `style.transitionDelay` (jsdom normalizes `200ms` → `0.2s`) and
+  the Newsletter test email is `reader@example.com` (the twin's example
+  domain carried the source template's name — provenance); `src/test/
+setup.ts` = jest-dom + the in-memory Storage polyfill.
+- Bookkeeping: all three `Shopper` lines (Astro, Ecommerce, Tailwind
+  Css) → `[x]`, README **137/2928** (328 checked lines / 137 unique /
+  99 multi-category names — verified programmatically: `Shopper` clause
+  = Astro, Ecommerce + Tailwind Css, ported-names + `moda`,
+  ported-apps + `apps/moda` (iteration 137)), PIPELINE iteration 137 +
+  this gate record; top backlog → Solarshift/`helios`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh moda` → `==> OK: moda passed the
+per-app gate` (run 1 failed eslint on two unused `_element` params in
+  `Reveal.test.tsx` and run 2 failed the Reveal delay assertion on
+  jsdom's `200ms` → `0.2s` normalization — both fixed at the root cause,
+  run 3 green; re-run green at the final tree after the prettier format
+  of `page.test.tsx`): `npx tsc --noEmit` 0 · `npx eslint .` 0 ·
+  vitest **16 files, 57/57**, coverage **100%** (160/160 stmts, 58/58
+  branches, 66/66 funcs, 152/152 lines, "No files with missing
+  coverage", 16 files fully covered) · `next build` →
+  `apps/moda/out/index.html`, `<title>Moda — Fashion &amp; Lifestyle
+  </title>`, font link `Outfit:wght@400;500;600;700` + `Inter:` +
+  `display=swap`, provenance grep `colorlib|shopper` (case-insensitive)
+  over `apps/moda` (src + configs + `out/index.html`) → 0 matches,
+  exported CSS carries `c026d3`/`f97316`, `componentdock.com` present
+  in `out/index.html`, exactly 22 unique picsum seeds (`moda-hero`,
+  `moda-2..13`, `moda-cat-1..6`, `moda-t-*`), no bad filenames.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run --coverage` → **1492 files, 3645/3645**, 100%
+  (8401/8401 stmts, 2476/2476 branches, 4609/4609 funcs, 7921/7921
+  lines, "No files with missing coverage", 1588 fully covered) · full
+  build → **137 × Compiled successfully, 137/137
+  `apps/*/out/index.html` rebuilt (mtime < 40 min), 0 error lines** ·
+  `npx openspec validate --specs` **137 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE + spec + app.
+
+**Commits pushed**: `53a786c` claim · `64fff69` spec · `7144c8c` feat:
+port Shopper (moda) · bookkeeping + this gate record — HEAD ==
+origin/main.
 
 Iteration 136 — `aegis` (2026-12-19), all run for real:
 
