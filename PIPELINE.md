@@ -5,78 +5,151 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 135
-- **Current template:** `coverly` — DONE (Shieldguard / insurance company
-  landing: sticky header (rounded `bg-primary-600` Shield tile +
-  "ShieldGuard" → `#home`, 10 flat anchors About → `#home`, Coverage →
-  `#coverage`, Why Us → `#why-us`, Process → `#process`, Testimonials →
-  `#testimonials`, Pricing → `#calculator`, Blog → `#faq`, FAQ → `#faq`,
-  Services → `#coverage`, Contact → `#contact`, Moon/Sun dark toggle
-  persisting `coverly-theme` with a `typeof window`-guarded restore +
-  unmount cleanup + icon swap, "Get a Quote" pill → `#contact` (sm+),
-  hamburger → mobile drawer closing on link / CTA) → `#home` hero
-  (`bg-gradient-to-b from-primary-50 to-white`: "Trusted by 50,000+
-  Families" pill, H1 "Protection You Can <Typewriter>" whose `text-gradient`
-  tail cycles Count On / Depend On / Trust In / Rely On character-by-
-  character, blurb, "Get Free Quote" `rounded-lg` + `shadow-lg
-shadow-primary-600/25` and "Call (555) 567-8901" ghost, 4-stat dl
-  50,000+ / 98% / A+ / 24/7, 3 green trust badges) → aria-label
-  "Key numbers" stats band (4 counters $2.5M+ Claims Paid / 50K+ Active
-  Policies / 99% Claims Approval / 30+ Years Trusted — count up via
-  IntersectionObserver + rAF, instant final value when the observer is
-  unavailable) → `#coverage` (kicker + "Insurance for Every Need" + 6
-  icon cards Auto / Home / Life / Health / Business / Umbrella, each with
-  "Learn More" → `#contact`) → `#why-us` ("Why ShieldGuard" + 4
-  accent-icon cards) → `#process` ("Getting Covered is Easy" + 01/02/03
-  steps) → `#calculator` (GREEN "Savings" kicker, Coverage Type select +
-  Current Monthly Premium number input + Age Range select, invalid →
-  `role="alert"` error, valid → `role="status"` "Estimated Annual Savings
-  / Up to $N/year" (20% of annual premium rounded to $10) + disclaimer) →
-  `#testimonials` (3-of-6 quote carousel, initials avatars, round prev /
-  next wrapping both ways with "N / 4") → `#faq` (6 `h3 > button`
-  accordions `aria-expanded`, first open, single-open, ChevronDown
-  `rotate-180`) → `#contact` (kicker + "Request Your Free Quote", 5-field
-  form with 3 `role="alert"` errors on empty submit → "Request received!"
-  panel greeting by name, Contact Information card (555) 567-8901 /
-  info@shieldguard.com / Mon-Fri 8am-6pm + Sat 9am-1pm + "Licensed in All
-  50 States") → footer `bg-gray-900` (ShieldGuard brand → `#home` +
-  blurb, Coverage / Resources / Company / Contact Us columns, "©
-  {year} ShieldGuard. All rights reserved." + Privacy Policy / Terms of
-  Service / Style Guide → `#home`, Component Dock credit) — blue primary
-  `@theme` scale #eff6ff…#172554 (600 `#2563eb`) + green accent scale
-  #f0fdf4…#052e16 (600 `#16a34a`) + `.text-gradient` + `@source` lines +
-  `@custom-variant dark`, Manrope (`--font-sans`) via one Google Fonts
-  `<link>`, title via `metadata`, `'use client'` on exactly 7 components
-  (Navbar, Typewriter, StatsBand, Calculator, Testimonials, Faq,
-  Contact) — Hero, Coverage, WhyUs, Process and Footer stay server
-  components; no `next/navigation`/`next/link` (all plain anchors); no
-  picsum — this design has no photography (icon/badge-driven, lucide-react
-  icons); React reference `/root/free-react-templates/apps/coverly`, spec
-  at `openspec/specs/template-coverly/spec.md` with a "Next.js port
-  deltas" section, all three `Shieldguard` `TEMPLATES.md` rows (Astro,
-  Finance, Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
-  `metadata`, the twin's unguarded `window.localStorage.getItem`
-  `coverly-theme` `useState` read → `typeof window` guard (static-export
-  prerender runs in Node), `App.tsx`/`main.tsx` → `page.tsx`/`layout.tsx`
-  (+ skip link + `id="main"`), `index.css` → `globals.css` with `@source`,
-  ui package renamed `@free-react-templates/ui` →
-  `@free-nextjs-templates/ui`; the brand "ShieldGuard" is the site's own
-  name in the React twin (its spec mandates it) and is ported 1:1 — the
-  only forbidden provenance token is `colorlib` (grep over `apps/coverly`
-  → 0); one test-only addition vs the twin: `beforeEach` clears
-  `localStorage` + the root `.dark` class in the Navbar test for
-  determinism.
+- **Iteration:** 136
+- **Current template:** `aegis` — DONE (Shieldnet / cybersecurity threat
+  protection landing: sticky blur header (rose `ShieldCheck` tile +
+  "Aegis" → `#home`, 5 flat anchors Solutions → `#solutions`, Pricing →
+  `#contact`, About → `#home`, Blog → `#faq`, Contact → `#contact`,
+  Moon/Sun dark toggle persisting `aegis-theme` with a `typeof
+  window`-guarded restore + unmount cleanup, "Get Protected" pill →
+  `#contact` (sm+), hamburger → mobile drawer closing on link / CTA) →
+  `#home` hero (`from-gray-50 via-primary-50/40 to-white`: "Trusted by
+  2,000+ Security Teams Worldwide" badge, H1 "Stop Threats Before They
+  <Typewriter>" cycling Strike / Spread / Escalate / Damage, blurb,
+  "Start Free Trial" + "Watch Demo", 4-stat dl 10M+ / 500B+ / 0.001% /
+  24/7, dark "Threat Dashboard" DOM mockup — green "All Systems
+  Protected" header, tiles Threats Blocked 2,847 ↑12% / Active Endpoints
+  14,329 / Risk Score Low 12-100, Recent Detections feed ×3 with
+  Critical / Medium / Resolved) → aria-label "Key numbers" stats band (4
+  counters Endpoints Protected 10M+ / Events Analyzed Daily 500B+ / False
+  Positive Rate 0.001% / SOC Coverage 24-7 — IntersectionObserver + rAF,
+  instant final value when the observer is unavailable) → `#solutions`
+  "Complete Cyber Defense" (kicker + blurb + 6 icon cards Endpoint
+  Detection & Response / Cloud Security / Identity Protection / Threat
+  Intelligence / Vulnerability Management / Incident Response) →
+  `#testimonials` "Trusted by Security Leaders" (6 quotes 3-per-page,
+  4 dots, prev/next wrapping both ways, initials avatars + 5-star rows) →
+  `#contact` "Talk to a Security Expert" (5-field form, 3 `role="alert"`
+  errors → "Message sent!" panel greeting by name; Contact Information
+  card (555) 567-8901 / security@aegis.io / 1200 Cyber Defense Blvd +
+  office hours Mon-Fri / Sat / Sun Closed + OpenStreetMap iframe) →
+  `#faq` (5 `h3 > button` single-open accordions, first open, ChevronDown
+  `rotate-180`) → `bg-gradient-to-br from-primary-600 to-primary-800`
+  CTA ("Ready to Secure Your Organization?" + Start Free Trial / Talk to
+  Expert) → footer `bg-gray-900` (brand + blurb + 3 inline-SVG socials
+  Twitter / LinkedIn / GitHub via `BrandIcon`, Solutions / Resources /
+  Company columns, contact block, "© {year} Aegis." + Privacy Policy /
+  Terms of Service / Style Guide, Component Dock credit) + CookieBanner
+  (Decline / Accept All persisting `aegis-cookie-consent`) + BackToTop
+  (scroll > 400, smooth scrollTo) — rose primary scale `#fff1f2`…
+  `#4c0519` (600 `#e11d48`) in `@theme` + `@source` lines +
+  `@custom-variant dark`, Inter (`--font-sans`, 300–800) via one Google
+  Fonts `<link>`, title via `metadata`, `'use client'` on exactly 8
+  components (Navbar, Typewriter, StatsBand, Testimonials, Contact, Faq,
+  CookieBanner, BackToTop) — Hero, Defense, Cta, Footer and BrandIcon
+  stay server components; no `next/navigation`/`next/link` (all plain
+  anchors); no picsum — this design has no photography (icon/DOM-driven,
+  lucide-react icons); React reference
+  `/root/free-react-templates/apps/aegis`, spec at
+  `openspec/specs/template-aegis/spec.md` with a "Next.js port deltas"
+  section (10 deltas), all three `Shieldnet` TEMPLATES.md rows (Astro,
+  Business, Tailwind Css) flipped `[x]`; deltas: `document.title` effect →
+  `metadata`, the twin's unguarded `window.localStorage` `useState` reads
+  (Navbar `aegis-theme`, CookieBanner `aegis-cookie-consent`) → `typeof
+  window` guards (static-export prerender runs in Node), `App.tsx`/
+  `main.tsx` → `page.tsx`/`layout.tsx` (+ skip link + `id="main"`),
+  `index.css` → `globals.css` with `@source`, ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`, `App.test.tsx`
+  → `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 135):** see below
+- **Last gates (iteration 136):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Shieldnet → `aegis`) and implement it spec-first,
+  (Shopper → `moda`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 136 — `aegis` (2026-12-19), all run for real:
+
+- Claim commit `77a4d5a` (all three `Shieldnet` TEMPLATES.md lines —
+  Astro, Business, Tailwind Css — flipped `[~]` early) — spec first:
+  `openspec/specs/template-aegis/spec.md` — **12 requirements / 25
+  `#### Scenario:` blocks / 9-item checklist, all checked** (Navbar incl.
+  5 flat anchors + sticky `bg-white/80` blur bar + dark toggle with
+  `typeof window` guard / `aegis-theme` persistence / unmount cleanup +
+  mobile drawer closing on link or CTA; Hero incl. badge + `text-primary-600`
+  typewriter tail cycling Strike / Spread / Escalate / Damage + 2 CTAs +
+  4-stat dl + dark "Threat Dashboard" DOM mockup (3 tiles + Recent
+  Detections feed ×3); Stats band incl. 4 counters with the
+  IntersectionObserver/rAF + no-observer fallback; Defense 6 cards;
+  Testimonials incl. 6 quotes on 4 wrapping three-per-page slides with
+  dots; Contact incl. 5-field form + 3 alert errors + "Message sent!"
+  panel + info card + OpenStreetMap iframe; FAQ 5 single-open
+  accordions; CTA 2 buttons; Footer columns + legal + Component Dock
+  credit + cookie consent + back-to-top; Page composition incl. section
+  ids `home, null, solutions, testimonials, contact, faq, null` +
+  `metadata` title; Component Dock attribution; no source-site
+  references) plus a "Next.js port deltas" section (10 deltas); spec
+  commit `9fceed5` (`openspec validate --specs` **136 passed, 0
+  failed**).
+- Feature commit `4d2166a` (app + `package-lock.json`): section-for-
+  section port from the React twin `apps/aegis` — rose `@theme` scale
+  `#fff1f2`…`#4c0519` (600 `#e11d48`) + `@source` lines +
+  `@custom-variant dark`, Inter (`--font-sans`, 300–800) via one Google
+  Fonts `<link>`, title via `metadata`.
+- Documented deltas: `document.title` effect → `metadata`; the twin's
+  unguarded `window.localStorage` `useState` reads (Navbar `aegis-theme`,
+  CookieBanner `aegis-cookie-consent`) → `typeof window` guards
+  (static-export prerender runs in Node); `App.tsx`/`main.tsx` →
+  `page.tsx`/`layout.tsx` (+ skip link + `id="main"`); `index.css` →
+  `globals.css` with `@source`; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; `'use
+  client'` on exactly 8 components (Navbar, Typewriter, StatsBand,
+  Testimonials, Contact, Faq, CookieBanner, BackToTop) — Hero, Defense,
+  Cta, Footer and BrandIcon stay server components; no
+  `next/navigation`/`next/link` (all plain anchors); no picsum seeds —
+  this design has no photography (icon/DOM-driven, lucide-react icons +
+  one inline-SVG `BrandIcon`); `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (the title is asserted via the `metadata` export
+  instead of `document.title`; `page.test.tsx` clears `localStorage` +
+  the root `.dark` class per render for determinism).
+- Bookkeeping: all three `Shieldnet` lines (Astro, Business, Tailwind
+  Css) → `[x]`, README **136/2928** (325 checked lines / 136 unique / 98
+  multi-category names — verified programmatically: `Shieldnet` clause =
+  Astro, Business + Tailwind Css, app-name list + `aegis`, ported-apps
+  list + `apps/aegis` (iteration 136)), PIPELINE iteration 136 + this
+  gate record; top backlog → Shopper/`moda`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh aegis` → `==> OK: aegis passed
+the per-app gate` (green on run 1, zero fixes): `npx tsc --noEmit` 0 ·
+  `npx eslint .` 0 · vitest **15 files, 42/42**, coverage **100%**
+  (192/192 stmts, 74/74 branches, 83/83 funcs, 172/172 lines, "No files
+  with missing coverage", 15 files fully covered) · `next build` →
+  `apps/aegis/out/index.html`, `<title>Aegis — Security Template</title>`,
+  font link `Inter:wght@300;400;500;600;700;800` + `display=swap`,
+  provenance grep `colorlib|shieldnet` (case-insensitive) over
+  `apps/aegis` (src + configs + `out/index.html`) → 0 matches, exported
+  CSS (`out/_next/static/chunks/*.css`) carries `e11d48`,
+  `componentdock.com` present in `out/index.html`, no picsum seeds, no
+  bad filenames.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run --coverage` → **1476 files, 3588/3588**, 100%
+  (8241/8241 stmts, 2418/2418 branches, 4543/4543 funcs, 7769/7769
+  lines, "No files with missing coverage", 1572 fully covered) · full
+  `npm run build` → **136 × Compiled successfully, 136/136
+  `apps/*/out/index.html` rebuilt (mtime < 40 min), 0 error lines** ·
+  `npx openspec validate --specs` **136 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE + spec + app.
+
+**Commits pushed**: `77a4d5a` claim · `9fceed5` spec · `4d2166a` feat:
+port Shieldnet (aegis) · bookkeeping + this gate record — HEAD ==
+origin/main.
 
 Iteration 135 — `coverly` (2026-12-19), all run for real:
 
