@@ -5,59 +5,150 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 143
-- **Current template:** `airwave` — DONE (The Hustle Hour / dark-first
-  podcast landing: loading overlay (`role="status"`, Radio tile via
-  `useSyncExternalStore` over `document.readyState`) → sticky
-  gray-950/80 header (Radio tile + "Airwave", 8 flat anchors —
-  Episodes/About/Sponsors/Newsletter/Sponsorships/Blog/Release Notes/
-  Contact — Sun/Moon `airwave-dark` toggle with a `typeof window`
-  default-dark guard + unmount cleanup + pre-hydration bootstrap
-  script, "Listen Now" pill → `#episodes`, hamburger → `#mobile-menu`
-  closing on Escape / link / CTA) → `#home` hero (two decorative
-  `blur-3xl` blobs, red pill badge "New Episode Every Tuesday", H1
-  "Stories That Inspire Action" with the red→purple gradient span,
-  founder blurb, "Listen Latest Episode" → `#episodes` + "Subscribe" →
-  `#newsletter`, "Available on:" 4 platform pills with inline-SVG
-  BrandIcon marks, stats dl 500+ / 2M+ / Top 50 / 4.8 in
-  `text-primary-500`) → featured-episode LIGHT band (`border-y
-gray-50`, EP. 247 · Feb 18, 2026 · 58 min, "Building a $100M
-  Company with No Funding", Sarah Chen, 3 tags, red play button) →
-  `#episodes` 6 cards (EP.247–242 alternating fills, play buttons) +
-  "View All Episodes" → `#about` host (picsum `airwave-host` 4:5 +
-  Mic badge, Alex Morgan bio, pull quote) → `#sponsors` 4 cards
-  (LinearB / Notion / Vercel / Lemon.io) + "Want to sponsor the show?"
-  → Testimonials carousel (6 quotes, dot nav with `aria-current`) →
-  `#newsletter` red→purple gradient card (regex validation →
-  `role="alert"` / success `role="status"`) → `#faq` 5 single-open
-  accordions (first open) → `#contact` 4-field form (per-field
-  required + email validation → `role="status"` "Message sent!") +
-  hello@airwave.fm → gray-950 footer (brand blurb, Podcast/Follow/
-  More columns, © 2026 Airwave + legal links, Component Dock credit)
-  - cookie consent (`airwave-cookie-consent`) + back-to-top (> 300
-    px); red primary `#fef2f2`…`#450a0a` (600 `#dc2626`, 500 `#ef4444`)
-  - purple accent (500 `#a855f7`, 600 `#9333ea`), Outfit (300–800)
-    via one Google Fonts link, title via `metadata`; `'use client'` on
-    exactly 9 components (Navbar, Preloader, Reveal, Testimonials,
-    Newsletter, Faq, Contact, CookieConsent, BackToTop) — Hero,
-    FeaturedEpisode, Episodes, Host, Sponsors, Footer and BrandIcon
-    stay server components; React reference
-    `/root/free-react-templates/apps/airwave`, spec at
-    `openspec/specs/template-airwave/spec.md` with a 10-item "Next.js
-    port deltas" section; The Hustle Hour (Astro) TEMPLATES.md row
-    flipped `[x]` (the Magazine and Tailwind Css rows stay `[ ]`: the
-    React pipeline ported those as `micdrop` / `soundbite`).
+- **Iteration:** 144
+- **Current template:** `cura` — DONE (Vitality / light-first medical
+  clinic landing: top info bar (`bg-primary-900`, phone + hours +
+  emergency hotline) → sticky white navbar (Cross tile + "Cura" +
+  "Healthcare Center" tagline, 5 flat anchors with Home
+  `aria-current="page"`, light-default `cura-dark` Sun/Moon toggle
+  with a `typeof window`-guarded restore + unmount cleanup,
+  "Book Appointment" → `#booking`, hamburger → `#mobile-menu` closing
+  on Escape / link / CTA) → `#home` hero (faint blue dot pattern,
+  clock pill "Trusted by 100,000+ Patients", H1 "Your Health Is Our
+  Top Priority" with the blue span, 2 CTAs (rose "Emergency Line" →
+  `tel:`), 3 doctor avatars + 5 amber stars trust row, picsum
+  `cura-hero` + floating "24/7 Emergency Care" / "25+ Years
+  Experience" cards) → pale-green slider strip (4 slides, 4 dot
+  buttons with `aria-current`) → `#services` 6 cards → `#doctors` 4
+  cards (picsum portraits + credentials badges) → `#booking` zod form
+  (name/email/department → per-field errors → "Appointment Request
+  Received" panel) → dark-blue Emergency band ("24/7 Emergency Care",
+  (555) 911-0000, Call Emergency Line) → `Reveal`-wrapped 3 patient
+  testimonials → Insurance band (6 plan chips + Credit/Debit + HSA/FSA
+  strip) → `#about` (picsum `cura-clinic` + "25+ Years" float card,
+  4-stat grid) → `#contact` (4 info cards + zod form → per-field
+  errors → "Message Sent" panel) → gray-950 footer (brand, Quick
+  Links, Contact, Emergency Hotline column, © 2026 Cura + legal,
+  Component Dock credit) + cookie consent (`cura-cookie-consent`) +
+  back-to-top (> 300 px); blue primary `#eff6ff`…`#172554` (600
+  `#2563eb`, 500 `#3b82f6`) + rose accent `#fff1f2`…`#881337` (500
+  `#f43f5e`, 600 `#e11d48`) + green success scale (500 `#10b981`),
+  Inter (400–800) via one Google Fonts link + pre-hydration
+  dark-bootstrap `<script>`, title via `metadata`; `'use client'` on
+  exactly 7 components (Navbar, Slider, Booking, Contact,
+  CookieConsent, BackToTop, Reveal) — TopBar, Hero, Services,
+  Doctors, Emergency, Testimonials, Insurance, About and Footer stay
+  server components; React reference
+  `/root/free-react-templates/apps/cura`, spec at
+  `openspec/specs/template-cura/spec.md` with a 9-item "Next.js port
+  deltas" section; all three `Vitality` rows flipped `[x]` (the React
+  pipeline maps all three — Astro, Health Fitness, Tailwind Css — to
+  `cura`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 143):** see below
+- **Last gates (iteration 144):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Vitality → `cura`) and implement it spec-first,
+  (Wanderlust → `roamly`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 144 — `cura` (2026-12-20), all run for real:
+
+- Claim commit `e857e8d` (the first `Vitality` TEMPLATES.md row
+  — Astro category, line 174 — flipped `[~]` early; all three
+  `Vitality` rows flipped `[x]` at bookkeeping: Astro, Health Fitness
+  and Tailwind Css — the React pipeline maps every row to `cura`) —
+  spec first: `openspec/specs/template-cura/spec.md` — **16
+  requirements / 29 `#### Scenario:` blocks / 25-item checklist, all
+  checked** (Top info bar incl. phone + hours + emergency hotline on
+  `bg-primary-900`; Navbar incl. brand + 5 anchors with Home
+  `aria-current` + dark toggle scenario + mobile-menu Escape/link/CTA
+  scenarios; Hero incl. badge + blue-accent H1 + 2 CTAs + trust row +
+  2 floating cards; Slider 4 slides with dot-navigation scenario;
+  Services incl. 6-card scenario; Doctors 4 cards; Booking incl.
+  fields + validation + success + error-clears scenarios; Emergency
+  band; Testimonials 3 cards; Insurance 6 plans + payment methods;
+  About story + 4 stats; Contact incl. form + validation + success
+  scenarios; Footer columns + copyright bar; Accessibility incl.
+  skip link / back-to-top / cookie-banner scenarios; Component Dock
+  attribution; no source-site references) plus a 9-item "Next.js port
+  deltas" section; spec commits `9e2e467` + the delta-3 amendment
+  (pre-hydration dark script documented), prettier-formatted,
+  `openspec validate --specs` **144 passed, 0 failed**.
+- Feature commit `0686736` (app + `package-lock.json` +
+  spec prettier format): section-for-section port from the React twin
+  `apps/cura` — blue primary `@theme` scale `#eff6ff`…`#172554` (600
+  `#2563eb`, 500 `#3b82f6`) + rose accent `#fff1f2`…`#881337` (500
+  `#f43f5e`, 600 `#e11d48`) + success green `#ecfdf5`…`#064e3b`
+  (500 `#10b981`) + `@source` lines + `@custom-variant dark`, Inter
+  (400–800) via one Google Fonts link + the twin's pre-hydration
+  dark-bootstrap `<script>` in the layout `<head>`, title via
+  `metadata`.
+- Documented deltas (9): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` reads (Navbar
+  `cura-dark` — light is the DEFAULT, so the guard reads
+  `typeof window !== 'undefined' && getItem(...) === '1'`;
+  CookieConsent `cura-cookie-consent` — `typeof window !==
+'undefined' && …`) → guarded reads (static-export prerender runs in
+  Node); `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx`
+  (the twin HAS a skip link and `main#main` — both kept 1:1; the
+  Google Fonts `<link>`s + dark bootstrap script move to the layout
+  `<head>`); `index.css` → `globals.css` with the Tailwind v4
+  `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; zod v4 `result.error.flatten()` →
+  `z.flattenError(result.error)` (repo pattern, `apps/canter` /
+  `apps/movere`); `'use client'` on exactly 7 components (Navbar,
+  Slider, Booking, Contact, CookieConsent, BackToTop, Reveal) —
+  TopBar, Hero, Services, Doctors, Emergency, Testimonials,
+  Insurance, About and Footer stay server components (the page
+  imports the client `Reveal` around Testimonials, a legal
+  server→client boundary); no `next/navigation`/`next/link` (all
+  plain anchors incl. `tel:`/`mailto:`); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`)
+  — test-only: `Reveal`'s delay asserted on the inline
+  `style.transitionDelay` (`'200ms'`, jsdom normalizes `200ms` →
+  `0.2s`), the `MockIntersectionObserver` methods take no unused
+  parameters (repo eslint rule), `page.test.tsx` clears `localStorage`
+  - the root `.dark` class per render, `src/test/setup.ts` = jest-dom
+  - the twin's in-memory Storage polyfill.
+- Bookkeeping: all three `Vitality` lines (Astro, Health Fitness,
+  Tailwind Css) → `[x]`, README **144/2928** (340 checked lines / 144
+  unique / 102 multi-category names — verified programmatically;
+  `Vitality` clause = Astro, Health Fitness + Tailwind Css added to
+  the multi-category enumeration, ported-names + `cura`,
+  ported-apps + `apps/cura` (iteration 144)), PIPELINE iteration 144
+  - this gate record; top backlog → Wanderlust/`roamly`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh cura` → `==> OK: cura passed
+the per-app gate` (green on run 1, zero fixes): `npx tsc --noEmit` 0
+  · `npx eslint .` 0 · vitest **18 files, 62/62**, coverage **100%**
+  (167/167 stmts, 85/85 branches, 74/74 funcs, 159/159 lines, "No
+  files with missing coverage", 18 files fully covered) · `next
+build` → `apps/cura/out/index.html`,
+  `<title>Cura — Healthcare Center</title>`,
+  `Inter:wght@400;500;600;700;800` + `display=swap`, provenance grep
+  `colorlib|vitality` (case-insensitive) over `apps/cura` (src +
+  configs + `out/`, excluding node_modules/.next) → 0 matches and no
+  bad filenames, exported CSS carries `2563eb` + `f43f5e` + `10b981`,
+  `componentdock.com` present in `out/index.html`, exactly 6 unique
+  picsum seeds (`cura-hero`, `cura-clinic`, `cura-doc-1..4`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1612 files,
+  4030/4030**, 100% (9562/9562 stmts, 2947/2947 branches, 5119/5119
+  funcs, 9023/9023 lines, "No files with missing coverage", 1708
+  files fully covered, 1 empty skipped) · full build → **144 ×
+  Compiled successfully, 144/144 `apps/*/out/index.html`, 0 error
+  lines** · `npx openspec validate --specs` **144 passed, 0 failed**
+  · prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+
+**Commits pushed**: `e857e8d` claim · `9e2e467` spec · feature +
+bookkeeping + this gate record — HEAD == origin/main.
 
 Iteration 143 — `airwave` (2026-12-20), all run for real:
 
