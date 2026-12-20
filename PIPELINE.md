@@ -5,64 +5,156 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 150
-- **Current template:** `torquely` — DONE (ColorLib "Autorepair" / car repair
-  services landing: sticky header with a dark top bar (MapPin "Address: 721
-  New York NY 10016", Phone "Call us: (+01) 123 456 7890", 4 social icon
-  links Facebook/Twitter/Instagram/Dribbble) over a white nav ("Torquely."
-  wordmark with orange dot, 6 anchors Home/About/Services/Projects/Blog/
-  Contact, outlined orange dark-mode toggle "Dark mode"/"Light mode",
-  hamburger → full-screen `#mobile-menu` closing on close button or link)
-  → `#home` 2-slide photo hero (seeds `torquely-1`/`torquely-2`, slide 1
-  kicker "We are best car repair services" + H1 "Make your car last
-  longer", slide 2 "We care about your car" + "It's time to come to
-  repair your car", orange "Book an appointment", dots + 6s auto-advance)
-  → blue `bg-accent` intro strip (Wrench bubble + "Are you ready? Let's
-  repair it now!" + white "Book an Appointment" → `#appointment`) →
-  `#services` white "Our car services" 6 icon-circle cards (Oil change /
-  Tire Change / Batteries / Engine Repair / Tow Truck / Car Maintenance,
-  "Read more") → `#about` paper 2-col (seeded `torquely-3` + "Welcome to
-  Torquely" + "We help more than 45 years serving customer car" + Our
-  Mission / Our Vision / Our Value) → `#stats` seeded band `torquely-4`
-  4 counters (45 / 8500 / 2342 / 30) → `#appointment` image band
-  `torquely-5` "Free Consultation" form (service select + name/vehicle/
-  date/time/message; empty submit blocked, valid submit → "Booking
-  confirmed — see you on {date}, {name}!") → `#testimonials` paper "Happy
-  Clients & Feedbacks" 3-slide carousel (seeds `torquely-13..15`, Roger
-  Scott / Marketing Manager, dots + 7s auto-advance) → `#blog` white
-  "Latest news from our blog" 3 cards (seeds `torquely-6..8`, "Posted by
-  John doe · 24 February 2020", "Best wheel alignment & air
-  conditioning") → `#pricing` paper "Pricing" 4 plans (First PMS $78.98 /
-  Engine Diagnostics $83.75 / Tow Truck $85.00 / Car Wash $30.50, "Get
-  Started") → `#projects` white "Done Projects" 4 gradient-overlay image
-  cards (seeds `torquely-9..12`) → dark `bg-coal` footer `#contact`
-  (Torquely. blurb + 4 social circles, Services column, Contact
-  information 203 Fake St. Mountain View… +2 392 3929 210 +
-  info@yourdomain.com, Business Hours Mon–Fri 9am to 20pm / Saturday 9am
-  to 17pm / All Sunday Days / All Official Holidays, © 2026 Torquely +
-  Component Dock credit); orange `@theme` (`brand #f79f24` /
-  `brand-dark #d97f0d`, accent `#064acb`, ink `#212529`, mist `#6c757d`,
-  paper `#f8f9fa`, coal `#212529`, `primary-50…900`) + Poppins 400–800
-  as both `--font-sans` and `--font-display` via one Google Fonts link,
-  title via `metadata`; `'use client'` on exactly 4 components (Navbar,
-  Hero, Appointment, Testimonials), 8 server; 15 unique picsum seeds
-  (`torquely-1` … `torquely-15`); React reference
-  `/root/free-react-templates/apps/torquely`, spec at
-  `openspec/specs/template-torquely/spec.md` with an 8-item "Next.js port
-  deltas" section; the Automotive-category `Autorepair` row flipped `[x]`
-  (the Business and Transportation `Autorepair` rows stay `[ ]`: the
-  React pipeline ships those as `fixcraft`).
+- **Iteration:** 151
+- **Current template:** `roadly` — DONE (ColorLib "Autoroad" / car rental
+  landing: sticky dark header ("Roadly." wordmark with orange dot + 6
+  anchors Home/About/Pricing/Our Car/Blog/Contact + outlined orange
+  dark-mode toggle "Dark mode"/"Light mode" + hamburger → full-screen
+  `#mobile-menu` closing on close button or link) → `#home` image hero
+  (seed `roadly-hero`, H1 "Now <span orange>It's easy for you</span> rent
+  a car", orange play bubble "Easy steps for renting a car", white
+  "Make your trip" booking card: Pick-up/Drop-off location + Pick-up/
+  Drop-off date + Pick-up time + "Search Vehicle" (submit blocked)) →
+  `bg-paper` search strip (white card "Choose A Perfect Car" + Select
+  Model/Select Brand/Year Model/Price Limit selects + "Search") →
+  `#services` white "Our Services" 4 icon-circle cards (24/7 Car Support
+  / Lots of location / Reservation / Rental Cars) → `#cars` paper
+  "What we offer" + "Choose Your Car" 8 cards (seeds `roadly-car-1..8`,
+  "Mercedes Grand Sedan", brand label, $25 "From /Day" overlay, "Book
+  now" / "Details") → `#how-it-works` image band (seed `roadly-steps`,
+  coal/80 overlay, "Work flow" + "How it works", 4 glass cards: Pick
+  Destination / Select Term / Choose A Car / Enjoy The Ride) →
+  `#testimonials` white "Testimonial" + "Happy Clients" 4 Roger Scott
+  cards (seeds `roadly-person-1..4`, 5 yellow stars, roles Marketing
+  Manager / Interface Designer / UI Designer / Web Developer) →
+  `#about` white "About us" + "Choose A Perfect Car" 2 paragraphs +
+  "Search Vehicle" → `#blog` paper "Blog" + "Recent Blog" 3 cards
+  (seeds `roadly-blog-1..3`, "July. 24, 2019 · Admin · 3", "Why Lead
+  Generation is Key for Business Growth") → dark `bg-coal` footer
+  `#contact` (About Roadly blurb + 3 social circles, Information /
+  Customer Support columns, Have a Questions? 203 Fake St. Mountain
+  View + +2 392 3929 210 + info@yourdomain.com, © 2026 Roadly +
+  Component Dock credit); orange `@theme` (`brand #fc983c` /
+  `brand-dark #e07f1f`, accent `#f7b71d`, ink `#212529`, mist, paper,
+  coal, `primary-50…900`) + Poppins 400–800 via one Google Fonts link,
+  title via `metadata`; `'use client'` on exactly 2 components
+  (Navbar, Hero), 8 server; 17 unique picsum seeds
+  (`roadly-hero`, `roadly-steps`, `roadly-car-1..8`,
+  `roadly-person-1..4`, `roadly-blog-1..3`); React reference
+  `/root/free-react-templates/apps/roadly`, spec at
+  `openspec/specs/template-roadly/spec.md` with a 9-item "Next.js port
+  deltas" section; the Automotive-category `Autoroad` row flipped `[x]`
+  (the Business and Transportation `Autoroad` rows stay `[ ]`: the
+  React pipeline ships those as `highway`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 150):** see below
+- **Last gates (iteration 151):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Autoroad → `roadly`) and implement it spec-first, porting
+  (Carbook → `rently`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 151 — `roadly` (2026-12-20), all run for real:
+
+- Claim commit `60bb341` (the first `Autoroad` TEMPLATES.md row —
+  Automotive category, line 184 — flipped `[~]` early; flipped `[x]` at
+  bookkeeping; the Business (line 960) and Transportation (line 3035)
+  `Autoroad` rows stay `[ ]`: the React pipeline ships those as
+  `highway`) — spec first: `openspec/specs/template-roadly/spec.md` —
+  **13 requirements / 16 `#### Scenario:` blocks / 15-item checklist,
+  all checked** (Navbar incl. content + dark-toggle + mobile-menu
+  scenarios; Hero incl. booking-form-submit scenario; Search strip;
+  Services; Cars; How it works; Testimonials; Search CTA; Blog; Footer
+  incl. copyright scenario; Page composition incl. landmark order +
+  `metadata` title; Component Dock attribution; clean provenance) plus a
+  9-item "Next.js port deltas" section; spec commit `3fa2569`,
+  prettier-clean, `npx openspec validate --specs` **151 passed, 0
+  failed**.
+- Feature commit `aa3aa11` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/roadly` — sticky dark `bg-coal`
+  header ("Roadly." wordmark with orange dot + 6 anchors Home/About/
+  Pricing/Our Car/Blog/Contact + outlined orange dark-mode toggle
+  "Dark mode"/"Light mode" + hamburger → full-screen `#mobile-menu`
+  closing on close button or link) → `#home` image hero (seed
+  `roadly-hero`, coal/70 overlay, H1 "Now _It's easy for you_ rent a
+  car", orange play bubble "Easy steps for renting a car", white "Make
+  your trip" booking card: Pick-up/Drop-off location + Pick-up/Drop-off
+  date + Pick-up time + "Search Vehicle", submit blocked) → `bg-paper`
+  search strip (white card "Choose A Perfect Car" + Select Model /
+  Select Brand / Year Model / Price Limit selects + "Search") →
+  `#services` white "Our Services" 4 icon-circle cards (24/7 Car
+  Support / Lots of location / Reservation / Rental Cars) → `#cars`
+  paper "What we offer" + "Choose Your Car" 8 cards (seeds
+  `roadly-car-1..8`, "Mercedes Grand Sedan", brand label, $25 "From
+  /Day" coal overlay, "Book now" / "Details") → `#how-it-works` image
+  band (seed `roadly-steps`, coal/80 overlay, "Work flow" + "How it
+  works", 4 glass cards: Pick Destination / Select Term / Choose A Car
+  / Enjoy The Ride) → `#testimonials` white "Testimonial" + "Happy
+  Clients" 4 Roger Scott cards (seeds `roadly-person-1..4`, 5 yellow
+  stars, roles Marketing Manager / Interface Designer / UI Designer /
+  Web Developer) → `#about` white "About us" + "Choose A Perfect Car" +
+  2 paragraphs + "Search Vehicle" → `#blog` paper "Blog" + "Recent
+  Blog" 3 cards (seeds `roadly-blog-1..3`, "July. 24, 2019 · Admin ·
+  3", "Why Lead Generation is Key for Business Growth") → dark
+  `bg-coal` footer `#contact` (About Roadly blurb + 3 social circles,
+  Information / Customer Support columns, Have a Questions? 203 Fake
+  St. Mountain View + +2 392 3929 210 + info@yourdomain.com, © 2026
+  Roadly + Component Dock credit); orange `@theme` (`brand #fc983c` /
+  `brand-dark #e07f1f`, accent `#f7b71d`, ink `#212529`, mist
+  `#6c757d`, paper `#f8f9fa`, coal `#212529`, `primary-50…900`) +
+  Poppins 400–800 as both `--font-sans` and `--font-display` via one
+  Google Fonts link, title via `metadata`; `'use client'` on exactly 2
+  components (Navbar, Hero), 8 server; 17 unique picsum seeds
+  (`roadly-hero`, `roadly-steps`, `roadly-car-1..8`,
+  `roadly-person-1..4`, `roadly-blog-1..3`).
+- Documented deltas (9): `document.title` effect → `metadata`; the
+  twin's dark preference is component state only (no `localStorage`) →
+  no `typeof window` guard and no pre-hydration script; `App.tsx`/
+  `main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the twin has NO
+  skip link and no `main#main` id — neither added); `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package
+  renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  `'use client'` on exactly 2 components (Navbar — state + effect,
+  Hero — the booking form's `onSubmit` handler); no
+  `next/navigation`/`next/link` (all plain hash anchors);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`), `src/test/setup.ts` = jest-dom only; Google Fonts
+  `<link>`s live in the layout `<head>` with `display=swap`.
+- Per-app `bash scripts/verify-app.sh roadly` → `==> OK: roadly
+passed the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint
+  0 · vitest **12 files, 24/24**, coverage **100%** (59/59 stmts, 5/5
+  branches, 36/36 funcs, 58/58 lines, no files missing, 13 fully
+  covered) · `next build` → `apps/roadly/out/index.html`,
+  `<title>Roadly — Car Rental Template</title>`,
+  `Poppins:wght@400;500;600;700;800` + `display=swap`, provenance grep
+  `colorlib|autoroad` (case-insensitive) over `apps/roadly` (src +
+  configs + `out/`) → 0 matches, exported CSS carries `fc983c` /
+  `e07f1f` / `f7b71d` / `212529`, `componentdock.com` present in
+  `out/index.html`, exactly 17 unique picsum seeds (`roadly-*`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1696 files,
+  4253/4253**, 100% (10123/10123 stmts, 3139/3139 branches, 5422/5422
+  funcs, 9559/9559 lines, no files missing, 1795 fully covered, 1 empty
+  skipped) · full build → **151 × Compiled successfully, 151/151
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **151 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **151/2928** (355 checked lines / 151 unique —
+  verified programmatically; `Autoroad` has a single checked row so it
+  joins no multi-category clause, ported-names + `roadly`, ported-apps +
+  `apps/roadly` (iteration 151)); PIPELINE iteration 151 + this gate
+  record.
+- Commits pushed: `60bb341` claim · `3fa2569` spec · `aa3aa11` feat:
+  port Autoroad (roadly) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/roadly` ← ColorLib "Autoroad" ← React ref
+  `/root/free-react-templates/apps/roadly`
+- PIPELINE top-3 backlog: 1) Carbook → `rently`, 2) Carepair →
+  `fixly`, 3) Carrent → `drively`
 
 Iteration 150 — `torquely` (2026-12-20), all run for real:
 
