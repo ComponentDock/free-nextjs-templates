@@ -5,56 +5,124 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 144
-- **Current template:** `cura` — DONE (Vitality / light-first medical
-  clinic landing: top info bar (`bg-primary-900`, phone + hours +
-  emergency hotline) → sticky white navbar (Cross tile + "Cura" +
-  "Healthcare Center" tagline, 5 flat anchors with Home
-  `aria-current="page"`, light-default `cura-dark` Sun/Moon toggle
-  with a `typeof window`-guarded restore + unmount cleanup,
-  "Book Appointment" → `#booking`, hamburger → `#mobile-menu` closing
-  on Escape / link / CTA) → `#home` hero (faint blue dot pattern,
-  clock pill "Trusted by 100,000+ Patients", H1 "Your Health Is Our
-  Top Priority" with the blue span, 2 CTAs (rose "Emergency Line" →
-  `tel:`), 3 doctor avatars + 5 amber stars trust row, picsum
-  `cura-hero` + floating "24/7 Emergency Care" / "25+ Years
-  Experience" cards) → pale-green slider strip (4 slides, 4 dot
-  buttons with `aria-current`) → `#services` 6 cards → `#doctors` 4
-  cards (picsum portraits + credentials badges) → `#booking` zod form
-  (name/email/department → per-field errors → "Appointment Request
-  Received" panel) → dark-blue Emergency band ("24/7 Emergency Care",
-  (555) 911-0000, Call Emergency Line) → `Reveal`-wrapped 3 patient
-  testimonials → Insurance band (6 plan chips + Credit/Debit + HSA/FSA
-  strip) → `#about` (picsum `cura-clinic` + "25+ Years" float card,
-  4-stat grid) → `#contact` (4 info cards + zod form → per-field
-  errors → "Message Sent" panel) → gray-950 footer (brand, Quick
-  Links, Contact, Emergency Hotline column, © 2026 Cura + legal,
-  Component Dock credit) + cookie consent (`cura-cookie-consent`) +
-  back-to-top (> 300 px); blue primary `#eff6ff`…`#172554` (600
-  `#2563eb`, 500 `#3b82f6`) + rose accent `#fff1f2`…`#881337` (500
-  `#f43f5e`, 600 `#e11d48`) + green success scale (500 `#10b981`),
-  Inter (400–800) via one Google Fonts link + pre-hydration
-  dark-bootstrap `<script>`, title via `metadata`; `'use client'` on
-  exactly 7 components (Navbar, Slider, Booking, Contact,
-  CookieConsent, BackToTop, Reveal) — TopBar, Hero, Services,
-  Doctors, Emergency, Testimonials, Insurance, About and Footer stay
-  server components; React reference
-  `/root/free-react-templates/apps/cura`, spec at
-  `openspec/specs/template-cura/spec.md` with a 9-item "Next.js port
-  deltas" section; all three `Vitality` rows flipped `[x]` (the React
-  pipeline maps all three — Astro, Health Fitness, Tailwind Css — to
-  `cura`).
+- **Iteration:** 145
+- **Current template:** `roamly` — DONE (Wanderlust / travel-agency
+  landing: sticky translucent navbar (Mountain mark + "Roamly",
+  Destinations/Tours/About anchors, Resources hover/focus dropdown with
+  Travel Blog / Travel Guides / FAQ, teal "Book Now" → `#tours`,
+  light-default `theme` Sun/Moon toggle with `typeof window`-guarded
+  restore + unmount cleanup, hamburger → `#mobile-menu` closing on
+  Escape / nav link / resource link / CTA) → `#home` full-bleed hero
+  (picsum `roamly-hero` + `bg-gray-950/60` overlay, pill badge
+  "Top-Rated Travel Agency 2025", H1 "Discover Your Next Adventure"
+  with the teal→yellow gradient span, 2 CTAs (glassy "Watch Our
+  Story"), 4 stats (50+ / 200+ / 15k+ / 98%), floating white
+  `rounded-2xl shadow-2xl` search card — Destination (placeholder
+  "Where to?", error "Please enter a destination" cleared on typing,
+  Check In / Check Out `type="date"`, Travelers select default "1
+  Traveler", "Search Tours" → "Thanks! We will find the perfect tours
+  for you.")) → `#destinations` gray-50 6 cards (4:3 picsum, amber
+  star rating + tour count, blurb, "View all destinations") → `#tours`
+  4 cards (eyebrow "Featured Tours", country chip, duration, rating
+  (reviews), 2 tag chips, price with strikethrough original, outline
+  "View") → `#about` 6 feature cards (teal icon tiles) →
+  `Reveal`-wrapped `#testimonials` 3 cards (5-star rows, initial
+  avatars) → `#contact` photo CTA band (picsum `roamly-cta` + two
+  `accent-500/20` glow blobs, white "Contact Us" →
+  `mailto:hello@roamly.example`) → gray-900 footer (brand, Destinations
+  / Company / Support columns, zod v4 newsletter → "Thanks for
+  subscribing! Your first travel guide is on its way.", © 2026 Roamly
+  - legal, Component Dock credit) + cookie consent
+    (`roamly-cookie-consent`) + back-to-top (> 300 px); teal primary
+    `#f0fdfa`…`#042f2e` (600 `#0d9488`, 500 `#14b8a6`, 700 `#0f766e`)
+  - yellow accent (400 `#facc15`, 500 `#eab308`, 600 `#ca8a04`) +
+    gradient `from-primary-600 to-accent-500`, Inter (300–800) via one
+    Google Fonts link + pre-hydration dark-bootstrap `<script>` (key
+    `theme`), title via `metadata`; `'use client'` on exactly 6
+    components (Navbar, Hero, Footer, CookieConsent, BackToTop, Reveal)
+    — Destinations, Tours, Features, Testimonials and CtaSection stay
+    server components; React reference
+    `/root/free-react-templates/apps/roamly`, spec at
+    `openspec/specs/template-roamly/spec.md` with a 9-item "Next.js port
+    deltas" section; all three `Wanderlust` rows flipped `[x]` (the
+    React pipeline maps all three — Astro, Tailwind Css, Travel — to
+    `roamly`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 144):** see below
+- **Last gates (iteration 145):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Wanderlust → `roamly`) and implement it spec-first,
+  (Wealthwise → `vaultly`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
+
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 145 — `roamly` (2026-12-20), all run for real:
+
+- Claim commit `11bed91` (the first `Wanderlust` TEMPLATES.md row
+  — Astro category, line 175 — flipped `[~]` early; all three
+  `Wanderlust` rows flipped `[x]` at bookkeeping: Astro, Tailwind Css
+  and Travel — the React pipeline maps every row to `roamly`) —
+  spec first: `openspec/specs/template-roamly/spec.md` — **12
+  requirements / 23 `#### Scenario:` blocks / 10-item checklist, all
+  checked** (Navbar incl. dropdown + mobile-menu Escape/link/CTA +
+  dark-toggle scenarios; Hero incl. gradient headline + CTAs + stats +
+  search-widget validation scenarios; Destinations 6 cards; Tours 4
+  cards with pricing; Features 6 cards; Testimonials 3 cards +
+  scroll-reveal scenario; CTA band; Footer columns + newsletter
+  validation scenario; Cookie consent choices + stored-choice
+  scenarios; Accessibility incl. skip link / back-to-top / full-page
+  render scenarios; Component Dock attribution; no source-site
+  references) plus a 9-item "Next.js port deltas" section; spec commit
+  `48b31f5`, `openspec validate --specs` **145 passed, 0 failed**.
+- Feature port: section-for-section from the React twin
+  `apps/roamly` — sticky translucent navbar with Resources dropdown →
+  photo hero with gradient headline + search widget → 6 destinations
+  → 4 tours with pricing → 6 features → `Reveal`-wrapped
+  testimonials → photo CTA band → dark footer with zod v4 newsletter;
+  teal `@theme` scale `#f0fdfa`…`#042f2e` (600 `#0d9488`) + yellow
+  accent `#facc15`/`#eab308`/`#ca8a04` + `@source` lines +
+  `@custom-variant dark`, Inter (300–800) via one Google Fonts link +
+  the twin's pre-hydration dark-bootstrap `<script>` in the layout
+  `<head>`, title via `metadata`; documented deltas (9): `document.title`
+  effect → `metadata`; unguarded `window.localStorage` reads (Navbar
+  `theme`, CookieConsent `roamly-cookie-consent`) → `typeof window !==
+'undefined'`-guarded; `App.tsx`/`index.html` → `page.tsx`/`layout.tsx`
+  (skip link + `main#main` kept 1:1); `index.css` → `globals.css`
+  with `@source`; ui package renamed to `@free-nextjs-templates/ui`;
+  zod v4 `result.error.flatten()` → `z.flattenError(result.error)`;
+  `'use client'` on exactly 6 components; no `next/navigation`/
+  `next/link` (plain anchors incl. `mailto:`); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` — test-only: `Reveal` delay
+  asserted on the inline `style.transitionDelay` (jsdom normalizes
+  `200ms` → `0.2s` via `toHaveStyle`), `MockIntersectionObserver`
+  methods take no unused parameters (repo eslint rule).
+- Gates (run for real): `bash scripts/verify-app.sh roamly` →
+  `==> OK: roamly passed the per-app gate` — tsc 0 · eslint 0 ·
+  vitest **13 files, 52/52**, coverage **100%** (137/137 stmts,
+  59/59 branches, 57/57 funcs, 133/133 lines, no files missing, 13
+  fully covered) · `next build` → `apps/roamly/out/index.html`,
+  `<title>Roamly — Travel Agency</title>`, `Inter:wght@300;400;500;600;700;800`
+  - `display=swap`, provenance grep `colorlib|wanderlust` over
+    src+configs+`out/` → 0 matches, exported CSS carries `0d9488` /
+    `eab308` / `ccfbf1`, `componentdock.com` present, exactly 12 unique
+    picsum seeds (`roamly-hero`, `roamly-dest-1..6`, `roamly-tour-1..4`,
+    `roamly-cta`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` → **1625 files, 4082/4082**, 100% (9699/9699
+  stmts, 3006/3006 branches, 5176/5176 funcs, 9156/9156 lines, no
+  files missing, 1721 fully covered, 1 empty skipped) · full build →
+  **145 × Compiled successfully, 0 error lines** · openspec **145
+  passed, 0 failed**.
+- Bookkeeping: README **145/2928** (343 checked lines / 145 unique /
+  103 multi-category names — verified programmatically; `Wanderlust`
+  clause added, ported-names + `roamly`, ported-apps +
+  `apps/roamly`); PIPELINE iteration 145 + gate record.
+- Template: `apps/roamly` ← ColorLib "Wanderlust" ← React ref
+  `/root/free-react-templates/apps/roamly`
 
 Iteration 144 — `cura` (2026-12-20), all run for real:
 
