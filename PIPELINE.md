@@ -133,7 +133,7 @@ the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
   ported-names + `motorly`, ported-apps + `apps/motorly` (iteration
   149)); PIPELINE iteration 149 + this gate record.
 - Commits pushed: `2eecef1` claim · `1113584` spec · `21df19b` feat: port
-  Automotive (motorly) · `5bac9d7` bookkeeping + this gate record — HEAD
+  Automotive (motorly) · `3325f19` bookkeeping + this gate record — HEAD
   == origin/main, tree clean, 0 unpushed.
 - Template: `apps/motorly` ← ColorLib "Automotive" ← React ref
   `/root/free-react-templates/apps/motorly`
