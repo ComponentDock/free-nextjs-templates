@@ -5,56 +5,135 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 152
-- **Current template:** `rently` — DONE (ColorLib "Carbook" / car rental
-  landing: sticky dark `bg-coal` header ("Rently." wordmark with blue dot
-  and 7 anchors Home/About/Services/Pricing/Cars/Blog/Contact, outlined
-  blue dark-mode toggle, hamburger → full-screen `#mobile-menu` closing
-  on close/link) → `#home` image hero (seed `rently-hero`, coal/70
-  overlay, "Premium car rental" kicker, H1 "Fast & Easy Way To _Rent A
-  Car_" blue span, blurb, play bubble "Easy steps for renting a car") →
-  `#steps` paper "Rent a car" + "Make your trip" 4 numbered icon cards
-  (Better Way to Rent Your Perfect Cars / Choose Your Pickup Location /
-  Select the Best Deal / Reserve Your Rental Car) + "Reserve
-  Your Perfect Car" → `#vehicles` white "What we offer" + "Feeatured
-  Vehicles" 4 cards (seeds `rently-car-1..4`, Mercedes Grand Sedan,
-  Sedan/Convertible/SUV/Coupe, $500 "From /Day" overlay, Book now /
-  Details) → `#about` paper "About us" + "Welcome to Rently" 2
-  paragraphs + "Search Vehicle" → `#services` white "Our Services" +
-  "Our Latest Services" 4 cards (Wedding Ceremony / City Transfer /
-  Airport Transfer / Whole City Tour) → `#earn` brand-gradient band
-  "Earn with Rently" + "Do You Want To Earn With Us? So Don't Be Late." +
-  "Become A Driver" → `#testimonials` paper "Testimonial" + "Happy
-  Clients" 3 Roger Scott cards (seeds `rently-person-1..3`, roles
-  Marketing Manager / Interface Designer / UI Designer, 5 green stars) →
-  `#blog` white "Blog" + "Recent Blog" 3 cards (seeds
-  `rently-blog-1..3`, "July. 24, 2019 · Admin · 3", "Why Lead Generation
-  is Key for Business Growth", Read more) → dark `bg-coal` footer
-  `#contact` (About Rently blurb + 3 social circles, Information /
-  Customer Support columns, Have a Questions? 203 Fake St. Mountain
-  View + +2 392 3929 210 + info@yourdomain.com, © 2026 Rently +
-  Component Dock credit); blue `@theme` (`brand #1089ff` /
-  `brand-dark #0b6fd6`, accent `#01d28e`, ink `#212529`, mist, paper,
-  coal `#343a40`, `primary-50…900`) + Poppins 400–800 via one Google
-  Fonts link, title via `metadata`; `'use client'` on exactly 1
-  component (Navbar), 9 server; 11 unique picsum seeds
-  (`rently-hero`, `rently-car-1..4`, `rently-person-1..3`,
-  `rently-blog-1..3`); React reference
-  `/root/free-react-templates/apps/rently`, spec at
-  `openspec/specs/template-rently/spec.md` with a 9-item "Next.js port
-  deltas" section; both `Carbook` rows flipped `[x]` (Automotive +
-  Transportation — the React pipeline maps both to `rently`).
+- **Iteration:** 153
+- **Current template:** `fixly` — DONE (ColorLib "Carepair" / auto repair
+  shop landing: navy `bg-accent` top bar (Clock "Monday - Friday
+  8:00AM-8:00PM" + `tel:` "Call Us: +2 392 3929 210" + "Location") →
+  sticky dark `bg-coal` header ("Fixly." red-dot wordmark + "Auto Repair
+  Shop" tagline, 6 anchors Home/About/Services/Gallery/Blog/Contact,
+  red "Make An Appointment" button, outlined dark-mode toggle, hamburger
+  → full-screen `#mobile-menu` closing on close / link / appointment)
+  → `#home` image hero (2-slide carousel, seeds `fixly-hero-1/2`,
+  coal/70 overlay, eyebrow "Welcome to Fixly Auto Repair Shop", H1
+  "Looking for the Right Vehicle Repair Service?" / "Best Auto Repair
+  Shop and Maintenance Services", "Make An Appointment" / "See
+  Services", prev/next controls with wrap) → `#about` white
+  "Contact Details" paper card (phone / location / open hours) +
+  "Your Trusted Auto Repair & Maintenance Experts" + 3 CTAs →
+  `#gallery` paper "Our advantages" + "Why Choose Us?" 4 icon cards →
+  `#appointment` brand/80 image band (seed `fixly-band`) "Book your
+  visit" + "Schedule Your Appointment Today!" → `#services` white 12
+  service cards ("This is our some of the many auto repair services we
+  offer") → paper "How it works" + "Get Car Repair In Easy Steps" 3
+  numbered cards + Learn More / Book An Appointment → coal/80 image
+  stats band (seed `fixly-stats`) "Technical Statistics" 4 counters
+  (20 / 3,200+ / 98% / 100%) → white "Our team" + "Expert Mechanics" 2
+  cards (seeds `fixly-mech-1/2`, Jason Smith / Jeffrey Rockenson) →
+  `#testimonials` paper "Happy Customers" 3 Roger Scott cards (seeds
+  `fixly-person-1..3`, navy 5-star rows) → `#blog` white "Recent From
+  Blog" 3 cards (seeds `fixly-blog-1..3`, "Aug. 5, 2026 · Admin · 3",
+  Read more) → coal/95 image footer `#contact` (seed `fixly-footer`,
+  "Fixly Auto Repair Shop" blurb + 3 social circles, Services / Recent
+  Posts columns, Have a Questions? 203 Fake St. Mountain View + +2 392
+  3929 210 + info@yourdomain.com, © 2026 Fixly + Component Dock
+  credit); red `@theme` (`brand #e02f33` / `brand-dark #b81f23`, accent
+  `#1a508b`, ink `#212529`, mist `#6c757d`, paper `#f8f9fa`, coal
+  `#111111`, `primary-50…900`) + Roboto 400/500/700/900, title via
+  `metadata`; `'use client'` on exactly 2 components (Navbar, Hero), 11
+  server; 13 unique picsum seeds (`fixly-hero-1/2`, `fixly-band`,
+  `fixly-stats`, `fixly-mech-1/2`, `fixly-person-1..3`,
+  `fixly-blog-1..3`, `fixly-footer`); React reference
+  `/root/free-react-templates/apps/fixly`, spec at
+  `openspec/specs/template-fixly/spec.md` with a 9-item "Next.js port
+  deltas" section; both `Carepair` rows flipped `[x]` (Automotive +
+  Bootstrap 5 — the React pipeline maps both to `fixly`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 152):** see below
+- **Last gates (iteration 153):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Carepair → `fixly`) and implement it spec-first, porting
+  (Carrent → `drively`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 153 — `fixly` (2026-12-20), all run for real:
+
+- Claim commit `3b128cd` (both `Carepair` TEMPLATES.md rows — Automotive
+  line 186 and Bootstrap 5 line 562 — flipped `[~]` early; both flipped
+  `[x]` at bookkeeping — the React pipeline maps both to `fixly`) —
+  spec first: `openspec/specs/template-fixly/spec.md` — **16
+  requirements / 20 `#### Scenario:` blocks / 18-item checklist, all
+  checked** (Top bar incl. hours + tel-link scenario; Navbar incl.
+  content + dark-toggle + mobile-menu scenarios; Hero incl.
+  slide-navigation scenario; Intro; Why choose us; Appointment band;
+  Services incl. twelve-card scenario; Steps incl. links scenario;
+  Statistics incl. four-counter scenario; Mechanics; Testimonials;
+  Blog; Footer incl. copyright scenario; Page composition incl. landmark
+  order + section order + `metadata` title; Component Dock attribution;
+  clean provenance) plus a 9-item "Next.js port deltas" section; spec
+  commit `91affca`, prettier-clean, `npx openspec validate --specs`
+  **153 passed, 0 failed**.
+- Feature commit `9618d5f` (app + `package-lock.json`):
+  section-for-section from the React twin `apps/fixly` — navy top bar →
+  sticky dark header → 2-slide image hero → contact-details intro →
+  why-choose-us → appointment band → 12 services → easy steps → stats
+  band → mechanics → testimonials → blog → image footer; red `@theme`
+  (`brand #e02f33`/`#b81f23`, accent `#1a508b`, coal `#111111`) +
+  Roboto 400–900 via one Google Fonts link, title via `metadata`;
+  `'use client'` on exactly 2 components (Navbar — dark + menu state,
+  Hero — slide state), 11 server; 13 unique picsum seeds; ui package
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`.
+- Documented deltas (9): `document.title` effect → `metadata`; the
+  twin's Navbar dark preference is component state only (no
+  `localStorage`) → no `typeof window` guard and no pre-hydration
+  script; `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx`
+  (the twin has NO skip link and no `main#main` id — neither added);
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on exactly 2 components
+  (Navbar, Hero), 11 server; no `next/navigation`/`next/link` (all
+  plain hash anchors + `tel:`); `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`), the twin's
+  testimonial fixture comment naming the source template dropped
+  (provenance rule), `src/test/setup.ts` = jest-dom only; Google Fonts
+  `<link>`s live in the layout `<head>` with `display=swap`.
+- Per-app `bash scripts/verify-app.sh fixly` → green on run 1, zero
+  fixes: `==> OK: fixly passed the per-app gate` — tsc 0 · eslint 0 ·
+  vitest **15 files, 30/30**, coverage **100%** (63/63 stmts, 7/7
+  branches, 41/41 funcs, 60/60 lines, "No files with missing
+  coverage", 16 files fully covered) · `next build` →
+  `apps/fixly/out/index.html`, `<title>Fixly — Auto Repair
+Template</title>`, `Roboto:wght@400;500;700;900` + `display=swap`,
+  provenance grep `colorlib|carepair` (case-insensitive) over
+  `apps/fixly` (src + configs + `out/`) → 0 matches and no bad
+  filenames, exported CSS carries `e02f33` / `1a508b`,
+  `componentdock.com` present in `out/index.html`, exactly 13 unique
+  picsum seeds (`fixly-hero-1/2`, `fixly-band`, `fixly-stats`,
+  `fixly-mech-1/2`, `fixly-person-1..3`, `fixly-blog-1..3`,
+  `fixly-footer`), `'use client'` on exactly 2 files (Navbar, Hero).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1723 files,
+  4307/4307**, 100% (10233/10233 stmts, 3151/3151 branches,
+  5494/5494 funcs, 9665/9665 lines, "No files with missing coverage",
+  1824 files fully covered, 1 empty skipped) · full build → **153 ×
+  Compiled successfully, 153/153 `apps/*/out/index.html` rebuilt, 0
+  error lines** · `npx openspec validate --specs` **153 passed, 0
+  failed** · prettier clean on README/TEMPLATES/PIPELINE/spec/app.
+- Bookkeeping: README **153/2928** (359 checked lines / 153 unique /
+  108 multi-category names — verified programmatically against
+  TEMPLATES.md, zero diffs; `Carepair` clause = Automotive + Bootstrap 5
+  added to the multi-category enumeration, ported-names + `fixly`,
+  ported-apps + `apps/fixly` (iteration 153)); PIPELINE iteration 153
+  - this gate record.
+- Commits pushed: `3b128cd` claim · `91affca` spec · `9618d5f` feat:
+  port Carepair (fixly) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/fixly` ← ColorLib "Carepair" ← React ref
+  `/root/free-react-templates/apps/fixly`
+- PIPELINE top-3 backlog: 1) Carrent → `drively`, 2) Dreams → `gearly`, 3) Hvac → `clutch`
 
 Iteration 152 — `rently` (2026-12-20), all run for real:
 
