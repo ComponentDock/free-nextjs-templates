@@ -5,61 +5,138 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 148
-- **Current template:** `ignite` — DONE (Youthconnect / youth ministry
-  landing: fixed transparent-over-hero navbar (Flame tile + "Ignite
-  Youth", 5 anchors Events/Groups/Watch/About/Parents, phone `tel:` icon,
-  Moon/Sun `theme` toggle with `typeof window`-guarded restore + unmount
-  cleanup, orange "I'm New" pill → `#about`, scrolled > 8px flips to
-  `bg-white/80 backdrop-blur-lg`, hamburger → `#mobile-menu` closing on
-  Escape / link / I'm New) → `#home` min-h-screen navy hero (seeded
-  photo + navy gradient, "Wednesdays at 6:30 PM" pill with orange dot,
-  H1 "Rise Higher" cyan→orange gradient, blurb, 2 CTAs Join Us
-  Wednesday → `#events` / Watch Latest Message → `#media`, stats `dl`
-  300+ Students Weekly · 25 Small Groups · 12 Leaders) → `#events`
-  gray-50 2 featured cards (Elevate Night "Every Wednesday · 6:30 PM -
-  8:30 PM" + Learn More; Summer Camp 2025) with Featured badges over
-  seeded photos + 3 small cards (City Serve Day / Spring Retreat /
-  Worship Night) with Register Now → `#groups` white: "Find Your Crew"
-  - Small Groups + 3 filter chips (`aria-pressed`, Guys/Girls/Co-ed
-    toggling the visible cards) + 4 cards (The Forge / Bloom /
-    Foundation / Band of Brothers, spots chips) + orange Find Your Group
-    → `#media` navy-950: Watch & Listen + featured message "Who You
-    Really Are" (Pastor Tyler · 32:15) + 4 media cards (Video 28:42 /
-    Podcast 45:00 / Devotional 5-Day / Video 35:20 with type + duration
-    chips) → `#leaders` white 4 profile cards (Tyler/Jessica Reed,
-    Marcus Johnson, Sofia Martinez — photo, role, blurb, handle with
-    inline-SVG Instagram glyph) + navy "Want to Make a Difference?"
-    volunteer CTA → gray-50 testimonials 3 figures (Quote icon,
-    `aria-label` 5-star row, Emma T. / Jordan M. / Chris L.) → navy-950
-    gradient CTA "Don't Miss Out" (Plan Your Visit / Contact Us) → dark
-    navy-950 footer (Flame brand + blurb, service-times card Elevate
-    Night 6:30 PM / MS Hangout 9:00 AM / HS Connect 11:00 AM, Get
-    Involved / Resources / Connect columns, `address` 2500 Faith Avenue
-    Riverside CA 92501 / youth@igniteyouth.church / (555) 789-0123, ©
-    <year> Ignite Youth, Component Dock credit); cyan primary `@theme`
-    (500 `#06b6d4`, 600 `#0891b2`) + navy scale (`#080716`/`#0f0d24`/
-    `#1e1b4b`/`#312e81`) + orange accent (`#f97316`/`#ea580c`), Bebas
-    Neue (`--font-display`) + Plus Jakarta Sans (`--font-sans`) via one
-    Google Fonts link + pre-hydration dark bootstrap, title via
-    `metadata`; `'use client'` on exactly 2 components (Navbar, Groups),
-    7 stay server; 16 unique picsum seeds (`ignite-1` … `ignite-16`);
-    React reference `/root/free-react-templates/apps/ignite`, spec at
-    `openspec/specs/template-ignite/spec.md` with a 9-item "Next.js port
-    deltas" section; all three `Youthconnect` rows flipped `[x]` (the
-    React pipeline maps all three — Astro, Business, Tailwind Css — to
-    `ignite`).
+- **Iteration:** 149
+- **Current template:** `motorly` — DONE (ColorLib "Automotive" / auto garage
+  landing: sticky header with a black top bar (phone `(+123) 4567-7890-123`,
+  "Mon-Sat: 10:00 - 16:00 / Sunday Close", indigo "Find us on map" →
+  `#contact`) over a white nav ("Motorly." wordmark with indigo dot, 6
+  anchors Home/Services/Shop/About/News/Contact, outlined indigo
+  dark-mode toggle "Dark mode"/"Light mode", hamburger → full-screen
+  `#mobile-menu` closing on close button or link) → `#home` photo hero
+  (seeded `motorly-1`, H1 "Welcome To Motorly Garage", blurb, indigo
+  "Our Services" button) → `#services` white "What We Do?" 4 icon-bubble
+  cards (Engine Overhaul / Power Steering / Oil change / Upgrades Car —
+  Wrench/Settings/Droplet/Gauge) → `#about` paper-gray 2-col (seeded
+  `motorly-2` "Motorly garage workshop" + "We Have 20 Years Of Experience
+  In Auto Car" + "About Us") → `#shop` white "Our Products" 4 cards
+  (High Flow Fuel / Revolution Wheels / Tone Interior Kit / Matte
+  Gunmetal, seeds `motorly-3..6`, $800.00, "+Add To Cart" with
+  ShoppingCart icon) → `#stats` seeded band `motorly-7` "About Our
+  Statistics" 4 counters 560+ (All Project / Project Completed /
+  Customers Action / Awards Winner) → `#news` white "Latest News" 3
+  cards ("Benjamin Franlin Method", "By Brian Gardner on April 1, 2017",
+  seeds `motorly-8..10`, "Continue Reading" + ChevronRight) → black
+  `bg-coal` footer `#contact` (Booking Repair form — Your name / Phone
+  number / Preferred date, empty submit blocked, valid submit →
+  "Booking confirmed — see you on {date}, {name}!"; Contact Us Now!
+  123-4567-7890 + Location + Contact Us blurb + 4 inline-SVG social
+  circles Facebook/X/Instagram/LinkedIn via `BrandIcon`; Quick Link /
+  News columns + My Office address/fax/mobile; © 2026 Motorly + Component
+  Dock credit); indigo `@theme` (`--color-brand: #5f67ff` /
+  `brand-dark #454dd6`, `primary-50…900` scale, ink `#353535`, mist
+  `#727171`, paper `#f7f7f7`, coal `#000000`) + Public Sans as both
+  `--font-sans` and `--font-display` via one Google Fonts link; title via
+  `metadata`; `'use client'` on exactly 2 components (Navbar, Footer),
+  7 server; 10 unique picsum seeds (`motorly-1` … `motorly-10`);
+  React reference `/root/free-react-templates/apps/motorly`, spec at
+  `openspec/specs/template-motorly/spec.md` with an 8-item "Next.js port
+  deltas" section; the Automotive-category row flipped `[x]` (the
+  Business-category `Automotive` row stays `[ ]` — the React pipeline
+  ships that one as `veloce`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 148):** see below
+- **Last gates (iteration 149):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Automotive → `motorly`) and implement it spec-first, porting
+  (Autorepair → `torquely`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 149 — `motorly` (2026-12-20), all run for real:
+
+- Claim commit `2eecef1` (the first `Automotive` TEMPLATES.md row —
+  Automotive category, line 182 — flipped `[~]` early; flipped `[x]` at
+  bookkeeping; the Business-category `Automotive` row stays `[ ]`: the
+  React pipeline ported that one as `veloce`) — spec first:
+  `openspec/specs/template-motorly/spec.md` — **12 requirements / 16
+  `#### Scenario:` blocks / 8-item checklist, all checked** (Navbar incl.
+  top-bar content + dark-toggle + mobile-menu scenarios; Hero incl.
+  backdrop-seed scenario; Services; Experience incl. image-alt scenario;
+  Products incl. price/cart scenario; Statistics incl. band-seed
+  scenario; News incl. three-card scenario; Appointment incl.
+  validation/confirmation scenario; Footer incl. socials scenario; Page
+  composition incl. landmark order + `metadata` title; Component Dock
+  attribution; clean provenance) plus an 8-item "Next.js port deltas"
+  section; spec commit `1113584`, prettier-clean,
+  `openspec validate --specs` **149 passed, 0 failed**.
+- Feature port `21df19b` (app + `package-lock.json`): section-for-section
+  from the React twin `apps/motorly` — sticky header (black top bar:
+  phone `(+123) 4567-7890-123`, "Mon-Sat: 10:00 - 16:00 / Sunday Close",
+  indigo "Find us on map" → `#contact`; white nav: "Motorly." wordmark
+  with indigo dot, 6 anchors, outlined indigo dark-mode toggle
+  "Dark mode"/"Light mode", hamburger → full-screen `#mobile-menu`
+  closing on close button / link) → `#home` photo hero (seeded
+  `motorly-1`, H1 "Welcome To Motorly Garage", blurb, "Our Services") →
+  `#services` 4 icon-bubble cards → `#about` paper 2-col (seeded
+  `motorly-2` + "We Have 20 Years Of Experience In Auto Car" + "About
+  Us") → `#shop` 4 product cards (seeds `motorly-3..6`, $800.00,
+  "+Add To Cart") → `#stats` seeded band `motorly-7` + 4 counters 560+ →
+  `#news` 3 post cards (seeds `motorly-8..10`, "Continue Reading") →
+  black `bg-coal` footer `#contact` (Booking Repair form with blocked
+  empty submit + "Booking confirmed — see you on {date}, {name}!";
+  Contact Us Now! 123-4567-7890 + Location + Contact blurb + 4
+  inline-SVG socials via `BrandIcon`; Quick Link / News / My Office
+  columns; © 2026 Motorly + Component Dock credit); indigo `@theme`
+  (`brand #5f67ff` / `brand-dark #454dd6`, `primary-50…900`, ink
+  `#353535`, mist `#727171`, paper `#f7f7f7`, coal `#000000`) + Public
+  Sans (both `--font-sans` and `--font-display`) via one Google Fonts
+  link, title via `metadata`; `'use client'` on exactly 2 components
+  (Navbar, Footer), 7 server; 10 unique picsum seeds.
+- Documented deltas (8): `document.title` effect → `metadata`; the twin
+  has NO localStorage persistence (dark preference is component state
+  only) → no prerender guard and no pre-hydration bootstrap script, the
+  `useEffect` class toggle + unmount cleanup ported as-is;
+  `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the twin
+  has NO skip link and no `main#main` id — neither added, per the
+  treadly precedent); `index.css` → `globals.css` with `@source` lines;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on Navbar + Footer only;
+  no `next/navigation`/`next/link` (all plain anchors); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`),
+  `src/test/setup.ts` = jest-dom only (the twin's setup is jest-dom only
+  — no Storage polyfill needed).
+- Per-app `bash scripts/verify-app.sh motorly` → `==> OK: motorly passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **10 files, 19/19**, coverage **100%** (53/53 stmts, 12/12
+  branches, 31/31 funcs, 52/52 lines, no files missing, 11 fully
+  covered) · `next build` → `apps/motorly/out/index.html`,
+  `<title>Motorly — Garage Template</title>`,
+  `Public+Sans:wght@400;500;600;700;800` + `display=swap`, provenance
+  grep `colorlib` (case-insensitive) over `apps/motorly` (src + configs +
+  `out/`, excluding node_modules/.next) → 0 matches and no bad
+  filenames, exported CSS carries `5f67ff` / `454dd6` / `353535`,
+  `componentdock.com` present in `out/index.html`, exactly 10 unique
+  picsum seeds (`motorly-1` … `motorly-10`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1670 files,
+  4202/4202**, 100% (9969/9969 stmts, 3116/3116 branches, 5332/5332
+  funcs, 9413/9413 lines, 1 empty file skipped) · full build → **149 ×
+  Compiled successfully, 149/149 `apps/*/out/index.html`, 0 error
+  lines** · `npx openspec validate --specs` **149 passed, 0 failed** ·
+  prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **149/2928** (353 checked lines / 149 unique /
+  106 multi-category names — verified programmatically; `Automotive` has
+  a single checked row so it joins no multi-category clause,
+  ported-names + `motorly`, ported-apps + `apps/motorly` (iteration
+  149)); PIPELINE iteration 149 + this gate record.
+- Commits pushed: `2eecef1` claim · `1113584` spec · `21df19b` feat: port
+  Automotive (motorly) · `5bac9d7` bookkeeping + this gate record — HEAD
+  == origin/main, tree clean, 0 unpushed.
+- Template: `apps/motorly` ← ColorLib "Automotive" ← React ref
+  `/root/free-react-templates/apps/motorly`
 
 Iteration 148 — `ignite` (2026-12-20), all run for real:
 
