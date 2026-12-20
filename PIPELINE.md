@@ -5,56 +5,158 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 142
-- **Current template:** `seacliff` — DONE (The Grand Azure / luxury
-  resort hotel landing: loading overlay (`role="status"`, `load`
-  store via `useSyncExternalStore`) → sticky white/80 header (Diamond
-  tile + "Seacliff", 9 flat anchors — About/Rooms/Amenities/Dining
-  linked, Gallery/Rates/Blog/Experiences/Contact dead `#` —
-  `seacliff-dark` toggle with a `typeof window`-guarded restore +
-  unmount cleanup + pre-hydration bootstrap script, "Book Now" pill →
-  `#booking`, hamburger → `#mobile-menu` closing on Escape / link /
-  CTA) → `#home` full-viewport hero (picsum `seacliff-1` + navy
-  `from-primary-900/70 via-primary-900/50 to-primary-900/80` overlay,
-  gold hairline, H1 "Experience" + typewriter span Unforgettable
-  Moments / Pure Elegance / True Comfort on a 2200 ms interval, Miami
-  Beach blurb, floating booking widget Check-in / Check-out / Guests
-  select + gold "Check Availability", Scroll → `#rooms`) → count-up
-  Stats band (10,000+ / 150+ / 4.9 / 25+ on 30 ms intervals with
-  cleanup) → `#rooms` 3 room cards ($299 Deluxe Ocean Room / $499
-  Premium Suite / $899 Presidential Villa, 4 feature rows, "Book This
-  Room") → `#amenities` 6 icon cards → `#dining` 3 venues (The Azure /
-  Coral Bar / Sunrise Cafe with hours) → `#gallery` 6 captioned tiles →
-  `#testimonials` 5-slide carousel (prev/next wrap, gold initials
-  avatar) → `#faq` 5 single-open accordions → gradient CTA band
-  (from-primary-700 to-primary-900, Book Your Stay + View Offers) →
-  gray-900 footer (brand + address/phone/email + 3 inline-SVG socials +
-  Hotel/Explore/Guest Services columns + "Stay Updated" newsletter →
-  `role="status"` + legal row + © 2026 Seacliff + Component Dock
-  credit) + cookie-consent dialog (`seacliff-cookie-consent`) +
-  back-to-top (> 300 px); navy primary `#eff6ff`…`#020617` (700
-  `#1e3a8a`, 600 `#1e40af`, 900 `#0f172a`) + gold accent `#fef3c7`…`#78350f`
-  (500 `#f59e0b`, 400 `#fbbf24`), Playfair Display (400–800) + Plus
-  Jakarta Sans (300–800) via one Google Fonts link, title via
-  `metadata`; `'use client'` on exactly 10 components (Navbar,
-  Preloader, Hero, Stats, Reveal, Testimonials, Faq, Footer,
-  CookieConsent, BackToTop) — Rooms, Amenities, Dining, Gallery, Cta
-  and BrandIcon stay server components; React reference
-  `/root/free-react-templates/apps/seacliff`, spec at
-  `openspec/specs/template-seacliff/spec.md` with a 12-item "Next.js
-  port deltas" section; The Grand Azure (Astro) TEMPLATES.md row
-  flipped `[x]`.
+- **Iteration:** 143
+- **Current template:** `airwave` — DONE (The Hustle Hour / dark-first
+  podcast landing: loading overlay (`role="status"`, Radio tile via
+  `useSyncExternalStore` over `document.readyState`) → sticky
+  gray-950/80 header (Radio tile + "Airwave", 8 flat anchors —
+  Episodes/About/Sponsors/Newsletter/Sponsorships/Blog/Release Notes/
+  Contact — Sun/Moon `airwave-dark` toggle with a `typeof window`
+  default-dark guard + unmount cleanup + pre-hydration bootstrap
+  script, "Listen Now" pill → `#episodes`, hamburger → `#mobile-menu`
+  closing on Escape / link / CTA) → `#home` hero (two decorative
+  `blur-3xl` blobs, red pill badge "New Episode Every Tuesday", H1
+  "Stories That Inspire Action" with the red→purple gradient span,
+  founder blurb, "Listen Latest Episode" → `#episodes` + "Subscribe" →
+  `#newsletter`, "Available on:" 4 platform pills with inline-SVG
+  BrandIcon marks, stats dl 500+ / 2M+ / Top 50 / 4.8 in
+  `text-primary-500`) → featured-episode LIGHT band (`border-y
+gray-50`, EP. 247 · Feb 18, 2026 · 58 min, "Building a $100M
+  Company with No Funding", Sarah Chen, 3 tags, red play button) →
+  `#episodes` 6 cards (EP.247–242 alternating fills, play buttons) +
+  "View All Episodes" → `#about` host (picsum `airwave-host` 4:5 +
+  Mic badge, Alex Morgan bio, pull quote) → `#sponsors` 4 cards
+  (LinearB / Notion / Vercel / Lemon.io) + "Want to sponsor the show?"
+  → Testimonials carousel (6 quotes, dot nav with `aria-current`) →
+  `#newsletter` red→purple gradient card (regex validation →
+  `role="alert"` / success `role="status"`) → `#faq` 5 single-open
+  accordions (first open) → `#contact` 4-field form (per-field
+  required + email validation → `role="status"` "Message sent!") +
+  hello@airwave.fm → gray-950 footer (brand blurb, Podcast/Follow/
+  More columns, © 2026 Airwave + legal links, Component Dock credit)
+  - cookie consent (`airwave-cookie-consent`) + back-to-top (> 300
+    px); red primary `#fef2f2`…`#450a0a` (600 `#dc2626`, 500 `#ef4444`)
+  - purple accent (500 `#a855f7`, 600 `#9333ea`), Outfit (300–800)
+    via one Google Fonts link, title via `metadata`; `'use client'` on
+    exactly 9 components (Navbar, Preloader, Reveal, Testimonials,
+    Newsletter, Faq, Contact, CookieConsent, BackToTop) — Hero,
+    FeaturedEpisode, Episodes, Host, Sponsors, Footer and BrandIcon
+    stay server components; React reference
+    `/root/free-react-templates/apps/airwave`, spec at
+    `openspec/specs/template-airwave/spec.md` with a 10-item "Next.js
+    port deltas" section; The Hustle Hour (Astro) TEMPLATES.md row
+    flipped `[x]` (the Magazine and Tailwind Css rows stay `[ ]`: the
+    React pipeline ported those as `micdrop` / `soundbite`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 142):** see below
+- **Last gates (iteration 143):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (The Hustle Hour → `airwave`) and implement it spec-first,
+  (Vitality → `cura`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 143 — `airwave` (2026-12-20), all run for real:
+
+- Claim commit `2cb2183` (the first `The Hustle Hour` TEMPLATES.md row
+  — Astro category, line 173 — flipped `[~]` early; flipped `[x]` at
+  bookkeeping; the Magazine and Tailwind Css `The Hustle Hour` rows
+  stay `[ ]`: the React pipeline ported those as `micdrop` /
+  `soundbite`) — spec first: `openspec/specs/template-airwave/spec.md`
+  — **14 requirements / 27 `#### Scenario:` blocks / 23-item
+  checklist, all checked** (Navbar incl. 8 flat anchors + "Listen Now"
+  → `#episodes` + dark toggle with a `typeof window` default-dark
+  guard / `airwave-dark` persistence / unmount cleanup + mobile menu
+  closing on Escape / link / CTA; Hero incl. badge + gradient H1 +
+  2 CTAs + 4 platform pills with inline-SVG brand marks + 4-stat
+  `dl`; Featured episode band incl. meta/title/guest/description +
+  3 tags + play button; Episodes 6 cards EP.247–242 + "View All";
+  Host incl. seeded portrait + Alex Morgan bio + pull quote; Sponsors
+  4 cards + sponsorship CTA; Testimonials 6 quotes + dot navigation
+  with `aria-current`; Newsletter incl. gradient card + regex
+  validation → `role="alert"` / success scenario; FAQ 5 single-open
+  accordions (first open) with expand/collapse scenario; Contact
+  incl. 4 fields + per-field validation scenario + success scenario;
+  Footer columns + copyright bar; Accessibility incl. skip link /
+  back-to-top / preloader / cookie-banner persistence scenarios;
+  Component Dock attribution; no source-site references) plus a
+  10-item "Next.js port deltas" section; spec commit `2649ebe`
+  (`openspec validate --specs` **143 passed, 0 failed**).
+- Feature commit `5128aa2` (app + `package-lock.json` + prettier
+  format): section-for-section port from the React twin
+  `apps/airwave` — dark-first page on `bg-gray-950` (gray-950 /
+  gray-900 bands, the one light `gray-50` featured band + light FAQ
+  band) with red primary `@theme` scale `#fef2f2`…`#450a0a` (600
+  `#dc2626`, 500 `#ef4444`) + purple accent (500 `#a855f7`, 600
+  `#9333ea`) + `@source` lines + `@custom-variant dark`, Outfit
+  (300–800) via one Google Fonts link, title via `metadata`.
+- Documented deltas (10): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` reads (Navbar
+  `airwave-dark` — dark is the DEFAULT, so the guard reads
+  `typeof window === 'undefined' || getItem(...) !== '0'`, the repo's
+  dark-first `apps/ticker` pattern; CookieConsent
+  `airwave-cookie-consent` — `typeof window !== 'undefined' && …`)
+  → guarded reads (static-export prerender runs in Node);
+  `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the
+  twin HAS a skip link and `main#main` — both kept 1:1); `index.css`
+  → `globals.css` with the Tailwind v4 `@source` lines; ui package
+  renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  the twin's `Preloader` (`document.readyState` read during render +
+  `load`-listener state) → `useSyncExternalStore` over the document
+  `readyState` with `getServerSnapshot() === true`; the twin's
+  `index.html` pre-hydration dark-mode `<script>` → the same inline
+  script via `dangerouslySetInnerHTML` in the layout `<head>` (adds
+  `.dark` unless `airwave-dark` is `'0'`); `'use client'` on exactly
+  9 components (Navbar, Preloader, Reveal, Testimonials, Newsletter,
+  Faq, Contact, CookieConsent, BackToTop) — Hero, FeaturedEpisode,
+  Episodes, Host, Sponsors, Footer and BrandIcon stay server
+  components; no `next/navigation`/`next/link` (all plain anchors);
+  test-only — `Reveal`'s delay asserted on the inline
+  `style.transitionDelay` (`'200ms'`, jsdom normalizes `200ms` →
+  `0.2s`), `MockIntersectionObserver` methods take no unused params,
+  `page.test.tsx` clears `localStorage` + the root `.dark` class per
+  render, `src/test/setup.ts` = jest-dom + the twin's in-memory
+  Storage polyfill.
+- Bookkeeping: the first `The Hustle Hour` line (Astro) → `[x]`,
+  README **143/2928** (337 checked lines / 143 unique / 101
+  multi-category names — verified programmatically; `The Hustle Hour`
+  has a single checked row so it joins no multi-category clause,
+  ported-names + `airwave`, ported-apps + `apps/airwave` (iteration
+  143)), PIPELINE iteration 143 + this gate record; top backlog →
+  Vitality/`cura`.
+
+**Gates (run for real)**
+
+- Per-app `bash scripts/verify-app.sh airwave` → `==> OK: airwave
+passed the per-app gate` (green on run 1, zero fixes; re-run green
+  at the final tree after the prettier format): `npx tsc --noEmit` 0
+  · `npx eslint .` 0 · vitest **18 files, 65/65**, coverage **100%**
+  (160/160 stmts, 74/74 branches, 64/64 funcs, 154/154 lines, "No
+  files with missing coverage", 18 files fully covered) · `next
+build` → `apps/airwave/out/index.html`,
+  `<title>Airwave — Podcast</title>`,
+  `Outfit:wght@300;400;500;600;700;800` + `display=swap`,
+  provenance grep `colorlib|hustlehour|hustle hour` (case-insensitive)
+  over `apps/airwave` (src + configs + `out/`, excluding
+  node_modules/.next) → 0 matches and no bad filenames, exported CSS
+  carries `dc2626` + `ef4444` + `a855f7` + `9333ea`,
+  `componentdock.com` present in `out/index.html`, exactly 1 unique
+  picsum seed (`airwave-host`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1594 files,
+  3968/3968**, 100% (9395/9395 stmts, 2862/2862 branches,
+  5045/5045 funcs, 8864/8864 lines, "No files with missing coverage",
+  1690 files fully covered, 1 empty skipped) · full build → **143 ×
+  Compiled successfully, 143/143 `apps/*/out/index.html`, 0 error
+  lines** · `npx openspec validate --specs` **143 passed, 0 failed**
+  · prettier clean on README + TEMPLATES + PIPELINE + spec.
+
+**Commits pushed**: `2cb2183` claim · `2649ebe` spec · `5128aa2`
+feat: port The Hustle Hour (airwave) · bookkeeping + this gate record
+— HEAD == origin/main.
 
 Iteration 142 — `seacliff` (2026-12-19), all run for real:
 
