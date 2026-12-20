@@ -5,58 +5,123 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 147
-- **Current template:** `deskly` — DONE (Workhub / coworking landing:
-  fixed translucent navbar (amber Building2 tile + "Deskly", About /
-  Spaces / Amenities / Community / Pricing / Contact anchors, Moon/Sun
-  `theme` toggle with `typeof window`-guarded restore + unmount
-  cleanup, "Book a Tour" → `#contact`, hamburger → `#mobile-menu`
-  closing on Escape / nav link / Book a Tour) → `#home` hero (cream
-  `from-primary-50` gradient, "Austin's Premier Coworking Space" pill
-  with Star, H1 "Where Great Work Happens Together" amber-highlighted,
-  3 CTAs Book a Free Tour / View Plans sage-outline / Watch Demo, 4
-  stats 500+ Members · 3 Locations · 95% Occupancy · 4.9 Google
-  Rating, `deskly-hero` photo) → `#spaces` white 4 cards (Hot Desk,
-  Dedicated Desk, Private Office, Meeting Rooms — seeded photos +
-  "Reserve") → `#amenities` gray-50 8 cards (High-Speed WiFi …
-  Printing) → `#community` white 3 event cards (Startup Pitch Night /
-  Web Dev Meetup / Networking Lunch with dates + "RSVP") → `#pricing`
-  gray-50 Monthly/Annual `aria-pressed` toggle (Hot Desk $199/$159,
-  Dedicated Desk $349/$279 = "Most Popular" ring + badge, Private
-  Office $799/$639, sage-green Check icons) → `#testimonials` white 3
-  figures (5-star `role="img"` rows: Maya Chen / Diego Alvarez / Sarah
-  Kim) → `#faq` gray-50 5-item single-open accordion (`aria-expanded`,
-  `aria-controls`, chevron rotate, grid-rows reveal) + "Contact our
-  team" → `#contact` amber gradient CTA ("See It for Yourself",
-  Schedule a Tour + Call Us `tel:`) → dark gray-900 footer (blurb,
-  `address` 500 Congress Ave / (512) 555-0147 / hello@deskly.example,
-  Spaces / Company / Support columns, © <year> Deskly, Component Dock
-  credit); amber primary `#fffbeb`…`#451a03` (500 `#f59e0b`, 600
-  `#d97706`, 700 `#b45309`) + sage-green secondary (700 `#15803d`);
-  Plus Jakarta Sans as `--font-sans` + `--font-display` via one Google
-  Fonts link + pre-hydration dark-bootstrap `<script>` (key `theme`),
-  title via `metadata`; `'use client'` on exactly 3 components
-  (Navbar, Pricing, Faq) — Hero, Spaces, Amenities, Community,
-  Testimonials, CtaSection and Footer stay server components; 5 unique
-  picsum seeds (`deskly-hero`, `deskly-hotdesk`, `deskly-dedicated`,
-  `deskly-office`, `deskly-meeting`); React reference
-  `/root/free-react-templates/apps/deskly`, spec at
-  `openspec/specs/template-deskly/spec.md` with a 9-item "Next.js port
-  deltas" section; all three `Workhub` rows flipped `[x]` (the React
-  pipeline maps all three — Astro, Business, Tailwind Css — to
-  `deskly`).
+- **Iteration:** 148
+- **Current template:** `ignite` — DONE (Youthconnect / youth ministry
+  landing: fixed transparent-over-hero navbar (Flame tile + "Ignite
+  Youth", 5 anchors Events/Groups/Watch/About/Parents, phone `tel:` icon,
+  Moon/Sun `theme` toggle with `typeof window`-guarded restore + unmount
+  cleanup, orange "I'm New" pill → `#about`, scrolled > 8px flips to
+  `bg-white/80 backdrop-blur-lg`, hamburger → `#mobile-menu` closing on
+  Escape / link / I'm New) → `#home` min-h-screen navy hero (seeded
+  photo + navy gradient, "Wednesdays at 6:30 PM" pill with orange dot,
+  H1 "Rise Higher" cyan→orange gradient, blurb, 2 CTAs Join Us
+  Wednesday → `#events` / Watch Latest Message → `#media`, stats `dl`
+  300+ Students Weekly · 25 Small Groups · 12 Leaders) → `#events`
+  gray-50 2 featured cards (Elevate Night "Every Wednesday · 6:30 PM -
+  8:30 PM" + Learn More; Summer Camp 2025) with Featured badges over
+  seeded photos + 3 small cards (City Serve Day / Spring Retreat /
+  Worship Night) with Register Now → `#groups` white: "Find Your Crew"
+  - Small Groups + 3 filter chips (`aria-pressed`, Guys/Girls/Co-ed
+    toggling the visible cards) + 4 cards (The Forge / Bloom /
+    Foundation / Band of Brothers, spots chips) + orange Find Your Group
+    → `#media` navy-950: Watch & Listen + featured message "Who You
+    Really Are" (Pastor Tyler · 32:15) + 4 media cards (Video 28:42 /
+    Podcast 45:00 / Devotional 5-Day / Video 35:20 with type + duration
+    chips) → `#leaders` white 4 profile cards (Tyler/Jessica Reed,
+    Marcus Johnson, Sofia Martinez — photo, role, blurb, handle with
+    inline-SVG Instagram glyph) + navy "Want to Make a Difference?"
+    volunteer CTA → gray-50 testimonials 3 figures (Quote icon,
+    `aria-label` 5-star row, Emma T. / Jordan M. / Chris L.) → navy-950
+    gradient CTA "Don't Miss Out" (Plan Your Visit / Contact Us) → dark
+    navy-950 footer (Flame brand + blurb, service-times card Elevate
+    Night 6:30 PM / MS Hangout 9:00 AM / HS Connect 11:00 AM, Get
+    Involved / Resources / Connect columns, `address` 2500 Faith Avenue
+    Riverside CA 92501 / youth@igniteyouth.church / (555) 789-0123, ©
+    <year> Ignite Youth, Component Dock credit); cyan primary `@theme`
+    (500 `#06b6d4`, 600 `#0891b2`) + navy scale (`#080716`/`#0f0d24`/
+    `#1e1b4b`/`#312e81`) + orange accent (`#f97316`/`#ea580c`), Bebas
+    Neue (`--font-display`) + Plus Jakarta Sans (`--font-sans`) via one
+    Google Fonts link + pre-hydration dark bootstrap, title via
+    `metadata`; `'use client'` on exactly 2 components (Navbar, Groups),
+    7 stay server; 16 unique picsum seeds (`ignite-1` … `ignite-16`);
+    React reference `/root/free-react-templates/apps/ignite`, spec at
+    `openspec/specs/template-ignite/spec.md` with a 9-item "Next.js port
+    deltas" section; all three `Youthconnect` rows flipped `[x]` (the
+    React pipeline maps all three — Astro, Business, Tailwind Css — to
+    `ignite`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 147):** see below
+- **Last gates (iteration 148):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Youthconnect → `ignite`) and implement it spec-first,
-  porting section-for-section from
-  `/root/free-react-templates/apps/<name>`.
+  (Automotive → `motorly`) and implement it spec-first, porting
+  section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 148 — `ignite` (2026-12-20), all run for real:
+
+- Claim commit `0327ff7` (all three `Youthconnect` TEMPLATES.md rows —
+  Astro line 178, Business line 1321, Tailwind Css line 3030 — flipped
+  `[~]` early; all three flipped `[x]` at bookkeeping — the React
+  pipeline maps every row to `ignite`) — spec first:
+  `openspec/specs/template-ignite/spec.md` — **12 requirements / 20
+  `#### Scenario:` blocks / 8-item checklist, all checked** (Navbar
+  incl. scrolled-header state + dark-toggle persistence + mobile-menu
+  Escape/link/CTA scenarios; Hero incl. gradient headline + 2 CTAs +
+  3-stat band scenarios; Events incl. featured-details scenario;
+  Groups incl. filter-chips scenario; Content incl. type+duration
+  scenario; Leaders incl. volunteer-CTA scenario; Testimonials; CTA;
+  Footer; Page composition incl. skip link + landmarks + `metadata`
+  title; Component Dock attribution; clean provenance) plus a 9-item
+  "Next.js port deltas" section; spec commit `55f9cc8`, prettier-clean,
+  `openspec validate --specs` **148 passed, 0 failed**.
+- Feature port (app + `package-lock.json`): section-for-section from
+  the React twin `apps/ignite` — `'use client'` on exactly 2
+  components (Navbar with scrolled/guarded-dark/mobile-menu state,
+  Groups with the `aria-pressed` filter chips); Hero, Events, Content,
+  Leaders, Testimonials, CtaSection and Footer stay server components;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `App.tsx`/`main.tsx`/`index.html` →
+  `page.tsx`/`layout.tsx` (skip link + `main#main` kept 1:1, title via
+  `metadata`); `index.css` → `globals.css` with the Tailwind v4
+  `@source` lines; the twin's unguarded `window.localStorage` read
+  (Navbar `theme`) → `typeof window` guard + the same pre-hydration
+  bootstrap script in the layout `<head>`; no `next/navigation`/
+  `next/link` (all plain anchors incl. `tel:`); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx`; component tests ported 1:1;
+  `src/test/setup.ts` = jest-dom + the twin's in-memory Storage
+  polyfill; `page.test.tsx` clears `localStorage` + the root `.dark`
+  class per render.
+- Per-app `bash scripts/verify-app.sh ignite` → `==> OK: ignite passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **11 files, 34/34**, coverage **100%** (78/78 stmts, 30/30
+  branches, 43/43 funcs, 72/72 lines, no files missing, 11 fully
+  covered) · `next build` → `apps/ignite/out/index.html`,
+  `<title>Ignite — Youth Ministry Template</title>`,
+  `Bebas+Neue` + `Plus+Jakarta+Sans` + `display=swap`, provenance grep
+  `colorlib|youthconnect` (case-insensitive) over src + configs +
+  `out/` → 0 matches and no bad filenames, exported CSS carries
+  `06b6d4` / `f97316` / `080716`, `componentdock.com` present in
+  `out/index.html`, exactly 16 unique picsum seeds (`ignite-1` …
+  `ignite-16`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1660 files,
+  4183/4183**, 100% (9916/9916 stmts, 3104/3104 branches, 5301/5301
+  funcs, 9361/9361 lines, no files missing, 1756 fully covered, 1 empty
+  skipped) · full build → **148 × Compiled successfully, 148/148
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **148 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **148/2928** (352 checked lines / 148 unique /
+  106 multi-category names — verified programmatically; `Youthconnect`
+  clause = Astro, Business + Tailwind Css added to the multi-category
+  enumeration, ported-names + `ignite`, ported-apps + `apps/ignite`
+  (iteration 148)); PIPELINE iteration 148 + this gate record.
+- Template: `apps/ignite` ← ColorLib "Youthconnect" ← React ref
+  `/root/free-react-templates/apps/ignite`
 
 Iteration 147 — `deskly` (2026-12-20), all run for real:
 
