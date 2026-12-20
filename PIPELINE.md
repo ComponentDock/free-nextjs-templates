@@ -5,58 +5,148 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 151
-- **Current template:** `roadly` — DONE (ColorLib "Autoroad" / car rental
-  landing: sticky dark header ("Roadly." wordmark with orange dot + 6
-  anchors Home/About/Pricing/Our Car/Blog/Contact + outlined orange
-  dark-mode toggle "Dark mode"/"Light mode" + hamburger → full-screen
-  `#mobile-menu` closing on close button or link) → `#home` image hero
-  (seed `roadly-hero`, H1 "Now <span orange>It's easy for you</span> rent
-  a car", orange play bubble "Easy steps for renting a car", white
-  "Make your trip" booking card: Pick-up/Drop-off location + Pick-up/
-  Drop-off date + Pick-up time + "Search Vehicle" (submit blocked)) →
-  `bg-paper` search strip (white card "Choose A Perfect Car" + Select
-  Model/Select Brand/Year Model/Price Limit selects + "Search") →
-  `#services` white "Our Services" 4 icon-circle cards (24/7 Car Support
-  / Lots of location / Reservation / Rental Cars) → `#cars` paper
-  "What we offer" + "Choose Your Car" 8 cards (seeds `roadly-car-1..8`,
-  "Mercedes Grand Sedan", brand label, $25 "From /Day" overlay, "Book
-  now" / "Details") → `#how-it-works` image band (seed `roadly-steps`,
-  coal/80 overlay, "Work flow" + "How it works", 4 glass cards: Pick
-  Destination / Select Term / Choose A Car / Enjoy The Ride) →
-  `#testimonials` white "Testimonial" + "Happy Clients" 4 Roger Scott
-  cards (seeds `roadly-person-1..4`, 5 yellow stars, roles Marketing
-  Manager / Interface Designer / UI Designer / Web Developer) →
-  `#about` white "About us" + "Choose A Perfect Car" 2 paragraphs +
-  "Search Vehicle" → `#blog` paper "Blog" + "Recent Blog" 3 cards
-  (seeds `roadly-blog-1..3`, "July. 24, 2019 · Admin · 3", "Why Lead
-  Generation is Key for Business Growth") → dark `bg-coal` footer
-  `#contact` (About Roadly blurb + 3 social circles, Information /
+- **Iteration:** 152
+- **Current template:** `rently` — DONE (ColorLib "Carbook" / car rental
+  landing: sticky dark `bg-coal` header ("Rently." wordmark with blue dot
+  and 7 anchors Home/About/Services/Pricing/Cars/Blog/Contact, outlined
+  blue dark-mode toggle, hamburger → full-screen `#mobile-menu` closing
+  on close/link) → `#home` image hero (seed `rently-hero`, coal/70
+  overlay, "Premium car rental" kicker, H1 "Fast & Easy Way To _Rent A
+  Car_" blue span, blurb, play bubble "Easy steps for renting a car") →
+  `#steps` paper "Rent a car" + "Make your trip" 4 numbered icon cards
+  (Better Way to Rent Your Perfect Cars / Choose Your Pickup Location /
+  Select the Best Deal / Reserve Your Rental Car) + "Reserve
+  Your Perfect Car" → `#vehicles` white "What we offer" + "Feeatured
+  Vehicles" 4 cards (seeds `rently-car-1..4`, Mercedes Grand Sedan,
+  Sedan/Convertible/SUV/Coupe, $500 "From /Day" overlay, Book now /
+  Details) → `#about` paper "About us" + "Welcome to Rently" 2
+  paragraphs + "Search Vehicle" → `#services` white "Our Services" +
+  "Our Latest Services" 4 cards (Wedding Ceremony / City Transfer /
+  Airport Transfer / Whole City Tour) → `#earn` brand-gradient band
+  "Earn with Rently" + "Do You Want To Earn With Us? So Don't Be Late." +
+  "Become A Driver" → `#testimonials` paper "Testimonial" + "Happy
+  Clients" 3 Roger Scott cards (seeds `rently-person-1..3`, roles
+  Marketing Manager / Interface Designer / UI Designer, 5 green stars) →
+  `#blog` white "Blog" + "Recent Blog" 3 cards (seeds
+  `rently-blog-1..3`, "July. 24, 2019 · Admin · 3", "Why Lead Generation
+  is Key for Business Growth", Read more) → dark `bg-coal` footer
+  `#contact` (About Rently blurb + 3 social circles, Information /
   Customer Support columns, Have a Questions? 203 Fake St. Mountain
-  View + +2 392 3929 210 + info@yourdomain.com, © 2026 Roadly +
-  Component Dock credit); orange `@theme` (`brand #fc983c` /
-  `brand-dark #e07f1f`, accent `#f7b71d`, ink `#212529`, mist, paper,
-  coal, `primary-50…900`) + Poppins 400–800 via one Google Fonts link,
-  title via `metadata`; `'use client'` on exactly 2 components
-  (Navbar, Hero), 8 server; 17 unique picsum seeds
-  (`roadly-hero`, `roadly-steps`, `roadly-car-1..8`,
-  `roadly-person-1..4`, `roadly-blog-1..3`); React reference
-  `/root/free-react-templates/apps/roadly`, spec at
-  `openspec/specs/template-roadly/spec.md` with a 9-item "Next.js port
-  deltas" section; the Automotive-category `Autoroad` row flipped `[x]`
-  (the Business and Transportation `Autoroad` rows stay `[ ]`: the
-  React pipeline ships those as `highway`).
+  View + +2 392 3929 210 + info@yourdomain.com, © 2026 Rently +
+  Component Dock credit); blue `@theme` (`brand #1089ff` /
+  `brand-dark #0b6fd6`, accent `#01d28e`, ink `#212529`, mist, paper,
+  coal `#343a40`, `primary-50…900`) + Poppins 400–800 via one Google
+  Fonts link, title via `metadata`; `'use client'` on exactly 1
+  component (Navbar), 9 server; 11 unique picsum seeds
+  (`rently-hero`, `rently-car-1..4`, `rently-person-1..3`,
+  `rently-blog-1..3`); React reference
+  `/root/free-react-templates/apps/rently`, spec at
+  `openspec/specs/template-rently/spec.md` with a 9-item "Next.js port
+  deltas" section; both `Carbook` rows flipped `[x]` (Automotive +
+  Transportation — the React pipeline maps both to `rently`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 151):** see below
+- **Last gates (iteration 152):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Carbook → `rently`) and implement it spec-first, porting
+  (Carepair → `fixly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 152 — `rently` (2026-12-20), all run for real:
+
+- Claim commit `e7dbe00` (both `Carbook` TEMPLATES.md rows — Automotive
+  line 185 and Transportation line 3038 — flipped `[~]` early; both
+  flipped `[x]` at bookkeeping — the React pipeline maps both rows to
+  `rently`) — spec first: `openspec/specs/template-rently/spec.md` —
+  **12 requirements / 14 `#### Scenario:` blocks / 15-item checklist,
+  all checked** (Navbar incl. content + dark-toggle + mobile-menu
+  scenarios; Hero; Steps; Vehicles incl. price/link scenario; About;
+  Services; Driver CTA; Testimonials; Blog; Footer incl. copyright
+  scenario; Page composition incl. section order + `metadata` title;
+  Component Dock attribution; clean provenance) plus a 9-item "Next.js
+  port deltas" section; spec commit `de7d6e1`, prettier-clean,
+  `npx openspec validate --specs` **152 passed, 0 failed**.
+- Feature commit `cb0b729` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/rently` — sticky dark `bg-coal`
+  header ("Rently." wordmark with blue dot + 7 anchors Home/About/
+  Services/Pricing/Cars/Blog/Contact + outlined blue dark-mode toggle
+  - hamburger → full-screen `#mobile-menu` closing on close/link) →
+    `#home` image hero (seed `rently-hero`, coal/70 overlay, "Premium car
+    rental" kicker, H1 "Fast & Easy Way To _Rent A Car_" blue span,
+    blurb, play bubble "Easy steps for renting a car") → `#steps` paper
+    "Rent a car" + "Make your trip" 4 numbered icon cards + "Reserve
+    Your Perfect Car" → `#vehicles` white "What we offer" + "Feeatured
+    Vehicles" 4 cards (seeds `rently-car-1..4`, Sedan/Convertible/SUV/
+    Coupe, $500 "From /Day" coal overlay, Book now / Details) → `#about`
+    paper "About us" + "Welcome to Rently" + "Search Vehicle" →
+    `#services` white "Our Latest Services" 4 cards → `#earn`
+    brand-gradient band "Do You Want To Earn With Us? So Don't Be Late." +
+    "Become A Driver" → `#testimonials` paper "Happy Clients" 3 Roger
+    Scott cards (seeds `rently-person-1..3`, 5 green stars) → `#blog`
+    white "Recent Blog" 3 cards (seeds `rently-blog-1..3`, "July. 24,
+    2019 · Admin · 3", "Why Lead Generation is Key for Business Growth")
+    → dark `bg-coal` footer `#contact` (About Rently blurb + 3 social
+    circles, Information / Customer Support columns, Have a Questions?
+    203 Fake St. Mountain View + +2 392 3929 210 + info@yourdomain.com,
+    © 2026 Rently + Component Dock credit); blue `@theme` (`brand
+#1089ff` / `brand-dark #0b6fd6`, accent `#01d28e`, ink `#212529`,
+    mist `#6c757d`, paper `#f8f9fa`, coal `#343a40`,
+    `primary-50…900`) + Poppins 400–800 via one Google Fonts link, title
+    via `metadata`; `'use client'` on exactly 1 component (Navbar), 9
+    server; 11 unique picsum seeds.
+- Documented deltas (9): `document.title` effect → `metadata`; the
+  twin's Navbar dark preference is component state only (no
+  `localStorage`) → no `typeof window` guard and no pre-hydration
+  script; `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx`
+  (the twin has NO skip link and no `main#main` id — neither added);
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines; ui
+  package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on exactly 1 component
+  (Navbar — state + effect; the Hero play button and every CTA are
+  handler-free server-renderable elements), 9 server; no
+  `next/navigation`/`next/link` (all plain hash anchors);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`), `src/test/setup.ts` = jest-dom only; Google Fonts
+  `<link>`s live in the layout `<head>` with `display=swap`.
+- Per-app `bash scripts/verify-app.sh rently` → run 1 failed vitest on
+  `getByLabelText('5 out of 5 stars')` matching 3 cards — fixed at the
+  root cause with `getAllByLabelText(...)` (3 matches); run 2 →
+  `==> OK: rently passed the per-app gate`: tsc 0 · eslint 0 · vitest
+  **12 files, 24/24**, coverage **100%** (47/47 stmts, 5/5 branches,
+  31/31 funcs, 46/46 lines, no files missing, 13 fully covered) ·
+  `next build` → `apps/rently/out/index.html`,
+  `<title>Rently — Car Rental Template</title>`,
+  `Poppins:wght@400;500;600;700;800` + `display=swap`, provenance grep
+  `colorlib|carbook` (case-insensitive) over `apps/rently` (src +
+  configs + `out/`) → 0 matches, exported CSS carries `1089ff` /
+  `0b6fd6` / `01d28e` / `343a40`, `componentdock.com` present in
+  `out/index.html`, exactly 11 unique picsum seeds (`rently-hero`,
+  `rently-car-1..4`, `rently-person-1..3`, `rently-blog-1..3`),
+  `'use client'` on exactly 1 file (Navbar).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1708 files,
+  4277/4277**, 100% (10170/10170 stmts, 3144/3144 branches,
+  5453/5453 funcs, 9605/9605 lines) · full build → **152 × Compiled
+  successfully, 152/152 `apps/*/out/index.html`, 0 error lines** ·
+  `npx openspec validate --specs` **152 passed, 0 failed** · prettier
+  clean on README/TEMPLATES/PIPELINE/spec/app.
+- Bookkeeping: README **152/2928** (357 checked lines / 152 unique /
+  107 multi-category names — verified programmatically against
+  TEMPLATES.md, zero diffs; `Carbook` clause = Automotive +
+  Transportation added to the multi-category enumeration, ported-names +
+  `rently`, ported-apps + `apps/rently` (iteration 152)); PIPELINE
+  iteration 152 + this gate record.
+- Commits pushed: `e7dbe00` claim · `de7d6e1` spec · `cb0b729` feat:
+  port Carbook (rently) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/rently` ← ColorLib "Carbook" ← React ref
+  `/root/free-react-templates/apps/rently`
+- PIPELINE top-3 backlog: 1) Carepair → `fixly`, 2) Carrent →
+  `drively`, 3) Dreams → `gearly`
 
 Iteration 151 — `roadly` (2026-12-20), all run for real:
 
