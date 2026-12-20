@@ -493,8 +493,10 @@ Documented deltas of this App-Router port vs the React twin
    mount, so first paint keeps the light default exactly.
 3. `App.tsx` / `main.tsx` / `index.html` → `src/app/page.tsx` +
    `src/app/layout.tsx` (the twin HAS a skip link and `main#main` —
-   both kept 1:1); the Google Fonts `<link>`s move into the layout
-   `<head>`; the title/description live in `metadata`.
+   both kept 1:1); the Google Fonts `<link>`s and the twin's
+   pre-hydration dark-mode `<script>` (adds `.dark` only when
+   `cura-dark` is `'1'`) move into the layout `<head>`; the
+   title/description live in `metadata`.
 4. `src/index.css` → `src/app/globals.css` with the Tailwind v4
    `@source` lines (app root + `packages/ui/src`); the `@theme`
    scales (primary blue, accent rose, success green, Inter
