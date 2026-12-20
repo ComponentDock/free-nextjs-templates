@@ -41,7 +41,7 @@ same copy, same sections — the App-Router deltas are documented in the
   6-item FAQ accordion; gradient CTA band; light footer.
 - **Section order (1:1 from the React twin):**
   1. **Navbar** (`fixed top-0 z-50 w-full border-b bg-white/80
-     backdrop-blur-lg`, container `h-16 lg:h-20`): logo wordmark
+backdrop-blur-lg`, container `h-16 lg:h-20`): logo wordmark
      **"Finley"** (bold, brand purple; Bot mark in a purple→teal gradient
      tile); links **Features, How It Works, Pricing, About**; right
      actions: "Log In" (ghost) + "Get Started Free" (purple button) +
@@ -62,7 +62,7 @@ same copy, same sections — the App-Router deltas are documented in the
      "Based on your current income of $85,000…"), two suggestion chips
      ("How much should I save for retirement?", "Rebalance my portfolio"),
      input row placeholder "Message Finley anything about your finances..."
-     + purple send button.
+     - purple send button.
   3. **Features** (`#features`, `bg-gray-50 py-24`): eyebrow "Features" +
      heading **"Everything You Need to Build Wealth"** + sub; grid
      `sm:grid-cols-2 lg:grid-cols-3` of **6 cards** (icon tile + title +
@@ -101,7 +101,7 @@ same copy, same sections — the App-Router deltas are documented in the
      investments?", "Can I cancel my free trial anytime?"; below: "Still
      have questions? Contact support" → `#contact`.
   9. **CTA band** (`#contact`, `bg-gradient-to-br from-primary-600
-     to-primary-800 py-24 text-white` with teal + white blur blobs):
+to-primary-800 py-24 text-white` with teal + white blur blobs):
      heading **"Ready to Take Control of Your Finances?"** + sub; buttons:
      white "Start Free Trial" (ArrowRight) + outline "Talk to Sales";
      reassurance line: "30-day free trial • No credit card required •
@@ -396,7 +396,7 @@ Documented deltas of this App-Router port vs the React twin
    runtime title effect); asserted in `layout.test.tsx`.
 2. The twin's unguarded `window.localStorage` `useState` read (Navbar
    `theme` — light is the DEFAULT, so the guard reads `typeof window !==
-   'undefined' && getItem(DARK_KEY) === 'dark'`) → a guarded read
+'undefined' && getItem(DARK_KEY) === 'dark'`) → a guarded read
    (static-export prerender runs in Node where `window` does not exist).
    The twin's `useEffect` already writes the stored value on mount, so
    first paint keeps the light default exactly.
@@ -426,29 +426,29 @@ Documented deltas of this App-Router port vs the React twin
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for `template-vaultly`
-- [ ] TDD: tests written before components, one `describe` per component,
+- [x] `npx openspec validate --specs` passes for `template-vaultly`
+- [x] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios
-- [ ] `bash scripts/verify-app.sh vaultly` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh vaultly` passes (typecheck + lint +
       100% coverage tests + static-export build)
-- [ ] Fidelity: section order 1:1 with the twin (navbar → hero → features
+- [x] Fidelity: section order 1:1 with the twin (navbar → hero → features
       → how-it-works → dashboard → testimonials → pricing → FAQ → CTA →
       footer); brand tokens from this spec (purple `#6d49f4` primary with
       dark `#260c66`/`#11023a`, teal `#00978a` secondary, gray scale,
       Plus Jakarta Sans display + Inter body + JetBrains Mono, `rounded-lg`
       CTAs, `py-24` rhythm, alternating gray-50/white sections, purple
       gradient CTA band) in `@theme`
-- [ ] Light-first dark mode: `.dark` off by default, persisted via
+- [x] Light-first dark mode: `.dark` off by default, persisted via
       `theme` ("dark"/"light") with a pre-hydration bootstrap script and a
       guarded `window.localStorage` read
-- [ ] FAQ accordion expands/collapses with `aria-expanded`; chat mockup
+- [x] FAQ accordion expands/collapses with `aria-expanded`; chat mockup
       and dashboard are static CSS/JSX (no backend, no copied assets, no
       images at all); icons from lucide-react (VERIFY exports); no new
       dependencies
-- [ ] `bash scripts/verify-app.sh vaultly` green; gates recorded in
+- [x] `bash scripts/verify-app.sh vaultly` green; gates recorded in
       PIPELINE.md
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the
       commit

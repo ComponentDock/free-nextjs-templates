@@ -173,7 +173,7 @@
 - [x] **The Hustle Hour** — [colorlib](https://colorlib.com/wp/template/the-hustle-hour/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/hustlehour-template-1771943880509.jpg) · [react demo](https://componentdock-demo-airwave.surge.sh)
 - [x] **Vitality** — [colorlib](https://colorlib.com/wp/template/vitality/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/vitality-template-1770211473540.jpg) · [react demo](https://componentdock-demo-cura.surge.sh)
 - [x] **Wanderlust** — [colorlib](https://colorlib.com/wp/template/wanderlust/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wanderlust-template-1770211435145.jpg) · [react demo](https://componentdock-demo-roamly.surge.sh)
-- [~] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
+- [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
 - [ ] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
 - [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 
@@ -1845,7 +1845,7 @@
 - [ ] **Occupy** — [colorlib](https://colorlib.com/wp/template/occupy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/occupy-free-template.jpg) · [react demo](https://componentdock-demo-domicile.surge.sh)
 - [x] **Shieldguard** — [colorlib](https://colorlib.com/wp/template/shieldguard/) · [react demo](https://componentdock-demo-coverly.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/shieldguard-template-1771943902281.jpg)
 - [ ] **Unioncorp** — [colorlib](https://colorlib.com/wp/template/unioncorp/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/unioncorp-colorlib-template.jpg) · [react demo](https://componentdock-demo-meridia.surge.sh)
-- [~] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
+- [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
 
 ## Food Drinks (28)
 
@@ -3025,7 +3025,7 @@
 - [ ] **The Hustle Hour** — [colorlib](https://colorlib.com/wp/template/the-hustle-hour/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/hustlehour-template-1771943880509.jpg) · [react demo](https://componentdock-demo-soundbite.surge.sh)
 - [x] **Vitality** — [colorlib](https://colorlib.com/wp/template/vitality/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/vitality-template-1770211473540.jpg) · [react demo](https://componentdock-demo-cura.surge.sh)
 - [x] **Wanderlust** — [colorlib](https://colorlib.com/wp/template/wanderlust/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wanderlust-template-1770211435145.jpg) · [react demo](https://componentdock-demo-roamly.surge.sh)
-- [~] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
+- [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
 - [ ] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
 - [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 

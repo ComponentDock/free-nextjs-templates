@@ -5,53 +5,51 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 145
-- **Current template:** `roamly` — DONE (Wanderlust / travel-agency
-  landing: sticky translucent navbar (Mountain mark + "Roamly",
-  Destinations/Tours/About anchors, Resources hover/focus dropdown with
-  Travel Blog / Travel Guides / FAQ, teal "Book Now" → `#tours`,
-  light-default `theme` Sun/Moon toggle with `typeof window`-guarded
-  restore + unmount cleanup, hamburger → `#mobile-menu` closing on
-  Escape / nav link / resource link / CTA) → `#home` full-bleed hero
-  (picsum `roamly-hero` + `bg-gray-950/60` overlay, pill badge
-  "Top-Rated Travel Agency 2025", H1 "Discover Your Next Adventure"
-  with the teal→yellow gradient span, 2 CTAs (glassy "Watch Our
-  Story"), 4 stats (50+ / 200+ / 15k+ / 98%), floating white
-  `rounded-2xl shadow-2xl` search card — Destination (placeholder
-  "Where to?", error "Please enter a destination" cleared on typing,
-  Check In / Check Out `type="date"`, Travelers select default "1
-  Traveler", "Search Tours" → "Thanks! We will find the perfect tours
-  for you.")) → `#destinations` gray-50 6 cards (4:3 picsum, amber
-  star rating + tour count, blurb, "View all destinations") → `#tours`
-  4 cards (eyebrow "Featured Tours", country chip, duration, rating
-  (reviews), 2 tag chips, price with strikethrough original, outline
-  "View") → `#about` 6 feature cards (teal icon tiles) →
-  `Reveal`-wrapped `#testimonials` 3 cards (5-star rows, initial
-  avatars) → `#contact` photo CTA band (picsum `roamly-cta` + two
-  `accent-500/20` glow blobs, white "Contact Us" →
-  `mailto:hello@roamly.example`) → gray-900 footer (brand, Destinations
-  / Company / Support columns, zod v4 newsletter → "Thanks for
-  subscribing! Your first travel guide is on its way.", © 2026 Roamly
-  - legal, Component Dock credit) + cookie consent
-    (`roamly-cookie-consent`) + back-to-top (> 300 px); teal primary
-    `#f0fdfa`…`#042f2e` (600 `#0d9488`, 500 `#14b8a6`, 700 `#0f766e`)
-  - yellow accent (400 `#facc15`, 500 `#eab308`, 600 `#ca8a04`) +
-    gradient `from-primary-600 to-accent-500`, Inter (300–800) via one
-    Google Fonts link + pre-hydration dark-bootstrap `<script>` (key
-    `theme`), title via `metadata`; `'use client'` on exactly 6
-    components (Navbar, Hero, Footer, CookieConsent, BackToTop, Reveal)
-    — Destinations, Tours, Features, Testimonials and CtaSection stay
-    server components; React reference
-    `/root/free-react-templates/apps/roamly`, spec at
-    `openspec/specs/template-roamly/spec.md` with a 9-item "Next.js port
-    deltas" section; all three `Wanderlust` rows flipped `[x]` (the
-    React pipeline maps all three — Astro, Tailwind Css, Travel — to
-    `roamly`).
+- **Iteration:** 146
+- **Current template:** `vaultly` — DONE (Wealthwise / AI fintech
+  landing: fixed translucent navbar (Bot gradient mark + "Finley",
+  Features / How It Works / Pricing / About anchors, "Log In" + purple
+  "Get Started Free" → `#pricing`, light-default `theme` Moon/Sun toggle
+  with `typeof window`-guarded restore + unmount cleanup, hamburger →
+  `#mobile-menu` closing on Escape / nav link / Log In / CTA) → `#home`
+  hero (purple glow blob, "AI-Powered Financial Planning" pill with
+  pulsing teal dot, H1 "Your Personal AI Financial Advisor" with the
+  purple→teal gradient span, 2 CTAs, 3 mono stats $2.5B+ / 150K+ /
+  4.9/5, static Finley chat mockup — "Online • Ready to help" header, 2
+  message bubbles, 2 suggestion chips, input "Message Finley anything
+  about your finances..." + purple send button) → `#features` gray-50 6
+  cards (24/7 AI Advisor … Proactive Alerts) → `#how-it-works` white 4
+  numbered gradient-tile steps + "Start Your Free Trial" → `#dashboard`
+  gray-50 mock panel (Finley Dashboard header, 3 tabs with
+  `aria-pressed`, Total Net Worth `$127,450.32` + `+24.5%` badge, 12-bar
+  mini chart, Recent Activity rows "Portfolio Rebalanced +$4,250.00" /
+  "VTI Dividend +$128.40") → `#testimonials` white 3 cards (5 amber
+  stars, gradient initial avatars: Sarah Chen / Marcus Johnson / Emily
+  Rodriguez) → `#pricing` gray-50 Free / Plus / Premium ($0 / $12 / $29,
+  Plus = "Most Popular" purple border + ring + badge) → `#faq` white
+  6-item accordion (`aria-expanded`, chevron rotate, grid-rows reveal) +
+  "Contact support" → `#contact` purple gradient CTA band (teal + white
+  blur blobs, white "Start Free Trial" + outline "Talk to Sales",
+  "30-day free trial • No credit card required • Cancel anytime") →
+  light footer (brand + Finley Advisors LLC SEC-registered note,
+  Product / Company / Resources / Legal columns, © 2026 Finley, Component
+  Dock credit); purple primary `#f5f3fe`…`#0b0324` (600 `#6d49f4`, 700
+  `#5b3ee0` hover, 800 `#260c66`, 900 `#11023a`) + teal secondary (500
+  `#00978a`); Plus Jakarta Sans + Inter + JetBrains Mono via one Google
+  Fonts link + pre-hydration dark-bootstrap `<script>` (key `theme`),
+  title via `metadata`; `'use client'` on exactly 2 components (Navbar,
+  Faq) — Hero, Features, HowItWorks, Dashboard, Testimonials, Pricing,
+  CtaSection and Footer stay server components; no images at all (chat +
+  dashboard are pure CSS/JSX); React reference
+  `/root/free-react-templates/apps/vaultly`, spec at
+  `openspec/specs/template-vaultly/spec.md` with an 8-item "Next.js port
+  deltas" section; all three `Wealthwise` rows flipped `[x]` (the React
+  pipeline maps all three — Astro, Finance, Tailwind Css — to `vaultly`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 145):** see below
+- **Last gates (iteration 146):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Wealthwise → `vaultly`) and implement it spec-first,
+  (Workhub → `deskly`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
@@ -59,6 +57,82 @@ run; update this file at the end of every run.
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 146 — `vaultly` (2026-12-20), all run for real:
+
+- Claim commit `98aff0b` (the first `Wealthwise` TEMPLATES.md row
+  — Astro category, line 176 — flipped `[~]` early; all three
+  `Wealthwise` rows flipped `[x]` at bookkeeping: Astro, Finance and
+  Tailwind Css — the React pipeline maps every row to `vaultly`) —
+  spec first: `openspec/specs/template-vaultly/spec.md` — **13
+  requirements / 18 `#### Scenario:` blocks / 9-item checklist, all
+  checked** (Navbar incl. dark-toggle + mobile-menu Escape/link/Log
+  In/CTA scenarios; Hero incl. gradient headline + stats + chat
+  mockup; Features; How It Works; Dashboard preview incl. tabs +
+  net-worth + activity rows; Testimonials; Pricing incl. Plus
+  highlight; FAQ incl. expand/collapse; CTA; Footer; Page composition
+  incl. skip link + landmarks + title via `metadata`; Component Dock
+  attribution; clean provenance) — spec commit `31ce23b`,
+  `openspec validate --specs` **146 passed, 0 failed**.
+- Feature port `288a716`: section-for-section from React twin
+  `apps/vaultly` — fixed translucent navbar (Bot gradient mark +
+  "Finley", Features / How It Works / Pricing / About anchors, "Log
+  In" + purple "Get Started Free" → `#pricing`, light-default `theme`
+  Moon/Sun toggle with `typeof window`-guarded restore + unmount
+  cleanup, hamburger → `#mobile-menu` closing on Escape / nav link /
+  Log In / CTA) → `#home` hero (purple glow blob, "AI-Powered
+  Financial Planning" pill, H1 with purple→teal gradient span, 2 CTAs,
+  3 mono stats $2.5B+ / 150K+ / 4.9/5, static Finley chat mockup with
+  "Online • Ready to help" header, 2 bubbles, 2 suggestion chips,
+  "Message Finley anything about your finances..." input + send) →
+  `#features` gray-50 6 cards → `#how-it-works` white 4 numbered
+  gradient-tile steps + "Start Your Free Trial" → `#dashboard` gray-50
+  mock panel (Finley Dashboard header, 3 tabs `aria-pressed`, Total
+  Net Worth `$127,450.32` + `+24.5%`, 12-bar mini chart, Portfolio
+  Rebalanced +$4,250.00 / VTI Dividend +$128.40) → `#testimonials`
+  white 3 cards (5 amber stars, gradient initial avatars) → `#pricing`
+  gray-50 Free / Plus / Premium ($0 / $12 / $29, Plus = "Most
+  Popular" border + ring + badge) → `#faq` white 6-item accordion
+  (`aria-expanded`, chevron rotate, grid-rows reveal) + "Contact
+  support" → `#contact` purple gradient CTA band (teal + white blobs,
+  reassurance line) → light footer (brand + Finley Advisors LLC
+  SEC-registered note, Product / Company / Resources / Legal columns,
+  © 2026 Finley, Component Dock credit); purple `@theme` scale (600
+  `#6d49f4`, 700 `#5b3ee0`, 800 `#260c66`, 900 `#11023a`) + teal
+  secondary (`#00978a`), Plus Jakarta Sans + Inter + JetBrains Mono
+  via one Google Fonts link, title via `metadata`, pre-hydration dark
+  bootstrap; `'use client'` on exactly 2 components (Navbar, Faq) —
+  the other 8 stay server components; no images at all (chat +
+  dashboard are pure CSS/JSX); `package-lock.json` updated (new
+  workspace).
+- Per-app `bash scripts/verify-app.sh vaultly` → `==> OK: vaultly
+passed the per-app gate`: tsc 0 · eslint 0 · vitest **12 files,
+  32/32**, coverage **100%** (70/70 stmts, 32/32 branches, 42/42
+  funcs, 67/67 lines, no files missing, 12 fully covered) ·
+  `next build` → `apps/vaultly/out/index.html`,
+  `<title>Vaultly — AI Financial Advisor</title>`,
+  `Plus+Jakarta+Sans` + `Inter:` + `JetBrains+Mono` + `display=swap`,
+  provenance grep `colorlib|wealthwise` over src+configs+`out/` → 0
+  matches, exported CSS carries `6d49f4` / `5b3ee0` / `260c66` /
+  `7a5cf5` / `00978a`, `componentdock.com` present.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` → **1637 files, 4114/4114**, 100% (9769/9769
+  stmts, 3038/3038 branches, 5218/5218 funcs, 9223/9223 lines, no
+  files missing, 1733 fully covered, 1 empty skipped) · full build →
+  **146 × ✓ Compiled successfully, 0 error lines** · openspec **146
+  passed, 0 failed** · prettier clean on README/TEMPLATES/PIPELINE/
+  spec/app.
+- Commits pushed: `98aff0b` claim · `31ce23b` spec · `288a716`
+  feat: port Wealthwise (vaultly) · bookkeeping — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Bookkeeping: README **146/2928** (346 checked lines / 146 unique /
+  104 multi-category names — verified programmatically; `Wealthwise`
+  clause added, ported-names + `vaultly`, ported-apps +
+  `apps/vaultly`); PIPELINE iteration 146 + gate record; Top backlog
+  section corrected (it was stale — Serenite/Serenity/Shieldguard were
+  already `[x]`).
+- Template: `apps/vaultly` ← ColorLib "Wealthwise" ← React ref
+  `/root/free-react-templates/apps/vaultly`
 
 Iteration 145 — `roamly` (2026-12-20), all run for real:
 
@@ -8812,9 +8886,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Serenite → `sooth`
-2. Serenity → `hush`
-3. Shieldguard → `coverly`
+1. Workhub → `deskly`
+2. Youthconnect → `ignite`
+3. Automotive → `motorly`
 
 ## Open decisions
 
