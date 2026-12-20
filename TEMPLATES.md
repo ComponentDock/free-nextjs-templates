@@ -174,7 +174,7 @@
 - [x] **Vitality** — [colorlib](https://colorlib.com/wp/template/vitality/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/vitality-template-1770211473540.jpg) · [react demo](https://componentdock-demo-cura.surge.sh)
 - [x] **Wanderlust** — [colorlib](https://colorlib.com/wp/template/wanderlust/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wanderlust-template-1770211435145.jpg) · [react demo](https://componentdock-demo-roamly.surge.sh)
 - [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
-- [~] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
+- [x] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
 - [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 
 ## Automotive (8)
@@ -1312,7 +1312,7 @@
 - [ ] **Wordpress Business Themes** — [colorlib](https://colorlib.com/wp/template/wordpress-business-themes/) · [react demo](https://componentdock-demo-slate.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wordpress-business-themes1.jpg)
 - [ ] **Wordpress Restaurant Themes** — [colorlib](https://colorlib.com/wp/template/wordpress-restaurant-themes/) · [react demo](https://componentdock-demo-dining-deck.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/jevelin-restaurant-website-template.jpg)
 - [ ] **Work** — [colorlib](https://colorlib.com/wp/template/work/) · [react demo](https://componentdock-demo-repertoire.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/work-free-template.jpg)
-- [~] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
+- [x] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
 - [ ] **Workout** — [colorlib](https://colorlib.com/wp/template/workout/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workout-free-template.jpg) · [react demo](https://componentdock-demo-sweatly.surge.sh)
 - [ ] **Xgym** — [colorlib](https://colorlib.com/wp/template/xgym/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/xgym-free-template.jpg) · [react demo](https://componentdock-demo-bolt.surge.sh)
 - [ ] **Yoga Studio** — [colorlib](https://colorlib.com/wp/template/yoga-studio/) · [react demo](https://componentdock-demo-pranayama.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yogastudio-free-template.jpg)
@@ -3026,7 +3026,7 @@
 - [x] **Vitality** — [colorlib](https://colorlib.com/wp/template/vitality/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/vitality-template-1770211473540.jpg) · [react demo](https://componentdock-demo-cura.surge.sh)
 - [x] **Wanderlust** — [colorlib](https://colorlib.com/wp/template/wanderlust/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wanderlust-template-1770211435145.jpg) · [react demo](https://componentdock-demo-roamly.surge.sh)
 - [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
-- [~] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
+- [x] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
 - [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 
 ## Transportation (22)

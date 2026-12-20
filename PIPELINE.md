@@ -5,51 +5,51 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 146
-- **Current template:** `vaultly` — DONE (Wealthwise / AI fintech
-  landing: fixed translucent navbar (Bot gradient mark + "Finley",
-  Features / How It Works / Pricing / About anchors, "Log In" + purple
-  "Get Started Free" → `#pricing`, light-default `theme` Moon/Sun toggle
-  with `typeof window`-guarded restore + unmount cleanup, hamburger →
-  `#mobile-menu` closing on Escape / nav link / Log In / CTA) → `#home`
-  hero (purple glow blob, "AI-Powered Financial Planning" pill with
-  pulsing teal dot, H1 "Your Personal AI Financial Advisor" with the
-  purple→teal gradient span, 2 CTAs, 3 mono stats $2.5B+ / 150K+ /
-  4.9/5, static Finley chat mockup — "Online • Ready to help" header, 2
-  message bubbles, 2 suggestion chips, input "Message Finley anything
-  about your finances..." + purple send button) → `#features` gray-50 6
-  cards (24/7 AI Advisor … Proactive Alerts) → `#how-it-works` white 4
-  numbered gradient-tile steps + "Start Your Free Trial" → `#dashboard`
-  gray-50 mock panel (Finley Dashboard header, 3 tabs with
-  `aria-pressed`, Total Net Worth `$127,450.32` + `+24.5%` badge, 12-bar
-  mini chart, Recent Activity rows "Portfolio Rebalanced +$4,250.00" /
-  "VTI Dividend +$128.40") → `#testimonials` white 3 cards (5 amber
-  stars, gradient initial avatars: Sarah Chen / Marcus Johnson / Emily
-  Rodriguez) → `#pricing` gray-50 Free / Plus / Premium ($0 / $12 / $29,
-  Plus = "Most Popular" purple border + ring + badge) → `#faq` white
-  6-item accordion (`aria-expanded`, chevron rotate, grid-rows reveal) +
-  "Contact support" → `#contact` purple gradient CTA band (teal + white
-  blur blobs, white "Start Free Trial" + outline "Talk to Sales",
-  "30-day free trial • No credit card required • Cancel anytime") →
-  light footer (brand + Finley Advisors LLC SEC-registered note,
-  Product / Company / Resources / Legal columns, © 2026 Finley, Component
-  Dock credit); purple primary `#f5f3fe`…`#0b0324` (600 `#6d49f4`, 700
-  `#5b3ee0` hover, 800 `#260c66`, 900 `#11023a`) + teal secondary (500
-  `#00978a`); Plus Jakarta Sans + Inter + JetBrains Mono via one Google
+- **Iteration:** 147
+- **Current template:** `deskly` — DONE (Workhub / coworking landing:
+  fixed translucent navbar (amber Building2 tile + "Deskly", About /
+  Spaces / Amenities / Community / Pricing / Contact anchors, Moon/Sun
+  `theme` toggle with `typeof window`-guarded restore + unmount
+  cleanup, "Book a Tour" → `#contact`, hamburger → `#mobile-menu`
+  closing on Escape / nav link / Book a Tour) → `#home` hero (cream
+  `from-primary-50` gradient, "Austin's Premier Coworking Space" pill
+  with Star, H1 "Where Great Work Happens Together" amber-highlighted,
+  3 CTAs Book a Free Tour / View Plans sage-outline / Watch Demo, 4
+  stats 500+ Members · 3 Locations · 95% Occupancy · 4.9 Google
+  Rating, `deskly-hero` photo) → `#spaces` white 4 cards (Hot Desk,
+  Dedicated Desk, Private Office, Meeting Rooms — seeded photos +
+  "Reserve") → `#amenities` gray-50 8 cards (High-Speed WiFi …
+  Printing) → `#community` white 3 event cards (Startup Pitch Night /
+  Web Dev Meetup / Networking Lunch with dates + "RSVP") → `#pricing`
+  gray-50 Monthly/Annual `aria-pressed` toggle (Hot Desk $199/$159,
+  Dedicated Desk $349/$279 = "Most Popular" ring + badge, Private
+  Office $799/$639, sage-green Check icons) → `#testimonials` white 3
+  figures (5-star `role="img"` rows: Maya Chen / Diego Alvarez / Sarah
+  Kim) → `#faq` gray-50 5-item single-open accordion (`aria-expanded`,
+  `aria-controls`, chevron rotate, grid-rows reveal) + "Contact our
+  team" → `#contact` amber gradient CTA ("See It for Yourself",
+  Schedule a Tour + Call Us `tel:`) → dark gray-900 footer (blurb,
+  `address` 500 Congress Ave / (512) 555-0147 / hello@deskly.example,
+  Spaces / Company / Support columns, © <year> Deskly, Component Dock
+  credit); amber primary `#fffbeb`…`#451a03` (500 `#f59e0b`, 600
+  `#d97706`, 700 `#b45309`) + sage-green secondary (700 `#15803d`);
+  Plus Jakarta Sans as `--font-sans` + `--font-display` via one Google
   Fonts link + pre-hydration dark-bootstrap `<script>` (key `theme`),
-  title via `metadata`; `'use client'` on exactly 2 components (Navbar,
-  Faq) — Hero, Features, HowItWorks, Dashboard, Testimonials, Pricing,
-  CtaSection and Footer stay server components; no images at all (chat +
-  dashboard are pure CSS/JSX); React reference
-  `/root/free-react-templates/apps/vaultly`, spec at
-  `openspec/specs/template-vaultly/spec.md` with an 8-item "Next.js port
-  deltas" section; all three `Wealthwise` rows flipped `[x]` (the React
-  pipeline maps all three — Astro, Finance, Tailwind Css — to `vaultly`).
+  title via `metadata`; `'use client'` on exactly 3 components
+  (Navbar, Pricing, Faq) — Hero, Spaces, Amenities, Community,
+  Testimonials, CtaSection and Footer stay server components; 5 unique
+  picsum seeds (`deskly-hero`, `deskly-hotdesk`, `deskly-dedicated`,
+  `deskly-office`, `deskly-meeting`); React reference
+  `/root/free-react-templates/apps/deskly`, spec at
+  `openspec/specs/template-deskly/spec.md` with a 9-item "Next.js port
+  deltas" section; all three `Workhub` rows flipped `[x]` (the React
+  pipeline maps all three — Astro, Business, Tailwind Css — to
+  `deskly`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 146):** see below
+- **Last gates (iteration 147):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Workhub → `deskly`) and implement it spec-first,
+  (Youthconnect → `ignite`) and implement it spec-first,
   porting section-for-section from
   `/root/free-react-templates/apps/<name>`.
 
@@ -57,6 +57,95 @@ run; update this file at the end of every run.
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 147 — `deskly` (2026-12-20), all run for real:
+
+- Claim commit `633b5bf` (all three `Workhub` TEMPLATES.md rows —
+  Astro, Business, Tailwind Css — flipped `[~]` early; all three
+  flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `deskly`) — spec first: `openspec/specs/template-deskly/spec.md` —
+  **13 requirements / 18 `#### Scenario:` blocks / 8-item checklist,
+  all checked** (Navbar incl. dark-toggle persistence + mobile-menu
+  Escape/link/CTA scenarios; Hero incl. amber highlight + 4 stats +
+  photo scenario; Spaces incl. seeded-image scenario; Amenities;
+  Community incl. RSVP scenario; Pricing incl. annual-toggle scenario;
+  Testimonials; FAQ incl. single-open expand/collapse scenario; CTA;
+  Footer; Page composition incl. skip link + landmarks + `metadata`
+  title; Component Dock attribution; clean provenance) plus a 9-item
+  "Next.js port deltas" section; spec commit `f559815`,
+  `openspec validate --specs` **147 passed, 0 failed**.
+- Feature commit `745a9ef` (app + `package-lock.json` + prettier-
+  formatted spec): section-for-section port from the React twin
+  `apps/deskly` — fixed translucent navbar (amber Building2 tile +
+  "Deskly", 6 anchors, Moon/Sun `theme` toggle with `typeof
+  window`-guarded restore + unmount cleanup, "Book a Tour" →
+  `#contact`, hamburger → `#mobile-menu` closing on Escape / nav link
+  / Book a Tour) → `#home` hero (cream `from-primary-50` gradient,
+  "Austin's Premier Coworking Space" pill, H1 "Where Great Work
+  Happens Together" amber-highlighted, 3 CTAs incl. sage-green
+  "View Plans" outline, 4-stat `dl` 500+/3/95%/4.9, `deskly-hero`
+  photo) → `#spaces` white 4 cards (seeded photos + "Reserve") →
+  `#amenities` gray-50 8 cards → `#community` white 3 event cards +
+  "RSVP" → `#pricing` gray-50 Monthly/Annual `aria-pressed` toggle
+  ($199/$349/$799 → $159/$279/$639 "billed annually", Dedicated Desk
+  = "Most Popular" ring + badge, sage Check icons) →
+  `#testimonials` white 3 figures (5-star `role="img"` rows) →
+  `#faq` gray-50 5-item single-open accordion (`aria-expanded`,
+  `aria-controls`, chevron rotate, grid-rows reveal) + "Contact our
+  team" → `#contact` amber gradient CTA (Schedule a Tour + Call Us
+  `tel:`) → dark gray-900 footer (blurb, `address`, Spaces / Company /
+  Support columns, © <year> Deskly, Component Dock credit); amber
+  `@theme` (600 `#d97706`, 700 `#b45309`) + sage-green secondary
+  (700 `#15803d`), Plus Jakarta Sans as `--font-sans` +
+  `--font-display` via one Google Fonts link, title via `metadata`,
+  pre-hydration dark-bootstrap `<script>`; `'use client'` on exactly
+  3 components (Navbar, Pricing, Faq) — the other 7 stay server
+  components; 5 unique picsum seeds; no new dependencies.
+- Documented deltas (9): `document.title` effect → `metadata`; the
+  twin's unguarded `window.localStorage` `useState` read (Navbar
+  `DARK_KEY = 'theme'` — light is the DEFAULT) → `typeof window !==
+  'undefined' &&` guard (static-export prerender runs in Node);
+  `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the
+  twin HAS a skip link and `main#main` — both kept 1:1); `index.css`
+  → `globals.css` with `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; no
+  `next/navigation`/`next/link` (all plain anchors incl. `tel:`/
+  `mailto:`); `App.test.tsx` → `page.test.tsx` + `layout.test.tsx`
+  (title asserted via `metadata`); `src/test/setup.ts` = jest-dom +
+  the twin's in-memory Storage polyfill; test-only — `page.test.tsx`
+  clears `localStorage` + the root `.dark` class per render.
+- Per-app `bash scripts/verify-app.sh deskly` → `==> OK: deskly
+  passed the per-app gate` (green on run 1, zero fixes): tsc 0 ·
+  eslint 0 · vitest **12 files, 35/35**, coverage **100%** (69/69
+  stmts, 36/36 branches, 40/40 funcs, 66/66 lines, no files missing,
+  12 fully covered) · `next build` → `apps/deskly/out/index.html`,
+  `<title>Deskly — Coworking Template</title>`,
+  `Plus+Jakarta+Sans:wght@400;500;600;700;800` + `display=swap`,
+  provenance grep `colorlib|workhub` (case-insensitive) over src +
+  configs + `out/` → 0 matches and no bad filenames, exported CSS
+  carries `d97706` / `b45309` / `15803d`, `componentdock.com` present
+  in `out/index.html`, exactly 5 unique picsum seeds (`deskly-hero`,
+  `deskly-hotdesk`, `deskly-dedicated`, `deskly-office`,
+  `deskly-meeting`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1649 files,
+  4149/4149**, 100% (9838/9838 stmts, 3074/3074 branches,
+  5258/5258 funcs, 9289/9289 lines, no files missing, 1745 fully
+  covered) · full build → **147 × Compiled successfully, 147/147
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **147 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec.
+- Bookkeeping: README **147/2928** (349 checked lines / 147 unique /
+  105 multi-category names — verified programmatically; `Workhub`
+  clause = Astro, Business + Tailwind Css added to the
+  multi-category enumeration, ported-names + `deskly`, ported-apps +
+  `apps/deskly` (iteration 147)); PIPELINE iteration 147 + this gate
+  record.
+- Commits pushed: `633b5bf` claim · `f559815` spec · `745a9ef` feat:
+  port Workhub (deskly) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/deskly` ← ColorLib "Workhub" ← React ref
+  `/root/free-react-templates/apps/deskly`
 
 Iteration 146 — `vaultly` (2026-12-20), all run for real:
 

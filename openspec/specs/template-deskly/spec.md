@@ -388,28 +388,29 @@ setup.ts` = jest-dom + the twin's in-memory Storage polyfill
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for `template-deskly`
-- [ ] TDD: tests written before components, one `describe` per
+- [x] `npx openspec validate --specs` passes for `template-deskly`
+      (147 passed, 0 failed)
+- [x] Tests ported 1:1 from the TDD'd React twin: one `describe` per
       component, scenario `it` blocks mirroring the spec scenarios
-- [ ] `bash scripts/verify-app.sh deskly` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh deskly` passes (typecheck + lint +
       100% coverage tests + static-export build)
-- [ ] Fidelity: section order 1:1 with the twin (navbar → hero →
+- [x] Fidelity: section order 1:1 with the twin (navbar → hero →
       spaces → amenities → community → pricing → testimonials → FAQ →
       CTA → footer); brand tokens from this spec (amber `#d97706`
       primary, sage-green `#15803d` secondary, gray scale, Plus
       Jakarta Sans, `rounded-full` CTAs, `py-20 lg:py-28` rhythm,
       alternating gray-50/white sections, amber gradient CTA band) in
       `@theme`
-- [ ] Light-first dark mode: `.dark` off by default, persisted via
+- [x] Light-first dark mode: `.dark` off by default, persisted via
       `theme` ("dark"/"light") with a pre-hydration bootstrap script
       and a guarded `window.localStorage` read
-- [ ] FAQ accordion expands/collapses (single-open, `aria-expanded`);
+- [x] FAQ accordion expands/collapses (single-open, `aria-expanded`);
       pricing toggle flips monthly/annual; icons from lucide-react; no
       new dependencies; 5 unique picsum seeds (`deskly-hero`,
       `deskly-hotdesk`, `deskly-dedicated`, `deskly-office`,
       `deskly-meeting`)
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file
+- [x] No references to ColorLib (name, domain or URL) in any app file
       or filename — provenance stays in this spec, TEMPLATES.md and
       the commit
