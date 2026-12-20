@@ -78,7 +78,7 @@ Iteration 147 — `deskly` (2026-12-20), all run for real:
   formatted spec): section-for-section port from the React twin
   `apps/deskly` — fixed translucent navbar (amber Building2 tile +
   "Deskly", 6 anchors, Moon/Sun `theme` toggle with `typeof
-  window`-guarded restore + unmount cleanup, "Book a Tour" →
+window`-guarded restore + unmount cleanup, "Book a Tour" →
   `#contact`, hamburger → `#mobile-menu` closing on Escape / nav link
   / Book a Tour) → `#home` hero (cream `from-primary-50` gradient,
   "Austin's Premier Coworking Space" pill, H1 "Where Great Work
@@ -104,7 +104,7 @@ Iteration 147 — `deskly` (2026-12-20), all run for real:
 - Documented deltas (9): `document.title` effect → `metadata`; the
   twin's unguarded `window.localStorage` `useState` read (Navbar
   `DARK_KEY = 'theme'` — light is the DEFAULT) → `typeof window !==
-  'undefined' &&` guard (static-export prerender runs in Node);
+'undefined' &&` guard (static-export prerender runs in Node);
   `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the
   twin HAS a skip link and `main#main` — both kept 1:1); `index.css`
   → `globals.css` with `@source` lines; ui package renamed
@@ -115,7 +115,7 @@ Iteration 147 — `deskly` (2026-12-20), all run for real:
   the twin's in-memory Storage polyfill; test-only — `page.test.tsx`
   clears `localStorage` + the root `.dark` class per render.
 - Per-app `bash scripts/verify-app.sh deskly` → `==> OK: deskly
-  passed the per-app gate` (green on run 1, zero fixes): tsc 0 ·
+passed the per-app gate` (green on run 1, zero fixes): tsc 0 ·
   eslint 0 · vitest **12 files, 35/35**, coverage **100%** (69/69
   stmts, 36/36 branches, 40/40 funcs, 66/66 lines, no files missing,
   12 fully covered) · `next build` → `apps/deskly/out/index.html`,
