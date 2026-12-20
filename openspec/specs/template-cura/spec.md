@@ -59,9 +59,9 @@ same copy, same sections — the App-Router deltas are documented in the
      **Top Priority**" (blue span); blurb; CTAs "Book Appointment" →
      `#booking` + "Emergency Line" (rose outline) → `tel:`; trust row
      3 doctor avatars + "50+ Doctors Board Certified" + 5 amber stars
-     + "4.9/5 Rating" + "2,500+ Reviews"; photo column (picsum
-     `cura-hero`) with floating cards "24/7 Emergency Care" and "25+
-     Years Experience".
+     - "4.9/5 Rating" + "2,500+ Reviews"; photo column (picsum
+       `cura-hero`) with floating cards "24/7 Emergency Care" and "25+
+       Years Experience".
   4. Slider strip (`aria-label="Patient highlights"`, pale green
      `bg-green-50`): 4 slides (insurance / patient love / same-day
      appointments / 24/7 emergency) with 4 dot buttons
@@ -487,7 +487,7 @@ Documented deltas of this App-Router port vs the React twin
    (Navbar `cura-dark` — light is the DEFAULT, so the guard reads
    `typeof window !== 'undefined' && getItem(DARK_KEY) === '1'`;
    CookieConsent `cura-cookie-consent` — `typeof window !==
-   'undefined' && getItem(...) !== 'accepted'`) → guarded reads
+'undefined' && getItem(...) !== 'accepted'`) → guarded reads
    (static-export prerender runs in Node where `window` does not
    exist). The twin's `useEffect` already wrote the stored value on
    mount, so first paint keeps the light default exactly.
