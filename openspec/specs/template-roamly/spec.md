@@ -446,9 +446,9 @@ Documented deltas of this App-Router port vs the React twin
    effect); asserted in `layout.test.tsx`.
 2. The twin's unguarded `window.localStorage` `useState` reads (Navbar
    `theme` — light is the DEFAULT, so the guard reads `typeof window !==
-   'undefined' && getItem(DARK_KEY) === 'dark'`; CookieConsent
+'undefined' && getItem(DARK_KEY) === 'dark'`; CookieConsent
    `roamly-cookie-consent` — `typeof window !== 'undefined' && getItem(...)
-   !== 'accepted'`) → guarded reads (static-export prerender runs in Node
+!== 'accepted'`) → guarded reads (static-export prerender runs in Node
    where `window` does not exist). The twin's `useEffect` already wrote
    the stored value on mount, so first paint keeps the light default
    exactly.
@@ -498,8 +498,8 @@ Documented deltas of this App-Router port vs the React twin
       `theme` ("dark"/"light") with a pre-hydration bootstrap script
 - [x] Search widget + newsletter validate client-side with inline
       error/success states; "Adventure" gradient word uses
-      `bg-clip-text`/`text-transparent` with `from-primary-600
-      to-accent-500`
+      `bg-clip-text`/`text-transparent` with
+      `from-primary-600 to-accent-500`
 - [x] Images are picsum placeholders (never copied assets); icons from
       lucide-react; no new dependencies
 - [x] `bash scripts/verify-app.sh roamly` green; gates recorded in
