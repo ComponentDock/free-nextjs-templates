@@ -5,55 +5,158 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 149
-- **Current template:** `motorly` — DONE (ColorLib "Automotive" / auto garage
-  landing: sticky header with a black top bar (phone `(+123) 4567-7890-123`,
-  "Mon-Sat: 10:00 - 16:00 / Sunday Close", indigo "Find us on map" →
-  `#contact`) over a white nav ("Motorly." wordmark with indigo dot, 6
-  anchors Home/Services/Shop/About/News/Contact, outlined indigo
-  dark-mode toggle "Dark mode"/"Light mode", hamburger → full-screen
-  `#mobile-menu` closing on close button or link) → `#home` photo hero
-  (seeded `motorly-1`, H1 "Welcome To Motorly Garage", blurb, indigo
-  "Our Services" button) → `#services` white "What We Do?" 4 icon-bubble
-  cards (Engine Overhaul / Power Steering / Oil change / Upgrades Car —
-  Wrench/Settings/Droplet/Gauge) → `#about` paper-gray 2-col (seeded
-  `motorly-2` "Motorly garage workshop" + "We Have 20 Years Of Experience
-  In Auto Car" + "About Us") → `#shop` white "Our Products" 4 cards
-  (High Flow Fuel / Revolution Wheels / Tone Interior Kit / Matte
-  Gunmetal, seeds `motorly-3..6`, $800.00, "+Add To Cart" with
-  ShoppingCart icon) → `#stats` seeded band `motorly-7` "About Our
-  Statistics" 4 counters 560+ (All Project / Project Completed /
-  Customers Action / Awards Winner) → `#news` white "Latest News" 3
-  cards ("Benjamin Franlin Method", "By Brian Gardner on April 1, 2017",
-  seeds `motorly-8..10`, "Continue Reading" + ChevronRight) → black
-  `bg-coal` footer `#contact` (Booking Repair form — Your name / Phone
-  number / Preferred date, empty submit blocked, valid submit →
-  "Booking confirmed — see you on {date}, {name}!"; Contact Us Now!
-  123-4567-7890 + Location + Contact Us blurb + 4 inline-SVG social
-  circles Facebook/X/Instagram/LinkedIn via `BrandIcon`; Quick Link /
-  News columns + My Office address/fax/mobile; © 2026 Motorly + Component
-  Dock credit); indigo `@theme` (`--color-brand: #5f67ff` /
-  `brand-dark #454dd6`, `primary-50…900` scale, ink `#353535`, mist
-  `#727171`, paper `#f7f7f7`, coal `#000000`) + Public Sans as both
-  `--font-sans` and `--font-display` via one Google Fonts link; title via
-  `metadata`; `'use client'` on exactly 2 components (Navbar, Footer),
-  7 server; 10 unique picsum seeds (`motorly-1` … `motorly-10`);
-  React reference `/root/free-react-templates/apps/motorly`, spec at
-  `openspec/specs/template-motorly/spec.md` with an 8-item "Next.js port
-  deltas" section; the Automotive-category row flipped `[x]` (the
-  Business-category `Automotive` row stays `[ ]` — the React pipeline
-  ships that one as `veloce`).
+- **Iteration:** 150
+- **Current template:** `torquely` — DONE (ColorLib "Autorepair" / car repair
+  services landing: sticky header with a dark top bar (MapPin "Address: 721
+  New York NY 10016", Phone "Call us: (+01) 123 456 7890", 4 social icon
+  links Facebook/Twitter/Instagram/Dribbble) over a white nav ("Torquely."
+  wordmark with orange dot, 6 anchors Home/About/Services/Projects/Blog/
+  Contact, outlined orange dark-mode toggle "Dark mode"/"Light mode",
+  hamburger → full-screen `#mobile-menu` closing on close button or link)
+  → `#home` 2-slide photo hero (seeds `torquely-1`/`torquely-2`, slide 1
+  kicker "We are best car repair services" + H1 "Make your car last
+  longer", slide 2 "We care about your car" + "It's time to come to
+  repair your car", orange "Book an appointment", dots + 6s auto-advance)
+  → blue `bg-accent` intro strip (Wrench bubble + "Are you ready? Let's
+  repair it now!" + white "Book an Appointment" → `#appointment`) →
+  `#services` white "Our car services" 6 icon-circle cards (Oil change /
+  Tire Change / Batteries / Engine Repair / Tow Truck / Car Maintenance,
+  "Read more") → `#about` paper 2-col (seeded `torquely-3` + "Welcome to
+  Torquely" + "We help more than 45 years serving customer car" + Our
+  Mission / Our Vision / Our Value) → `#stats` seeded band `torquely-4`
+  4 counters (45 / 8500 / 2342 / 30) → `#appointment` image band
+  `torquely-5` "Free Consultation" form (service select + name/vehicle/
+  date/time/message; empty submit blocked, valid submit → "Booking
+  confirmed — see you on {date}, {name}!") → `#testimonials` paper "Happy
+  Clients & Feedbacks" 3-slide carousel (seeds `torquely-13..15`, Roger
+  Scott / Marketing Manager, dots + 7s auto-advance) → `#blog` white
+  "Latest news from our blog" 3 cards (seeds `torquely-6..8`, "Posted by
+  John doe · 24 February 2020", "Best wheel alignment & air
+  conditioning") → `#pricing` paper "Pricing" 4 plans (First PMS $78.98 /
+  Engine Diagnostics $83.75 / Tow Truck $85.00 / Car Wash $30.50, "Get
+  Started") → `#projects` white "Done Projects" 4 gradient-overlay image
+  cards (seeds `torquely-9..12`) → dark `bg-coal` footer `#contact`
+  (Torquely. blurb + 4 social circles, Services column, Contact
+  information 203 Fake St. Mountain View… +2 392 3929 210 +
+  info@yourdomain.com, Business Hours Mon–Fri 9am to 20pm / Saturday 9am
+  to 17pm / All Sunday Days / All Official Holidays, © 2026 Torquely +
+  Component Dock credit); orange `@theme` (`brand #f79f24` /
+  `brand-dark #d97f0d`, accent `#064acb`, ink `#212529`, mist `#6c757d`,
+  paper `#f8f9fa`, coal `#212529`, `primary-50…900`) + Poppins 400–800
+  as both `--font-sans` and `--font-display` via one Google Fonts link,
+  title via `metadata`; `'use client'` on exactly 4 components (Navbar,
+  Hero, Appointment, Testimonials), 8 server; 15 unique picsum seeds
+  (`torquely-1` … `torquely-15`); React reference
+  `/root/free-react-templates/apps/torquely`, spec at
+  `openspec/specs/template-torquely/spec.md` with an 8-item "Next.js port
+  deltas" section; the Automotive-category `Autorepair` row flipped `[x]`
+  (the Business and Transportation `Autorepair` rows stay `[ ]`: the
+  React pipeline ships those as `fixcraft`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 149):** see below
+- **Last gates (iteration 150):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Autorepair → `torquely`) and implement it spec-first, porting
+  (Autoroad → `roadly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 150 — `torquely` (2026-12-20), all run for real:
+
+- Claim commit `b41f498` (the first `Autorepair` TEMPLATES.md row —
+  Automotive category, line 183 — flipped `[~]` early; flipped `[x]` at
+  bookkeeping; the Business (line 959) and Transportation (line 3034)
+  `Autorepair` rows stay `[ ]`: the React pipeline ships those as
+  `fixcraft`) — spec first: `openspec/specs/template-torquely/spec.md`
+  — **15 requirements / 18 `#### Scenario:` blocks / 8-item checklist,
+  all checked** (Navbar incl. top-bar content + dark-toggle +
+  mobile-menu scenarios; Hero incl. slide-navigation scenario; Intro
+  strip; Services incl. six-card scenario; About incl. image-alt
+  scenario; Statistics; Appointment incl. blocked-empty-submit +
+  confirmation scenarios; Testimonials incl. third-slide scenario;
+  Blog; Pricing; Projects; Footer incl. hours scenario; Page
+  composition incl. landmark order + section order + `metadata` title;
+  Component Dock attribution; clean provenance) plus an 8-item
+  "Next.js port deltas" section; spec commit `bd81a51`, prettier-clean,
+  `npx openspec validate --specs` **150 passed, 0 failed**.
+- Feature port `7c14d5f` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/torquely` — sticky header (dark
+  top bar: MapPin "Address: 721 New York NY 10016" + Phone "Call us:
+  (+01) 123 456 7890" + 4 social icon links; white nav "Torquely."
+  with orange dot + 6 anchors + outlined orange dark-mode toggle +
+  hamburger → full-screen `#mobile-menu` closing on close/link) →
+  `#home` 2-slide photo hero (seeds `torquely-1/2`, kicker + H1
+  "Make your car last longer" / "It's time to come to repair your
+  car", orange "Book an appointment", dots + 6s auto-advance) → blue
+  `bg-accent` intro strip (Wrench + "Are you ready? Let's repair it
+  now!" + "Book an Appointment" → `#appointment`) → `#services` white
+  6 icon-circle cards (Oil change / Tire Change / Batteries / Engine
+  Repair / Tow Truck / Car Maintenance + "Read more") → `#about` paper
+  2-col (seeded `torquely-3` + "We help more than 45 years serving
+  customer car" + Our Mission / Vision / Value) → `#stats` seeded band
+  `torquely-4` 4 counters (45 / 8500 / 2342 / 30) → `#appointment`
+  image band `torquely-5` "Free Consultation" form (service select +
+  name/vehicle/date/time/message; empty submit blocked, valid submit →
+  "Booking confirmed — see you on {date}, {name}!") → `#testimonials`
+  paper 3-slide carousel (seeds `torquely-13..15`, dots + 7s
+  auto-advance) → `#blog` white 3 cards (seeds `torquely-6..8`) →
+  `#pricing` paper 4 plans ($78.98 / $83.75 / $85.00 / $30.50, "Get
+  Started") → `#projects` white 4 gradient-overlay image cards (seeds
+  `torquely-9..12`) → dark `bg-coal` footer `#contact` (brand blurb +
+  4 social circles, Services column, Contact information, Business
+  Hours, © 2026 Torquely + Component Dock credit); orange `@theme`
+  (`brand #f79f24` / `brand-dark #d97f0d`, accent `#064acb`, ink
+  `#212529`, mist `#6c757d`, paper `#f8f9fa`, coal `#212529`,
+  `primary-50…900`) + Poppins 400–800 as both `--font-sans` and
+  `--font-display` via one Google Fonts link, title via `metadata`;
+  `'use client'` on exactly 4 components (Navbar, Hero, Appointment,
+  Testimonials), 8 server; 15 unique picsum seeds.
+- Documented deltas (8): `document.title` effect → `metadata`; the twin
+  has NO localStorage persistence (dark preference is component state
+  only) → no prerender guard and no pre-hydration script;
+  `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the
+  twin has NO skip link and no `main#main` id — neither added);
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on Navbar, Hero,
+  Appointment + Testimonials (the four files with hooks/state/
+  carousels); no `next/navigation`/`next/link` (all plain anchors);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`), `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh torquely` → `==> OK: torquely
+passed the per-app gate` (green on run 1, zero fixes): tsc 0 ·
+  eslint 0 · vitest **14 files, 27/27**, coverage **100%** (95/95
+  stmts, 18/18 branches, 54/54 funcs, 88/88 lines, no files missing,
+  15 fully covered) · `next build` → `apps/torquely/out/index.html`,
+  `<title>Torquely — Car Repair Template</title>`,
+  `Poppins:wght@400;500;600;700;800` + `display=swap`, provenance grep
+  `colorlib` (case-insensitive) over `apps/torquely` (src + configs +
+  `out/`) → 0 matches, exported CSS carries `f79f24` / `d97f0d` /
+  `064acb`, `componentdock.com` present in `out/index.html`, exactly
+  15 unique picsum seeds (`torquely-1` … `torquely-15`).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1684 files,
+  4229/4229**, 100% (10064/10064 stmts, 3134/3134 branches, 5386/5386
+  funcs, 9501/9501 lines, no files missing, 1782 fully covered, 1 empty
+  skipped) · full build → **150 × Compiled successfully, 150/150
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **150 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **150/2928** (354 checked lines / 150 unique —
+  verified programmatically; `Autorepair` has a single checked row so it
+  joins no multi-category clause, ported-names + `torquely`,
+  ported-apps + `apps/torquely` (iteration 150)); PIPELINE iteration
+  150 + this gate record.
+- Commits pushed: `b41f498` claim · `bd81a51` spec · `7c14d5f` feat:
+  port Autorepair (torquely) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/torquely` ← ColorLib "Autorepair" ← React ref
+  `/root/free-react-templates/apps/torquely`
+- PIPELINE top-3 backlog: 1) Autoroad → `roadly`, 2) Carbook →
+  `rently`, 3) Carepair → `fixly`
 
 Iteration 149 — `motorly` (2026-12-20), all run for real:
 
