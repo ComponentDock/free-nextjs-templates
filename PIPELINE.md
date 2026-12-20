@@ -71,7 +71,7 @@ Iteration 150 — `torquely` (2026-12-20), all run for real:
   bookkeeping; the Business (line 959) and Transportation (line 3034)
   `Autorepair` rows stay `[ ]`: the React pipeline ships those as
   `fixcraft`) — spec first: `openspec/specs/template-torquely/spec.md`
-  — **15 requirements / 18 `#### Scenario:` blocks / 8-item checklist,
+  — **15 requirements / 20 `#### Scenario:` blocks / 8-item checklist,
   all checked** (Navbar incl. top-bar content + dark-toggle +
   mobile-menu scenarios; Hero incl. slide-navigation scenario; Intro
   strip; Services incl. six-card scenario; About incl. image-alt
