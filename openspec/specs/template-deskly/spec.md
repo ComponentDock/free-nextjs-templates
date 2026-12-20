@@ -37,7 +37,7 @@ same copy, same sections — the App-Router deltas are documented in the
   gray-900 footer, class-based dark mode.
 - **Section order (1:1 from the React twin):**
   1. **Navbar** (`fixed left-0 right-0 top-0 z-50 border-b bg-white/80
-     backdrop-blur-lg`, container `h-16 lg:h-20`): brand tile (amber
+backdrop-blur-lg`, container `h-16 lg:h-20`): brand tile (amber
      `Building2` mark) + wordmark **"Deskly"**; links **About, Spaces,
      Amenities, Community, Pricing, Contact**; dark-mode toggle (Moon when
      light, Sun when dark) + **"Book a Tour"** pill button → `#contact`;
@@ -49,10 +49,10 @@ same copy, same sections — the App-Router deltas are documented in the
      **"Where Great Work Happens Together"** ("Happens Together" in
      amber); blurb (premium coworking for productivity, creativity and
      community); CTA row: amber solid **"Book a Free Tour"** → `#contact`
-     + sage-green outline **"View Plans"** → `#pricing` + ghost **"Watch
-     Demo"** (Play icon) → `#about`; stats `dl` (4): **500+ Members, 3
-     Locations, 95% Occupancy, 4.9 Google Rating**; large interior photo
-     (`picsum.photos/seed/deskly-hero/1600/800`).
+     - sage-green outline **"View Plans"** → `#pricing` + ghost **"Watch
+       Demo"** (Play icon) → `#about`; stats `dl` (4): **500+ Members, 3
+       Locations, 95% Occupancy, 4.9 Google Rating**; large interior photo
+       (`picsum.photos/seed/deskly-hero/1600/800`).
   3. **Spaces** (`#spaces`, white): eyebrow "Spaces" + heading **"Find
      Your Perfect Workspace"** + sub; 4 cards (Hot Desk, Dedicated Desk,
      Private Office, Meeting Rooms) each with seeded photo, amber icon
@@ -83,7 +83,7 @@ same copy, same sections — the App-Router deltas are documented in the
      rotate, grid-rows reveal) + "Still have questions? Contact our
      team" line → `#contact`.
   9. **CTA** (`#contact`, `bg-gradient-to-br from-primary-600
-     to-primary-800`): heading **"See It for Yourself"** + blurb +
+to-primary-800`): heading **"See It for Yourself"** + blurb +
      white **"Schedule a Tour"** + outline **"Call Us"** (`tel:`).
   10. **Footer** (`bg-gray-900`): brand tile + "Deskly" wordmark +
       blurb, `address` (500 Congress Ave, Austin, TX 78701 / (512)
@@ -380,7 +380,7 @@ Documented deltas of this App-Router port vs the React twin
    the twin.
 8. `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title
    asserted via `metadata` instead of `document.title`); `src/test/
-   setup.ts` = jest-dom + the twin's in-memory Storage polyfill
+setup.ts` = jest-dom + the twin's in-memory Storage polyfill
    (jsdom 30 has no localStorage).
 9. Test-only: `page.test.tsx` clears `localStorage` + the root
    `.dark` class per render for determinism (the Navbar effect writes
