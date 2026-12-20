@@ -175,7 +175,7 @@
 - [x] **Wanderlust** — [colorlib](https://colorlib.com/wp/template/wanderlust/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wanderlust-template-1770211435145.jpg) · [react demo](https://componentdock-demo-roamly.surge.sh)
 - [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
 - [x] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
-- [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
+- [~] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 
 ## Automotive (8)
 
@@ -1318,7 +1318,7 @@
 - [ ] **Yoga Studio** — [colorlib](https://colorlib.com/wp/template/yoga-studio/) · [react demo](https://componentdock-demo-pranayama.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yogastudio-free-template.jpg)
 - [ ] **Yogafun** — [colorlib](https://colorlib.com/wp/template/yogafun/) · [react demo](https://componentdock-demo-namastay.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yogafun-free-template.jpg)
 - [ ] **Youragent** — [colorlib](https://colorlib.com/wp/template/youragent/) · [react demo](https://componentdock-demo-proxy.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youragent-free-template.jpg)
-- [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
+- [~] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 - [ ] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
 - [ ] **Zeta** — [colorlib](https://colorlib.com/wp/template/zeta/) · [react demo](https://componentdock-demo-talon.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/zeta-free-template.jpg)
 - [ ] **Zephyr** — [colorlib](https://colorlib.com/wp/template/zephyr/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/zephyr-template.jpg) · [react demo](https://componentdock-demo-airshed.surge.sh)
@@ -3027,7 +3027,7 @@
 - [x] **Wanderlust** — [colorlib](https://colorlib.com/wp/template/wanderlust/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wanderlust-template-1770211435145.jpg) · [react demo](https://componentdock-demo-roamly.surge.sh)
 - [x] **Wealthwise** — [colorlib](https://colorlib.com/wp/template/wealthwise/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wealthwise-template-1770211049269.jpg) · [react demo](https://componentdock-demo-vaultly.surge.sh)
 - [x] **Workhub** — [colorlib](https://colorlib.com/wp/template/workhub/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/workhub-template-1771943925457.jpg) · [react demo](https://componentdock-demo-deskly.surge.sh)
-- [ ] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
+- [~] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
 
 ## Transportation (22)
 
