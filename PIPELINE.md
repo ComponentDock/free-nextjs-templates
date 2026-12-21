@@ -5,54 +5,155 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 160
-- **Current template:** `shear` — DONE (source "Barberz" — a light,
-  red-accented barber landing: absolute transparent navbar over the photo
-  hero (`Shear.` wordmark + red dot, 6 anchors Home / Services / Barber
-  Shop / About / Blog / Contact, ☾/☀ dark toggle, hamburger → mobile nav
-  closing on link) → `#home` full-screen photo hero (seed `shear-hero`,
-  black/50, h1 "More Than Just A Haircut" + Duden blurb + red pill "Learn
-  More" → `#welcome`) → white `#welcome` split (seed `shear-welcome`,
-  red badge "3 / years in excellent service", "Welcome To Shear!" + blurb
-  - "Learn More" → `#services`) → `bg-paper` `#services` "Services &
-    Pricing" 3 cards (Haircut / Hair Styling / Hair Scalp Care, 5 dashed
-    price rows each $29.00…$54.00) → white `#styles` "More Hair Styles" 3
-    photo cards (Beard Shaving / Crew Cut / Beard Trim, seeds
-    `shear-style-1…3`, "$50.00 only" red pill) → photo `#about` "More
-    Services" band (seed `shear-services`, black/70, 6 white cards: Hair Cut
-    / Facial & Body Care / Massages / Shaving / Shampoo / Hair Styling with
-    lucide icons in red-tinted circles) → `bg-paper` testimonials "Our Top
-    Client Says" 3 quotes (Mike Fisher / Jean Stanley / Katie Rose, red
-    initials circles MF/JS/KR + Quote icon) → white `#blog` "Our Blog" 3
-    cards (seeds `shear-blog-1…3`, "July 17, 2019 · Admin", 3 titles) →
-    photo CTA band (seed `shear-cta`, black/60, "Quality Haircut" + red pill
-    "Contact Us Now" → `#contact`) → `bg-paper` `#contact` footer (Scissors
-    tile + Shear. wordmark, About Us blurb + MapPin/Phone/Mail rows, Quick
-    Links mirroring the 6 anchors, Newsletter form with preventDefault
-    submit (Email input + red Send), Connect GitHub / X / LinkedIn
-    inline-SVG `BrandIcon`, "Copyright © {year} All rights reserved |
-    Shear" + "More templates at Component Dock" credit line); red `@theme`
-    (brand `#dc3545` / `brand-dark #b02a37`, paper `#f8f9fa`, ink
-    `#343a40`, mist `#6c757d`, `primary-50…900`) + DM Sans (both
-    `--font-sans` and `--font-display`) via layout `<link>`, title via
-    `metadata`; `'use client'` on exactly 2 components (Navbar, Footer), 9
-    server; 10 unique picsum seeds (`shear-hero`, `shear-welcome`,
-    `shear-services`, `shear-cta`, `shear-style-1…3`, `shear-blog-1…3`);
-    React reference `/root/free-react-templates/apps/shear`, spec at
-    `openspec/specs/template-shear/spec.md` with an 8-item "Next.js port
-    deltas" section; both Barberz rows (TEMPLATES.md lines 196 + 965)
-    flipped `[x]`.
+- **Iteration:** 161
+- **Current template:** `dapper` — DONE (source "Barcut" — a light,
+  gold-accented barber landing: sticky white/90 blurred navbar
+  (`Dapper.` wordmark + gold dot, 8 anchors Home / About / Services /
+  Barbers / Gallery / Pricing / Blog / Contact, ☾/☀ dark toggle,
+  hamburger → mobile nav closing on link) → `#home` full-screen photo hero
+  (seed `dapper-hero`, black/50, eyebrow "For All Occasion", h1 "HairStyle
+  is a Must Try Fashion" + Duden blurb + gradient pill "Watch Intro Video"
+  → `#about`) → white `#about` split (seed `dapper-about`, gold/40
+  bordered photo + offset gold accent square, "We Believe that Interior
+  beauty Lasts Long" + blurb + gradient "Learn More" → `#services`) →
+  `bg-paper` `#services` "What We Can Do for You" 4 photo cards (Stylish
+  Hair Cutting / Quality Gel Shave / Beard Trimming / Executive Wash, seeds
+  `dapper-service-1…4`, black/60 blurred caption bars) → white `#gallery`
+  "Select Your Style" tabbed catalogue (blurred photo seed
+  `dapper-catalogue` + card with 4 `role="tab"` pills Shaving / Hair
+  Cutting / Styling / Coloring — default Shaving list Classic Wet Shave /
+  Hot Towel Shave / Royal Shave / Beard Line Up, click switches the dashed
+  list — + gradient "View Gallery..." → `#barbers`) → `bg-paper` `#barbers`
+  "We Have All Famous Barbers" 3 cards (Peter Baker / Nancy Holmes / Gavin
+  Hansen, gradient initials PB / NH / GH + gold roles) → photo
+  `#testimonials` band (seed `dapper-testimonial`, black/70, 5 gold stars
+  `aria-label="5 out of 5 stars"` + Mother Earth blockquote + "Fanny
+  Spencer") → white `#pricing` "Choose Your Package" 3 cards (Basic $79.00
+  / Premium $89.00 featured `bg-[#222222]` / Luxury $99.00, "Standard
+  Package" tag, 5 bullets each, "Order Now" button) → `bg-paper` `#blog`
+  "Latest From Blog" 4 photo cards (seeds `dapper-blog-1…4`, gradient
+  overlay, "13th Dec" · 15 comments · 04 likes, 4 titles) → black footer
+  `#contact` (Scissors gradient tile + Dapper. wordmark, About Me blurb,
+  Quick Links mirroring 6 of the anchors, Newsletter preventDefault form
+  (Email + gradient Send), Follow Me GitHub / X / LinkedIn inline-SVG
+  `BrandIcon`, "Copyright © {year} All rights reserved | Dapper" + "More
+  templates at Component Dock" credit line); gold `@theme` (brand
+  `#ba9236` / `#9a7a2e` / light `#fdc136`, paper `#f9f9ff`, ink `#222222`,
+  mist `#777777`, `primary-50…900`) + Playfair Display (display) / Roboto
+  (body) via the twin's exact Google Fonts URL in layout `<link>`, title
+  via `metadata`; `'use client'` on exactly 3 components (Navbar,
+  Catalogue, Footer), 7 server; 12 unique picsum seeds (`dapper-hero`,
+  `dapper-about`, `dapper-service-1…4`, `dapper-catalogue`,
+  `dapper-testimonial`, `dapper-blog-1…4`); React reference
+  `/root/free-react-templates/apps/dapper`, spec at
+  `openspec/specs/template-dapper/spec.md` with an 8-item "Next.js port
+  deltas" section; both Barcut rows (TEMPLATES.md line 197 Barber +
+  line 216 Beauty) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 160):** see below
+- **Last gates (iteration 161):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Barcut → `dapper`) and implement it spec-first, porting
+  (Br → `buzz`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 161 — `dapper` (2026-12-21), all run for real:
+
+- Claim commit `6c69934` (both `Barcut` TEMPLATES.md rows — Barber line 197
+  and Beauty line 216 — flipped `[~]` early; both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `dapper`) — spec first:
+  `openspec/specs/template-dapper/spec.md` — **14 requirements / 20
+  `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; Hero incl. photo; About split incl.
+  photo + accent square; Services incl. 4 photo cards; Style catalogue incl.
+  tablist + default list + tab-switch; Barbers incl. initials; Testimonials
+  incl. star rating; Pricing incl. packages + featured card; Blog incl. 4
+  posts; Footer incl. content + newsletter submit + socials/copyright; Page
+  composition incl. landmarks + section order; Document title via
+  `metadata`; Component Dock attribution; clean provenance) plus an 8-item
+  "Next.js port deltas" section; prettier-clean,
+  `npx openspec validate --specs` **161 passed, 0 failed**.
+- Feature commit `152efc8` (app + `package-lock.json`): section-for-section
+  from the React twin `apps/dapper` — sticky `bg-white/90` blurred navbar
+  (`Dapper.` wordmark + gold dot, 8 anchors Home / About / Services /
+  Barbers / Gallery / Pricing / Blog / Contact, ☾/☀ dark toggle,
+  hamburger → mobile nav closing on link) → `#home` full-screen photo hero
+  (seed `dapper-hero`, black/50, eyebrow "For All Occasion", h1 "HairStyle
+  is a Must Try Fashion" + Duden blurb + gradient pill "Watch Intro Video"
+  → `#about`) → white `#about` split (seed `dapper-about`, gold/40
+  bordered photo + offset gold accent square, "We Believe that Interior
+  beauty Lasts Long" + gradient "Learn More" → `#services`) → `bg-paper`
+  `#services` "What We Can Do for You" 4 photo cards (Stylish Hair Cutting
+  / Quality Gel Shave / Beard Trimming / Executive Wash, seeds
+  `dapper-service-1…4`, black/60 blurred caption bars) → white `#gallery`
+  "Select Your Style" (blurred photo seed `dapper-catalogue` + card with 4
+  `role="tab"` pills Shaving / Hair Cutting / Styling / Coloring, default
+  Shaving list, click switches the dashed list, gradient "View Gallery..."
+  → `#barbers`) → `bg-paper` `#barbers` "We Have All Famous Barbers" 3
+  cards (Peter Baker / Nancy Holmes / Gavin Hansen, gradient initials PB /
+  NH / GH) → photo `#testimonials` band (seed `dapper-testimonial`,
+  black/70, 5 gold stars `aria-label="5 out of 5 stars"` + Mother Earth
+  blockquote + "Fanny Spencer") → white `#pricing` "Choose Your Package" 3
+  cards (Basic $79.00 / Premium $89.00 featured `bg-[#222222]` / Luxury
+  $99.00, 5 bullets each, "Order Now") → `bg-paper` `#blog` "Latest From
+  Blog" 4 photo cards (seeds `dapper-blog-1…4`, "13th Dec" · 15 · 04, 4
+  titles) → black footer `#contact` (Scissors gradient tile + Dapper.
+  wordmark, About Me blurb, Quick Links mirroring 6 anchors, Newsletter
+  preventDefault form, Follow Me GitHub / X / LinkedIn inline-SVG
+  `BrandIcon`, "Copyright © {year} All rights reserved | Dapper" + Component
+  Dock credit); gold `@theme` (brand `#ba9236` / `#9a7a2e` / light
+  `#fdc136`, paper `#f9f9ff`, ink `#222222`, mist `#777777`,
+  `primary-50…900`) + Playfair Display / Roboto via the twin's exact Google
+  Fonts URL in the layout `<head>` with `display=swap`, title via
+  `metadata`; `'use client'` on exactly 3 components (Navbar, Catalogue,
+  Footer), 7 server; 12 unique picsum seeds.
+- Documented deltas (8): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`); Playfair
+  Display + Roboto via `<link>` tags in the layout `<head>` with
+  `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on exactly 3
+  (Navbar, Catalogue, Footer), 7 server; `index.css` → `globals.css` with
+  the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (no zod — the
+  twin's newsletter form only prevents the default submit);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted via
+  `metadata`); `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh dapper` → `==> OK: dapper passed the
+per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **12 files, 29/29**, coverage **100%** (54/54 stmts, 19/19 branches,
+  36/36 funcs, 52/52 lines, "No files with missing coverage", 13 files
+  fully covered) · `next build` → `apps/dapper/out/index.html`,
+  `<title>Dapper — Barber Shop Template</title>`, provenance grep
+  `colorlib|barcut` (case-insensitive) over `apps/dapper` (src + configs +
+  `out/`) → 0 matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, exactly 12 unique picsum seeds, `'use client'` on
+  exactly 3 files (Navbar, Catalogue, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **1816 files, 4507/4507**, 100% (10795/10795 stmts, 3299/3299 branches,
+  5798/5798 funcs, 10197/10197 lines, "No files with missing coverage",
+  1925 files fully covered, 1 empty skipped) · build **161 × Compiled
+  successfully, 161/161 `apps/*/out/index.html`, 0 error lines** ·
+  `npx openspec validate --specs` **161 passed, 0 failed** · prettier clean
+  on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **161/2928** (373 checked lines / 161 unique / 112
+  multi-category names — verified programmatically against TEMPLATES.md:
+  counts match, the clause name set + order matches the computed multi set
+  exactly (`Barcut` clause = Barber + Beauty added after `Barberz`), the
+  ported-names parenthetical = 161 and equals the 161 `apps/` dirs); both
+  Barcut rows `[x]`; PIPELINE iteration 161 + this gate record; 0 `[~]`
+  left.
+- Commits pushed: `6c69934` claim · `9a09fe6` spec · `152efc8` feat: port
+  Barcut (dapper) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/dapper` ← ColorLib "Barcut" ← React ref
+  `/root/free-react-templates/apps/dapper`
+- PIPELINE top-3 backlog: 1) Br → `buzz`, 2) Brber → `taper`, 3) Diva →
+  `rouge`
 
 Iteration 160 — `shear` (2026-12-21), all run for real:
 
