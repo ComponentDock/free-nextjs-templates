@@ -5,59 +5,155 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 153
-- **Current template:** `fixly` — DONE (ColorLib "Carepair" / auto repair
-  shop landing: navy `bg-accent` top bar (Clock "Monday - Friday
-  8:00AM-8:00PM" + `tel:` "Call Us: +2 392 3929 210" + "Location") →
-  sticky dark `bg-coal` header ("Fixly." red-dot wordmark + "Auto Repair
-  Shop" tagline, 6 anchors Home/About/Services/Gallery/Blog/Contact,
-  red "Make An Appointment" button, outlined dark-mode toggle, hamburger
-  → full-screen `#mobile-menu` closing on close / link / appointment)
-  → `#home` image hero (2-slide carousel, seeds `fixly-hero-1/2`,
-  coal/70 overlay, eyebrow "Welcome to Fixly Auto Repair Shop", H1
-  "Looking for the Right Vehicle Repair Service?" / "Best Auto Repair
-  Shop and Maintenance Services", "Make An Appointment" / "See
-  Services", prev/next controls with wrap) → `#about` white
-  "Contact Details" paper card (phone / location / open hours) +
-  "Your Trusted Auto Repair & Maintenance Experts" + 3 CTAs →
-  `#gallery` paper "Our advantages" + "Why Choose Us?" 4 icon cards →
-  `#appointment` brand/80 image band (seed `fixly-band`) "Book your
-  visit" + "Schedule Your Appointment Today!" → `#services` white 12
-  service cards ("This is our some of the many auto repair services we
-  offer") → paper "How it works" + "Get Car Repair In Easy Steps" 3
-  numbered cards + Learn More / Book An Appointment → coal/80 image
-  stats band (seed `fixly-stats`) "Technical Statistics" 4 counters
-  (20 / 3,200+ / 98% / 100%) → white "Our team" + "Expert Mechanics" 2
-  cards (seeds `fixly-mech-1/2`, Jason Smith / Jeffrey Rockenson) →
-  `#testimonials` paper "Happy Customers" 3 Roger Scott cards (seeds
-  `fixly-person-1..3`, navy 5-star rows) → `#blog` white "Recent From
-  Blog" 3 cards (seeds `fixly-blog-1..3`, "Aug. 5, 2026 · Admin · 3",
-  Read more) → coal/95 image footer `#contact` (seed `fixly-footer`,
-  "Fixly Auto Repair Shop" blurb + 3 social circles, Services / Recent
-  Posts columns, Have a Questions? 203 Fake St. Mountain View + +2 392
-  3929 210 + info@yourdomain.com, © 2026 Fixly + Component Dock
-  credit); red `@theme` (`brand #e02f33` / `brand-dark #b81f23`, accent
-  `#1a508b`, ink `#212529`, mist `#6c757d`, paper `#f8f9fa`, coal
-  `#111111`, `primary-50…900`) + Roboto 400/500/700/900, title via
-  `metadata`; `'use client'` on exactly 2 components (Navbar, Hero), 11
-  server; 13 unique picsum seeds (`fixly-hero-1/2`, `fixly-band`,
-  `fixly-stats`, `fixly-mech-1/2`, `fixly-person-1..3`,
-  `fixly-blog-1..3`, `fixly-footer`); React reference
-  `/root/free-react-templates/apps/fixly`, spec at
-  `openspec/specs/template-fixly/spec.md` with a 9-item "Next.js port
-  deltas" section; both `Carepair` rows flipped `[x]` (Automotive +
-  Bootstrap 5 — the React pipeline maps both to `fixly`).
+- **Iteration:** 154
+- **Current template:** `drively` — DONE (ColorLib "Carrent" / car rental
+  landing: sticky `bg-coal` header (blue Car-icon tile + "Drively."
+  wordmark with blue dot + "Car Rental" tagline, 6 anchors Home /
+  Services / Cars / About / Blog / Contact, outlined dark-mode toggle
+  ☾/☀, hamburger → mobile nav closing on close / link) → `#home` image
+  hero (seed `drively-hero`, black/60 overlay, white "Range Rover S7"
+  spec card with brand top stripe: Doors 4 / Seats 6 / Luggage 2
+  Suitcase/2 Bags / Transmission Automatic / Minimum age 21, `$150/day`
+  - "Rent Now" → `#cars`) → `bg-paper` trip form ("Begin your trip
+    here" + "32 cars available for rent" + brand pill "32 cars
+    available", 4 labelled fields Pickup / Drop-off / Journey date /
+    Return date, zod errors on empty submit → four inline messages,
+    error clears while typing, valid submit → "Thanks! Your trip from
+    {pickup} to {dropoff} has been requested." + reset) → `#cars` white
+    "Our Offer" 3-card wrapping carousel (Range Rover S64 Coupe $250,
+    Mercedes-Benz C-Class $190, BMW 3 Series $210 — 5-star strip, 4 spec
+    rows with icons, "Rent Now" → `#contact`; Previous/Next controls)
+    → `#services` image band (seed `drively-services`, black/70) 3
+    icon-circle cards (Repair, Car Accessories, Own a Car) → `#about`
+    white "How it works" + "Renting a car with Drively takes just five
+    easy steps" 5 numbered circles (01 Time & Place … 05 Done) →
+    `bg-paper` "Customer Testimony" 3 figures (Mike Fisher, Jean
+    Stanley, Katie Rose — Quote icon + initials avatar) → `#blog` white
+    "Our Blog" 3 cards (seeds `drively-blog-1..3`, "July 17/12/5, 2019
+    by Admin") → `bg-coal` footer `#contact` (Drively. brand + blurb +
+    3 social circles GitHub / X / LinkedIn via inline-SVG `BrandIcon`,
+    two identical "Quick Links" columns → `#about`, "Copyright ©
+    {year} All rights reserved | Drively" + Component Dock credit);
+    blue `@theme` (`brand #007bff` / `brand-dark #0062cc`, ink
+    `#212529`, mist `#6c757d`, paper `#f8f9fa`, coal `#1b1b1b`,
+    `primary-50…900`) + DM Sans 400–900, title via `metadata`; `'use
+client'` on exactly 3 components (Navbar, TripForm, Offer), 7
+    server; 8 unique picsum seeds (`drively-hero`, `drively-services`,
+    `drively-blog-1..3`, `drively-range-rover-s64-coupe`,
+    `drively-mercedes-benz-c-class`, `drively-bmw-3-series`); React
+    reference `/root/free-react-templates/apps/drively`, spec at
+    `openspec/specs/template-drively/spec.md` with a 10-item "Next.js
+    port deltas" section; all three `Carrent` rows flipped `[x]`
+    (Automotive + Business + Transportation — the React pipeline maps
+    every row to `drively`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 153):** see below
+- **Last gates (iteration 154):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Carrent → `drively`) and implement it spec-first, porting
+  (Dreams → `gearly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 154 — `drively` (2026-12-21), all run for real:
+
+- Claim commit `3e60129` (all three `Carrent` TEMPLATES.md rows —
+  Automotive line 187, Business line 987, Transportation line 3041 —
+  flipped `[~]` early; all three flipped `[x]` at bookkeeping — the
+  React pipeline maps every row to `drively`) — spec first:
+  `openspec/specs/template-drively/spec.md` — **12 requirements / 19
+  `#### Scenario:` blocks / 14-item checklist, all checked** (Navbar
+  incl. content + dark-toggle + mobile-menu scenarios; Hero incl.
+  spec-card scenario; Trip form incl. fields / empty-submit validation
+  / error-clears-while-typing / valid-submit confirmation scenarios;
+  Offer incl. content + carousel-navigation scenarios; Services;
+  Steps; Testimonials; Blog; Footer incl. copyright scenario; Page
+  composition incl. landmarks + section order + `metadata` title;
+  Component Dock attribution; clean provenance) plus a 10-item
+  "Next.js port deltas" section; spec commit `0d098b3`,
+  prettier-clean, `npx openspec validate --specs` **154 passed, 0
+  failed**.
+- Feature commit `0ddd9db` (app + `package-lock.json` + `next-env.d.ts`):
+  section-for-section from the React twin `apps/drively` — sticky
+  `bg-coal` header (blue Car tile + "Drively." wordmark + "Car Rental"
+  tagline, 6 anchors, ☾/☀ dark toggle, hamburger → mobile nav closing
+  on close/link) → `#home` image hero (seed `drively-hero`, black/60
+  overlay, white "Range Rover S7" spec card with brand stripe, 5 spec
+  rows, `$150/day` + "Rent Now" → `#cars`) → `bg-paper` trip form
+  ("Begin your trip here" + brand pill, 4 labelled fields, zod
+  validation → 4 inline errors → confirmation + reset) → `#cars` "Our
+  Offer" 3-card wrapping carousel (Range Rover S64 Coupe $250,
+  Mercedes-Benz C-Class $190, BMW 3 Series $210, star strip, icon spec
+  rows, "Rent Now" → `#contact`) → `#services` image band 3
+  icon-circle cards → `#about` "How it works" 5 numbered steps →
+  `bg-paper` "Customer Testimony" 3 figures → `#blog` "Our Blog" 3
+  cards → `bg-coal` footer `#contact` (brand + 3 social circles via
+  inline-SVG `BrandIcon`, two "Quick Links" columns, "Copyright ©
+  {year} All rights reserved | Drively" + Component Dock credit); blue
+  `@theme` (`brand #007bff` / `brand-dark #0062cc`, ink `#212529`,
+  mist `#6c757d`, paper `#f8f9fa`, coal `#1b1b1b`,
+  `primary-50…900`) + DM Sans 400–900, title via `metadata`; `'use
+client'` on exactly 3 components (Navbar, TripForm, Offer), 7
+  server; 8 unique picsum seeds.
+- Documented deltas (10): `document.title` effect → `metadata` (+ the
+  twin's `index.html` meta description → `metadata.description`); the
+  twin's Navbar dark preference is component state only (no
+  `localStorage`) → no `typeof window` guard and no pre-hydration
+  script; `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx`
+  (the twin has NO skip link and no `main#main` id — neither added);
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `'use client'` on exactly 3 (Navbar,
+  TripForm, Offer), 7 server; no `next/navigation`/`next/link` (all
+  plain hash anchors + `/`); zod v4 `result.error.flatten()` →
+  `z.flattenError(result.error)` (repo pattern, `apps/movere` /
+  `apps/canter` / `apps/cura`) with `zod ^4.6.5` added to the app;
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`; the section-order assertion walks `h1,h2,h3` because
+  the trip form's heading is an `h3` and card headings interleave);
+  `src/test/setup.ts` = jest-dom only; Google Fonts DM Sans `<link>`s
+  live in the layout `<head>` with `display=swap`.
+- Per-app `bash scripts/verify-app.sh drively` → green on run 1
+  (prettier --write on 3 files, then re-run green): `==> OK: drively
+passed the per-app gate` — tsc 0 · eslint 0 · vitest **11 files,
+  23/23**, coverage **100%** (87/87 stmts, 19/19 branches, 44/44
+  funcs, 79/79 lines, "No files with missing coverage", 12 files
+  fully covered) · `next build` → `apps/drively/out/index.html`,
+  `<title>Drively — Car Rental Template</title>`,
+  `DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900` +
+  `display=swap`, provenance grep `colorlib|carrent` (case-insensitive)
+  over `apps/drively` (src + configs + `out/`) → 0 matches and no bad
+  filenames, exported CSS carries `007bff` / `0062cc` / `1b1b1b`,
+  `componentdock.com` present in `out/index.html`, exactly 8 unique
+  picsum seeds (`drively-hero`, `drively-services`, `drively-blog-1..3`,
+  `drively-range-rover-s64-coupe`, `drively-mercedes-benz-c-class`,
+  `drively-bmw-3-series`), `'use client'` on exactly 3 files (Navbar,
+  TripForm, Offer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1734 files,
+  4330/4330**, 100% (10320/10320 stmts, 3170/3170 branches,
+  5538/5538 funcs, 9744/9744 lines, "No files with missing coverage",
+  1836 files fully covered, 1 empty skipped) · full build → **154 ×
+  Compiled successfully, 0 error lines** · `npx openspec validate
+--specs` **154 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **154/2928** (362 checked lines / 154 unique /
+  109 multi-category names — verified programmatically against
+  TEMPLATES.md: counts match, the clause name set matches the computed
+  multi set exactly, ported-names = 154 with `drively`; `Carrent`
+  clause = Automotive, Business + Transportation added to the
+  multi-category enumeration, ported-names + `drively`, ported-apps +
+  `apps/drively` (iteration 154)); PIPELINE iteration 154 + this gate
+  record.
+- Commits pushed: `3e60129` claim · `0d098b3` spec · `0ddd9db` feat:
+  port Carrent (drively) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/drively` ← ColorLib "Carrent" ← React ref
+  `/root/free-react-templates/apps/drively`
+- PIPELINE top-3 backlog: 1) Dreams → `gearly`, 2) Hvac → `clutch`, 3) Alotan → `clipper`
 
 Iteration 153 — `fixly` (2026-12-20), all run for real:
 
