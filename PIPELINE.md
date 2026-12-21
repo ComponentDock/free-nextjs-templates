@@ -5,57 +5,119 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 156
-- **Current template:** `clutch` — DONE (ColorLib "Hvac" — a car dealership
-  / rental landing: sticky `bg-coal` header (red Car tile + "Clutch."
-  wordmark + "Car Dealership" tagline, 6 anchors Home / Services / Cars /
-  About / Blog / Contact, ☾/☀ dark toggle, hamburger → mobile nav closing
-  on close/link) → `#home` photo hero (seed `clutch-hero`, black/65
-  overlay, red overline "Find Your Dream Car", H1 "Porsche Cayenne S",
-  "Model 2019", `$399/Month`, "Test Drive" + outline "Learn More") with
-  the right-hand white search card (Car Rental / Buy Car tabs → heading
-  "Find Your Dream Car" / "Buy Your Dream Car", 4 labelled selects Year /
-  Brand / Model / Mileage, zod → "Please select a year" + "Please select a
-  brand" inline errors → confirmation "Thanks! We'll show you {brand}
-  {rental|for-sale} cars from {year}." + reset; tab switch clears it) →
-  `#services` white "Our Services" / "What We Offers" 4 red-icon cards
-  (Rental A Cars / Buying A Cars / Car Maintenance / Support 24/7) →
-  `bg-paper` feature split "Our Feature" / "We Are a Trusted Name In Auto"
-  - 2 paragraphs + "About Us" / "Our Partners" buttons + 6 icon chips
-    (Engine, Turbo, Cooling, Suspension, Electrical, Brakes) → `#cars` white
-    "Our Car" / "Best Vehicle Offers" + Most Researched / Latest on sale
-    filter tabs + 6 car cards (seeds `clutch-car-1`…`clutch-car-6`, year
-    badge, red price + "$700/Month", For Rent / For Sale badge, "Rent Now")
-    → `#about` `bg-paper` "Why People Choose Us" 4-check list + "About Us"
-  - video block (seed `clutch-video`, black/40, red Play → YouTube) →
-    `#blog` white "Our Blog" / "Latest News Updates" 3 cards (seeds
-    `clutch-blog-1`…`clutch-blog-3`, "By Admin · date" meta, "View More →")
-    → `bg-coal` footer `#contact` ("Contact Us Now!" + address/phone blurb,
-    brand tile + phone / email / address rows, 3 social circles GitHub / X /
-    LinkedIn via inline-SVG `BrandIcon`, Infomation / Cars / Top Brand link
-    columns, "Copyright © {year} All rights reserved | Clutch" + Component
-    Dock credit); red `@theme` (`brand #db2d2e` / `brand-dark #c22426`, ink
-    `#353535`, mist `#727171` / `#8d8d8d`, paper `#f7f7f7`, coal `#323232`,
-    `primary-50…900`) + Lato 400–900, title via `metadata`; `'use client'`
-    on exactly 3 components (Navbar, CarSearch, CarOffers), 7 server; 11
-    unique picsum seeds (`clutch-hero`, `clutch-car-1`…`clutch-car-6`,
-    `clutch-video`, `clutch-blog-1`…`clutch-blog-3`); React reference
-    `/root/free-react-templates/apps/clutch`, spec at
-    `openspec/specs/template-clutch/spec.md` with a 7-item "Next.js port
-    deltas" section; the Automotive `Hvac` row flipped `[x]` (the second
-    `Hvac` row — TEMPLATES.md line 1118, mapped to `aeroworks` — stays
-    open).
+- **Iteration:** 157
+- **Current template:** `clipper` — DONE (ColorLib "Alotan" — a barber-shop
+  landing: absolute-over-hero header (`Clipper.` wordmark with orange dot,
+  4 anchors Home / Haircut / About / Contact, ☾/☀ dark toggle, hamburger →
+  mobile nav closing on close/link) → `#home` full-screen photo hero (seed
+  `clipper-hero`, black/50, script `Clipper` h1 + "Barber Shop" caption) →
+  orange `bg-brand` quick-info strip (3 items: phone "+1 234 5633 342" /
+  "Call us 24/7…", "249 Division Rad" / "Fake st. New York…", "Daily: 8 am
+  - 10 pm" / "Mon-Fri, Sunday · Saturday: Closed") → `#services` white
+    "Services" blurb + Previous/Next buttons + 3 photo cards (seeds
+    `clipper-svc-1…3`, lucide icons Scissors/SprayCan/Droplets, "Haircuting"
+    / "Beard Shaving" / "Cream & Shampoo", "Read More" → `#contact`) →
+    `bg-paper` "Barber Features" centered + 6 icon cards (Shave & Haircut,
+    Cream & Shampoo, Mustache Expert, Haircut Styler, Razor For Beards,
+    Haircomb) → photo CTA band (seed `clipper-cta`, black/40, "Appoint a
+    Haircut Today and Get 25% discount" + black `ButtonLink` "Make an
+    Appointment" → `#contact`) → `#about` white split (seed `clipper-video`,
+    white Play button → "Good Looking Style" + "Start with us today" + 2
+    paragraphs) → `bg-paper` footer `#contact` (Scissors tile + "Clipper."
+    wordmark + tagline, MapPin/Phone/Mail rows, Links / Latest Blog (3 posts)
+    / Connect (GitHub, X, LinkedIn inline-SVG `BrandIcon`), "Copyright ©
+    {year} All rights reserved | Clipper" + Component Dock credit); orange
+    `@theme` (`brand #ff6d24` / `brand-dark #e65a14`, ink `#343a40`, mist
+    `#6c757d`, paper `#f9f9f9`, `primary-50…900`) + Roboto 400–900 and
+    Dancing Script 700 via `<link>` in the layout, title via `metadata`;
+    `'use client'` on exactly 1 component (Navbar), 8 server; 6 unique
+    picsum seeds (`clipper-hero`, `clipper-svc-1…3`, `clipper-cta`,
+    `clipper-video`); React reference `/root/free-react-templates/apps/clipper`,
+    spec at `openspec/specs/template-clipper/spec.md` with a 7-item "Next.js
+    port deltas" section; the Barber `Alotan` row (TEMPLATES.md line 193)
+    flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 156):** see below
+- **Last gates (iteration 157):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Alotan → `clipper`) and implement it spec-first, porting
+  (Barber → `crewcut`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 157 — `clipper` (2026-12-21), all run for real:
+
+- Claim commit `cd72a42` (Barber `Alotan` TEMPLATES.md line 193 flipped
+  `[~]` early; flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-clipper/spec.md` — **11 requirements / 14
+  `#### Scenario:` blocks / 14-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; Hero; Quick info strip; Services
+  incl. cards + prev/next; Barber features; CTA band; Good Looking Style;
+  Footer incl. columns + socials + copyright; Page composition incl.
+  landmarks + section order; Document title via `metadata`; Component Dock
+  attribution; clean provenance) plus a 7-item "Next.js port deltas"
+  section; prettier-clean, `npx openspec validate --specs` **157 passed,
+  0 failed**.
+- Feature commit (app + `package-lock.json`): section-for-section from the
+  React twin `apps/clipper` — absolute-over-hero header (`Clipper.` wordmark
+  with orange dot, 4 anchors Home / Haircut / About / Contact, ☾/☀ dark
+  toggle, hamburger → mobile nav closing on close/link) → `#home`
+  full-screen photo hero (seed `clipper-hero`, black/50, script `Clipper`
+  h1 + "Barber Shop" caption) → orange `bg-brand` quick-info strip (phone
+  "+1 234 5633 342" / "Call us 24/7…", "249 Division Rad" / "Fake st. New
+  York…", "Daily: 8 am - 10 pm" / "Mon-Fri, Sunday · Saturday: Closed") →
+  `#services` white "Services" blurb + Previous/Next buttons + 3 photo
+  cards (seeds `clipper-svc-1…3`, lucide Scissors/SprayCan/Droplets,
+  "Haircuting" / "Beard Shaving" / "Cream & Shampoo", "Read More" →
+  `#contact`) → `bg-paper` "Barber Features" + 6 icon cards (Shave &
+  Haircut, Cream & Shampoo, Mustache Expert, Haircut Styler, Razor For
+  Beards, Haircomb) → photo CTA band (seed `clipper-cta`, black/40,
+  "Appoint a Haircut Today and Get 25% discount" + black `ButtonLink`
+  "Make an Appointment" → `#contact`) → `#about` white split (seed
+  `clipper-video`, white Play → "Good Looking Style" + "Start with us
+  today" + 2 paragraphs) → `bg-paper` footer `#contact` (Scissors tile +
+  "Clipper." wordmark + tagline, MapPin/Phone/Mail rows, Links / Latest
+  Blog 3 posts / Connect GitHub · X · LinkedIn inline-SVG `BrandIcon`,
+  "Copyright © {year} All rights reserved | Clipper" + Component Dock
+  credit); orange `@theme` (`brand #ff6d24` / `brand-dark #e65a14`, ink
+  `#343a40`, mist `#6c757d`, paper `#f9f9f9`, `primary-50…900`) + Roboto
+  400–900 + Dancing Script 700 via `<link>` in the layout, title via
+  `metadata`; `'use client'` on exactly 1 component (Navbar), 8 server; 6
+  unique picsum seeds (`clipper-hero`, `clipper-svc-1…3`, `clipper-cta`,
+  `clipper-video`).
+- Documented deltas (7): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect → `metadata.title`
+  (+ meta description → `metadata.description`); Roboto + Dancing Script
+  via `<link>` tags in the layout `<head>` with `display=swap`; all
+  navigation is same-page anchors so no `next/navigation`/`next/link`
+  (plain `<a>`); `'use client'` on exactly 1 (Navbar), 8 server;
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines; ui
+  package renamed `@free-react-templates/ui` → `@free-nextjs-templates/ui`;
+  title/description assertions in `layout.test.tsx`, composition in
+  `page.test.tsx`.
+- Per-app `bash scripts/verify-app.sh clipper` → `==> OK: clipper passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **10 files, 16/16**, coverage **100%** (39/39 stmts, 9/9
+  branches, 26/26 funcs, 37/37 lines, "No files with missing coverage", 11
+  files fully covered) · `next build` → `apps/clipper/out/index.html`,
+  `<title>Clipper — Barber Shop Template</title>`, Roboto + Dancing Script
+  - `display=swap`, provenance grep `colorlib|alotan` (case-insensitive)
+    over `apps/clipper` → 0 matches, `componentdock.com` present, 6 unique
+    picsum seeds, `'use client'` on exactly 1 file.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1765 files, 4397/4397**,
+  100% (10527/10527 stmts, 3225/3225 branches, 5645/5645 funcs,
+  9941/9941 lines, "No files with missing coverage") · build → **157 ×
+  Compiled successfully, 157/157 `apps/*/out/index.html`, 0 error lines** ·
+  `npx openspec validate --specs` **157 passed, 0 failed** · prettier clean
+  on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **157/2928** (367 checked lines / 157 unique —
+  verified programmatically against TEMPLATES.md, Alotan is single-category
+  so the multi-category list is unchanged), PIPELINE iteration 157 + gate
+  record, 0 `[~]` left.
 
 Iteration 156 — `clutch` (2026-12-21), all run for real:
 
