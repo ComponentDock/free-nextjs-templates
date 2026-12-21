@@ -5,55 +5,128 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 158
-- **Current template:** `crewcut` — DONE (source "Barber" — a barber-shop
-  landing with a pink→purple gradient brand: transparent navbar over the
-  gradient banner (`Crewcut.` wordmark + white/70 dot, 5 anchors Home /
-  Service / Team / Price / Contact, ☾/☀ dark toggle, hamburger → mobile nav
-  closing on close/link) → `#home` gradient banner (`#f61daf` → `#691cff`,
-  h1 "HairStyle is a Must try Fashion for all Occasion" + lorem blurb +
-  white rounded-[20px] "View More Changes" pill → `#service` + hero photo
-  seed `crewcut-hero`, rounded-t-full) → white `#service` "What We Can Do
-  for You" + blurb + 4 icon cards (Beard Trimming / Quality Gel Shave /
-  Effective Body Massage / Stylish Hair Cutting; lucide Scissors/Droplets/
-  Hand/Sparkles tinted cyan #4cd3e3 / blue #38a4ff / yellow #f4e700 / red
-  #f44a40) → white 6-photo gallery (seeds `crewcut-gallery-1…6`, "Upper
-  Cutting" hover captions over black/55) → `bg-paper` "Some Features that
-  Made us Unique" + 6 gradient-icon cards (Expert Technicians, Professional
-  Service, Great Support, Technical Skills, Highly Recomended, Positive
-  Reviews) → white about split ("We Believe that Interior beautifies the
-  Total Architecture" + 2 paragraphs + gradient "See Details" → `#service`,
-  photo seed `crewcut-about` with gradient Play button) → `bg-paper` "Experienced
-  Mentor Team" 4 members (Ethel Davis, Rodney Cooper, Dora Walker, Lena
-  Keller; seeds `crewcut-team-1…4`) → white "Choose the Perfect Plan for
-  you" 3 plans (Standard £199 / Business £399 / Ultimate £499, 5 features
-  each + gradient "Purchase Plan") → `bg-paper` #contact "If you need, Just
-  drop us a line" (4 info columns MapPin/Phone/Mail/Headphones + zod form
-  name/email/subject/message with error + success states, ui `Button`
-  "Send Message") → `bg-ink` footer (Scissors tile + Crewcut. wordmark +
-  About Us blurb, Newsletter form with subscribe states, Follow Us X /
-  Facebook / Instagram inline-SVG `BrandIcon`, "Copyright © {year} All
-  rights reserved | This template is made with ♥ by Component Dock");
-  pink→purple `@theme` (`brand #f61daf` / `brand-dark #691cff`, ink
-  `#222222`, mist `#777777`, paper `#f9f9ff`, `primary-50…900`) + Poppins
-  400–900 via `<link>` in the layout, title via `metadata`; `'use client'`
-  on exactly 3 components (Navbar, Contact, Footer), 7 server; 12 unique
-  picsum seeds (`crewcut-hero`, `crewcut-gallery-1…6`, `crewcut-about`,
-  `crewcut-team-1…4`); React reference `/root/free-react-templates/apps/crewcut`,
-  spec at `openspec/specs/template-crewcut/spec.md` with a 7-item "Next.js
-  port deltas" section; the Barber row (TEMPLATES.md line 194) flipped
+- **Iteration:** 159
+- **Current template:** `razor` — DONE (source "Barbero" — a dark,
+  gold-accented barber landing: absolute transparent navbar over the photo
+  hero (`Razor.` wordmark + gold dot, 8 anchors Home / About / Services /
+  Gallery / Team / Pricing / Blog / Contact, ☾/☀ dark toggle, hamburger →
+  mobile nav closing on close/link) → `#home` photo hero (seed
+  `razor-hero`, black gradient overlay, eyebrow "Welcome to Razor", h1 "We
+  Will Make Your Style of Your Dreams" with gold span + Duden blurb + gold
+  ghost "Learn More About Us" → `#services`) → `bg-paper` `#services` "Our
+  Services" + blurb + 4 circular gold-ringed photo cards (Hair Styles /
+  Beard Trim / Hot Shave / Hair Shampoo; seeds `razor-service-1…4`) →
+  white `#about` split ("About Barber" eyebrow + "A Smooth Barber
+  Experience In Your Town" + 2 paragraphs + gold "Make an Appointment" →
+  `#contact`, photo seed `razor-about`) → photo counter band (bg-ink +
+  black/60, seed `razor-counter`: 40 Places / 120 Events / 500 Photos / 12
+  Speakers) → `bg-ink` `#team` "Our Expert Team" 4 members (James Edison —
+  Master Barber, Roger Scott — Senior Stylist, David Moore — Beard
+  Specialist, Leo Carter — Shave Expert; seeds `razor-team-1…4`) → photo
+  video band (seed `razor-video`, gold Play circle "Play video" + "Watch
+  Our Video Popular Hair Style") → white `#gallery` "Photos of Our
+  Events" 6 photos (seeds `razor-gallery-1…6`) → `bg-paper` `#pricing`
+  "Price & Plans" 3 plans (Basic $78 / Standard $88 / Premium $98 with
+  4/6/7 services + gold outline "Get Started" → `#contact`) → white
+  testimonials "People Say About Our Barber" 3 quotes (Roger Scott /
+  Emily Watson / Michael Stone, gold Quote icon) → photo `#contact` "Make
+  An Appointment" (seed `razor-appointment`, white card form: 8-option
+  service select + First/Last Name + Phone, info chips Mon – Sat:
+  9:00 – 20:00 / Sunday: Closed / +1 234 567 890, zod errors + clearing +
+  "Thanks, {firstName}!" confirmation, ui `Button` "Make Appointment") →
+  white `#blog` "Recent Post" 3 cards (seeds `razor-blog-1…3`) → `bg-ink`
+  footer (Razor. wordmark + blurb + X / Facebook / Instagram inline-SVG
+  `BrandIcon`, Explore / Info / Have a Question? columns, "Copyright ©
+  {year} All rights reserved | This template is made with ♥ by Component
+  Dock"); gold `@theme` (`brand #bf925b` / `brand-dark #9a7340`, ink
+  `#090601`, mist `#777777`, paper `#ebe8de`, `primary-50…900`) + Barlow
+  Condensed (display) + Poppins (body) via `<link>` in the layout, title
+  via `metadata`; `'use client'` on exactly 2 components (Navbar,
+  AppointmentForm), 11 server; 22 unique picsum seeds (`razor-hero`,
+  `razor-service-1…4`, `razor-about`, `razor-counter`, `razor-team-1…4`,
+  `razor-video`, `razor-gallery-1…6`, `razor-appointment`,
+  `razor-blog-1…3`); React reference `/root/free-react-templates/apps/razor`,
+  spec at `openspec/specs/template-razor/spec.md` with a 7-item "Next.js
+  port deltas" section; the Barbero row (TEMPLATES.md line 195) flipped
   `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 158):** see below
+- **Last gates (iteration 159):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Barbero → `razor`) and implement it spec-first, porting
+  (Barberz → `shear`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 159 — `razor` (2026-12-21), all run for real:
+
+- Claim commit `d796b91` (Barbero TEMPLATES.md line 195 flipped `[~]`
+  early; flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-razor/spec.md` — **16 requirements / 22
+  `#### Scenario:` blocks / 21-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; hero; services; about; counters;
+  team; video band; gallery; pricing; testimonials; appointment incl.
+  fields + validation + confirmation; blog; footer incl. columns +
+  copyright bar; page composition incl. landmarks + section order;
+  document title via `metadata`; Component Dock attribution; clean
+  provenance) plus a 7-item "Next.js port deltas" section; prettier-clean,
+  `npx openspec validate --specs` **159 passed, 0 failed**.
+- Feature commit (app + `package-lock.json`): section-for-section from the
+  React twin `apps/razor` — absolute-over-hero navbar (`Razor.` wordmark +
+  gold dot, Home / About / Services / Gallery / Team / Pricing / Blog /
+  Contact anchors, ☾/☀ dark toggle, hamburger → mobile nav closing on
+  close/link) → `#home` photo hero (seed `razor-hero` + dark gradient,
+  eyebrow "Welcome to Razor", h1 "We Will Make Your Style of Your Dreams"
+  with gold span + Duden blurb + gold ghost "Learn More About Us" →
+  `#services`) → `bg-paper` "Our Services" + blurb + 4 circular
+  gold-ringed photo cards (Hair Styles / Beard Trim / Hot Shave / Hair
+  Shampoo; seeds `razor-service-1…4`) → white `#about` split ("About
+  Barber" eyebrow + "A Smooth Barber Experience In Your Town" + 2
+  paragraphs + gold "Make an Appointment" → `#contact`, photo seed
+  `razor-about`) → photo counter band (seed `razor-counter`: 40 Places /
+  120 Events / 500 Photos / 12 Speakers) → `bg-ink` "Our Expert Team" 4
+  members (James Edison / Roger Scott / David Moore / Leo Carter, seeds
+  `razor-team-1…4`) → photo video band (seed `razor-video`, gold "Play
+  video" circle + "Watch Our Video Popular Hair Style") → white "Photos of
+  Our Events" 6-photo grid (seeds `razor-gallery-1…6`) → `bg-paper`
+  "Price & Plans" (Basic $78 / Standard $88 / Premium $98 with 4/6/7
+  services + gold outline "Get Started" → `#contact`) → white
+  "People Say About Our Barber" 3 quote figures (Roger Scott / Emily
+  Watson / Michael Stone, gold Quote icon) → photo `#contact` "Make An
+  Appointment" (seed `razor-appointment`, white card: 8-option service
+  select + First/Last Name + Phone, info chips Mon – Sat: 9:00 – 20:00 /
+  Sunday: Closed / +1 234 567 890, zod per-field errors + clear-on-type +
+  "Thanks, {firstName}! Your appointment has been requested." confirmation,
+  ui `Button` "Make Appointment") → white `#blog` "Recent Post" 3 cards
+  (seeds `razor-blog-1…3`) → `bg-ink` footer (Razor. wordmark + blurb +
+  X / Facebook / Instagram inline-SVG `BrandIcon`, Explore / Info / Have
+  a Question? columns, © bar "…made with ♥ by Component Dock"); gold
+  `@theme` + Barlow Condensed (display) / Poppins (body) via `<link>` in
+  the layout, title via `metadata`; `'use client'` on exactly 2 components
+  (Navbar, AppointmentForm), 11 server; 22 unique picsum seeds.
+- **Gates (run for real):** per-app `bash scripts/verify-app.sh razor` →
+  `==> OK: razor passed the per-app gate` (green on first run): tsc 0 ·
+  eslint 0 · vitest **15 files, 29/29**, coverage **100%** (84/84
+  stmts, 23/23 branches, 45/45 funcs, 80/80 lines, 16 files fully covered,
+  none missing) · `next build` → `apps/razor/out/index.html`,
+  `<title>Razor — Barber Shop Template</title>`, provenance grep
+  `colorlib` → 0 matches in `apps/razor`, `componentdock.com` present in
+  the export, `'use client'` on exactly 2 files.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **1792 files, 4448/4448**, 100% (10692/10692 stmts, 3271/3271 branches,
+  5729/5729 funcs, 10098/10098 lines, 1899 files fully covered, none
+  missing) · build **159 × Compiled successfully, 159/159
+  `apps/*/out/index.html`, 0 error lines** · openspec **159 passed, 0
+  failed** · prettier clean on README/TEMPLATES/PIPELINE/spec/app.
+- Commits pushed: claim `d796b91` · spec `e582231` · `c7e109c` feat: port
+  Barbero (razor) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/razor` ← ColorLib "Barbero" ← React ref
+  `/root/free-react-templates/apps/razor`
+- PIPELINE top-3 backlog: 1) Barberz → `shear`, 2) Barcut → `dapper`, 3) Br → `buzz`
 
 Iteration 158 — `crewcut` (2026-12-21), all run for real:
 
