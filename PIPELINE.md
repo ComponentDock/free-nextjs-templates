@@ -5,48 +5,133 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 157
-- **Current template:** `clipper` — DONE (ColorLib "Alotan" — a barber-shop
-  landing: absolute-over-hero header (`Clipper.` wordmark with orange dot,
-  4 anchors Home / Haircut / About / Contact, ☾/☀ dark toggle, hamburger →
-  mobile nav closing on close/link) → `#home` full-screen photo hero (seed
-  `clipper-hero`, black/50, script `Clipper` h1 + "Barber Shop" caption) →
-  orange `bg-brand` quick-info strip (3 items: phone "+1 234 5633 342" /
-  "Call us 24/7…", "249 Division Rad" / "Fake st. New York…", "Daily: 8 am
-  - 10 pm" / "Mon-Fri, Sunday · Saturday: Closed") → `#services` white
-    "Services" blurb + Previous/Next buttons + 3 photo cards (seeds
-    `clipper-svc-1…3`, lucide icons Scissors/SprayCan/Droplets, "Haircuting"
-    / "Beard Shaving" / "Cream & Shampoo", "Read More" → `#contact`) →
-    `bg-paper` "Barber Features" centered + 6 icon cards (Shave & Haircut,
-    Cream & Shampoo, Mustache Expert, Haircut Styler, Razor For Beards,
-    Haircomb) → photo CTA band (seed `clipper-cta`, black/40, "Appoint a
-    Haircut Today and Get 25% discount" + black `ButtonLink` "Make an
-    Appointment" → `#contact`) → `#about` white split (seed `clipper-video`,
-    white Play button → "Good Looking Style" + "Start with us today" + 2
-    paragraphs) → `bg-paper` footer `#contact` (Scissors tile + "Clipper."
-    wordmark + tagline, MapPin/Phone/Mail rows, Links / Latest Blog (3 posts)
-    / Connect (GitHub, X, LinkedIn inline-SVG `BrandIcon`), "Copyright ©
-    {year} All rights reserved | Clipper" + Component Dock credit); orange
-    `@theme` (`brand #ff6d24` / `brand-dark #e65a14`, ink `#343a40`, mist
-    `#6c757d`, paper `#f9f9f9`, `primary-50…900`) + Roboto 400–900 and
-    Dancing Script 700 via `<link>` in the layout, title via `metadata`;
-    `'use client'` on exactly 1 component (Navbar), 8 server; 6 unique
-    picsum seeds (`clipper-hero`, `clipper-svc-1…3`, `clipper-cta`,
-    `clipper-video`); React reference `/root/free-react-templates/apps/clipper`,
-    spec at `openspec/specs/template-clipper/spec.md` with a 7-item "Next.js
-    port deltas" section; the Barber `Alotan` row (TEMPLATES.md line 193)
-    flipped `[x]`.
+- **Iteration:** 158
+- **Current template:** `crewcut` — DONE (source "Barber" — a barber-shop
+  landing with a pink→purple gradient brand: transparent navbar over the
+  gradient banner (`Crewcut.` wordmark + white/70 dot, 5 anchors Home /
+  Service / Team / Price / Contact, ☾/☀ dark toggle, hamburger → mobile nav
+  closing on close/link) → `#home` gradient banner (`#f61daf` → `#691cff`,
+  h1 "HairStyle is a Must try Fashion for all Occasion" + lorem blurb +
+  white rounded-[20px] "View More Changes" pill → `#service` + hero photo
+  seed `crewcut-hero`, rounded-t-full) → white `#service` "What We Can Do
+  for You" + blurb + 4 icon cards (Beard Trimming / Quality Gel Shave /
+  Effective Body Massage / Stylish Hair Cutting; lucide Scissors/Droplets/
+  Hand/Sparkles tinted cyan #4cd3e3 / blue #38a4ff / yellow #f4e700 / red
+  #f44a40) → white 6-photo gallery (seeds `crewcut-gallery-1…6`, "Upper
+  Cutting" hover captions over black/55) → `bg-paper` "Some Features that
+  Made us Unique" + 6 gradient-icon cards (Expert Technicians, Professional
+  Service, Great Support, Technical Skills, Highly Recomended, Positive
+  Reviews) → white about split ("We Believe that Interior beautifies the
+  Total Architecture" + 2 paragraphs + gradient "See Details" → `#service`,
+  photo seed `crewcut-about` with gradient Play button) → `bg-paper` "Experienced
+  Mentor Team" 4 members (Ethel Davis, Rodney Cooper, Dora Walker, Lena
+  Keller; seeds `crewcut-team-1…4`) → white "Choose the Perfect Plan for
+  you" 3 plans (Standard £199 / Business £399 / Ultimate £499, 5 features
+  each + gradient "Purchase Plan") → `bg-paper` #contact "If you need, Just
+  drop us a line" (4 info columns MapPin/Phone/Mail/Headphones + zod form
+  name/email/subject/message with error + success states, ui `Button`
+  "Send Message") → `bg-ink` footer (Scissors tile + Crewcut. wordmark +
+  About Us blurb, Newsletter form with subscribe states, Follow Us X /
+  Facebook / Instagram inline-SVG `BrandIcon`, "Copyright © {year} All
+  rights reserved | This template is made with ♥ by Component Dock");
+  pink→purple `@theme` (`brand #f61daf` / `brand-dark #691cff`, ink
+  `#222222`, mist `#777777`, paper `#f9f9ff`, `primary-50…900`) + Poppins
+  400–900 via `<link>` in the layout, title via `metadata`; `'use client'`
+  on exactly 3 components (Navbar, Contact, Footer), 7 server; 12 unique
+  picsum seeds (`crewcut-hero`, `crewcut-gallery-1…6`, `crewcut-about`,
+  `crewcut-team-1…4`); React reference `/root/free-react-templates/apps/crewcut`,
+  spec at `openspec/specs/template-crewcut/spec.md` with a 7-item "Next.js
+  port deltas" section; the Barber row (TEMPLATES.md line 194) flipped
+  `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 157):** see below
+- **Last gates (iteration 158):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Barber → `crewcut`) and implement it spec-first, porting
+  (Barbero → `razor`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 158 — `crewcut` (2026-12-21), all run for real:
+
+- Claim commit `c68b3f4` (Barber TEMPLATES.md line 194 flipped `[~]` early;
+  flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-crewcut/spec.md` — **13 requirements / 17
+  `#### Scenario:` blocks / 18-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; gradient banner; services; gallery;
+  features; about; team; pricing; contact incl. info columns + form
+  validation; footer incl. newsletter states + socials + © bar; page
+  composition incl. landmarks + section order; document title via
+  `metadata`; Component Dock attribution; clean provenance) plus a 7-item
+  "Next.js port deltas" section; `npx openspec validate --specs` **158
+  passed, 0 failed**.
+- Feature commit (app + `package-lock.json`): section-for-section from the
+  React twin `apps/crewcut` — transparent navbar over the gradient banner
+  (`Crewcut.` wordmark + white/70 dot, Home / Service / Team / Price /
+  Contact anchors, ☾/☀ toggle, hamburger → mobile nav closing on
+  close/link) → `#home` gradient banner (`#f61daf` → `#691cff`, h1
+  "HairStyle is a Must try Fashion for all Occasion" + lorem blurb + white
+  rounded-[20px] "View More Changes" pill → `#service`, hero photo seed
+  `crewcut-hero` rounded-t-full) → white services "What We Can Do for You"
+  - blurb + 4 icon cards (Beard Trimming / Quality Gel Shave / Effective
+    Body Massage / Stylish Hair Cutting; lucide Scissors/Droplets/Hand/
+    Sparkles tinted `#4cd3e3` / `#38a4ff` / `#f4e700` / `#f44a40`) → 6-photo
+    gallery (seeds `crewcut-gallery-1…6`, "Upper Cutting" hover captions over
+    black/55) → `bg-paper` "Some Features that Made us Unique" + 6
+    gradient-icon cards (Expert Technicians, Professional Service, Great
+    Support, Technical Skills, Highly Recomended, Positive Reviews) → white
+    about split ("We Believe that Interior beautifies the Total Architecture"
+  - 2 paragraphs + gradient "See Details" → `#service`, photo seed
+    `crewcut-about` with gradient Play button) → `bg-paper` "Experienced
+    Mentor Team" 4 members (Ethel Davis, Rodney Cooper, Dora Walker, Lena
+    Keller; seeds `crewcut-team-1…4`) → white "Choose the Perfect Plan for
+    you" 3 plans (Standard £199 / Business £399 / Ultimate £499, 5 features
+    each + gradient "Purchase Plan") → `bg-paper` `#contact` "If you need,
+    Just drop us a line" (4 info columns MapPin/Phone/Mail/Headphones + zod
+    form name/email/subject/message with error + success states, ui `Button`
+    "Send Message") → `bg-ink` footer (Scissors tile + Crewcut. wordmark +
+    About Us blurb, Newsletter form with subscribe states, Follow Us X /
+    Facebook / Instagram inline-SVG `BrandIcon`, "Copyright © {year} All
+    rights reserved | This template is made with ♥ by Component Dock");
+    pink→purple `@theme` (`brand #f61daf` / `brand-dark #691cff`, ink
+    `#222222`, mist `#777777`, paper `#f9f9ff`, `primary-50…900`) + Poppins
+    400–900 via `<link>` in the layout, title via `metadata`; `'use client'`
+    on exactly 3 components (Navbar, Contact, Footer), 7 server; 12 unique
+    picsum seeds.
+- Documented deltas (7): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect → `metadata.title`
+  (+ meta description → `metadata.description`); Poppins via `<link>` tags
+  in the layout `<head>` with `display=swap`; all navigation is same-page
+  anchors so no `next/navigation`/`next/link` (plain `<a>`); `'use client'`
+  on exactly 3 (Navbar, Contact, Footer), 7 server; `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`zod` kept in
+  the app's `package.json`); title/description assertions in
+  `layout.test.tsx`, composition in `page.test.tsx`.
+- Per-app `bash scripts/verify-app.sh crewcut` → `==> OK: crewcut passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **12 files, 22/22**, coverage **100%** (81/81 stmts, 23/23
+  branches, 39/39 funcs, 77/77 lines, "No files with missing coverage", 13
+  files fully covered) · `next build` → `apps/crewcut/out/index.html`,
+  `<title>Crewcut — Barber Shop Template</title>`, Poppins `display=swap`,
+  provenance grep `colorlib` (case-insensitive) over `apps/crewcut` (src +
+  out) → 0 matches, `componentdock.com` present, `'use client'` on exactly
+  3 files.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1777 files, 4419/4419**,
+  100% (10608/10608 stmts, 3248/3248 branches, 5684/5684 funcs,
+  10018/10018 lines, "No files with missing coverage", 1883 files fully
+  covered) · build → **158 × Compiled successfully, 158/158
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **158 passed, 0 failed** · prettier clean on README + TEMPLATES
+  - PIPELINE + spec + app.
+- Bookkeeping: README **158/2928** (368 checked lines / 158 unique —
+  verified programmatically against TEMPLATES.md, Barber is checked only in
+  the Barber category so the multi-category list is unchanged), PIPELINE
+  iteration 158 + gate record, 0 `[~]` left.
 
 Iteration 157 — `clipper` (2026-12-21), all run for real:
 
@@ -9830,9 +9915,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Workhub → `deskly`
-2. Youthconnect → `ignite`
-3. Automotive → `motorly`
+1. Barbero → `razor`
+2. Barberz → `shear`
+3. Barcut → `dapper`
 
 ## Open decisions
 
