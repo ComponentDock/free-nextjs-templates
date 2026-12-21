@@ -5,57 +5,143 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 163
-- **Current template:** `taper` — DONE (source "Brber" — a light,
-  tan/gold-accented barber landing: sticky white/90 blurred navbar
-  (`Taper.` wordmark + tan dot, 7 anchors Home / About / Services /
-  Team / Pricing / Gallery / Blog, outlined Appointment CTA →
-  `#contact`, ☾/☀ dark toggle, hamburger → mobile nav closing on
-  link) → `#home` full-screen photo hero (seed `taper-hero`, black/60,
-  eyebrow "Welcome to Taper Barber Shop", h1 "Our Hair Style make your
-  look elegance" + blurb + solid tan "make an appointment now" CTA →
-  `#contact`) → white `#about` split (seed `taper-about`, offset brand
-  "52 Years" badge square, "About Our Barbershop" + 2 paragraphs, h2
-  "52 Years Of Experience In Hair cut!") → `bg-paper` `#services`
-  "Professional Services" 3 icon cards (Stylish Hair Cut / Body Massege
-  / Breard Style — Scissors / Sparkles / Ruler in brand/10 circles) →
-  white `#team` "Professional Teams" 4 cards (Guy C. Pulido / Steve L.
-  Nolan / Edgar P. Mathis ×2, gradient initials GP / SN / EM + "Master
-  Barber" / "Color Expart") → `bg-paper` `#pricing` "Our Best Pricing"
-  2 dotted-leader columns (7 rows left, 6 rows right, 13 total) → white
-  `#gallery` "our image gellary" 4 seeded tiles (`taper-gallery-1…4`,
-  hover scale) → photo `#testimonial` band (seed `taper-testimonial`,
-  black/70, "What Our Clients Say" + 5 stars `aria-label="5 out of 5
-stars"` + blockquote + "JONT NICOLIN KOOK") → `bg-paper` `#blog`
-  "our recent news" 2 post cards (seeds `taper-blog-1/2`, "24 Now |
-  Physics" / "12 Now | Grooming", "became a member »" → `#blog`) →
-  photo footer `#contact` (seed `taper-footer`, black/85, Scissors tile
-  - Taper. wordmark + blurb + Phone `+564 7885 3222` / Mail
-    `youremail@gmail.com`, Information 5 anchors, Explore 4 links,
-    Newsletter preventDefault form → "Thank you for subscribing!", Follow
-    Us GitHub / X / LinkedIn inline-SVG `BrandIcon`, "Copyright © {year}
-    All rights reserved | Taper" + "More templates at Component Dock"
-    credit line); tan `@theme` (brand `#d19f68` / `#af804d` / light
-    `#e0bb8f`, paper `#f9f9ff`, ink `#1d2434`, mist `#999999`,
-    `primary-50…900`) + Oswald (display) / Poppins (body) — the twin's
-    exact Google Fonts URL — via layout `<link>`, title via `metadata`;
-    `'use client'` on exactly 2 components (Navbar, Footer), 9 server; 10
-    unique picsum seeds; React reference
-    `/root/free-react-templates/apps/taper`, spec at
-    `openspec/specs/template-taper/spec.md` with an 8-item "Next.js port
-    deltas" section; Brber row (TEMPLATES.md line 199 Barber) flipped
-    `[x]`.
+- **Iteration:** 164
+- **Current template:** `rouge` — DONE (source "Diva" — a dark,
+  photo-driven beauty-salon landing with hot-pink accents: transparent
+  navbar over the hero (`Rouge` uppercase wordmark, 4 anchors Home /
+  About / Services / Contact, ☾/☀ dark toggle, hamburger → mobile menu
+  closing on link) → `#home` full-screen photo hero (seed `rouge-hero`,
+  black/55, h1 "Be bold. / Be beautiful." + blurb + solid hot-pink "Make
+  an appointment" + outline "Our Services" buttons) → `bg-ink` `#about`
+  "Why Choose Us?" split (lead paragraph + 2×2 stat grid: +3500 Happy
+  Clients / 12 New Locations / +175 Great Employees / 56K Instagram
+  Followers) → `bg-gray-950` `#services` "Our Services" 6 icon cards
+  (Hair Dressing / Zen Massage / Manicure & Pedicure / Make Up / Tanning
+  Bed / Spa Treatments — Scissors / Flower2 / Sparkles / Brush / Gem /
+  Waves in rouge-600 circles) → `bg-ink` "Client Testimonials"
+  blockquote + "Maria Parker" with seeded circular avatar
+  (`rouge-reviewer`, rouge-400 ring) → `bg-gray-950` brands strip
+  (BELLA / VELOUR / LUMIÈRE / CHIC / AURA text marks) → `bg-ink`
+  `#contact` footer (Rouge. wordmark + rouge dot + blurb, MapPin/Phone/
+  Mail contact rows, Our Services 3 links → `#services`, Contact hours
+  - "Bookings by appointment", appointment form: 4 fields with
+    regex e-mail validation → `role="alert"` error / valid → `role="status"`
+    "Thanks! Your appointment request has been received." + cleared
+    fields, copyright "Copyright © {year} All rights reserved | Rouge" +
+    GitHub / X / LinkedIn inline-SVG `BrandIcon`, "More templates at
+    Component Dock" credit line); rouge `@theme` (rouge-50…900 hot pink
+    `#e22b63` / `#c11c4f` / `#f36d99`, primary-50…900, ink `#1e1e1e`) +
+    Jost (display) / Montserrat (body) — the twin's exact Google Fonts URL
+    — via layout `<link>`, title via `metadata`; `'use client'` on exactly
+    2 components (Navbar, Footer), 6 server; 2 unique picsum seeds
+    (`rouge-hero`, `rouge-reviewer`); React reference
+    `/root/free-react-templates/apps/rouge`, spec at
+    `openspec/specs/template-rouge/spec.md` with an 8-item "Next.js port
+    deltas" section; all 4 Diva rows (Barber 200, Beauty 218, Business
+    1040, Health Fitness 1919) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 163):** see below
+- **Last gates (iteration 164):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Diva → `rouge`) and implement it spec-first, porting
+  (Haircare → `mane`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 164 — `rouge` (2026-12-22), all run for real:
+
+- Claim commit `11ba239` (all four `Diva` TEMPLATES.md rows — Barber
+  line 200, Beauty line 218, Business line 1040, Health Fitness line
+  1919 — flipped `[~]` early; all four flipped `[x]` at bookkeeping —
+  the React pipeline maps every row to `rouge`) — spec first:
+  `openspec/specs/template-rouge/spec.md` — **11 requirements / 18
+  `#### Scenario:` blocks / 12-item checklist, all checked** (Navbar
+  incl. content + dark-toggle + mobile-menu; Hero incl. content +
+  photo; Intro incl. 4 stat counters; Services incl. 6 cards;
+  Testimonials incl. avatar; Brands incl. 5 marks; Footer incl.
+  content + appointment form validation/confirmation + socials/
+  copyright; Page composition incl. landmarks + section order;
+  Document title via `metadata`; Component Dock attribution; clean
+  provenance) plus an 8-item "Next.js port deltas" section;
+  `npx openspec validate --specs` **164 passed, 0 failed**.
+- Feature commit `c32c275` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/rouge` — absolute-over-hero navbar
+  (uppercase `Rouge` wordmark, 4 anchors Home / About / Services /
+  Contact, ☾/☀ dark toggle, hamburger → mobile nav closing on link) →
+  `#home` full-screen photo hero (seed `rouge-hero`, black/55, h1
+  "Be bold. / Be beautiful." + blurb + solid rouge-600 "Make an
+  appointment" + outline "Our Services" buttons) → `bg-ink` `#about`
+  "Why Choose Us?" split (lead paragraph + 2×2 stat grid: +3500 Happy
+  Clients / 12 New Locations / +175 Great Employees / 56K Instagram
+  Followers) → `bg-gray-950` `#services` "Our Services" 6 icon cards
+  (Hair Dressing / Zen Massage / Manicure & Pedicure / Make Up /
+  Tanning Bed / Spa Treatments — Scissors / Flower2 / Sparkles /
+  Brush / Gem / Waves in rouge-600 circles) → `bg-ink` "Client
+  Testimonials" blockquote + "Maria Parker" with seeded circular
+  avatar (`rouge-reviewer`, rouge-400 ring) → `bg-gray-950` brands
+  strip (BELLA / VELOUR / LUMIÈRE / CHIC / AURA text marks) →
+  `bg-ink` `#contact` footer (Rouge. wordmark + rouge dot + blurb,
+  MapPin/Phone/Mail contact rows, Our Services 3 links → `#services`,
+  Contact hours + "Bookings by appointment", appointment form: 4
+  fields with regex e-mail validation → `role="alert"` "Please enter a
+  valid email address." / valid → `role="status"` "Thanks! Your
+  appointment request has been received." + cleared fields, copyright
+  "Copyright © {year} All rights reserved | Rouge" + GitHub / X /
+  LinkedIn inline-SVG `BrandIcon`, "More templates at Component Dock"
+  credit line); rouge `@theme` (rouge-50…900 hot pink `#e22b63` /
+  `#c11c4f` / `#f36d99`, primary-50…900, ink `#1e1e1e`) + Jost
+  (display) / Montserrat (body) — the twin's exact Google Fonts URL —
+  via layout `<link>`, title via `metadata`; `'use client'` on exactly
+  2 components (Navbar, Footer), 6 server; 2 unique picsum seeds
+  (`rouge-hero`, `rouge-reviewer`).
+- Documented deltas (8): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`); Jost
+  - Montserrat via `<link>` tags in the layout `<head>` with
+    `display=swap`; all navigation is same-page anchors so no
+    `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+    exactly 2 (Navbar, Footer), 6 server; `index.css` → `globals.css`
+    with the Tailwind v4 `@source` lines; ui package renamed
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (no zod —
+    the twin's form validates with a plain regex); `App.test.tsx` →
+    `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`);
+    `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh rouge` → `==> OK: rouge passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **9 files, 22/22**, coverage **100%** (60/60 stmts, 15/15
+  branches, 29/29 funcs, 58/58 lines, "No files with missing
+  coverage", 10 files fully covered) · `next build` →
+  `apps/rouge/out/index.html`, `<title>Rouge — Beauty Salon
+Template</title>`, provenance grep `colorlib|diva` (case-insensitive)
+  over `apps/rouge` (src + configs + `out/`) → 0 matches and no bad
+  filenames, `componentdock.com` present in `out/index.html`, exactly 2
+  unique picsum seeds, `'use client'` on exactly 2 files (Navbar,
+  Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest coverage **10968/10968 stmts, 3340/3340 branches, 5894/5894
+  funcs, 10363/10363 lines = 100%**, 1960 files fully covered, 1 empty
+  skipped (`packages/ui/src/index.ts` re-export barrel) · a second full
+  `npx vitest run` for counts → **1848 files, 4583/4583** passed ·
+  build **164/164 `apps/*/out/index.html` present, exit 0** ·
+  `npx openspec validate --specs` **164 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **164/2928** (379 checked lines / 164 unique /
+  113 multi-category names — verified programmatically against
+  TEMPLATES.md: counts match, the clause name set + order matches the
+  computed multi set exactly (`Diva` clause = Barber, Beauty, Business +
+  Health Fitness added after `Barcut`), the ported-names parenthetical
+  = 164 and equals the 164 `apps/` dirs exactly, Templates-ported
+  bullet = 164 ending `apps/rouge`); all 4 Diva rows `[x]`; PIPELINE
+  iteration 164 + this gate record; 0 `[~]` left.
+- Commits pushed: `11ba239` claim · `95152e8` spec · `c32c275` feat:
+  port Diva (rouge) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/rouge` ← ColorLib "Diva" ← React ref
+  `/root/free-react-templates/apps/rouge`
+- PIPELINE top-3 backlog: 1) Haircare → `mane`, 2) Hairsal → `tressly`, 3) Hairsalone → `snip`
 
 Iteration 163 — `taper` (2026-12-21), all run for real:
 
