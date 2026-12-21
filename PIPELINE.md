@@ -5,52 +5,53 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 154
-- **Current template:** `drively` — DONE (ColorLib "Carrent" / car rental
-  landing: sticky `bg-coal` header (blue Car-icon tile + "Drively."
-  wordmark with blue dot + "Car Rental" tagline, 6 anchors Home /
-  Services / Cars / About / Blog / Contact, outlined dark-mode toggle
-  ☾/☀, hamburger → mobile nav closing on close / link) → `#home` image
-  hero (seed `drively-hero`, black/60 overlay, white "Range Rover S7"
-  spec card with brand top stripe: Doors 4 / Seats 6 / Luggage 2
-  Suitcase/2 Bags / Transmission Automatic / Minimum age 21, `$150/day`
-  - "Rent Now" → `#cars`) → `bg-paper` trip form ("Begin your trip
-    here" + "32 cars available for rent" + brand pill "32 cars
-    available", 4 labelled fields Pickup / Drop-off / Journey date /
-    Return date, zod errors on empty submit → four inline messages,
-    error clears while typing, valid submit → "Thanks! Your trip from
-    {pickup} to {dropoff} has been requested." + reset) → `#cars` white
-    "Our Offer" 3-card wrapping carousel (Range Rover S64 Coupe $250,
-    Mercedes-Benz C-Class $190, BMW 3 Series $210 — 5-star strip, 4 spec
-    rows with icons, "Rent Now" → `#contact`; Previous/Next controls)
-    → `#services` image band (seed `drively-services`, black/70) 3
-    icon-circle cards (Repair, Car Accessories, Own a Car) → `#about`
-    white "How it works" + "Renting a car with Drively takes just five
-    easy steps" 5 numbered circles (01 Time & Place … 05 Done) →
-    `bg-paper` "Customer Testimony" 3 figures (Mike Fisher, Jean
-    Stanley, Katie Rose — Quote icon + initials avatar) → `#blog` white
-    "Our Blog" 3 cards (seeds `drively-blog-1..3`, "July 17/12/5, 2019
-    by Admin") → `bg-coal` footer `#contact` (Drively. brand + blurb +
-    3 social circles GitHub / X / LinkedIn via inline-SVG `BrandIcon`,
-    two identical "Quick Links" columns → `#about`, "Copyright ©
-    {year} All rights reserved | Drively" + Component Dock credit);
-    blue `@theme` (`brand #007bff` / `brand-dark #0062cc`, ink
-    `#212529`, mist `#6c757d`, paper `#f8f9fa`, coal `#1b1b1b`,
-    `primary-50…900`) + DM Sans 400–900, title via `metadata`; `'use
-client'` on exactly 3 components (Navbar, TripForm, Offer), 7
-    server; 8 unique picsum seeds (`drively-hero`, `drively-services`,
-    `drively-blog-1..3`, `drively-range-rover-s64-coupe`,
-    `drively-mercedes-benz-c-class`, `drively-bmw-3-series`); React
-    reference `/root/free-react-templates/apps/drively`, spec at
-    `openspec/specs/template-drively/spec.md` with a 10-item "Next.js
-    port deltas" section; all three `Carrent` rows flipped `[x]`
-    (Automotive + Business + Transportation — the React pipeline maps
-    every row to `drively`).
+- **Iteration:** 155
+- **Current template:** `gearly` — DONE (ColorLib "Dreams" / driving school
+  landing: sticky `bg-navy` header (gold GraduationCap tile + "Gearly."
+  wordmark with gold dot + "Driving School" tagline, 5 anchors Home /
+  About / Courses / Pricing / Contact, ☾/☀ dark toggle, hamburger →
+  mobile nav closing on close/link) → `#home` photo hero (seed
+  `gearly-hero`, navy/70 overlay, "Best options for you" overline, H1
+  "Drive safe & get license", blurb, "Contact us" + outline "See
+  Courses") → `#about` white "Why choose us?" / "Our feature" + blurb +
+  "See Courses", 3 icon cards (Unlimited Car Support / Driving School
+  Insures / Any Time Any Location) → `#courses` `bg-paper` 2-col (seed
+  `gearly-about` video still + navy/50 overlay + gold PlayCircle button;
+  "Welcome to Gearly" / "Looking for lessons?" + blurb + navy "Learn
+  more") → `#contact` white "Giving Best Options For You" / "Application
+  Form" (`bg-paper` card, 4 inputs Your name / Your Email / Your Phone /
+  Date & time + 2 selects Courses type (Safe Driving Courses,
+  Motorhome Drivers) / Car type (Hatchback, Sedan), zod validation → 6
+  inline errors → error clears while typing → confirmation "Thanks,
+  {name}! Your {course} inquiry for a {car} has been received." + reset)
+  → `#pricing` photo band (seed `gearly-pricing`, navy/85 overlay, "Get
+  Special Offer" / "Our Pricing") 3 white cards with gold "20% off"
+  badge ($199 Personal Driving / $379 Power Booster / $259 Freight
+  Driving, 5 shared bullets, navy "Get started" → `#contact`) →
+  `#instructors` `bg-paper` "Our Great Team" / "Our Instructors" +
+  outline "View all", 4 cards (seeds `gearly-david-warner`,
+  `gearly-sarah-mitchell`, `gearly-james-carter`, `gearly-emma-wilson`,
+  initials avatar on navy/70 circle, role, blurb, 3 social circles
+  GitHub / X / LinkedIn via inline-SVG `BrandIcon`) → `bg-navy` footer
+  (brand + blurb + 3 socials, Company / Courses / Useful Links columns,
+  Address : 15 Division Street New York + Phone + Kaseo@gmail.com,
+  "Copyright © {year} All rights reserved | Gearly" + Component Dock
+  credit); gold `@theme` (`brand #f3bd00` / `brand-dark #d9a800`, navy
+  `#0c2b4b`, ink `#111111`, mist `#444444`, paper `#f5f5f5`,
+  `primary-50…900`) + Open Sans 400–800, title via `metadata`; `'use
+client'` on exactly 2 components (Navbar, ApplicationForm), 7 server;
+  7 unique picsum seeds (`gearly-hero`, `gearly-about`,
+  `gearly-pricing`, `gearly-david-warner`, `gearly-sarah-mitchell`,
+  `gearly-james-carter`, `gearly-emma-wilson`); React reference
+  `/root/free-react-templates/apps/gearly`, spec at
+  `openspec/specs/template-gearly/spec.md` with a 10-item "Next.js port
+  deltas" section; all three `Dreams` rows flipped `[x]` (Automotive +
+  Bootstrap + Business — the React pipeline maps every row to `gearly`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 154):** see below
+- **Last gates (iteration 155):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Dreams → `gearly`) and implement it spec-first, porting
+  (Hvac → `clutch`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
