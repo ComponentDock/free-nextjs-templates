@@ -59,6 +59,103 @@ client'` on exactly 2 components (Navbar, ApplicationForm), 7 server;
 
 ## Gate results
 
+Iteration 155 — `gearly` (2026-12-21), all run for real:
+
+- Claim commit `3d2ffa6` (all three `Dreams` TEMPLATES.md rows — Automotive
+  line 188, Bootstrap line 381, Business line 1045 — flipped `[~]` early;
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every row
+  to `gearly`) — spec first: `openspec/specs/template-gearly/spec.md` —
+  **11 requirements / 18 `#### Scenario:` blocks / 13-item checklist, all
+  checked** (Navbar incl. content + dark-toggle + mobile-menu scenarios;
+  Hero; Features; About; Application form incl. fields / empty-submit
+  validation / error-clears-while-typing / valid-submit confirmation
+  scenarios; Pricing; Team; Footer incl. copyright scenario; Page
+  composition incl. landmarks + section order + `metadata` title;
+  Component Dock attribution; clean provenance) plus a 10-item "Next.js
+  port deltas" section; spec commit `7ef59b0`, prettier-clean,
+  `npx openspec validate --specs` **155 passed, 0 failed**.
+- Feature commit `2baefe2` (app + `package-lock.json`): section-for-section
+  from the React twin `apps/gearly` — sticky `bg-navy` header (gold
+  GraduationCap tile + "Gearly." wordmark with gold dot + "Driving School"
+  tagline, 5 anchors Home/About/Courses/Pricing/Contact, ☾/☀ dark toggle,
+  hamburger → mobile nav closing on close/link) → `#home` photo hero (seed
+  `gearly-hero`, navy/70 overlay, "Best options for you" overline, H1
+  "Drive safe & get license", blurb, "Contact us" + outline "See Courses")
+  → `#about` white "Why choose us?" / "Our feature" + blurb + "See
+  Courses" + 3 icon cards (Unlimited Car Support / Driving School Insures /
+  Any Time Any Location) → `#courses` `bg-paper` 2-col (seed `gearly-about`
+  video still + navy/50 overlay + gold PlayCircle button; "Welcome to
+  Gearly" / "Looking for lessons?" + navy "Learn more") → `#contact`
+  white "Giving Best Options For You" / "Application Form" (`bg-paper`
+  card, 4 inputs + 2 selects, zod → 6 inline errors → error clears while
+  typing → "Thanks, {name}! Your {course} inquiry for a {car} has been
+  received." + reset) → `#pricing` photo band (seed `gearly-pricing`,
+  navy/85) 3 white cards, gold "20% off" badge ($199 / $379 / $259,
+  5 bullets each, navy "Get started") → `#instructors` `bg-paper` "Our
+  Instructors" + outline "View all", 4 cards (seeds
+  `gearly-david-warner`, `gearly-sarah-mitchell`, `gearly-james-carter`,
+  `gearly-emma-wilson`, initials avatars, 3 social circles via inline-SVG
+  `BrandIcon`) → `bg-navy` footer (brand + blurb + 3 socials, Company /
+  Courses / Useful Links columns, address + phone + Kaseo@gmail.com,
+  "Copyright © {year} All rights reserved | Gearly" + Component Dock
+  credit); gold `@theme` (`brand #f3bd00` / `brand-dark #d9a800`, navy
+  `#0c2b4b`, ink `#111111`, mist `#444444`, paper `#f5f5f5`,
+  `primary-50…900`) + Open Sans 400–800, title via `metadata`; `'use
+client'` on exactly 2 components (Navbar, ApplicationForm), 7 server; 7
+  unique picsum seeds.
+- Documented deltas (10): `document.title` effect → `metadata` (+ the
+  twin's `index.html` meta description → `metadata.description`); the
+  twin's Navbar dark preference is component state only (no
+  `localStorage`) → no `typeof window` guard and no pre-hydration script;
+  `App.tsx`/`main.tsx`/`index.html` → `page.tsx`/`layout.tsx` (the twin
+  has NO skip link and no `main` id — neither added); `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`; zod
+  `result.error.flatten()` → `z.flattenError(result.error)` (repo
+  pattern); `'use client'` on exactly 2 (Navbar, ApplicationForm), 7
+  server; no `next/navigation`/`next/link` (all plain anchors); `App.test.tsx`
+  → `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`;
+  the section-order assertion walks `h1,h2,h3` because card headings
+  interleave); `src/test/setup.ts` = jest-dom only; Google Fonts Open Sans
+  `<link>`s in the layout `<head>` with `display=swap`.
+- Per-app `bash scripts/verify-app.sh gearly` → `==> OK: gearly passed the
+per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **10 files, 23/23**, coverage **100%** (78/78 stmts, 21/21 branches,
+  40/40 funcs, 74/74 lines, "No files with missing coverage", 11 files
+  fully covered) · `next build` → `apps/gearly/out/index.html`,
+  `<title>Gearly — Driving School Template</title>`,
+  `Open+Sans:wght@400;600;700;800` + `display=swap`, provenance grep
+  `colorlib|dreams` (case-insensitive) over `apps/gearly` (src + configs +
+  `out/`) → 0 matches and no bad filenames, exported CSS carries `f3bd00`
+  / `0c2b4b` (`brand-dark #d9a800` is theme-defined but unused in markup —
+  same as the React twin's dist), `componentdock.com` present in
+  `out/index.html`, exactly 7 unique picsum seeds, `'use client'` on
+  exactly 2 files (Navbar, ApplicationForm).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1744 files,
+  4353/4353**, 100% (10398/10398 stmts, 3191/3191 branches, 5578/5578
+  funcs, 9818/9818 lines, "No files with missing coverage", 1847 files
+  fully covered, 1 empty skipped) · build → **155 × Compiled successfully,
+  155/155 `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **155 passed, 0 failed** · prettier clean on README + TEMPLATES
+  - PIPELINE + spec + app.
+- Bookkeeping: README **155/2928** (365 checked lines / 155 unique / 110
+  multi-category names — verified programmatically against TEMPLATES.md:
+  counts match, the clause name set matches the computed multi set exactly
+  with no category mismatches; the ported-names list = 155 ending
+  `fixly`, `drively`, `gearly`; the demo-URL name set matches the ported
+  list modulo the pre-existing `expanda`/`expando` slug quirk present
+  identically in both repos; `Dreams` clause = Automotive, Bootstrap +
+  Business added to the multi-category enumeration, ported-names +
+  `gearly`, ported-apps + `apps/gearly` (iteration 155)); PIPELINE
+  iteration 155 + this gate record.
+- Commits pushed: `3d2ffa6` claim · `7ef59b0` spec · `2baefe2` feat: port
+  Dreams (gearly) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/gearly` ← ColorLib "Dreams" ← React ref
+  `/root/free-react-templates/apps/gearly`
+- PIPELINE top-3 backlog: 1) Hvac → `clutch`, 2) Alotan → `clipper`, 3) Barber → `crewcut`
+
 Iteration 154 — `drively` (2026-12-21), all run for real:
 
 - Claim commit `3e60129` (all three `Carrent` TEMPLATES.md rows —
