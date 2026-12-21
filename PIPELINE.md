@@ -5,61 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 159
-- **Current template:** `razor` — DONE (source "Barbero" — a dark,
-  gold-accented barber landing: absolute transparent navbar over the photo
-  hero (`Razor.` wordmark + gold dot, 8 anchors Home / About / Services /
-  Gallery / Team / Pricing / Blog / Contact, ☾/☀ dark toggle, hamburger →
-  mobile nav closing on close/link) → `#home` photo hero (seed
-  `razor-hero`, black gradient overlay, eyebrow "Welcome to Razor", h1 "We
-  Will Make Your Style of Your Dreams" with gold span + Duden blurb + gold
-  ghost "Learn More About Us" → `#services`) → `bg-paper` `#services` "Our
-  Services" + blurb + 4 circular gold-ringed photo cards (Hair Styles /
-  Beard Trim / Hot Shave / Hair Shampoo; seeds `razor-service-1…4`) →
-  white `#about` split ("About Barber" eyebrow + "A Smooth Barber
-  Experience In Your Town" + 2 paragraphs + gold "Make an Appointment" →
-  `#contact`, photo seed `razor-about`) → photo counter band (bg-ink +
-  black/60, seed `razor-counter`: 40 Places / 120 Events / 500 Photos / 12
-  Speakers) → `bg-ink` `#team` "Our Expert Team" 4 members (James Edison —
-  Master Barber, Roger Scott — Senior Stylist, David Moore — Beard
-  Specialist, Leo Carter — Shave Expert; seeds `razor-team-1…4`) → photo
-  video band (seed `razor-video`, gold Play circle "Play video" + "Watch
-  Our Video Popular Hair Style") → white `#gallery` "Photos of Our
-  Events" 6 photos (seeds `razor-gallery-1…6`) → `bg-paper` `#pricing`
-  "Price & Plans" 3 plans (Basic $78 / Standard $88 / Premium $98 with
-  4/6/7 services + gold outline "Get Started" → `#contact`) → white
-  testimonials "People Say About Our Barber" 3 quotes (Roger Scott /
-  Emily Watson / Michael Stone, gold Quote icon) → photo `#contact` "Make
-  An Appointment" (seed `razor-appointment`, white card form: 8-option
-  service select + First/Last Name + Phone, info chips Mon – Sat:
-  9:00 – 20:00 / Sunday: Closed / +1 234 567 890, zod errors + clearing +
-  "Thanks, {firstName}!" confirmation, ui `Button` "Make Appointment") →
-  white `#blog` "Recent Post" 3 cards (seeds `razor-blog-1…3`) → `bg-ink`
-  footer (Razor. wordmark + blurb + X / Facebook / Instagram inline-SVG
-  `BrandIcon`, Explore / Info / Have a Question? columns, "Copyright ©
-  {year} All rights reserved | This template is made with ♥ by Component
-  Dock"); gold `@theme` (`brand #bf925b` / `brand-dark #9a7340`, ink
-  `#090601`, mist `#777777`, paper `#ebe8de`, `primary-50…900`) + Barlow
-  Condensed (display) + Poppins (body) via `<link>` in the layout, title
-  via `metadata`; `'use client'` on exactly 2 components (Navbar,
-  AppointmentForm), 11 server; 22 unique picsum seeds (`razor-hero`,
-  `razor-service-1…4`, `razor-about`, `razor-counter`, `razor-team-1…4`,
-  `razor-video`, `razor-gallery-1…6`, `razor-appointment`,
-  `razor-blog-1…3`); React reference `/root/free-react-templates/apps/razor`,
-  spec at `openspec/specs/template-razor/spec.md` with a 7-item "Next.js
-  port deltas" section; the Barbero row (TEMPLATES.md line 195) flipped
-  `[x]`.
+- **Iteration:** 160
+- **Current template:** `shear` — DONE (source "Barberz" — a light,
+  red-accented barber landing: absolute transparent navbar over the photo
+  hero (`Shear.` wordmark + red dot, 6 anchors Home / Services / Barber
+  Shop / About / Blog / Contact, ☾/☀ dark toggle, hamburger → mobile nav
+  closing on link) → `#home` full-screen photo hero (seed `shear-hero`,
+  black/50, h1 "More Than Just A Haircut" + Duden blurb + red pill "Learn
+  More" → `#welcome`) → white `#welcome` split (seed `shear-welcome`,
+  red badge "3 / years in excellent service", "Welcome To Shear!" + blurb
+  - "Learn More" → `#services`) → `bg-paper` `#services` "Services &
+    Pricing" 3 cards (Haircut / Hair Styling / Hair Scalp Care, 5 dashed
+    price rows each $29.00…$54.00) → white `#styles` "More Hair Styles" 3
+    photo cards (Beard Shaving / Crew Cut / Beard Trim, seeds
+    `shear-style-1…3`, "$50.00 only" red pill) → photo `#about` "More
+    Services" band (seed `shear-services`, black/70, 6 white cards: Hair Cut
+    / Facial & Body Care / Massages / Shaving / Shampoo / Hair Styling with
+    lucide icons in red-tinted circles) → `bg-paper` testimonials "Our Top
+    Client Says" 3 quotes (Mike Fisher / Jean Stanley / Katie Rose, red
+    initials circles MF/JS/KR + Quote icon) → white `#blog` "Our Blog" 3
+    cards (seeds `shear-blog-1…3`, "July 17, 2019 · Admin", 3 titles) →
+    photo CTA band (seed `shear-cta`, black/60, "Quality Haircut" + red pill
+    "Contact Us Now" → `#contact`) → `bg-paper` `#contact` footer (Scissors
+    tile + Shear. wordmark, About Us blurb + MapPin/Phone/Mail rows, Quick
+    Links mirroring the 6 anchors, Newsletter form with preventDefault
+    submit (Email input + red Send), Connect GitHub / X / LinkedIn
+    inline-SVG `BrandIcon`, "Copyright © {year} All rights reserved |
+    Shear" + "More templates at Component Dock" credit line); red `@theme`
+    (brand `#dc3545` / `brand-dark #b02a37`, paper `#f8f9fa`, ink
+    `#343a40`, mist `#6c757d`, `primary-50…900`) + DM Sans (both
+    `--font-sans` and `--font-display`) via layout `<link>`, title via
+    `metadata`; `'use client'` on exactly 2 components (Navbar, Footer), 9
+    server; 10 unique picsum seeds (`shear-hero`, `shear-welcome`,
+    `shear-services`, `shear-cta`, `shear-style-1…3`, `shear-blog-1…3`);
+    React reference `/root/free-react-templates/apps/shear`, spec at
+    `openspec/specs/template-shear/spec.md` with an 8-item "Next.js port
+    deltas" section; both Barberz rows (TEMPLATES.md lines 196 + 965)
+    flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 159):** see below
+- **Last gates (iteration 160):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Barberz → `shear`) and implement it spec-first, porting
+  (Barcut → `dapper`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 160 — `shear` (2026-12-21), all run for real:
+
+- Claim commit `b54ce81` (both `Barberz` TEMPLATES.md rows — Barber line 196
+  and Business line 965 — flipped `[~]` early; both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `shear`) — spec first:
+  `openspec/specs/template-shear/spec.md` — **14 requirements / 20
+  `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; Hero incl. photo; Welcome split incl.
+  badge; Services & Pricing incl. 3 cards × 5 price rows; Hair styles incl.
+  price tags; More Services band incl. 6 icon cards; Testimonials incl.
+  initials; Blog incl. posts; CTA band; Footer incl. content + newsletter
+  submit + socials/copyright; Page composition incl. landmarks + section
+  order; Document title via `metadata`; Component Dock attribution; clean
+  provenance) plus an 8-item "Next.js port deltas" section; prettier-clean,
+  `npx openspec validate --specs` **160 passed, 0 failed**.
+- Feature commit `3eac638` (app + `package-lock.json`): section-for-section
+  from the React twin `apps/shear` — absolute-over-hero navbar (`Shear.`
+  wordmark + red dot, 6 anchors Home / Services / Barber Shop / About /
+  Blog / Contact, ☾/☀ dark toggle, hamburger → mobile nav closing on
+  link) → `#home` full-screen photo hero (seed `shear-hero`, black/50,
+  h1 "More Than Just A Haircut" + Duden blurb + red pill "Learn More" →
+  `#welcome`) → white `#welcome` split (seed `shear-welcome`, red badge
+  "3 / years in excellent service", "Welcome To Shear!" + blurb + "Learn
+  More" → `#services`) → `bg-paper` `#services` "Services & Pricing" 3
+  cards (Haircut / Hair Styling / Hair Scalp Care, 5 dashed price rows each
+  $29.00…$54.00) → white `#styles` "More Hair Styles" 3 photo cards
+  (Beard Shaving / Crew Cut / Beard Trim, seeds `shear-style-1…3`, red
+  "$50.00 only" pill) → photo `#about` "More Services" band (seed
+  `shear-services`, black/70, 6 white cards Hair Cut / Facial & Body Care
+  / Massages / Shaving / Shampoo / Hair Styling with lucide icons in
+  red-tinted circles) → `bg-paper` testimonials "Our Top Client Says" 3
+  quotes (Mike Fisher / Jean Stanley / Katie Rose, red initials circles
+  MF/JS/KR + Quote icon) → white `#blog` "Our Blog" 3 cards (seeds
+  `shear-blog-1…3`, "July 17, 2019 · Admin", 3 titles) → photo CTA band
+  (seed `shear-cta`, black/60, "Quality Haircut" + red pill "Contact Us
+  Now" → `#contact`) → `bg-paper` `#contact` footer (Scissors tile +
+  Shear. wordmark, About Us blurb + MapPin/Phone/Mail rows, Quick Links
+  mirroring the 6 anchors, Newsletter form with preventDefault submit
+  (Email input + red Send), Connect GitHub / X / LinkedIn inline-SVG
+  `BrandIcon`, "Copyright © {year} All rights reserved | Shear" + "More
+  templates at Component Dock" credit line); red `@theme` (brand
+  `#dc3545` / `brand-dark #b02a37`, paper `#f8f9fa`, ink `#343a40`, mist
+  `#6c757d`, `primary-50…900`) + DM Sans (both `--font-sans` and
+  `--font-display`) via layout `<link>`, title via `metadata`; `'use
+client'` on exactly 2 components (Navbar, Footer), 9 server; 10 unique
+  picsum seeds (`shear-hero`, `shear-welcome`, `shear-services`,
+  `shear-cta`, `shear-style-1…3`, `shear-blog-1…3`).
+- Documented deltas (8): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`); DM Sans
+  via the twin's exact Google Fonts `<link>` in the layout `<head>` with
+  `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on exactly 2
+  (Navbar — dark-toggle + mobile-menu state; Footer — the newsletter
+  `onSubmit`), 9 server; `index.css` → `globals.css` with the Tailwind v4
+  `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (no zod — the twin's form only prevents the
+  default submit); `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`); `src/test/setup.ts`
+  = jest-dom only.
+- Per-app `bash scripts/verify-app.sh shear` → `==> OK: shear passed the
+per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **12 files, 30/30**, coverage **100%** (49/49 stmts, 9/9 branches,
+  33/33 funcs, 47/47 lines, "No files with missing coverage", 13 files
+  fully covered) · `next build` → `apps/shear/out/index.html`,
+  `<title>Shear — Barber Shop Template</title>`, provenance grep
+  `colorlib|barberz` (case-insensitive) over `apps/shear` (src + configs +
+  `out/`, excluding node_modules/.next) → 0 matches and no bad filenames,
+  `componentdock.com` present in `out/index.html`, exactly 10 unique
+  picsum seeds, `'use client'` on exactly 2 files (Navbar, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **1804 files, 4478/4478**, 100% (10741/10741 stmts, 3280/3280
+  branches, 5762/5762 funcs, 10145/10145 lines, "No files with missing
+  coverage", 1912 files fully covered, 1 empty skipped) · build **160 ×
+  Compiled successfully, 160/160 `apps/*/out/index.html`, 0 error lines**
+  · `npx openspec validate --specs` **160 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **160/2928** (371 checked lines / 160 unique / 111
+  multi-category names — verified programmatically against TEMPLATES.md:
+  counts match, the clause name set + order matches the computed multi set
+  exactly (`Barberz` clause = Barber + Business added after `Dreams`), the
+  ported-names parenthetical = 160 and equals the 160 `apps/` dirs —
+  backfilled the stale `clipper`/`crewcut`/`razor` entries that iterations
+  157–159 had missed — and the Templates-ported bullet = 160 with
+  `apps/shear`); PIPELINE iteration 160 + this gate record; 0 `[~]` left.
+- Commits pushed: `b54ce81` claim · `a3bd703` spec · `3eac638` feat: port
+  Barberz (shear) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/shear` ← ColorLib "Barberz" ← React ref
+  `/root/free-react-templates/apps/shear`
+- PIPELINE top-3 backlog: 1) Barcut → `dapper`, 2) Br → `buzz`, 3) Brber → `taper`
 
 Iteration 159 — `razor` (2026-12-21), all run for real:
 
