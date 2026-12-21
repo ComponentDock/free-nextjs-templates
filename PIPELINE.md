@@ -5,58 +5,154 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 162
-- **Current template:** `buzz` — DONE (source "Br" — a light,
-  orange-accented barber landing: sticky white/90 blurred navbar
-  (`Buzz.` wordmark + orange dot, 7 anchors Home / About / Services /
-  Pricing / Barbers / Testimonial / Contact, Appointment CTA →
-  `#appointment`, ☾/☀ dark toggle, hamburger → mobile nav closing on
-  link) → `#home` full-screen photo hero (seed `buzz-hero`, black/60,
-  h1 "Modern barber shop in center of the city" + lorem blurb +
-  outlined "Appointment" CTA → `#appointment`) → `bg-paper` `#about`
-  split (seed `buzz-about`, brand/40 bordered photo + offset
-  brand-bordered accent square, "About Us" + 2 paragraphs + white
-  card with Clock icon "Opening Hour: 10:00 am - 10:00 pm") → white
-  `#services` "Our Services" 3 icon cards (Smooth Shave / Beard
-  Triming / Haircut Styles — Scissors / Ruler / Sparkles in brand/10
-  circles) → `bg-paper` `#pricing` "Our Pricing" tablist (6
-  "Hair Styling" `role="tab"` pills, first selected by default, click
-  moves `aria-selected`) + 3 dashed rows (Hair Cut / Hair Style /
-  Shaving, $8 each) → white `#barbers` "Barber" 3 cards (Jhon Smith /
-  Jems Smith / Thomas J Watson, gradient initials JS / JS / TW +
-  "Junior Barber") → photo `#testimonial` band (seed
-  `buzz-testimonial`, black/70, 5 stars `aria-label="5 out of 5
-stars"` + client quote + "Watson, web developer") → `bg-paper`
-  `#appointment` "Make an Appointment" form (name + email + "Send
-  message" → `role="status"` "Thanks, {name}! Your request has been
-  received…") → near-black `#contact` footer (`#0d0e0f`, Scissors
-  brand tile + Buzz. wordmark + hours, Information links mirroring 5
-  anchors, Services links → `#services`, Newsletter preventDefault
-  form → "Thank you for subscribing!", Follow Us GitHub / X /
-  LinkedIn inline-SVG `BrandIcon`, "Copyright © {year} All rights
-  reserved | Buzz" + "More templates at Component Dock" credit line);
-  orange `@theme` (brand `#eb592d` / `#c94a24` / light `#f4815e`,
-  paper `#fdf9f6`, ink `#222222`, mist `#777777`, `primary-50…900`)
-  - Yeseva One (display) / Lato (body) via the twin's exact Google
-    Fonts URL in layout `<link>`, title via `metadata`; `'use client'`
-    on exactly 4 components (Navbar, Pricing, Appointment, Footer), 6
-    server; 3 unique picsum seeds (`buzz-hero`, `buzz-about`,
-    `buzz-testimonial`); React reference
-    `/root/free-react-templates/apps/buzz`, spec at
-    `openspec/specs/template-buzz/spec.md` with an 8-item "Next.js port
-    deltas" section; Br row (TEMPLATES.md line 198 Barber) flipped
+- **Iteration:** 163
+- **Current template:** `taper` — DONE (source "Brber" — a light,
+  tan/gold-accented barber landing: sticky white/90 blurred navbar
+  (`Taper.` wordmark + tan dot, 7 anchors Home / About / Services /
+  Team / Pricing / Gallery / Blog, outlined Appointment CTA →
+  `#contact`, ☾/☀ dark toggle, hamburger → mobile nav closing on
+  link) → `#home` full-screen photo hero (seed `taper-hero`, black/60,
+  eyebrow "Welcome to Taper Barber Shop", h1 "Our Hair Style make your
+  look elegance" + blurb + solid tan "make an appointment now" CTA →
+  `#contact`) → white `#about` split (seed `taper-about`, offset brand
+  "52 Years" badge square, "About Our Barbershop" + 2 paragraphs, h2
+  "52 Years Of Experience In Hair cut!") → `bg-paper` `#services`
+  "Professional Services" 3 icon cards (Stylish Hair Cut / Body Massege
+  / Breard Style — Scissors / Sparkles / Ruler in brand/10 circles) →
+  white `#team` "Professional Teams" 4 cards (Guy C. Pulido / Steve L.
+  Nolan / Edgar P. Mathis ×2, gradient initials GP / SN / EM + "Master
+  Barber" / "Color Expart") → `bg-paper` `#pricing` "Our Best Pricing"
+  2 dotted-leader columns (7 rows left, 6 rows right, 13 total) → white
+  `#gallery` "our image gellary" 4 seeded tiles (`taper-gallery-1…4`,
+  hover scale) → photo `#testimonial` band (seed `taper-testimonial`,
+  black/70, "What Our Clients Say" + 5 stars `aria-label="5 out of 5
+stars"` + blockquote + "JONT NICOLIN KOOK") → `bg-paper` `#blog`
+  "our recent news" 2 post cards (seeds `taper-blog-1/2`, "24 Now |
+  Physics" / "12 Now | Grooming", "became a member »" → `#blog`) →
+  photo footer `#contact` (seed `taper-footer`, black/85, Scissors tile
+  - Taper. wordmark + blurb + Phone `+564 7885 3222` / Mail
+    `youremail@gmail.com`, Information 5 anchors, Explore 4 links,
+    Newsletter preventDefault form → "Thank you for subscribing!", Follow
+    Us GitHub / X / LinkedIn inline-SVG `BrandIcon`, "Copyright © {year}
+    All rights reserved | Taper" + "More templates at Component Dock"
+    credit line); tan `@theme` (brand `#d19f68` / `#af804d` / light
+    `#e0bb8f`, paper `#f9f9ff`, ink `#1d2434`, mist `#999999`,
+    `primary-50…900`) + Oswald (display) / Poppins (body) — the twin's
+    exact Google Fonts URL — via layout `<link>`, title via `metadata`;
+    `'use client'` on exactly 2 components (Navbar, Footer), 9 server; 10
+    unique picsum seeds; React reference
+    `/root/free-react-templates/apps/taper`, spec at
+    `openspec/specs/template-taper/spec.md` with an 8-item "Next.js port
+    deltas" section; Brber row (TEMPLATES.md line 199 Barber) flipped
     `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 162):** see below
+- **Last gates (iteration 163):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Brber → `taper`) and implement it spec-first, porting
+  (Diva → `rouge`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 163 — `taper` (2026-12-21), all run for real:
+
+- Claim commit `0e1c438` (`Brber` TEMPLATES.md row — Barber line 199 —
+  flipped `[~]` early, `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-taper/spec.md` — **14 requirements / 22
+  `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar
+  incl. content + Appointment CTA + dark-toggle + mobile-menu; Hero incl.
+  content + photo; About incl. content + badge; Services incl. 3 icon
+  cards; Team incl. initials; Pricing incl. 2 columns / 13 rows; Gallery
+  incl. seeded tiles; Testimonials incl. content + star rating; Blog
+  incl. posts; Footer incl. content + newsletter submit +
+  socials/copyright; Page composition incl. landmarks + section order;
+  Document title via `metadata`; Component Dock attribution; clean
+  provenance) plus an 8-item "Next.js port deltas" section;
+  `npx openspec validate --specs` **163 passed, 0 failed**.
+- Feature commit `c182cb3` (app + `package-lock.json`): section-for-section
+  from the React twin `apps/taper` — sticky `bg-white/90` blurred navbar
+  (`Taper.` wordmark + tan dot, 7 anchors Home / About / Services / Team /
+  Pricing / Gallery / Blog, outlined Appointment CTA → `#contact`,
+  ☾/☀ dark toggle, hamburger → mobile nav closing on link) → `#home`
+  full-screen photo hero (seed `taper-hero`, black/60, eyebrow "Welcome
+  to Taper Barber Shop", h1 "Our Hair Style make your look elegance" +
+  blurb + solid tan "make an appointment now" → `#contact`) → white
+  `#about` split (seed `taper-about`, offset brand "52 Years" badge
+  square, "About Our Barbershop" + 2 paragraphs, h2 "52 Years Of
+  Experience In Hair cut!") → `bg-paper` `#services` "Professional
+  Services" 3 icon cards (Stylish Hair Cut / Body Massege / Breard Style
+  — Scissors / Sparkles / Ruler in brand/10 circles) → white `#team`
+  "Professional Teams" 4 cards (Guy C. Pulido / Steve L. Nolan / Edgar
+  P. Mathis ×2, gradient initials GP / SN / EM + "Master Barber" /
+  "Color Expart") → `bg-paper` `#pricing` "Our Best Pricing" 2
+  dotted-leader columns (Styling $25 … Cut + Styling + Tint $100 left, 7
+  rows; Cut $25 … Clean up $100 right, 6 rows) → white `#gallery` "our
+  image gellary" 4 seeded tiles (`taper-gallery-1…4`, hover scale) →
+  photo `#testimonial` band (seed `taper-testimonial`, black/70, "What
+  Our Clients Say" + 5 stars `aria-label="5 out of 5 stars"` + blockquote
+  - "JONT NICOLIN KOOK") → `bg-paper` `#blog` "our recent news" 2 post
+    cards (seeds `taper-blog-1/2`, "24 Now | Physics" / "12 Now |
+    Grooming", "became a member »" → `#blog`) → photo footer `#contact`
+    (seed `taper-footer`, black/85, Scissors tile + Taper. wordmark +
+    blurb + Phone `+564 7885 3222` / Mail `youremail@gmail.com`,
+    Information 5 anchors, Explore 4 links (Team / Gallery / Testimonials
+    → `#testimonial` / Blog), Newsletter preventDefault form → "Thank you
+    for subscribing!", Follow Us GitHub / X / LinkedIn inline-SVG
+    `BrandIcon`, "Copyright © {year} All rights reserved | Taper" +
+    "More templates at Component Dock" credit line); tan `@theme` (brand
+    `#d19f68` / `#af804d` / light `#e0bb8f`, paper `#f9f9ff`, ink
+    `#1d2434`, mist `#999999`, `primary-50…900`) + Oswald / Poppins via
+    the twin's exact Google Fonts URL in the layout `<head>` with
+    `display=swap`, title via `metadata`; `'use client'` on exactly 2
+    components (Navbar, Footer), 9 server; 10 unique picsum seeds
+    (`taper-hero`, `taper-about`, `taper-gallery-1…4`,
+    `taper-testimonial`, `taper-blog-1/2`, `taper-footer`).
+- Documented deltas (8): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`); Oswald
+  - Poppins via `<link>` tags in the layout `<head>` with `display=swap`;
+    all navigation is same-page anchors so no `next/navigation`/`next/link`
+    (plain `<a>`); `'use client'` on exactly 2 (Navbar, Footer), 9 server;
+    `index.css` → `globals.css` with the Tailwind v4 `@source` lines; ui
+    package renamed `@free-react-templates/ui` →
+    `@free-nextjs-templates/ui` (no zod — the twin's newsletter form only
+    prevents the default submit); `App.test.tsx` → `page.test.tsx` +
+    `layout.test.tsx` (title asserted via `metadata`); `src/test/setup.ts`
+    = jest-dom only.
+- Per-app `bash scripts/verify-app.sh taper` → `==> OK: taper passed the
+per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **12 files, 27/27**, coverage **100%** (53/53 stmts, 11/11 branches,
+  33/33 funcs, 51/51 lines, "No files with missing coverage", 13 files
+  fully covered) · `next build` → `apps/taper/out/index.html`,
+  `<title>Taper — Barber Shop Template</title>`, provenance grep
+  `colorlib|brber` (case-insensitive) over `apps/taper` (src + configs)
+  → 0 matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, exactly 10 unique picsum seeds, `'use client'` on
+  exactly 2 files (Navbar, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **1839 files, 4561/4561**, 100% (10908/10908 stmts, 3325/3325
+  branches, 5865/5865 funcs, 10305/10305 lines, "No files with missing
+  coverage", 1950 files fully covered, 1 empty skipped) · build **163 ×
+  Compiled successfully, 163/163 `apps/*/out/index.html`, 0 error lines** · `npx openspec validate --specs` **163
+  passed, 0 failed** · prettier clean on README + TEMPLATES + PIPELINE +
+  spec + app.
+- Bookkeeping: README **163/2928** (375 checked lines / 163 unique /
+  112 multi-category names — verified programmatically against
+  TEMPLATES.md: counts match, the multi set is unchanged since Brber is
+  single-category, the ported-names parenthetical = 163 (backfilled the
+  `buzz` entry iteration 162 had missed) and equals the 163 `apps/`
+  dirs); `Brber` row `[x]`; PIPELINE iteration 163 + this gate record; 0
+  `[~]` left.
+- Commits pushed: `0e1c438` claim · `96ca6ea` spec · `c182cb3` feat: port
+  Brber (taper) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/taper` ← ColorLib "Brber" ← React ref
+  `/root/free-react-templates/apps/taper`
+- PIPELINE top-3 backlog: 1) Diva → `rouge`, 2) Haircare → `mane`, 3)
+  Hairsal → `tressly`
 
 Iteration 162 — `buzz` (2026-12-21), all run for real:
 
