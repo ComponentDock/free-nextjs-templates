@@ -5,59 +5,152 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 155
-- **Current template:** `gearly` — DONE (ColorLib "Dreams" / driving school
-  landing: sticky `bg-navy` header (gold GraduationCap tile + "Gearly."
-  wordmark with gold dot + "Driving School" tagline, 5 anchors Home /
-  About / Courses / Pricing / Contact, ☾/☀ dark toggle, hamburger →
-  mobile nav closing on close/link) → `#home` photo hero (seed
-  `gearly-hero`, navy/70 overlay, "Best options for you" overline, H1
-  "Drive safe & get license", blurb, "Contact us" + outline "See
-  Courses") → `#about` white "Why choose us?" / "Our feature" + blurb +
-  "See Courses", 3 icon cards (Unlimited Car Support / Driving School
-  Insures / Any Time Any Location) → `#courses` `bg-paper` 2-col (seed
-  `gearly-about` video still + navy/50 overlay + gold PlayCircle button;
-  "Welcome to Gearly" / "Looking for lessons?" + blurb + navy "Learn
-  more") → `#contact` white "Giving Best Options For You" / "Application
-  Form" (`bg-paper` card, 4 inputs Your name / Your Email / Your Phone /
-  Date & time + 2 selects Courses type (Safe Driving Courses,
-  Motorhome Drivers) / Car type (Hatchback, Sedan), zod validation → 6
-  inline errors → error clears while typing → confirmation "Thanks,
-  {name}! Your {course} inquiry for a {car} has been received." + reset)
-  → `#pricing` photo band (seed `gearly-pricing`, navy/85 overlay, "Get
-  Special Offer" / "Our Pricing") 3 white cards with gold "20% off"
-  badge ($199 Personal Driving / $379 Power Booster / $259 Freight
-  Driving, 5 shared bullets, navy "Get started" → `#contact`) →
-  `#instructors` `bg-paper` "Our Great Team" / "Our Instructors" +
-  outline "View all", 4 cards (seeds `gearly-david-warner`,
-  `gearly-sarah-mitchell`, `gearly-james-carter`, `gearly-emma-wilson`,
-  initials avatar on navy/70 circle, role, blurb, 3 social circles
-  GitHub / X / LinkedIn via inline-SVG `BrandIcon`) → `bg-navy` footer
-  (brand + blurb + 3 socials, Company / Courses / Useful Links columns,
-  Address : 15 Division Street New York + Phone + Kaseo@gmail.com,
-  "Copyright © {year} All rights reserved | Gearly" + Component Dock
-  credit); gold `@theme` (`brand #f3bd00` / `brand-dark #d9a800`, navy
-  `#0c2b4b`, ink `#111111`, mist `#444444`, paper `#f5f5f5`,
-  `primary-50…900`) + Open Sans 400–800, title via `metadata`; `'use
-client'` on exactly 2 components (Navbar, ApplicationForm), 7 server;
-  7 unique picsum seeds (`gearly-hero`, `gearly-about`,
-  `gearly-pricing`, `gearly-david-warner`, `gearly-sarah-mitchell`,
-  `gearly-james-carter`, `gearly-emma-wilson`); React reference
-  `/root/free-react-templates/apps/gearly`, spec at
-  `openspec/specs/template-gearly/spec.md` with a 10-item "Next.js port
-  deltas" section; all three `Dreams` rows flipped `[x]` (Automotive +
-  Bootstrap + Business — the React pipeline maps every row to `gearly`).
+- **Iteration:** 156
+- **Current template:** `clutch` — DONE (ColorLib "Hvac" — a car dealership
+  / rental landing: sticky `bg-coal` header (red Car tile + "Clutch."
+  wordmark + "Car Dealership" tagline, 6 anchors Home / Services / Cars /
+  About / Blog / Contact, ☾/☀ dark toggle, hamburger → mobile nav closing
+  on close/link) → `#home` photo hero (seed `clutch-hero`, black/65
+  overlay, red overline "Find Your Dream Car", H1 "Porsche Cayenne S",
+  "Model 2019", `$399/Month`, "Test Drive" + outline "Learn More") with
+  the right-hand white search card (Car Rental / Buy Car tabs → heading
+  "Find Your Dream Car" / "Buy Your Dream Car", 4 labelled selects Year /
+  Brand / Model / Mileage, zod → "Please select a year" + "Please select a
+  brand" inline errors → confirmation "Thanks! We'll show you {brand}
+  {rental|for-sale} cars from {year}." + reset; tab switch clears it) →
+  `#services` white "Our Services" / "What We Offers" 4 red-icon cards
+  (Rental A Cars / Buying A Cars / Car Maintenance / Support 24/7) →
+  `bg-paper` feature split "Our Feature" / "We Are a Trusted Name In Auto"
+  - 2 paragraphs + "About Us" / "Our Partners" buttons + 6 icon chips
+    (Engine, Turbo, Cooling, Suspension, Electrical, Brakes) → `#cars` white
+    "Our Car" / "Best Vehicle Offers" + Most Researched / Latest on sale
+    filter tabs + 6 car cards (seeds `clutch-car-1`…`clutch-car-6`, year
+    badge, red price + "$700/Month", For Rent / For Sale badge, "Rent Now")
+    → `#about` `bg-paper` "Why People Choose Us" 4-check list + "About Us"
+  - video block (seed `clutch-video`, black/40, red Play → YouTube) →
+    `#blog` white "Our Blog" / "Latest News Updates" 3 cards (seeds
+    `clutch-blog-1`…`clutch-blog-3`, "By Admin · date" meta, "View More →")
+    → `bg-coal` footer `#contact` ("Contact Us Now!" + address/phone blurb,
+    brand tile + phone / email / address rows, 3 social circles GitHub / X /
+    LinkedIn via inline-SVG `BrandIcon`, Infomation / Cars / Top Brand link
+    columns, "Copyright © {year} All rights reserved | Clutch" + Component
+    Dock credit); red `@theme` (`brand #db2d2e` / `brand-dark #c22426`, ink
+    `#353535`, mist `#727171` / `#8d8d8d`, paper `#f7f7f7`, coal `#323232`,
+    `primary-50…900`) + Lato 400–900, title via `metadata`; `'use client'`
+    on exactly 3 components (Navbar, CarSearch, CarOffers), 7 server; 11
+    unique picsum seeds (`clutch-hero`, `clutch-car-1`…`clutch-car-6`,
+    `clutch-video`, `clutch-blog-1`…`clutch-blog-3`); React reference
+    `/root/free-react-templates/apps/clutch`, spec at
+    `openspec/specs/template-clutch/spec.md` with a 7-item "Next.js port
+    deltas" section; the Automotive `Hvac` row flipped `[x]` (the second
+    `Hvac` row — TEMPLATES.md line 1118, mapped to `aeroworks` — stays
+    open).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 155):** see below
+- **Last gates (iteration 156):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hvac → `clutch`) and implement it spec-first, porting
+  (Alotan → `clipper`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 156 — `clutch` (2026-12-21), all run for real:
+
+- Claim commit `b3c96ef` (Automotive `Hvac` TEMPLATES.md line 189 flipped
+  `[~]` early; flipped `[x]` at bookkeeping — the second `Hvac` row (line
+  1118, mapped to `aeroworks`) stays open) — spec first:
+  `openspec/specs/template-clutch/spec.md` — **12 requirements / 20
+  `#### Scenario:` blocks / 17-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; Hero; Search form incl. fields /
+  tab-switch / empty-submit validation / valid-submit confirmation;
+  Services; Feature; Vehicle offers incl. offer-cards + filter-tabs; Choose
+  us; Blog; Footer incl. content + copyright; Page composition incl.
+  landmarks + section order + `metadata` title; Component Dock
+  attribution; clean provenance) plus a 7-item "Next.js port deltas"
+  section; prettier-clean, `npx openspec validate --specs` **156 passed,
+  0 failed**.
+- Feature commit (app + `package-lock.json`): section-for-section from the
+  React twin `apps/clutch` — sticky `bg-coal` header (red Car tile +
+  "Clutch." wordmark + "Car Dealership" tagline, 6 anchors Home / Services
+  / Cars / About / Blog / Contact, ☾/☀ dark toggle, hamburger → mobile nav
+  closing on close/link) → `#home` photo hero (seed `clutch-hero`,
+  black/65 overlay, red "Find Your Dream Car" overline, H1 "Porsche
+  Cayenne S", "Model 2019", `$399/Month`, "Test Drive" + outline "Learn
+  More") with the right-hand white search card (Car Rental / Buy Car tabs
+  → "Find Your Dream Car" / "Buy Your Dream Car", 4 labelled selects Year
+  / Brand / Model / Mileage, zod → "Please select a year" + "Please select
+  a brand" inline errors → confirmation "Thanks! We'll show you {brand}
+  {rental|for-sale} cars from {year}." + reset; tab switch clears it) →
+  `#services` white "Our Services" / "What We Offers" 4 red-icon cards
+  (Rental A Cars / Buying A Cars / Car Maintenance / Support 24/7) →
+  `bg-paper` feature split "Our Feature" / "We Are a Trusted Name In Auto"
+  - 2 paragraphs + "About Us" / "Our Partners" + 6 icon chips (Engine,
+    Turbo, Cooling, Suspension, Electrical, Brakes) → `#cars` white "Our
+    Car" / "Best Vehicle Offers" + Most Researched / Latest on sale filter
+    tabs + 6 car cards (seeds `clutch-car-1`…`clutch-car-6`, year badge,
+    red price + "$700/Month", For Rent / For Sale badge, "Rent Now") →
+    `#about` `bg-paper` "Why People Choose Us" 4-check list + "About Us" +
+    video block (seed `clutch-video`, black/40, red Play → YouTube) →
+    `#blog` white "Our Blog" / "Latest News Updates" 3 cards (seeds
+    `clutch-blog-1`…`clutch-blog-3`, "By Admin · date" meta, "View More →")
+    → `bg-coal` footer `#contact` ("Contact Us Now!" + address/phone blurb,
+    brand tile + phone / email / address rows, 3 social circles GitHub / X /
+    LinkedIn via inline-SVG `BrandIcon`, Infomation / Cars / Top Brand
+    columns, "Copyright © {year} All rights reserved | Clutch" + Component
+    Dock credit); red `@theme` (`brand #db2d2e` / `brand-dark #c22426`, ink
+    `#353535`, mist `#727171` / `#8d8d8d`, paper `#f7f7f7`, coal `#323232`,
+    `primary-50…900`) + Lato 400–900, title via `metadata`; `'use client'`
+    on exactly 3 components (Navbar, CarSearch, CarOffers), 7 server; 11
+    unique picsum seeds.
+- Documented deltas (7): the twin's `document.title` effect → `metadata`
+  (+ `index.html` meta description → `metadata.description`);
+  `index.html`/`main.tsx`/`App.tsx` → `layout.tsx`/`page.tsx` (twin has
+  no skip link and no `main` id — neither added); Lato via `<link>` tags
+  in the layout `<head>` with `display=swap`; all navigation is same-page
+  anchors so no `next/navigation`/`next/link` (plain `<a>`); `'use client'`
+  on exactly 3 (Navbar, CarSearch, CarOffers), 7 server; zod v4
+  `result.error.flatten()` → `z.flattenError(result.error)` (repo
+  pattern); `index.css` → `globals.css` with the Tailwind v4 `@source`
+  lines and ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`.
+- Per-app `bash scripts/verify-app.sh clutch` → `==> OK: clutch passed the
+per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **11 files, 28/28**, coverage **100%** (90/90 stmts, 25/25 branches,
+  41/41 funcs, 86/86 lines, "No files with missing coverage", 12 files
+  fully covered) · `next build` → `apps/clutch/out/index.html`,
+  `<title>Clutch — Car Dealership Template</title>`, `Lato` +
+  `display=swap`, provenance grep `colorlib|hvac` (case-insensitive) over
+  `apps/clutch` (src + configs) → 0 matches and no bad filenames,
+  `componentdock.com` present in `out/index.html`, 11 unique picsum seeds,
+  `'use client'` on exactly 3 files.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  `npx vitest run` (config-enabled coverage) → **1755 files,
+  4381/4381**, 100% (10488/10488 stmts, 3216/3216 branches, 5619/5619
+  funcs, 9904/9904 lines, "No files with missing coverage", 1859 files
+  fully covered, 1 empty skipped) · build → **156 × Compiled successfully,
+  156/156 `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **156 passed, 0 failed** · prettier clean on README + TEMPLATES
+  - PIPELINE + spec + app.
+- Bookkeeping: README **156/2928** (366 checked lines / 156 unique / 110
+  multi-category names — verified programmatically against TEMPLATES.md:
+  counts match, the clause name set matches the computed multi set exactly
+  with no category mismatches and clause order matches first-checked-line
+  order (`Hvac` is single-category as checked, so not in the clause); the
+  ported-names list = 156 ending `fixly`, `drively`, `gearly`, `clutch`
+  and equals the 156 `apps/` dirs exactly; the demo-URL name set matches
+  the ported list modulo the pre-existing `expanda`/`expando` slug quirk
+  present identically in both repos; ported-apps + `apps/clutch`
+  (iteration 156)); PIPELINE iteration 156 + this gate record; 0 `[~]`
+  markers left.
+- Commits pushed: `b3c96ef` claim · `778fb0d` spec · `b0350a3` feat: port
+  Hvac (clutch) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/clutch` ← ColorLib "Hvac" ← React ref
+  `/root/free-react-templates/apps/clutch`
+- PIPELINE top-3 backlog: 1) Alotan → `clipper`, 2) Barber → `crewcut`, 3) Barbero → `razor`
 
 Iteration 155 — `gearly` (2026-12-21), all run for real:
 
