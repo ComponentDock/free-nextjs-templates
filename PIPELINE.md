@@ -5,60 +5,166 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 171
-- **Current template:** `sienna` — DONE (source "Remake" — a light warm
-  barber-shop landing with rust-brown accents: sticky `bg-white/90`
-  blurred navbar ("Sienna." wordmark + rust dot, 6 anchors Home / About /
-  Services / Pricing / Team / Contact, "Book Now" → `#pricing`, ☾/☀ dark
-  toggle (in-memory, no persistence), hamburger → mobile menu closing on
-  link) → `bg-paper` `#home` hero (seed `sienna-hero`, "Welcome to Sienna"
-  kicker, h1 "We Specialize In All Phase Of Hair" + blurb, rust "Book
-  Now" → `#pricing` / outline "Learn More" → `#about`, rounded photo) →
-  white `#about` split (seed `sienna-about`, "About Us" kicker, "We Are
-  Artist, Hair Is My Canvas" h2, 2 paragraphs, rust "Learn More" →
-  `#services`) → `bg-paper` `#features` "Our Strength Is Your Smart
-  Beauty" 4 icon cards (Best Place / Best Equipment / Modern Style /
-  Expert Staff — Armchair / Scissors / Award / UserCheck) → `bg-ink`
-  video band ("Intro Video" / "View Our Work", rust Play circle →
-  `#video`, "05:35 — Tour") → `bg-paper` `#services` "Our Services" 3
-  cards (Stylish Hair Cut / Cut & Hair Style / Color & Hair Wash —
-  Scissors / Sparkles / Palette, outline "Book Now" → `#pricing`) →
-  white `#team` "Experience Staff Change Your Look" 2 cards (Daniel
-  Mateno / Master Barber, Julian Parsian / Style Artist, seeds
-  `sienna-team-1/2`) → `bg-paper` `#pricing` "Pricing Plan" 3 tiers
-  (Basic Hair Cut $79.00 / Standard $89.00 featured rust / Ultimate Hair
-  Cut $99.00, feature lists, "Order Now" → `#contact`) → white
-  testimonials "Testimonials" 2 quote figures (Nihare Edersen / Marco
-  Bentley, rust initials circles) → `bg-paper` `#blog` "Our Blog" 3 cards
-  (seeds `sienna-blog-1…3`, "STYLE, TIPS" + "Read More") → `bg-ink`
-  `#contact` footer (Scissors tile + Sienna. wordmark + blurb, GitHub / X
-  / LinkedIn `BrandIcon`, Quick Links 5 anchors, Contact Us rows (659,
-  Rocky beach bullevard, santa monica, USA · +44 6532 986 652 ·
-  contact@siennabarber.com), Newsletter plain-regex form → "A valid email
-  address is required." / "Thanks for subscribing!" + form removed,
-  "Copyright © {year} All rights reserved | Sienna" + "More templates at
-  Component Dock" credit); sienna `@theme` (brand `#99513a` / `#7e4230`,
-  ink `#3a414e` / `#2b313c`, paper `#fff9f7`, mist `#999999`,
-  `primary-50…900`) + Josefin Sans (display) / Roboto Condensed (body) —
-  the twin's exact Google Fonts URL — via layout `<link>`, title via
-  `metadata`; `'use client'` on exactly 2 (Navbar, Footer), 9 server; 7
-  unique picsum seeds (`sienna-hero`, `sienna-about`, `sienna-team-1/2`,
-  `sienna-blog-1…3`); React reference
-  `/root/free-react-templates/apps/sienna`, spec at
-  `openspec/specs/template-sienna/spec.md` with a 9-item "Next.js port
-  deltas" section; all three Remake rows (Barber 207, Beauty 232,
-  Bootstrap 492) flipped `[x]`.
+- **Iteration:** 172
+- **Current template:** `amber` — DONE (source "The Barber" — a light
+  barber landing with orange/gold accents on dark-brown ink: sticky
+  `bg-white/90` blurred navbar ("Amber." wordmark + orange dot, 6
+  anchors Home / About / Services / Gallery / Team / Contact, orange
+  "Make an Appointment" → `#contact`, ☾/☀ in-memory dark toggle,
+  hamburger → mobile menu closing on link) → `bg-ink` `#home` hero
+  (seed `amber-hero`, gold "Barber Shop" kicker, h1 "Best Barber in your
+  Town" + gold-ruled "Professional Care" line, white/95 Opening Hour
+  card: Mon-Fri (9.00-11.00) → 9.00 - 11.00, Sat (10.00-4.00) → 10.00
+  - 4.00) → white `#about` split (seed `amber-about`, "About Us"
+    kicker, "Experienced and Traditional Stylish Barber Shop" h2, 2
+    paragraphs, orange "Learn More" → `#services`) → `bg-paper`
+    `#services` "Price List" / "our service" 10 rows (Men's Facial /
+    Clean Cut / Close Shave / Razor Cut / Face Massage / Classic haircut /
+    Haircut and shampoo / Hair treatment / Beard trimming / Beard and
+    moustache — all $15, Scissors chips) + orange "Make an Appointment" →
+    `#contact` → white `#gallery` "Work Showcase" / "Our Gallery" 6 tiles
+    (seeds `amber-gallery-1…6`, hover shadow) → `bg-ink` video band (gold
+    "How we Work" kicker, "Watch the Video How we Work?" h2, orange Play
+    circle → `#video`, blurb + orange "book now" → `#contact`) →
+    `bg-lavender` `#team` "Our Team" / "Our Cutter Masters" 4 cards
+    (Macau Wilium — Massage Master, Dan Jacky — Mens Cut, Luka Luka —
+    Mens Cut, Rona Dana — Ladies Cut, seeds `amber-team-1…4`) →
+    `bg-paper` `#contact` "How to Find Us" 4 icon cards (Location 200,
+    A-block, Green road, USA / Call Us +10 378 478 2789 / Mail Us
+    contact@barbershop.com / Join With Us — MapPin/Phone/Mail/Users) +
+    orange "Make Appointment" → `#contact` → `bg-ink` footer (Scissors
+    tile + Amber. wordmark, address blurb, GitHub / X / LinkedIn
+    inline-SVG `BrandIcon`, Navigation 5 anchors, Newsletter "Subscribe
+    newsletter to get updates" plain-regex form → `role="alert"` "A valid
+    email address is required." / "Thanks for subscribing!" + form
+    removed, Phone/MapPin rows, "© {year} Amber Barber Shop. All rights
+    reserved." + "More templates at Component Dock" credit); amber
+    `@theme` (brand `#ff5e13` / `#e04e0a`, gold `#bc9321`, ink `#4a3600`
+    / `#382a03`, paper `#f9f9ff`, lavender `#f0e9ff`, mist `#999999`,
+    `primary-50…900`) + Playfair Display / Roboto — the twin's exact
+    Google Fonts URL — via layout `<link>`, title via `metadata`; `'use
+client'` on exactly 2 (Navbar, Footer), 7 server; 12 unique picsum
+    seeds (`amber-hero`, `amber-about`, `amber-gallery-1…6`,
+    `amber-team-1…4`); React reference `/root/free-react-templates/apps/amber`,
+    spec at `openspec/specs/template-amber/spec.md` with a 9-item "Next.js
+    port deltas" section; all three The Barber rows (Barber 208, Bootstrap
+    513, Business 1278) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 171):** see below
+- **Last gates (iteration 172):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (The Barber → `amber`) and implement it spec-first, porting
+  (Trim → `locks`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 172 — `amber` (2026-12-22), all run for real:
+
+- Claim commit `314d698` (all three `The Barber` TEMPLATES.md rows —
+  Barber line 208, Bootstrap line 513, Business line 1278 — flipped
+  `[~]` early, all three flipped `[x]` at bookkeeping — the React
+  pipeline maps every row to `amber`) — spec first:
+  `openspec/specs/template-amber/spec.md` — **13 requirements / 22
+  `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar
+  incl. content + dark-toggle + mobile-menu; Hero incl. content +
+  photograph; About incl. heading + Learn More + photograph; Services
+  incl. 3+ price cards; Gallery incl. 4+ seeded tiles; Video band incl.
+  heading + play button; Cutter masters incl. 4 members + portraits;
+  How to Find Us incl. 4 contact cards; Footer incl. content +
+  newsletter invalid/valid submit + copyright bar; Page composition incl.
+  landmarks + section order; title via `metadata`; Component Dock
+  attribution; clean provenance) plus a 9-item "Next.js port deltas"
+  section; `npx openspec validate --specs` **172 passed, 0 failed**.
+- Feature commit `eb9c557` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/amber` — sticky `bg-white/90`
+  blurred navbar ("Amber." wordmark + orange dot, 6 anchors Home /
+  About / Services / Gallery / Team / Contact, orange "Make an
+  Appointment" → `#contact`, ☾/☀ in-memory dark toggle, hamburger →
+  mobile menu closing on link) → `bg-ink` `#home` hero (seed
+  `amber-hero`, gold "Barber Shop" kicker, h1 "Best Barber in your
+  Town" + gold-ruled "Professional Care" line, white/95 Opening Hour
+  card: Mon-Fri (9.00-11.00) / Sat (10.00-4.00) rows) → white `#about`
+  split (seed `amber-about`, "About Us" kicker, "Experienced and
+  Traditional Stylish Barber Shop" h2, 2 paragraphs, orange "Learn
+  More" → `#services`) → `bg-paper` `#services` "Price List" / "our
+  service" 10 rows (Men's Facial / Clean Cut / Close Shave / Razor Cut
+  / Face Massage / Classic haircut / Haircut and shampoo / Hair
+  treatment / Beard trimming / Beard and moustache — all $15, Scissors
+  chips) + orange "Make an Appointment" → `#contact` → white `#gallery`
+  "Work Showcase" / "Our Gallery" 6 tiles (seeds `amber-gallery-1…6`)
+  → `bg-ink` video band (gold "How we Work" kicker, "Watch the Video
+  How we Work?" h2, orange Play circle → `#video`, blurb + orange "book
+  now" → `#contact`) → `bg-lavender` `#team` "Our Team" / "Our Cutter
+  Masters" 4 cards (Macau Wilium / Massage Master, Dan Jacky / Mens
+  Cut, Luka Luka / Mens Cut, Rona Dana / Ladies Cut, seeds
+  `amber-team-1…4`) → `bg-paper` `#contact` "How to Find Us" 4 icon
+  cards (Location / Call Us / Mail Us / Join With Us — MapPin/Phone/
+  Mail/Users) + orange "Make Appointment" → `#contact` → `bg-ink`
+  footer (Scissors tile + Amber. wordmark + address blurb, GitHub / X /
+  LinkedIn inline-SVG `BrandIcon`, Navigation 5 anchors, Newsletter
+  "Subscribe newsletter to get updates" plain-regex form → `role="alert"`
+  "A valid email address is required." / valid → "Thanks for
+  subscribing!" + form removed, Phone/MapPin rows, "© {year} Amber
+  Barber Shop. All rights reserved." + "More templates at Component
+  Dock" credit line); amber `@theme` (brand `#ff5e13` / `#e04e0a`, gold
+  `#bc9321`, ink `#4a3600` / `#382a03`, paper `#f9f9ff`, lavender
+  `#f0e9ff`, mist `#999999`, `primary-50…900`) + Playfair Display /
+  Roboto — the twin's exact Google Fonts URL — via layout `<link>`,
+  title via `metadata`; `'use client'` on exactly 2 (Navbar, Footer), 7
+  server; 12 unique picsum seeds (`amber-hero`, `amber-about`,
+  `amber-gallery-1…6`, `amber-team-1…4`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Playfair Display + Roboto via `<link>` tags in the layout `<head>`
+  with `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 2 (Navbar, Footer), 7 server (the footer's
+  `new Date().getFullYear()` runs at build time in the static export);
+  the twin's dark toggle is in-memory only (no `localStorage`) → no
+  `typeof window` guard and no pre-hydration script; `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (newsletter
+  form validates with a plain regex — no zod, no server actions);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`); `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh amber` → `==> OK: amber passed
+the per-app gate` (green run 1, one prettier reflow of `page.test.tsx`
+  after the gate, then tsc 0 + eslint 0 + the amber vitest+coverage run
+  re-verified green): tsc 0 · eslint 0 · vitest **11 files, 20/20**,
+  coverage **100%** (54/54 stmts, 15/15 branches, 29/29 funcs, 52/52
+  lines, "No files with missing coverage", 12 files fully covered) ·
+  `next build` → `apps/amber/out/index.html`, `<title>Amber — Barber
+Shop Template</title>`, provenance grep `colorlib` (case-insensitive)
+  - source slug over `apps/amber` (src + configs + `out/`) → 0 matches
+    and no bad filenames, `componentdock.com` present in `out/index.html`,
+    12 unique picsum seeds in the export, `'use client'` on exactly 2
+    files (Navbar, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1938 files, 4795/4795**, coverage **100%** (11503/11503
+  stmts, 3518/3518 branches, 6170/6170 funcs, 10874/10874 lines, "No
+  files with missing coverage", 2058 files fully covered, 1 empty file
+  skipped) · build **172 × Compiled successfully, 172/172
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **172 passed, 0 failed** · prettier clean on README + TEMPLATES
+  - PIPELINE + spec + app.
+- Bookkeeping: README **172/2928** (401 checked lines / 172 unique /
+  120 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order matches
+  the computed multi set exactly (120/120, `The Barber` clause = Barber,
+  Bootstrap + Business appended after `Remake`), the ported-names
+  parenthetical = 172 and equals the 172 `apps/` dirs exactly,
+  Templates-ported bullet = 172 ending `apps/amber`); all 3 The Barber
+  rows `[x]`; PIPELINE iteration 172 + this gate record; 0 `[~]` left.
+- Commits pushed: `314d698` claim · `f66ca8c` spec · `eb9c557` feat:
+  port The Barber (amber) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/amber` ← ColorLib "The Barber" ← React ref
+  `/root/free-react-templates/apps/amber`
+- PIPELINE top-3 backlog: 1) Trim → `locks`, 2) Aesthetic → `vitalis`, 3) Akame → `gilded`
 
 Iteration 171 — `sienna` (2026-12-22), all run for real:
 
