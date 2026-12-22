@@ -5,52 +5,48 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 165
-- **Current template:** `mane` — DONE (source "Haircare" — a light,
-  photo-driven hair-salon landing with tan/gold accents and a plum
-  footer: sticky blurred navbar (`Mane.` wordmark, 6 anchors Home /
-  Services / Team / Gallery / Pricing / Contact, "Book now" →
-  `#booking`, ☾/☀ dark toggle, hamburger → mobile menu closing on
-  link) → `#home` full-screen photo hero (seed `mane-hero`, black/60,
-  eyebrow "Welcome to our Salon", h1 "We are professional care for
-  your hair" + blurb + solid "For Men" / outline "For Women" buttons →
-  `#booking`) → `bg-paper` `#services` "Services Menu" 4 photo cards
-  (Haircut & Styling / Beard / Makeup / Body Treatment, seeds
-  `mane-service-1…4`, "Read more" → `#booking`) → `bg-paper`
-  `#booking` "Make an Appointment" split (intro paragraph + "Call Us:
-  012-3456-7890" + card form Name/Email/Phone: empty submit → three
-  `role="alert"` errors, valid → "Appointment requested!" + "Thanks,
-  {name}! Our team will call you back shortly to confirm your visit.")
-  → white `#team` "Makeup Artist" 5 cards (Danica Lewis / Nicole
-  Simon / Cloe Meyer / Rachel Clinton / Dave Buff, gradient initials +
-  roles) → white `#gallery` "Our gallery" 8 tiles
-  (`mane-gallery-1…8`, descriptive alts) → `bg-paper` `#pricing`
-  "Our Prices" 4 tiers ($50.00 / $34.50 / $54.50 / $89.50,
-  "/ session", "Get Offer" → `#booking`; Makeup featured `bg-plum`)
-  → photo `#testimonial` band (seed `mane-testimonial`, plum/90,
-  "Happy Customer" + 5 stars `aria-label="5 out of 5 stars"` +
-  blockquote → "JONT NICOLIN KOOK") → `bg-plum` `#contact` footer
-  (Scissors tile + Mane. wordmark + blurb, Information 3 links, Links
-  5 anchors, Have a Questions? address / phone / info@mane.example,
-  GitHub / X / LinkedIn inline-SVG `BrandIcon`, "Copyright © {year}
-  All rights reserved | Mane" + "More templates at Component Dock"
-  credit line); mane `@theme` (brand `#bf925b` / `#a3773f` / light
-  `#d4b183`, plum `#563b4c` / `#3d2b37`, paper `#f8f9fa`, ink
-  `#1a1a1a`, mist `#999999`, `primary-50…900`) + Barlow Condensed
-  (display) / Poppins (body) — the twin's exact Google Fonts URL —
+- **Iteration:** 166
+- **Current template:** `tressly` — DONE (source "HairSal" — a clean,
+  photo-driven hair-salon landing with light-green accents and a dark
+  footer: fixed blurred navbar (Scissors leaf tile + Playfair "Tressly"
+  wordmark, 4 anchors Home / About / Services / Contact, ☾/☀ dark
+  toggle persisted to `tressly-dark`, hamburger → mobile menu closing on
+  link) → `#home` 3-slide photo hero (seeds `tressly-hero-1…3`,
+  black/50, h1 "Welcome to Tressly" / "Hair Salon Expert" / "Beautiful
+  Hair, Healthy You!" + copy + rounded-full leaf "Book Online" /
+  "Explore Services" / "Get Started", prev/next arrows + dots with
+  wrap-around) → `bg-mist-100` `#about` "Welcome to Hair Salon" split
+  (2 paragraphs + white Opening Hours card: Monday – Friday 9:00 am –
+  6:00 pm / Saturday 9:00 am – 2:00 pm / Sunday Closed) → white
+  `#services` "Featured Services" 3 leaf-icon cards (Barber Razor /
+  Location Pin / Barber Shave) → `bg-mist-100` `#story` "About Tressly"
+  photo split (seed `tressly-about`, 2 paragraphs + 3 stat cards 15+
+  Years Experience / 4,800+ Happy Clients / 25+ Expert Stylists) →
+  photo `#experience` band (seed `tressly-experience`, ink-900 + 40%
+  image, "Experience Our Outstanding Services" + leaf Play pill →
+  `#home`) → `bg-ink-900` `#contact` footer (leaf tile + Tressly
+  wordmark + blurb, GitHub / X / LinkedIn inline-SVG `BrandIcon`,
+  Quick Menu 4 anchors, Subscribe Newsletter regex form: invalid →
+  `role="alert"` "Please enter a valid email address.", valid →
+  `role="status"` "Thanks for subscribing — see you in your inbox!" +
+  form removed, "© {year} Tressly. All rights reserved." + "More
+  templates at Component Dock" credit); tressly `@theme` (leaf-50…900
+  `#8bc34a`…`#385521`, primary = leaf, mist-100 `#f4f5f9`,
+  mist-200 `#edf0f5`, ink-900 `#25262a`) + Poppins (body) /
+  Playfair Display (display) — the twin's exact Google Fonts URL —
   via layout `<link>`, title via `metadata`; `'use client'` on
-  exactly 2 components (Navbar, Booking), 8 server; 14 unique picsum
-  seeds (`mane-hero`, `mane-service-1…4`, `mane-gallery-1…8`,
-  `mane-testimonial`); React reference
-  `/root/free-react-templates/apps/mane`, spec at
-  `openspec/specs/template-mane/spec.md` with an 8-item "Next.js port
-  deltas" section; all 3 Haircare rows (Barber 201, Beauty 222,
-  Business 1101) flipped `[x]`.
+  exactly 3 components (Navbar, Hero, Footer), 4 server; 5 unique
+  picsum seeds (`tressly-hero-1…3`, `tressly-about`,
+  `tressly-experience`); React reference
+  `/root/free-react-templates/apps/tressly`, spec at
+  `openspec/specs/template-tressly/spec.md` with a 9-item "Next.js port
+  deltas" section; all 3 Hairsal rows (Barber 202, Beauty 223,
+  Business 1102) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 165):** see below
+- **Last gates (iteration 166):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hairsal → `tressly`) and implement it spec-first, porting
+  (Hairsalone → `snip`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
@@ -59,6 +55,106 @@ run; update this file at the end of every run.
 ## Gate results
 
 ## Gate results
+
+Iteration 166 — `tressly` (2026-12-22), all run for real:
+
+- Claim commit `3272745` (all three `Hairsal` TEMPLATES.md rows —
+  Barber line 202, Beauty line 223, Business line 1102 — flipped
+  `[~]` early; all three flipped `[x]` at bookkeeping — the React
+  pipeline maps every row to `tressly`) — spec first:
+  `openspec/specs/template-tressly/spec.md` — **11 requirements / 17
+  `#### Scenario:` blocks / 11-item checklist, all checked** (Navbar
+  incl. content + dark-toggle + mobile-menu; Hero incl. content +
+  slide-navigation; About incl. opening hours; Services incl. 3
+  cards; About Tressly incl. stats; Experience band incl. play
+  link; Footer incl. content + newsletter invalid/valid submit +
+  socials; Page composition incl. landmarks + section order;
+  Document title via `metadata`; Component Dock attribution; clean
+  provenance) plus a 9-item "Next.js port deltas" section;
+  `npx openspec validate --specs` **166 passed, 0 failed**.
+- Feature commit `c2fb104` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/tressly` — fixed `bg-white/95`
+  blurred navbar (leaf Scissors tile + Playfair "Tressly" wordmark,
+  4 anchors Home / About / Services / Contact, ☾/☀ dark toggle
+  persisted to `tressly-dark`, hamburger → mobile menu closing on
+  link) → `#home` 3-slide photo hero (seeds `tressly-hero-1…3`,
+  black/50, h1 "Welcome to Tressly" / "Hair Salon Expert" /
+  "Beautiful Hair, Healthy You!" + copy + rounded-full leaf CTA
+  "Book Online" / "Explore Services" / "Get Started", prev/next
+  arrows + dots with wrap-around) → `bg-mist-100` `#about` "Welcome
+  to Hair Salon" split (2 paragraphs + white Opening Hours card:
+  Monday – Friday 9:00 am – 6:00 pm / Saturday 9:00 am – 2:00 pm /
+  Sunday Closed) → white `#services` "Featured Services" 3 leaf-icon
+  cards (Barber Razor / Location Pin / Barber Shave with blurbs) →
+  `bg-mist-100` `#story` "About Tressly" photo split (seed
+  `tressly-about`, 2 paragraphs + 3 stat cards 15+ Years Experience
+  / 4,800+ Happy Clients / 25+ Expert Stylists) → photo
+  `#experience` band (seed `tressly-experience`, ink-900 + 40%
+  image, "Experience Our Outstanding Services" + leaf Play pill →
+  `#home`) → `bg-ink-900` `#contact` footer (leaf tile + Tressly
+  wordmark + blurb, GitHub / X / LinkedIn inline-SVG `BrandIcon`
+  (target `_blank`), Quick Menu 4 anchors, Subscribe Newsletter
+  plain-regex form → `role="alert"` "Please enter a valid email
+  address." / valid → `role="status"` "Thanks for subscribing — see
+  you in your inbox!" + form removed, "© {year} Tressly. All rights
+  reserved." + "More templates at Component Dock" credit line);
+  tressly `@theme` (leaf-50…900 `#8bc34a`…`#385521`, primary =
+  leaf, mist-100 `#f4f5f9`, mist-200 `#edf0f5`, ink-900
+  `#25262a`) + Poppins (body) / Playfair Display (display) — the
+  twin's exact Google Fonts URL — via layout `<link>` with
+  `display=swap`, title via `metadata`; `'use client'` on exactly 3
+  components (Navbar, Hero, Footer), 4 server; 5 unique picsum
+  seeds (`tressly-hero-1…3`, `tressly-about`, `tressly-experience`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Playfair Display + Poppins via `<link>` tags in the layout `<head>`
+  with `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 3 (Navbar, Hero, Footer), 4 server; the twin's
+  `useState(() => window.localStorage.getItem(...))` guarded with
+  `typeof window !== 'undefined'` because static-export prerender
+  runs it on the server (same pattern as `apps/blastoff`);
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (no zod — the twin's newsletter form
+  validates with a plain regex); `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`);
+  `src/test/setup.ts` = jest-dom + the twin's in-memory
+  `localStorage` polyfill.
+- Per-app `bash scripts/verify-app.sh tressly` → `==> OK: tressly
+passed the per-app gate` (green on run 1, zero fixes): tsc 0 ·
+  eslint 0 · vitest **9 files, 25/25**, coverage **100%** (64/64
+  stmts, 23/23 branches, 33/33 funcs, 61/61 lines, "No files with
+  missing coverage", 10 files fully covered) · `next build` →
+  `apps/tressly/out/index.html`, `<title>Tressly — Hair Salon
+Template</title>`, provenance grep `colorlib|hairsal`
+  (case-insensitive) over `apps/tressly` (src + configs + `out/`) →
+  0 matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, 5 unique picsum seeds, `'use client'` on exactly
+  3 files (Navbar, Hero, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1868 files, 4641/4641**, coverage **11100/11100 stmts,
+  3390/3390 branches, 5961/5961 funcs, 10490/10490 lines = 100%**,
+  1982 files fully covered, 0 missing, 1 empty skipped · build **166 ×
+  Compiled successfully, 166/166 `apps/*/out/index.html`, 0 error
+  lines** · `npx openspec validate --specs` **166 passed, 0 failed** ·
+  prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **166/2928** (385 checked lines / 166 unique /
+  115 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order
+  matches the computed multi set exactly (`Hairsal` clause = Barber,
+  Beauty + Business appended after `Haircare`), the ported-names
+  parenthetical = 166 and equals the 166 `apps/` dirs exactly,
+  Templates-ported bullet = 166 ending `apps/tressly`); all 3 Hairsal
+  rows `[x]`; PIPELINE iteration 166 + this gate record; 0 `[~]` left.
+- Commits pushed: `3272745` claim · `37242cf` spec · `c2fb104` feat:
+  port HairSal (tressly) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/tressly` ← ColorLib "HairSal" ← React ref
+  `/root/free-react-templates/apps/tressly`
+- PIPELINE top-3 backlog: 1) Hairsalone → `snip`, 2) Hipstyle →
+  `stylely`, 3) Narosundar → `slick`
 
 Iteration 165 — `mane` (2026-12-22), all run for real:
 
