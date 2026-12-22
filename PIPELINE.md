@@ -5,65 +5,164 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 170
-- **Current template:** `bloom` — DONE (source "Pretty" — a pink-and-blue
-  beauty-salon landing: sticky `bg-white/90` blurred navbar ("Bloom."
-  wordmark with pink dot, 5 anchors Home / About / Experts / Work /
-  Contact, "Book Now" CTA → `#appointment`, ☾/☀ dark toggle (in-memory,
-  no persistence), hamburger → mobile menu closing on link) → gradient
-  `#home` hero (brand→white→sky wash, seed `bloom-hero`, "Skin & Beauty
-  Care" kicker, h1 "Beauty Salon" + blurb, pink "View Our Services" →
-  `#services`, sky outline "Book Now" → `#appointment`, rounded photo)
-  → white `#about` split (seed `bloom-about`, "Welcome to Bloom"
-  kicker, "Skin & Beauty Care" h2, 2 paragraphs, pink "Make an
-  Appointment") → `bg-paper` `#experts` "Our Beauty Experts" 4 member
-  cards (Mellisa Smith / Marie Mush / Ana Jacobson / Ivan Dorchsner —
-  Stylist / Fashionist / Makeup Stylist / Nail Specialist, seeds
-  `bloom-team-1…4`) → brand→sky gradient Discount band ("Limited Time"
-  badge, "Save up to 25% Off", student note, white "Book Now") → white
-  `#work` "Our Work" 3 photo tiles (Lips Makeover / Hair Style /
-  Makeup, seeds `bloom-work-1…3`, gradient captions) → `bg-paper`
-  `#pricing` "Beauty Pricing" 4 tiers (Basic $24.50 / Standard $39.50 /
-  Premium $54.50 / Platinum $89.50, feature lists, outline "Order Now")
-  → sky→brand gradient Counters band (1200 Makeup Over Done / 850
-  Happy Client / 3400 Procedures / 2100 Skin Treatments) → white
-  `#blog` "Recent From Blog" 3 cards (Skin Care for Teen Skin / Daily
-  Skincare Routine / Winter Skin Survival, seeds `bloom-blog-1…3`,
-  "BEAUTY, TIPS" + "Sept 10, 2026 · Admin" + "Read More") →
-  `bg-paper` `#appointment` "Make an Appointment" 7-field card form
-  (Name / Email / Service select / Phone / Date / Time select / Note →
-  per-field errors "Name is required." / "A valid email address is
-  required." / "Please choose a service." / "A phone number is
-  required." / "Please choose a time slot." → "Appointment requested!"
-  - "Thanks, {name}! Our team will call you back shortly…" + form
-    removed) → `bg-ink` `#contact` footer (Flower2 tile + Bloom. wordmark
-  - blurb, GitHub / X / LinkedIn `BrandIcon`, "Have A Questions?"
-    MapPin/Phone/Mail/Clock rows — 203 Fake St. Mountain View, San
-    Francisco, California, USA · +2 392 3929 210 · info@bloombeauty.com ·
-    Mon to Sun: 08:00am — 09:00pm, "Spa Center" 6 services with sky
-    bullets, "Copyright © {year} All rights reserved | Bloom" + "More
-    templates at Component Dock" credit); bloom `@theme` (brand
-    `#fa5bdd` / `#e03cc4`, sky `#78d5ef` / `#4db8d8`, ink `#212529` /
-    `#16191c`, paper `#f8f9fa`, mist `#6c757d`, `primary-50…900`) +
-    Montserrat (display) / Work Sans (body) — the twin's exact Google
-    Fonts URL — via layout `<link>`, title via `metadata`; `'use client'`
-    on exactly 2 (Navbar, Appointment), 9 server; 12 unique picsum seeds
-    (`bloom-hero`, `bloom-about`, `bloom-team-1…4`, `bloom-work-1…3`,
-    `bloom-blog-1…3`); React reference `/root/free-react-templates/apps/bloom`,
-    spec at `openspec/specs/template-bloom/spec.md` with a 9-item "Next.js
-    port deltas" section; all three Pretty rows (Barber 206, Beauty 231,
-    Business 1220) flipped `[x]`.
+- **Iteration:** 171
+- **Current template:** `sienna` — DONE (source "Remake" — a light warm
+  barber-shop landing with rust-brown accents: sticky `bg-white/90`
+  blurred navbar ("Sienna." wordmark + rust dot, 6 anchors Home / About /
+  Services / Pricing / Team / Contact, "Book Now" → `#pricing`, ☾/☀ dark
+  toggle (in-memory, no persistence), hamburger → mobile menu closing on
+  link) → `bg-paper` `#home` hero (seed `sienna-hero`, "Welcome to Sienna"
+  kicker, h1 "We Specialize In All Phase Of Hair" + blurb, rust "Book
+  Now" → `#pricing` / outline "Learn More" → `#about`, rounded photo) →
+  white `#about` split (seed `sienna-about`, "About Us" kicker, "We Are
+  Artist, Hair Is My Canvas" h2, 2 paragraphs, rust "Learn More" →
+  `#services`) → `bg-paper` `#features` "Our Strength Is Your Smart
+  Beauty" 4 icon cards (Best Place / Best Equipment / Modern Style /
+  Expert Staff — Armchair / Scissors / Award / UserCheck) → `bg-ink`
+  video band ("Intro Video" / "View Our Work", rust Play circle →
+  `#video`, "05:35 — Tour") → `bg-paper` `#services` "Our Services" 3
+  cards (Stylish Hair Cut / Cut & Hair Style / Color & Hair Wash —
+  Scissors / Sparkles / Palette, outline "Book Now" → `#pricing`) →
+  white `#team` "Experience Staff Change Your Look" 2 cards (Daniel
+  Mateno / Master Barber, Julian Parsian / Style Artist, seeds
+  `sienna-team-1/2`) → `bg-paper` `#pricing` "Pricing Plan" 3 tiers
+  (Basic Hair Cut $79.00 / Standard $89.00 featured rust / Ultimate Hair
+  Cut $99.00, feature lists, "Order Now" → `#contact`) → white
+  testimonials "Testimonials" 2 quote figures (Nihare Edersen / Marco
+  Bentley, rust initials circles) → `bg-paper` `#blog` "Our Blog" 3 cards
+  (seeds `sienna-blog-1…3`, "STYLE, TIPS" + "Read More") → `bg-ink`
+  `#contact` footer (Scissors tile + Sienna. wordmark + blurb, GitHub / X
+  / LinkedIn `BrandIcon`, Quick Links 5 anchors, Contact Us rows (659,
+  Rocky beach bullevard, santa monica, USA · +44 6532 986 652 ·
+  contact@siennabarber.com), Newsletter plain-regex form → "A valid email
+  address is required." / "Thanks for subscribing!" + form removed,
+  "Copyright © {year} All rights reserved | Sienna" + "More templates at
+  Component Dock" credit); sienna `@theme` (brand `#99513a` / `#7e4230`,
+  ink `#3a414e` / `#2b313c`, paper `#fff9f7`, mist `#999999`,
+  `primary-50…900`) + Josefin Sans (display) / Roboto Condensed (body) —
+  the twin's exact Google Fonts URL — via layout `<link>`, title via
+  `metadata`; `'use client'` on exactly 2 (Navbar, Footer), 9 server; 7
+  unique picsum seeds (`sienna-hero`, `sienna-about`, `sienna-team-1/2`,
+  `sienna-blog-1…3`); React reference
+  `/root/free-react-templates/apps/sienna`, spec at
+  `openspec/specs/template-sienna/spec.md` with a 9-item "Next.js port
+  deltas" section; all three Remake rows (Barber 207, Beauty 232,
+  Bootstrap 492) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 170):** see below
+- **Last gates (iteration 171):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Remake → `sienna`) and implement it spec-first, porting
+  (The Barber → `amber`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 171 — `sienna` (2026-12-22), all run for real:
+
+- Claim commit `fb60f49` (all three `Remake` TEMPLATES.md rows — Barber
+  line 207, Beauty line 232, Bootstrap line 492 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `sienna`) — spec first: `openspec/specs/template-sienna/spec.md`
+  — **14 requirements / 21 `#### Scenario:` blocks / 15-item checklist,
+  all checked** (Navbar incl. content + dark-toggle + mobile-menu; Hero
+  incl. content + photograph; About incl. photo + 2 paragraphs; Advance
+  features incl. 4 cards; Video band incl. heading + play link; Services
+  incl. 3 cards; Team incl. 2 members + roles + portraits; Pricing incl.
+  3 tiers + highlighted middle; Testimonials incl. 2 quotes with initials;
+  Blog incl. 3 cards + category + Read More; Footer incl. content +
+  newsletter invalid/valid submit + copyright bar; Page composition incl.
+  landmarks + section order; title via `metadata`; Component Dock
+  attribution; clean provenance) plus a 9-item "Next.js port deltas"
+  section; `npx openspec validate --specs` **171 passed, 0 failed**.
+- Feature commit `e49e25a` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/sienna` — sticky `bg-white/90`
+  blurred navbar ("Sienna." + rust dot, 6 anchors Home / About / Services
+  / Pricing / Team / Contact, "Book Now" → `#pricing`, ☾/☀ dark toggle
+  (in-memory, no persistence), hamburger → mobile menu closing on link) →
+  `bg-paper` `#home` hero (seed `sienna-hero`, "Welcome to Sienna"
+  kicker, h1 "We Specialize In All Phase Of Hair" + blurb, rust "Book
+  Now" → `#pricing` / outline "Learn More" → `#about`, rounded photo) →
+  white `#about` split (seed `sienna-about`, "About Us" kicker, "We Are
+  Artist, Hair Is My Canvas" h2, 2 paragraphs, rust "Learn More" →
+  `#services`) → `bg-paper` `#features` "Our Strength Is Your Smart
+  Beauty" 4 icon cards (Best Place / Best Equipment / Modern Style /
+  Expert Staff — Armchair / Scissors / Award / UserCheck) → `bg-ink`
+  video band ("Intro Video" / "View Our Work", rust Play circle →
+  `#video`, "05:35 — Tour") → `bg-paper` `#services` "Our Services" 3
+  cards (Stylish Hair Cut / Cut & Hair Style / Color & Hair Wash —
+  Scissors / Sparkles / Palette, outline "Book Now" → `#pricing`) →
+  white `#team` "Experience Staff Change Your Look" 2 cards (Daniel
+  Mateno / Master Barber, Julian Parsian / Style Artist, seeds
+  `sienna-team-1/2`) → `bg-paper` `#pricing` "Pricing Plan" 3 tiers
+  (Basic $79.00 / Standard $89.00 featured rust / Ultimate $99.00,
+  feature lists, "Order Now" → `#contact`) → white "Testimonials" 2
+  quote figures (Nihare Edersen / Marco Bentley, rust initials circles) →
+  `bg-paper` `#blog` "Our Blog" 3 cards (seeds `sienna-blog-1…3`,
+  "STYLE, TIPS" + "Read More") → `bg-ink` `#contact` footer (Scissors
+  tile + Sienna. wordmark + blurb, GitHub / X / LinkedIn inline-SVG
+  `BrandIcon`, Quick Links 5 anchors, Contact Us MapPin/Phone/Mail rows —
+  659, Rocky beach bullevard, santa monica, USA / +44 6532 986 652 /
+  contact@siennabarber.com, Newsletter plain-regex form → `role="alert"`
+  "A valid email address is required." / valid → "Thanks for subscribing!"
+  - form removed, "Copyright © {year} All rights reserved | Sienna" +
+    "More templates at Component Dock" credit line); sienna `@theme` (brand
+    `#99513a` / `#7e4230`, ink `#3a414e` / `#2b313c`, paper `#fff9f7`, mist
+    `#999999`, `primary-50…900`) + Josefin Sans (display) / Roboto
+    Condensed (body) — the twin's exact Google Fonts URL — via layout
+    `<link>`, title via `metadata`; `'use client'` on exactly 2 (Navbar,
+    Footer), 9 server; 7 unique picsum seeds (`sienna-hero`,
+    `sienna-about`, `sienna-team-1/2`, `sienna-blog-1…3`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Josefin Sans + Roboto Condensed via `<link>` tags in the layout `<head>`
+  with `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on exactly
+  2 (Navbar, Footer), 9 server (the footer's `new Date().getFullYear()`
+  runs at build time in the static export); the twin's dark toggle is
+  in-memory only (no `localStorage`) → no `typeof window` guard and no
+  pre-hydration script; `index.css` → `globals.css` with the Tailwind v4
+  `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (newsletter form validates with a plain
+  regex — no zod, no server actions); `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`); `src/test/setup.ts`
+  = jest-dom only.
+- Per-app `bash scripts/verify-app.sh sienna` → `==> OK: sienna passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **13 files, 28/28**, coverage **100%** (64/64 stmts, 23/23 branches,
+  35/35 funcs, 62/62 lines, "No files with missing coverage", 14 files
+  fully covered) · `next build` → `apps/sienna/out/index.html`,
+  `<title>Sienna — Barber Shop Template</title>`, provenance grep
+  `colorlib|remake` (case-insensitive) over `apps/sienna` (src + configs +
+  `out/`) → 0 matches and no bad filenames, `componentdock.com` present
+  in `out/index.html`, 7 unique picsum seeds in the export, `'use
+client'` on exactly 2 files (Navbar, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **1927 files, 4775/4775**, coverage **100%** (11449/11449 stmts,
+  3503/3503 branches, 6141/6141 funcs, 10822/10822 lines, "No files with
+  missing coverage", 2046 files fully covered) · build **171 × Compiled
+  successfully, 171/171 `apps/*/out/index.html`, 0 error lines** ·
+  `npx openspec validate --specs` **171 passed, 0 failed** · prettier
+  clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **171/2928** (398 checked lines / 171 unique /
+  119 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order matches
+  the computed multi set exactly (119/119, `Remake` clause = Barber,
+  Beauty + Bootstrap appended after `Pretty`), the ported-names
+  parenthetical = 171 and equals the 171 `apps/` dirs, Templates-ported
+  bullet = 171 ending `apps/sienna`); all 3 Remake rows `[x]`; PIPELINE
+  iteration 171 + this gate record; 0 `[~]` left.
+- Commits pushed: `fb60f49` claim · `39ea019` spec · `e49e25a` feat:
+  port Remake (sienna) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/sienna` ← ColorLib "Remake" ← React ref
+  `/root/free-react-templates/apps/sienna`
+- PIPELINE top-3 backlog: 1) The Barber → `amber`, 2) Trim → `locks`, 3) Aesthetic → `vitalis`
+
+## Gate results (prior iterations)
 
 Iteration 170 — `bloom` (2026-12-22), all run for real:
 
