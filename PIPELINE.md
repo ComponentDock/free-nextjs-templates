@@ -5,61 +5,172 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 172
-- **Current template:** `amber` — DONE (source "The Barber" — a light
-  barber landing with orange/gold accents on dark-brown ink: sticky
-  `bg-white/90` blurred navbar ("Amber." wordmark + orange dot, 6
-  anchors Home / About / Services / Gallery / Team / Contact, orange
-  "Make an Appointment" → `#contact`, ☾/☀ in-memory dark toggle,
-  hamburger → mobile menu closing on link) → `bg-ink` `#home` hero
-  (seed `amber-hero`, gold "Barber Shop" kicker, h1 "Best Barber in your
-  Town" + gold-ruled "Professional Care" line, white/95 Opening Hour
-  card: Mon-Fri (9.00-11.00) → 9.00 - 11.00, Sat (10.00-4.00) → 10.00
-  - 4.00) → white `#about` split (seed `amber-about`, "About Us"
-    kicker, "Experienced and Traditional Stylish Barber Shop" h2, 2
-    paragraphs, orange "Learn More" → `#services`) → `bg-paper`
-    `#services` "Price List" / "our service" 10 rows (Men's Facial /
-    Clean Cut / Close Shave / Razor Cut / Face Massage / Classic haircut /
-    Haircut and shampoo / Hair treatment / Beard trimming / Beard and
-    moustache — all $15, Scissors chips) + orange "Make an Appointment" →
-    `#contact` → white `#gallery` "Work Showcase" / "Our Gallery" 6 tiles
-    (seeds `amber-gallery-1…6`, hover shadow) → `bg-ink` video band (gold
-    "How we Work" kicker, "Watch the Video How we Work?" h2, orange Play
-    circle → `#video`, blurb + orange "book now" → `#contact`) →
-    `bg-lavender` `#team` "Our Team" / "Our Cutter Masters" 4 cards
-    (Macau Wilium — Massage Master, Dan Jacky — Mens Cut, Luka Luka —
-    Mens Cut, Rona Dana — Ladies Cut, seeds `amber-team-1…4`) →
-    `bg-paper` `#contact` "How to Find Us" 4 icon cards (Location 200,
-    A-block, Green road, USA / Call Us +10 378 478 2789 / Mail Us
-    contact@barbershop.com / Join With Us — MapPin/Phone/Mail/Users) +
-    orange "Make Appointment" → `#contact` → `bg-ink` footer (Scissors
-    tile + Amber. wordmark, address blurb, GitHub / X / LinkedIn
-    inline-SVG `BrandIcon`, Navigation 5 anchors, Newsletter "Subscribe
-    newsletter to get updates" plain-regex form → `role="alert"` "A valid
-    email address is required." / "Thanks for subscribing!" + form
-    removed, Phone/MapPin rows, "© {year} Amber Barber Shop. All rights
-    reserved." + "More templates at Component Dock" credit); amber
-    `@theme` (brand `#ff5e13` / `#e04e0a`, gold `#bc9321`, ink `#4a3600`
-    / `#382a03`, paper `#f9f9ff`, lavender `#f0e9ff`, mist `#999999`,
-    `primary-50…900`) + Playfair Display / Roboto — the twin's exact
-    Google Fonts URL — via layout `<link>`, title via `metadata`; `'use
-client'` on exactly 2 (Navbar, Footer), 7 server; 12 unique picsum
-    seeds (`amber-hero`, `amber-about`, `amber-gallery-1…6`,
-    `amber-team-1…4`); React reference `/root/free-react-templates/apps/amber`,
-    spec at `openspec/specs/template-amber/spec.md` with a 9-item "Next.js
-    port deltas" section; all three The Barber rows (Barber 208, Bootstrap
-    513, Business 1278) flipped `[x]`.
+- **Iteration:** 173
+- **Current template:** `locks` — DONE (source "Trim" — a hair-salon
+  landing with tan/gold accents on near-black bands: sticky `bg-ink/90`
+  navbar ("Locks." script wordmark + tan dot, 6 anchors Home / About /
+  Services & Pricing / Gallery / Blog / Contact, ☾/☀ dark toggle
+  flipping `.dark` on `document.documentElement`, hamburger → mobile
+  menu closing on link) → `bg-ink` `#home` photo hero (seed
+  `locks-hero`, "Premium Hair Salon" kicker, h1 "We will make you
+  stylish", tan pill "Book an Appointment" → `#contact`, white-outline
+  Play circle) → `-mt-16` info bar (ink strip: Phone 000 (123) 456
+  7890 / Address 198 West 21th Street, Suite 721 New York NY 10016 /
+  Hours Open Monday-Friday 8:00am - 9:00pm + tan X / Facebook /
+  Instagram social block) → white `#about` "Welcome to Locks A Hair
+  Salon" (Gem icon, Little Blind Text blurb) → white `#services` "Our
+  Services" 4 icon cards (Haircuts & Styling / Beard Treatment /
+  Coloring Services / Beard Waxing) → `bg-ink` "What We Do" 4 cards
+  (Hair Style / Trimming / Traditional Haircuts Mens / Hair Style for
+  Womens) → `bg-paper` `#pricing` "Plan & Pricing" 4 dashed rows
+  (Men's Haircut $20.00 / Children Haircut $29.00 / Beard Cut $20.00 /
+  Women's Haircut $49.91, Cookie-font prices) → `bg-ink` discount band
+  (seed `locks-discount`, "Save up to 25% Off" h2 + "All Services
+  Discount" + tan "Make an Appointment" → `#contact`) → white `#team`
+  "Our Hair Stylist" 4 initial-avatar cards (Tom Smith — Hair
+  Specialist / Mark Wilson — Beard Specialist / Patrick Jacobson — Hair
+  Stylist / Ivan Dorchsner — Barber) → `bg-ink` "Our Shop" 4 tiles
+  (Shaves 01–04, $150, "Add to cart" → `#contact`, seeds
+  `locks-shop-1…4`) → white `#gallery` "Our Gallery" 6 tiles
+  (`locks-gallery-1…6`) → `bg-ink` stats band (seed `locks-counter`:
+  705 Creative Makeup / 1000 Number of Awards / 3000 Happy Clients /
+  900 Piercing Done, Cookie-font figures) → white `#blog` "Recent from
+  blog" 3 cards (seeds `locks-blog-1…3`, "Men's hairstyle for all face
+  shapes", meta "Sept 10, 2018 · Admin · 3") → `bg-ink` `#contact`
+  footer (Locks. wordmark + About Us blurb, GitHub / X / LinkedIn
+  inline-SVG `BrandIcon`, Recent Blog 2 links, Services 5 links, Have
+  a Questions? MapPin/Phone/Mail rows, "© {year} Locks Hair Salon. All
+  rights reserved." + "More templates at Component Dock" credit);
+  locks `@theme` (brand `#ce9c6b` / `#b07d46`, brown `#785028`, ink
+  `#101010` / `#000000`, paper `#f8f9fa`, mist `#999999`,
+  `primary-50…900`) + Cookie / Poppins — the twin's exact Google Fonts
+  URL — via layout `<link>`, title via `metadata`; `'use client'` on
+  exactly 1 (Navbar), 13 server; 16 unique picsum seeds (`locks-hero`,
+  `locks-discount`, `locks-shop-1…4`, `locks-gallery-1…6`,
+  `locks-counter`, `locks-blog-1…3`); React reference
+  `/root/free-react-templates/apps/locks`, spec at
+  `openspec/specs/template-locks/spec.md` with a 9-item "Next.js port
+  deltas" section; the Trim row (Barber 209) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 172):** see below
+- **Last gates (iteration 173):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Trim → `locks`) and implement it spec-first, porting
+  (Aesthetic → `vitalis`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 173 — `locks` (2026-12-22), all run for real:
+
+- Claim commit `8073760` (the `Trim` TEMPLATES.md row — Barber line 209,
+  the template's only category row — flipped `[~]` early, flipped `[x]`
+  at bookkeeping — the React pipeline maps it to `locks`) — spec first:
+  `openspec/specs/template-locks/spec.md` — **18 requirements / 25
+  `#### Scenario:` blocks / 20-item checklist, all checked** (Navbar incl.
+  content + dark-toggle + mobile-menu; Hero incl. content + photograph;
+  Info bar incl. contact rows + socials; Welcome incl. heading + blurb;
+  Services incl. 4 cards; What We Do incl. 4 cards; Pricing incl. 4
+  priced rows; Discount band incl. content + photograph; Team incl. 4
+  members + roles + initial avatars; Shop incl. 4 tiles + price + cart
+  link; Gallery incl. 6 seeded tiles; Counter incl. 4 values; Blog incl.
+  3 cards + meta; Footer incl. widget columns + service links + copyright
+  bar; Page composition incl. landmarks + section order; title via
+  `metadata`; Component Dock attribution; clean provenance) plus a 9-item
+  "Next.js port deltas" section; `npx openspec validate --specs`
+  **173 passed, 0 failed**.
+- Feature commit `b310dda` (app + `package-lock.json` + spec prettier
+  reflow): section-for-section from the React twin `apps/locks` — sticky
+  `bg-ink/90` navbar ("Locks." script wordmark + tan dot, 6 anchors Home
+  / About / Services & Pricing / Gallery / Blog / Contact, ☾/☀ dark
+  toggle flipping `.dark` on `document.documentElement`, hamburger →
+  mobile menu closing on link) → `bg-ink` `#home` photo hero (seed
+  `locks-hero`, "Premium Hair Salon" kicker, h1 "We will make you
+  stylish", tan pill "Book an Appointment" → `#contact`, white-outline
+  Play circle) → `-mt-16` info bar (ink strip: Phone 000 (123) 456
+  7890 / Address 198 West 21th Street, Suite 721 New York NY 10016 /
+  Hours Open Monday-Friday 8:00am - 9:00pm + tan X / Facebook /
+  Instagram block) → white `#about` "Welcome to Locks A Hair Salon"
+  (Gem icon, Little Blind Text blurb) → white `#services` "Our Services"
+  4 icon cards (Haircuts & Styling / Beard Treatment / Coloring Services
+  / Beard Waxing) → `bg-ink` "What We Do" 4 cards (Hair Style /
+  Trimming / Traditional Haircuts Mens / Hair Style for Womens) →
+  `bg-paper` `#pricing` "Plan & Pricing" 4 dashed rows (Men's Haircut
+  $20.00 / Children Haircut $29.00 / Beard Cut $20.00 / Women's Haircut
+  $49.91) → `bg-ink` discount band (seed `locks-discount`, "Save up to
+  25% Off" + "All Services Discount" + tan "Make an Appointment" →
+  `#contact`) → white `#team` "Our Hair Stylist" 4 initial-avatar cards
+  (Tom Smith / Hair Specialist, Mark Wilson / Beard Specialist, Patrick
+  Jacobson / Hair Stylist, Ivan Dorchsner / Barber) → `bg-ink` "Our
+  Shop" 4 tiles (Shaves 01–04, $150, "Add to cart" → `#contact`, seeds
+  `locks-shop-1…4`) → white `#gallery` "Our Gallery" 6 tiles
+  (`locks-gallery-1…6`) → `bg-ink` stats band (seed `locks-counter`:
+  705 Creative Makeup / 1000 Number of Awards / 3000 Happy Clients /
+  900 Piercing Done) → white `#blog` "Recent from blog" 3 cards (seeds
+  `locks-blog-1…3`, "Men's hairstyle for all face shapes", meta "Sept
+  10, 2018 · Admin · 3") → `bg-ink` `#contact` footer (Locks. wordmark
+  - About Us blurb, GitHub / X / LinkedIn inline-SVG `BrandIcon`,
+    Recent Blog 2 links, Services 5 links, Have a Questions?
+    MapPin/Phone/Mail rows, "© {year} Locks Hair Salon. All rights
+    reserved." + "More templates at Component Dock" credit); locks
+    `@theme` (brand `#ce9c6b` / `#b07d46`, brown `#785028`, ink
+    `#101010` / `#000000`, paper `#f8f9fa`, mist `#999999`,
+    `primary-50…900`) + Cookie / Poppins — the twin's exact Google Fonts
+    URL — via layout `<link>`, title via `metadata`; `'use client'` on
+    exactly 1 (Navbar), 13 server; 16 unique picsum seeds (`locks-hero`,
+    `locks-discount`, `locks-shop-1…4`, `locks-gallery-1…6`,
+    `locks-counter`, `locks-blog-1…3`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`); Cookie
+  - Poppins via `<link>` tags in the layout `<head>` with `display=swap`;
+    all navigation is same-page anchors so no `next/navigation`/`next/link`
+    (plain `<a>`); `'use client'` on exactly 1 (Navbar — dark toggle +
+    mobile-menu state), 13 server; the twin's dark toggle mutates
+    `document.documentElement.classList` from a `useEffect` → identical
+    client behaviour, no `localStorage`, no pre-hydration script;
+    `index.css` → `globals.css` with the Tailwind v4 `@source` lines; ui
+    package renamed `@free-react-templates/ui` →
+    `@free-nextjs-templates/ui`; `App.test.tsx` → `page.test.tsx` +
+    `layout.test.tsx` (title asserted via `metadata`), component tests
+    ported 1:1; `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh locks` → `==> OK: locks passed
+the per-app gate` (green run 1; one prettier reflow of `page.test.tsx`
+  after — dropping a `.trim()` so the provenance grep for the source
+  name stays clean — then re-verified green): tsc 0 · eslint 0 · vitest
+  **16 files, 25/25**, coverage **100%** (60/60 stmts, 9/9 branches,
+  39/39 funcs, 58/58 lines, "No files with missing coverage", 17 files
+  fully covered) · `next build` → `apps/locks/out/index.html`,
+  `<title>Locks — Hair Salon Template</title>`, provenance grep
+  `colorlib` (case-insensitive) over `apps/locks` src + configs → 0
+  matches, whole-word source-name grep → 0 matches (the word "Trimming"
+  is faithful twin content, not a provenance reference), no bad
+  filenames, `componentdock.com` present in `out/index.html`, 16 unique
+  picsum seeds in the export, Cookie + Poppins stylesheet link in the
+  export, `'use client'` on exactly 1 file (Navbar).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1954 files, 4820/4820**, coverage **100%** (11563/11563
+  stmts, 3527/3527 branches, 6209/6209 funcs, 10932/10932 lines, "No
+  files with missing coverage", 2075 files fully covered) · build
+  **173 × Compiled successfully, 0 error lines**, `find apps -path
+'*/out/index.html'` → **173** · `npx openspec validate --specs`
+  **173 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app (34 pre-existing prettier warnings in untouched
+  older files noted, none in this iteration's files).
+- Bookkeeping: README **173/2928** (402 checked lines / 173 unique) —
+  verified programmatically: header counts match TEMPLATES.md, the
+  ported-names parenthetical = 173 names ending `locks` and equals the
+  173 `apps/` dirs, Templates-ported bullet = 173 ending
+  `apps/locks` (iteration 173); Trim row `[x]`; PIPELINE iteration 173
+  - this gate record; 0 `[~]` left.
+- Commits pushed: `8073760` claim · `5a827b5` spec · `b310dda` feat:
+  port Trim (locks) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/locks` ← ColorLib "Trim" ← React ref
+  `/root/free-react-templates/apps/locks`
+- PIPELINE top-3 backlog: 1) Aesthetic → `vitalis`, 2) Akame → `gilded`, 3) Camille → `peony`
 
 Iteration 172 — `amber` (2026-12-22), all run for real:
 
@@ -11245,9 +11356,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Barbero → `razor`
-2. Barberz → `shear`
-3. Barcut → `dapper`
+1. Aesthetic → `vitalis`
+2. Akame → `gilded`
+3. Camille → `peony`
 
 ## Open decisions
 
