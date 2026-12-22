@@ -14,10 +14,11 @@ describe('Navbar', () => {
     expect(screen.getByRole('link', { name: /Snip/ })).toHaveAttribute('href', '#home')
     expect(screen.getByRole('navigation', { name: 'Primary' })).toBeInTheDocument()
     for (const label of ['Home', 'About', 'Services', 'Pricing', 'Team', 'Contact']) {
-      expect(within(screen.getByRole('navigation', { name: 'Primary' })).getByRole('link', { name: label })).toHaveAttribute(
-        'href',
-        `#${label.toLowerCase()}`,
-      )
+      expect(
+        within(screen.getByRole('navigation', { name: 'Primary' })).getByRole('link', {
+          name: label,
+        }),
+      ).toHaveAttribute('href', `#${label.toLowerCase()}`)
     }
     expect(screen.getByRole('link', { name: /Book now/ })).toHaveAttribute('href', '#contact')
     expect(screen.getByRole('button', { name: 'Toggle dark mode' })).toBeInTheDocument()
@@ -44,7 +45,10 @@ describe('Navbar', () => {
     expect(menuButton).toHaveAttribute('aria-expanded', 'false')
     await user.click(menuButton)
     expect(screen.getByRole('navigation', { name: 'Mobile' })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Close menu' })).toHaveAttribute('aria-expanded', 'true')
+    expect(screen.getByRole('button', { name: 'Close menu' })).toHaveAttribute(
+      'aria-expanded',
+      'true',
+    )
     await user.click(screen.getByRole('button', { name: 'Close menu' }))
     expect(screen.queryByRole('navigation', { name: 'Mobile' })).not.toBeInTheDocument()
   })

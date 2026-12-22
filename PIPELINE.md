@@ -5,48 +5,45 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 166
-- **Current template:** `tressly` — DONE (source "HairSal" — a clean,
-  photo-driven hair-salon landing with light-green accents and a dark
-  footer: fixed blurred navbar (Scissors leaf tile + Playfair "Tressly"
-  wordmark, 4 anchors Home / About / Services / Contact, ☾/☀ dark
-  toggle persisted to `tressly-dark`, hamburger → mobile menu closing on
-  link) → `#home` 3-slide photo hero (seeds `tressly-hero-1…3`,
-  black/50, h1 "Welcome to Tressly" / "Hair Salon Expert" / "Beautiful
-  Hair, Healthy You!" + copy + rounded-full leaf "Book Online" /
-  "Explore Services" / "Get Started", prev/next arrows + dots with
-  wrap-around) → `bg-mist-100` `#about` "Welcome to Hair Salon" split
-  (2 paragraphs + white Opening Hours card: Monday – Friday 9:00 am –
-  6:00 pm / Saturday 9:00 am – 2:00 pm / Sunday Closed) → white
-  `#services` "Featured Services" 3 leaf-icon cards (Barber Razor /
-  Location Pin / Barber Shave) → `bg-mist-100` `#story` "About Tressly"
-  photo split (seed `tressly-about`, 2 paragraphs + 3 stat cards 15+
-  Years Experience / 4,800+ Happy Clients / 25+ Expert Stylists) →
-  photo `#experience` band (seed `tressly-experience`, ink-900 + 40%
-  image, "Experience Our Outstanding Services" + leaf Play pill →
-  `#home`) → `bg-ink-900` `#contact` footer (leaf tile + Tressly
-  wordmark + blurb, GitHub / X / LinkedIn inline-SVG `BrandIcon`,
-  Quick Menu 4 anchors, Subscribe Newsletter regex form: invalid →
-  `role="alert"` "Please enter a valid email address.", valid →
-  `role="status"` "Thanks for subscribing — see you in your inbox!" +
-  form removed, "© {year} Tressly. All rights reserved." + "More
-  templates at Component Dock" credit); tressly `@theme` (leaf-50…900
-  `#8bc34a`…`#385521`, primary = leaf, mist-100 `#f4f5f9`,
-  mist-200 `#edf0f5`, ink-900 `#25262a`) + Poppins (body) /
-  Playfair Display (display) — the twin's exact Google Fonts URL —
-  via layout `<link>`, title via `metadata`; `'use client'` on
-  exactly 3 components (Navbar, Hero, Footer), 4 server; 5 unique
-  picsum seeds (`tressly-hero-1…3`, `tressly-about`,
-  `tressly-experience`); React reference
-  `/root/free-react-templates/apps/tressly`, spec at
-  `openspec/specs/template-tressly/spec.md` with a 9-item "Next.js port
-  deltas" section; all 3 Hairsal rows (Barber 202, Beauty 223,
-  Business 1102) flipped `[x]`.
+- **Iteration:** 167
+- **Current template:** `snip` — DONE (source "Hairsalone" — a light
+  barber-shop landing with hot-pink accents and navy headings: sticky
+  `bg-white/90` blurred navbar ("Snip." wordmark with pink dot,
+  6 anchors Home / About / Services / Pricing / Team / Contact, ☾/☀
+  dark toggle (in-memory, no persistence), hamburger → mobile menu
+  closing on link, rounded-full pink "Book now" → `#contact`) →
+  `#home` 2-slide photo hero (seeds `snip-hero-1/2`, navy/70, kicker
+  "Good Look Guaranteed" / "Book An Appointment", h1 "Experienced and
+  traditional stylish barber shop" / "Connect with your dream style" +
+  blurb + pink "Book An Appointment" → `#contact` / outline "About Us"
+  → `#about`, prev/next arrows with wrap-around) → `bg-paper` `#about`
+  "About Us" split (seed `snip-about`, 2 paragraphs) → `bg-lavender`
+  `#services` "Our Services" 3 icon cards (Stylish hair cut / Cut &
+  hair style / Color & hair wash — Scissors / SprayCan / Palette in
+  brand/10 circles) → `bg-paper` `#pricing` "Pricing List" white card
+  4 rows (Stylish hair cut $40 / Hair color $55 / Wedding style $70 /
+  Hair straight $45) → white `#team` "Expert Team" 2 cards (Marvin
+  Gardens / Tara Zona — Cutting Master, seeds `snip-team-1/2`, GitHub /
+  X / LinkedIn `BrandIcon` circles) → `bg-navy` `#contact` footer
+  (Scissors tile + Snip. wordmark + blurb, GitHub / X / LinkedIn
+  `BrandIcon`, Useful Links 5 anchors, Contact us MapPin/Mail/Phone —
+  78/A Green lane, Kings road, NYC-1989 / finlone@gmail.com / +10 (87)
+  728 2870, "Copyright © {year} All rights reserved | Snip" + "More
+  templates at Component Dock" credit); snip `@theme` (brand `#ff4495`
+  / `#d92d7d` / light `#ff7cb3`, navy `#140c40` / `#0a0630`, paper
+  `#f9f9ff`, lavender `#f0e9ff`, mist `#999999`, primary-50…900) +
+  Karla (body) / Rufina (display) — the twin's exact Google Fonts URL —
+  via layout `<link>`, title via `metadata`; `'use client'` on exactly
+  2 components (Navbar, Hero), 5 server; 4 unique picsum seeds
+  (`snip-hero-1/2`, `snip-about`, `snip-team-1/2`); React reference
+  `/root/free-react-templates/apps/snip`, spec at
+  `openspec/specs/template-snip/spec.md` with a 9-item "Next.js port
+  deltas" section; the single Hairsalone row (Barber) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 166):** see below
+- **Last gates (iteration 167):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hairsalone → `snip`) and implement it spec-first, porting
+  (Hipstyle → `stylely`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
@@ -54,7 +51,93 @@ run; update this file at the end of every run.
 
 ## Gate results
 
-## Gate results
+Iteration 167 — `snip` (2026-12-22), all run for real:
+
+- Claim commit `c9e7909` (`Hairsalone` TEMPLATES.md — Barber line 203 —
+  flipped `[~]` early, `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-snip/spec.md` — **11 requirements / 15
+  `#### Scenario:` blocks / 11-item checklist, all checked** (Navbar
+  incl. content + Book now CTA + dark-toggle + mobile-menu; Hero incl.
+  content + slide navigation; About incl. photo; Services incl. 3
+  cards; Pricing incl. 4 priced rows; Expert team incl. 2 members;
+  Footer incl. content + contact details + socials; Page composition
+  incl. landmarks + section order; Document title via `metadata`;
+  Component Dock attribution; clean provenance) plus a 9-item "Next.js
+  port deltas" section; `npx openspec validate --specs` **167 passed,
+  0 failed**.
+- Feature commit `140f1be` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/snip` — sticky `bg-white/90`
+  blurred navbar ("Snip." wordmark + pink dot, 6 anchors Home / About
+  / Services / Pricing / Team / Contact, ☾/☀ dark toggle, hamburger →
+  mobile menu closing on link, "Book now" → `#contact`) → `#home`
+  2-slide photo hero (seeds `snip-hero-1/2`, navy/70, kicker + h1 +
+  blurb + dual CTAs, prev/next arrows with wrap-around) → `bg-paper`
+  `#about` "About Us" split (seed `snip-about`, 2 paragraphs) →
+  `bg-lavender` `#services` "Our Services" 3 icon cards → `bg-paper`
+  `#pricing` "Pricing List" 4 rows ($40 / $55 / $70 / $45) → white
+  `#team` "Expert Team" 2 cards (Marvin Gardens / Tara Zona, seeds
+  `snip-team-1/2`, BrandIcon social circles) → `bg-navy` `#contact`
+  footer (Scissors tile + Snip. wordmark + blurb, 3 socials, Useful
+  Links 5 anchors, Contact us MapPin/Mail/Phone rows, "Copyright ©
+  {year} All rights reserved | Snip" + Component Dock credit); snip
+  `@theme` (brand `#ff4495` scale, navy `#140c40`, paper `#f9f9ff`,
+  lavender `#f0e9ff`, mist `#999999`, primary-50…900) + Karla / Rufina
+  — the twin's exact Google Fonts URL — via layout `<link>` with
+  `display=swap`, title via `metadata`; `'use client'` on exactly 2
+  components (Navbar, Hero), 5 server; 4 unique picsum seeds.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Rufina + Karla via `<link>` tags in the layout `<head>` with
+  `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 2 (Navbar, Hero), 5 server; the twin's dark toggle is
+  in-memory only (no `localStorage`) → no `typeof window` guard and no
+  pre-hydration script; `index.css` → `globals.css` with the Tailwind
+  v4 `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (no forms beyond anchors, no zod);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title
+  asserted via `metadata`); `src/test/setup.ts` = jest-dom only (the
+  twin's snip never touches `localStorage`, so no storage polyfill).
+- Per-app `bash scripts/verify-app.sh snip` → `==> OK: snip passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **9 files, 19/19**, coverage **100%** (49/49 stmts, 9/9
+  branches, 29/29 funcs, 43/43 lines, "No files with missing
+  coverage", 10 files fully covered) · `next build` →
+  `apps/snip/out/index.html`, `<title>Snip — Barber Shop
+Template</title>`, provenance grep `colorlib|hairsal`
+  (case-insensitive) over `apps/snip` (src + configs + `out/`) → 0
+  matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, 4 unique picsum seeds in the export
+  (`snip-hero-1`, `snip-about`, `snip-team-1/2` — `snip-hero-2` only
+  renders after the client-side next-slide click), `'use client'` on
+  exactly 2 files (Navbar, Hero). One prettier fix
+  (`Navbar.test.tsx` wrapping) after the gate, then eslint + tsc +
+  the snip vitest+coverage run re-verified green.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1877 files, 4660/4660**, coverage **11149/11149 stmts,
+  3399/3399 branches, 5990/5990 funcs, 10533/10533 lines = 100%** ·
+  build **167 × Compiled successfully, 167/167
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **167 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **167/2928** (386 checked lines / 167 unique /
+  115 multi-category names — Hairsalone is single-category so the
+  clause is unchanged; verified programmatically against TEMPLATES.md:
+  header counts match, the clause name set matches the computed multi
+  set exactly (115/115), the ported-names parenthetical = 167 and
+  equals the 167 `apps/` dirs exactly, Templates-ported bullet = 167
+  ending `apps/snip`); `Hairsalone` row `[x]`; PIPELINE iteration 167
+  - this gate record; 0 `[~]` left.
+- Commits pushed: `c9e7909` claim · `bb6f8e5` spec · `140f1be` feat:
+  port HairSal (snip) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/snip` ← ColorLib "Hairsalone" ← React ref
+  `/root/free-react-templates/apps/snip`
+- PIPELINE top-3 backlog: 1) Hipstyle → `stylely`, 2) Narosundar →
+  `slick`, 3) Pretty → `bloom`
+
+## Gate results (prior iterations)
 
 Iteration 166 — `tressly` (2026-12-22), all run for real:
 
