@@ -5,56 +5,175 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 169
-- **Current template:** `slick` — DONE (source "Narosundar" — a red-accented
-  barber landing: sticky `bg-white/90` blurred navbar ("Slick." wordmark
-  with red dot, 5 anchors Home / About / Services / Prices / Contact,
-  ☾/☀ dark toggle (in-memory, no persistence), hamburger → mobile menu
-  closing on link, blue "Free Quote" → `#contact`) → `#home` coal hero
-  (seed `slick-hero`, "Welcome to Slick" kicker, h1 "WE'RE THE LAST OF
-  BREED." + blurb, blue "Book Now" → `#prices` / outline "Free Quote" →
-  `#about`, rounded photo) → white `#about` split (seed `slick-about`,
-  "About Our Story" kicker, h2 "ABOUT Our STORY", 2 paragraphs, red
-  "View Prices" → `#prices`) → `bg-coal` `#prices` "Visit Our Tailor" /
-  "OUR TOP PRICES" 3 rows (Special Beard Treatment $15.00 / Color your
-  Beard $18.00 / Wax your Beard $12.00) → `bg-paper` "Everything Under
-  One Roof" / "All We Do for You" 2 photo panels (For Hair: Trim your
-  Hair / Special Hair Cut / Color your Hair / Style your Hair; For Beard:
-  Trim your Hair / Special Beard Treatment / Color your Beard / Wax your
-  Beard — each "From $10.00", seeds `slick-cat-hair` / `slick-cat-beard`)
-  → `bg-lavender` `#services` "What We Do Best" / "Our Services" 3 icon
-  cards (Stylish hair cut / Cut & hair style / Color & hair wash —
-  Scissors / Sparkles / Palette in brand/10 tiles) → white "Follow the
-  Craft" / "Instagram" 6 tiles (seeds `slick-insta-1…6`, hover scale) →
-  `bg-paper` "Word of Mouth" / "Customers Say About Us" 2 quote figures
-  (Wilma Mumduya / Jimmy Changa, brand initials circles) → `bg-coal`
-  `#contact` footer (Scissors tile + Slick. wordmark + blurb, GitHub / X
-  LinkedIn `BrandIcon` circles, Contact Info MapPin/Phone/Mail — 659,
-  Rocky beach bullevard, santa monica, USA · Los Angeles, United States ·
-  913-473-7000 · contact@slickbarber.com, Opening Hours Monday — Friday
-  9am — 6pm / Saturday 9am — 4pm / Sunday Closed, "Copyright © {year}
-  All rights reserved | Slick" + "More templates at Component Dock"
-  credit); slick `@theme` (brand `#fb0000` / `#d40000`, cta `#2845ba` /
-  `#1f3694`, coal `#150303` / `#0c0202`, paper `#f9f9ff`, lavender
-  `#f0e9ff`, mist `#999999`, `primary-50…900`) + Chivo (display) /
-  Open Sans (body) — the twin's exact Google Fonts URL — via layout
-  `<link>`, title via `metadata`; `'use client'` on exactly 1 component
-  (Navbar), 8 server; 10 unique picsum seeds
-  (`slick-hero`, `slick-about`, `slick-cat-hair`, `slick-cat-beard`,
-  `slick-insta-1…6`); React reference `/root/free-react-templates/apps/slick`,
-  spec at `openspec/specs/template-slick/spec.md` with a 9-item "Next.js
-  port deltas" section; both Narosundar rows (Barber 205, Bootstrap 5 611) flipped `[x]`.
+- **Iteration:** 170
+- **Current template:** `bloom` — DONE (source "Pretty" — a pink-and-blue
+  beauty-salon landing: sticky `bg-white/90` blurred navbar ("Bloom."
+  wordmark with pink dot, 5 anchors Home / About / Experts / Work /
+  Contact, "Book Now" CTA → `#appointment`, ☾/☀ dark toggle (in-memory,
+  no persistence), hamburger → mobile menu closing on link) → gradient
+  `#home` hero (brand→white→sky wash, seed `bloom-hero`, "Skin & Beauty
+  Care" kicker, h1 "Beauty Salon" + blurb, pink "View Our Services" →
+  `#services`, sky outline "Book Now" → `#appointment`, rounded photo)
+  → white `#about` split (seed `bloom-about`, "Welcome to Bloom"
+  kicker, "Skin & Beauty Care" h2, 2 paragraphs, pink "Make an
+  Appointment") → `bg-paper` `#experts` "Our Beauty Experts" 4 member
+  cards (Mellisa Smith / Marie Mush / Ana Jacobson / Ivan Dorchsner —
+  Stylist / Fashionist / Makeup Stylist / Nail Specialist, seeds
+  `bloom-team-1…4`) → brand→sky gradient Discount band ("Limited Time"
+  badge, "Save up to 25% Off", student note, white "Book Now") → white
+  `#work` "Our Work" 3 photo tiles (Lips Makeover / Hair Style /
+  Makeup, seeds `bloom-work-1…3`, gradient captions) → `bg-paper`
+  `#pricing` "Beauty Pricing" 4 tiers (Basic $24.50 / Standard $39.50 /
+  Premium $54.50 / Platinum $89.50, feature lists, outline "Order Now")
+  → sky→brand gradient Counters band (1200 Makeup Over Done / 850
+  Happy Client / 3400 Procedures / 2100 Skin Treatments) → white
+  `#blog` "Recent From Blog" 3 cards (Skin Care for Teen Skin / Daily
+  Skincare Routine / Winter Skin Survival, seeds `bloom-blog-1…3`,
+  "BEAUTY, TIPS" + "Sept 10, 2026 · Admin" + "Read More") →
+  `bg-paper` `#appointment` "Make an Appointment" 7-field card form
+  (Name / Email / Service select / Phone / Date / Time select / Note →
+  per-field errors "Name is required." / "A valid email address is
+  required." / "Please choose a service." / "A phone number is
+  required." / "Please choose a time slot." → "Appointment requested!"
+  - "Thanks, {name}! Our team will call you back shortly…" + form
+    removed) → `bg-ink` `#contact` footer (Flower2 tile + Bloom. wordmark
+  - blurb, GitHub / X / LinkedIn `BrandIcon`, "Have A Questions?"
+    MapPin/Phone/Mail/Clock rows — 203 Fake St. Mountain View, San
+    Francisco, California, USA · +2 392 3929 210 · info@bloombeauty.com ·
+    Mon to Sun: 08:00am — 09:00pm, "Spa Center" 6 services with sky
+    bullets, "Copyright © {year} All rights reserved | Bloom" + "More
+    templates at Component Dock" credit); bloom `@theme` (brand
+    `#fa5bdd` / `#e03cc4`, sky `#78d5ef` / `#4db8d8`, ink `#212529` /
+    `#16191c`, paper `#f8f9fa`, mist `#6c757d`, `primary-50…900`) +
+    Montserrat (display) / Work Sans (body) — the twin's exact Google
+    Fonts URL — via layout `<link>`, title via `metadata`; `'use client'`
+    on exactly 2 (Navbar, Appointment), 9 server; 12 unique picsum seeds
+    (`bloom-hero`, `bloom-about`, `bloom-team-1…4`, `bloom-work-1…3`,
+    `bloom-blog-1…3`); React reference `/root/free-react-templates/apps/bloom`,
+    spec at `openspec/specs/template-bloom/spec.md` with a 9-item "Next.js
+    port deltas" section; all three Pretty rows (Barber 206, Beauty 231,
+    Business 1220) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 169):** see below
+- **Last gates (iteration 170):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Pretty → `bloom`) and implement it spec-first, porting
+  (Remake → `sienna`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 170 — `bloom` (2026-12-22), all run for real:
+
+- Claim commit `95f8c5d` (all three `Pretty` TEMPLATES.md rows — Barber
+  line 206, Beauty line 231, Business line 1220 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `bloom`) — spec first: `openspec/specs/template-bloom/spec.md`
+  — **15 requirements / 22 `#### Scenario:` blocks / 15-item checklist,
+  all checked** (Navbar incl. content + dark-toggle + mobile-menu; Hero
+  incl. content + photograph; About incl. photo; Team incl. 4 members +
+  roles + portraits; Discount incl. content; Work incl. 3 tiles + photos;
+  Pricing incl. 4 tiers; Counters incl. 4 values; Blog incl. 3 cards +
+  category + meta + Read More; Appointment incl. fields / invalid-submit
+  / valid-submit; Footer incl. content + spa services + copyright bar;
+  Page composition incl. landmarks + section order; title via
+  `metadata`; Component Dock attribution; clean provenance) plus a
+  9-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **170 passed, 0 failed**.
+- Feature commit `30a0b04` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/bloom` — sticky `bg-white/90`
+  blurred navbar ("Bloom." + pink dot, 5 anchors Home / About / Experts
+  / Work / Contact, ☾/☀ dark toggle (in-memory, no persistence),
+  hamburger → mobile menu closing on link, pink "Book Now" →
+  `#appointment`) → gradient `#home` hero (seed `bloom-hero`,
+  "Skin & Beauty Care" kicker, h1 "Beauty Salon" + blurb, pink "View
+  Our Services" → `#services`, sky outline "Book Now" → `#appointment`,
+  rounded photo) → white `#about` split (seed `bloom-about`, "Welcome to
+  Bloom" kicker, "Skin & Beauty Care" h2, 2 paragraphs, pink "Make an
+  Appointment") → `bg-paper` `#experts` "Our Beauty Experts" 4 member
+  cards (Mellisa Smith / Marie Mush / Ana Jacobson / Ivan Dorchsner with
+  roles, seeds `bloom-team-1…4`) → brand→sky gradient Discount band
+  ("Limited Time" badge, "Save up to 25% Off", student note, white "Book
+  Now") → white `#work` "Our Work" 3 photo tiles (Lips Makeover / Hair
+  Style / Makeup, seeds `bloom-work-1…3`, gradient captions) →
+  `bg-paper` `#pricing` "Beauty Pricing" 4 tiers (Basic $24.50 /
+  Standard $39.50 / Premium $54.50 / Platinum $89.50, feature lists,
+  outline "Order Now") → sky→brand gradient Counters band (1200 / 850 /
+  3400 / 2100 with labels) → white `#blog` "Recent From Blog" 3 cards
+  (seeds `bloom-blog-1…3`, "BEAUTY, TIPS" + "Sept 10, 2026 · Admin" +
+  "Read More") → `bg-paper` `#appointment` "Make an Appointment"
+  7-field card form (plain-regex e-mail check → 5 per-field errors →
+  "Appointment requested!" + "Thanks, {name}! Our team will call you
+  back shortly to confirm your visit." + form removed) → `bg-ink`
+  `#contact` footer (Flower2 tile + Bloom. wordmark + blurb, GitHub / X
+  / LinkedIn inline-SVG `BrandIcon`, "Have A Questions?" MapPin / Phone
+  / Mail / Clock rows, "Spa Center" 6 services with sky bullets,
+  "Copyright © {year} All rights reserved | Bloom" + "More templates at
+  Component Dock" credit line); bloom `@theme` (brand `#fa5bdd` /
+  `#e03cc4`, sky `#78d5ef` / `#4db8d8`, ink `#212529` / `#16191c`,
+  paper `#f8f9fa`, mist `#6c757d`, `primary-50…900`) + Montserrat
+  (display) / Work Sans (body) — the twin's exact Google Fonts URL —
+  via layout `<link>`, title via `metadata`; `'use client'` on exactly 2
+  components (Navbar, Appointment), 9 server; 12 unique picsum seeds
+  (`bloom-hero`, `bloom-about`, `bloom-team-1…4`, `bloom-work-1…3`,
+  `bloom-blog-1…3`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Montserrat + Work Sans via `<link>` tags in the layout `<head>` with
+  `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`, including the hero's
+  `#services` link which targets no section — identical to the twin);
+  `'use client'` on exactly 2 (Navbar, Appointment), 9 server (the
+  footer's `new Date().getFullYear()` runs at build time in the static
+  export); the twin's dark toggle is in-memory only (no `localStorage`)
+  → no `typeof window` guard and no pre-hydration script; `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (appointment
+  form validates with a plain regex — no zod, no server actions);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`); `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh bloom` → `==> OK: bloom passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **13 files, 30/30**, coverage **100%** (85/85 stmts, 33/33 branches,
+  41/41 funcs, 83/83 lines, "No files with missing coverage", 14 files
+  fully covered) · `next build` → `apps/bloom/out/index.html`,
+  `<title>Bloom — Beauty Salon Template</title>`, provenance grep
+  `colorlib|pretty` (case-insensitive) over `apps/bloom` (src + configs
+  - `out/`) → 0 `colorlib` matches; the single `pretty` hit is
+    Tailwind's `text-wrap: pretty` utility value inside the generated CSS
+    chunk (same as every other app's export — framework-generated, not
+    provenance), `componentdock.com` present in `out/index.html`, 12
+    unique picsum seeds in the export, `'use client'` on exactly 2 files
+    (Navbar, Appointment). One prettier fix (`page.test.tsx` wrapping)
+    after the gate → eslint + tsc + the bloom vitest+coverage run
+    re-verified green.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1914 files, 4747/4747**, coverage **100%** (11385/11385
+  stmts, 3480/3480 branches, 6106/6106 funcs, 10760/10760 lines, "No
+  files with missing coverage", 2032 files fully covered) · build
+  **170 × Compiled successfully, 170/170 `apps/*/out/index.html`, 0
+  error lines** · `npx openspec validate --specs` **170 passed, 0
+  failed** · prettier clean on README + TEMPLATES + PIPELINE + spec +
+  app.
+- Bookkeeping: README **170/2928** (395 checked lines / 170 unique /
+  118 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order matches
+  the computed multi set exactly (118/118, `Pretty` clause = Barber,
+  Beauty + Business appended after `Narosundar`), the ported-names
+  parenthetical = 170 and equals the 170 `apps/` dirs exactly,
+  Templates-ported bullet = 170 ending `apps/bloom`); all 3 Pretty rows
+  `[x]`; PIPELINE iteration 170 + this gate record; 0 `[~]` left.
+- Commits pushed: `95f8c5d` claim · `5b80cc0` spec · `30a0b04` feat:
+  port Pretty (bloom) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/bloom` ← ColorLib "Pretty" ← React ref
+  `/root/free-react-templates/apps/bloom`
+- PIPELINE top-3 backlog: 1) Remake → `sienna`, 2) The Barber → `amber`, 3) Trim → `locks`
+
+## Gate results (prior iterations)
 
 Iteration 169 — `slick` (2026-12-22), all run for real:
 
