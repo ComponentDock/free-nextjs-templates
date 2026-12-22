@@ -24,9 +24,9 @@ assets copied).
 - **Original:** ColorLib "Trim" — free hair salon website template
   (source: https://colorlib.com/wp/template/trim/).
 - **Live preview DOM analyzed:** `https://preview.colorlib.com/theme/trim/`
-  + stylesheet `css/style.css`; the TEMPLATES.md screenshot
-  (`trim-free-template.jpg`) confirms the visual design (dark hero /
-  bands, tan-gold accents, light content sections).
+  - stylesheet `css/style.css`; the TEMPLATES.md screenshot
+    (`trim-free-template.jpg`) confirms the visual design (dark hero /
+    bands, tan-gold accents, light content sections).
 - **Section order (1:1):**
   1. Header (`header-area`): script logo "Locks." + nav (Home, About,
      Services & Pricing, Gallery, Blog, Contact) + dark toggle.
@@ -42,7 +42,7 @@ assets copied).
   7. Pricing: "Plan & Pricing" + 4 dashed rows (Men's Haircut $20.00,
      Children Haircut $29.00, Beard Cut $20.00, Women's Haircut $49.91).
   8. Discount: photo band "Save up to 25% Off" / "All Services Discount"
-     + "Make an Appointment" CTA.
+     - "Make an Appointment" CTA.
   9. Team: "Our Hair Stylist" + 4 members (Tom Smith, Mark Wilson,
      Patrick Jacobson, Ivan Dorchsner) with initial avatars.
   10. Shop: "Our Shop" + 4 photo tiles (Shaves 01–04, $150, "Add to
