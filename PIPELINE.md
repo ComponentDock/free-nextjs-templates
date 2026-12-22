@@ -5,51 +5,157 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 167
-- **Current template:** `snip` — DONE (source "Hairsalone" — a light
-  barber-shop landing with hot-pink accents and navy headings: sticky
-  `bg-white/90` blurred navbar ("Snip." wordmark with pink dot,
-  6 anchors Home / About / Services / Pricing / Team / Contact, ☾/☀
-  dark toggle (in-memory, no persistence), hamburger → mobile menu
-  closing on link, rounded-full pink "Book now" → `#contact`) →
-  `#home` 2-slide photo hero (seeds `snip-hero-1/2`, navy/70, kicker
-  "Good Look Guaranteed" / "Book An Appointment", h1 "Experienced and
-  traditional stylish barber shop" / "Connect with your dream style" +
-  blurb + pink "Book An Appointment" → `#contact` / outline "About Us"
-  → `#about`, prev/next arrows with wrap-around) → `bg-paper` `#about`
-  "About Us" split (seed `snip-about`, 2 paragraphs) → `bg-lavender`
-  `#services` "Our Services" 3 icon cards (Stylish hair cut / Cut &
-  hair style / Color & hair wash — Scissors / SprayCan / Palette in
-  brand/10 circles) → `bg-paper` `#pricing` "Pricing List" white card
-  4 rows (Stylish hair cut $40 / Hair color $55 / Wedding style $70 /
-  Hair straight $45) → white `#team` "Expert Team" 2 cards (Marvin
-  Gardens / Tara Zona — Cutting Master, seeds `snip-team-1/2`, GitHub /
-  X / LinkedIn `BrandIcon` circles) → `bg-navy` `#contact` footer
-  (Scissors tile + Snip. wordmark + blurb, GitHub / X / LinkedIn
-  `BrandIcon`, Useful Links 5 anchors, Contact us MapPin/Mail/Phone —
-  78/A Green lane, Kings road, NYC-1989 / finlone@gmail.com / +10 (87)
-  728 2870, "Copyright © {year} All rights reserved | Snip" + "More
-  templates at Component Dock" credit); snip `@theme` (brand `#ff4495`
-  / `#d92d7d` / light `#ff7cb3`, navy `#140c40` / `#0a0630`, paper
-  `#f9f9ff`, lavender `#f0e9ff`, mist `#999999`, primary-50…900) +
-  Karla (body) / Rufina (display) — the twin's exact Google Fonts URL —
-  via layout `<link>`, title via `metadata`; `'use client'` on exactly
-  2 components (Navbar, Hero), 5 server; 4 unique picsum seeds
-  (`snip-hero-1/2`, `snip-about`, `snip-team-1/2`); React reference
-  `/root/free-react-templates/apps/snip`, spec at
-  `openspec/specs/template-snip/spec.md` with a 9-item "Next.js port
-  deltas" section; the single Hairsalone row (Barber) flipped `[x]`.
+- **Iteration:** 168
+- **Current template:** `stylely` — DONE (source "Hipstyle" — a light
+  barber-shop landing with red accents: sticky `bg-white/90` blurred
+  navbar ("Stylely." wordmark with red dot, 6 anchors Home / About /
+  Services / Pricing / Team / Contact, ☾/☀ dark toggle (in-memory, no
+  persistence), hamburger → mobile menu closing on link, rounded "Book
+  Now" → `#appointment`) → `#home` coral-red hero ("Feel Like Home"
+  kicker, h1 "Good Look Guaranteed" + blurb, white "Book Now" →
+  `#appointment` / outline "Contact Us" → `#contact`, photo seed
+  `stylely-hero` with `rounded-tl-[10rem]`) → `bg-paper` `#about`
+  split (seed `stylely-about`, kicker "About Us", h2 "Connect with your
+  dream style", 2 paragraphs, "Read More" → `#services`) →
+  `bg-lavender` `#services` "Service Expectation" 3 icon cards (Stylish
+  Hair Cut / Wedding Hair / Color & Hair Wash — Scissors / Gem /
+  Palette in brand/10 circles, "Read More" → `#appointment`) → white
+  `#offers` "What We Offer" 4 photo cards (Best Equipment / Best Price /
+  Fitness Equipment / Fitness Training, seeds `stylely-offer-1…4`) →
+  `bg-paper` `#pricing` "Pricing Plan" 8 rows all $10.00 (Hair Cut /
+  Hair Color / Hair Straight / Shampoo / Hair Wash / Hair Shave /
+  Men's Facial / Wedding Style) → `bg-lavender` `#testimonials` "What
+  Clients Say" slider (Mosan Cameron — Executive of FedEx / Evelyn Hart
+  — Regular Client, prev/next with wrap-around) → white `#team` "Meet
+  Our Artist" 3 cards (Adam Billiard / Fred Macyard / Justin Stuard,
+  seeds `stylely-team-1…3`, GitHub / X / LinkedIn `BrandIcon`) →
+  `bg-paper` `#appointment` "Make an Appointment" card form (Name /
+  Email / Select service / Phone / Date / Select time / Your Note —
+  plain-regex e-mail check → 5 `role="alert"` errors → "Appointment
+  requested!" + "Thanks, {name}! …" + form removed) → `bg-paper`
+  `#blog` "Latest Style News" 3 cards (seeds `stylely-blog-1…3`,
+  "ART, ILLUSTRATION" + "Read More") → `bg-ink` `#contact` footer
+  (Scissors tile + Stylely. wordmark + About Us blurb, GitHub / X /
+  LinkedIn `BrandIcon`, Contact us MapPin/Phone/Mail — Los angeles,
+  United States · 659, Rocky beach bullevard, santa monica, USA · +44
+  6532 986 652 · Mon to Fri 9am to 6 pm, Newsletter form → `role="alert"`
+  "A valid email address is required." / valid → "Thanks for
+  subscribing!" + form removed, "Copyright © {year} All rights reserved
+  | Stylely" + "More templates at Component Dock" credit); stylely
+  `@theme` (brand `#f81c1c` / `#d91414` / light `#f44a40`, ink
+  `#30383b` / `#242b2e`, paper `#f9f9ff`, lavender `#f0e9ff`, mist
+  `#999999`, `primary-50…900`) + Rufina (display) / Roboto (body) —
+  the twin's exact Google Fonts URL — via layout `<link>`, title via
+  `metadata`; `'use client'` on exactly 4 components (Navbar,
+  Testimonials, Appointment, Footer), 7 server; 12 unique picsum seeds
+  (`stylely-hero`, `stylely-about`, `stylely-offer-1…4`,
+  `stylely-team-1…3`, `stylely-blog-1…3`); React reference
+  `/root/free-react-templates/apps/stylely`, spec at
+  `openspec/specs/template-stylely/spec.md` with a 9-item "Next.js port
+  deltas" section; all 4 Hipstyle rows (Barber, Bootstrap, Business,
+  Portfolio) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 167):** see below
+- **Last gates (iteration 168):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hipstyle → `stylely`) and implement it spec-first, porting
+  (Narosundar → `slick`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 168 — `stylely` (2026-12-22), all run for real:
+
+- Claim commit `58fa4b3` (all four `Hipstyle` TEMPLATES.md rows — Barber
+  line 204, Bootstrap line 416, Business line 1111, Portfolio line 2604 —
+  flipped `[~]` early, all four flipped `[x]` at bookkeeping) — spec
+  first: `openspec/specs/template-stylely/spec.md` — **15 requirements /
+  21 `#### Scenario:` blocks / 15-item checklist, all checked** (Navbar
+  incl. content + Book Now CTA + dark-toggle + mobile-menu; Hero incl.
+  content + photograph; About incl. photo; Services incl. 3 cards;
+  Offers incl. 4 photo cards; Pricing incl. 8 rows; Testimonials incl.
+  content + slider navigation with wrap; Artists team incl. 3 members +
+  socials; Appointment incl. fields / invalid-submit / valid-submit;
+  Blog incl. cards; Footer incl. content + copyright bar; Page
+  composition incl. landmarks + section order; title via `metadata`;
+  Component Dock attribution; clean provenance) plus a 9-item "Next.js
+  port deltas" section; `npx openspec validate --specs` **168 passed,
+  0 failed**.
+- Feature commit `8e4c162` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/stylely` — sticky `bg-white/90`
+  blurred navbar ("Stylely." + red dot, 6 anchors, ☾/☀ toggle
+  (in-memory, no persistence), hamburger → mobile menu closing on link,
+  "Book Now" → `#appointment`) → `#home` coral-red hero (seed
+  `stylely-hero`, "Feel Like Home" kicker, h1 "Good Look Guaranteed" +
+  blurb, white "Book Now" / outline "Contact Us", photo
+  `rounded-tl-[10rem]`) → `bg-paper` `#about` split → `bg-lavender`
+  `#services` 3 icon cards → white `#offers` 4 photo cards →
+  `bg-paper` `#pricing` 8 × $10.00 rows → `bg-lavender`
+  `#testimonials` prev/next slider → white `#team` 3 cards →
+  `bg-paper` `#appointment` 7-field form with per-field validation →
+  `bg-paper` `#blog` 3 news cards → `bg-ink` `#contact` footer
+  (About Us + socials + Contact us rows + Newsletter validation /
+  confirmation + copyright + Component Dock credit); stylely `@theme`
+  (brand `#f81c1c` scale, ink `#30383b`, paper `#f9f9ff`, lavender
+  `#f0e9ff`, mist `#999999`, primary-50…900) + Rufina / Roboto — the
+  twin's exact Google Fonts URL — via layout `<link>` with
+  `display=swap`, title via `metadata`; `'use client'` on exactly 4
+  (Navbar, Testimonials, Appointment, Footer), 7 server; 12 unique
+  picsum seeds.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Rufina + Roboto via `<link>` tags in the layout `<head>` with
+  `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 4 (Navbar, Testimonials, Appointment, Footer), 7 server; the
+  twin's dark toggle is in-memory only (no `localStorage`) → no
+  `typeof window` guard and no pre-hydration script; `index.css` →
+  `globals.css` with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (no zod —
+  both forms validate with a plain regex); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`);
+  `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh stylely` → `==> OK: stylely
+passed the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **13 files, 36/36**, coverage **100%** (107/107 stmts, 39/39
+  branches, 46/46 funcs, 102/102 lines, "No files with missing
+  coverage", 14 files fully covered) · `next build` →
+  `apps/stylely/out/index.html`, `<title>Stylely — Barber Shop
+Template</title>`, provenance grep `colorlib|hipstyle`
+  (case-insensitive) over `apps/stylely` (src + configs + `out/`) → 0
+  matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, 12 unique picsum seeds in the export, `'use client'`
+  on exactly 4 files (Navbar, Testimonials, Appointment, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1890 files, 4696/4696**, coverage **100%** (11256/11256
+  stmts, 3438/3438 branches, 6036/6036 funcs, 10635/10635 lines) ·
+  build **168 × Compiled successfully, 168/168
+  `apps/*/out/index.html`, 0 error lines** · `npx openspec validate
+--specs` **168 passed, 0 failed** · prettier: one fix
+  (`page.test.tsx` wrapping) after the gate, then eslint + tsc + the
+  stylely vitest+coverage run re-verified green and prettier clean on
+  README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **168/2928** (390 checked lines / 168 unique /
+  116 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order matches
+  the computed multi set exactly (116/116, `Hipstyle` clause = Barber,
+  Bootstrap, Business + Portfolio appended after `Hairsal`), the
+  ported-names parenthetical = 168 and equals the 168 `apps/` dirs
+  exactly, Templates-ported bullet = 168 ending `apps/stylely`);
+  all 4 Hipstyle rows `[x]`; PIPELINE iteration 168 + this gate record;
+  0 `[~]` left.
+- Commits pushed: `58fa4b3` claim · `e57e751` spec · `8e4c162` feat: port
+  Hipstyle (stylely) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/stylely` ← ColorLib "Hipstyle" ← React ref
+  `/root/free-react-templates/apps/stylely`
+- PIPELINE top-3 backlog: 1) Narosundar → `slick`, 2) Pretty →
+  `bloom`, 3) Remake → `sienna`
+
+## Gate results (prior iterations)
 
 Iteration 167 — `snip` (2026-12-22), all run for real:
 
@@ -136,8 +242,6 @@ Template</title>`, provenance grep `colorlib|hairsal`
   `/root/free-react-templates/apps/snip`
 - PIPELINE top-3 backlog: 1) Hipstyle → `stylely`, 2) Narosundar →
   `slick`, 3) Pretty → `bloom`
-
-## Gate results (prior iterations)
 
 Iteration 166 — `tressly` (2026-12-22), all run for real:
 

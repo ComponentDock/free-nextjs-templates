@@ -22,9 +22,7 @@ describe('Page', () => {
     expect(within(main).getByRole('heading', { name: 'Pricing Plan' })).toBeInTheDocument()
     expect(within(main).getByRole('heading', { name: 'What Clients Say' })).toBeInTheDocument()
     expect(within(main).getByRole('heading', { name: 'Meet Our Artist' })).toBeInTheDocument()
-    expect(
-      within(main).getByRole('heading', { name: 'Make an Appointment' }),
-    ).toBeInTheDocument()
+    expect(within(main).getByRole('heading', { name: 'Make an Appointment' })).toBeInTheDocument()
     expect(within(main).getByRole('heading', { name: 'Latest Style News' })).toBeInTheDocument()
 
     const contentinfo = screen.getByRole('contentinfo')
