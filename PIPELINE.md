@@ -5,63 +5,167 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 173
-- **Current template:** `locks` — DONE (source "Trim" — a hair-salon
-  landing with tan/gold accents on near-black bands: sticky `bg-ink/90`
-  navbar ("Locks." script wordmark + tan dot, 6 anchors Home / About /
-  Services & Pricing / Gallery / Blog / Contact, ☾/☀ dark toggle
-  flipping `.dark` on `document.documentElement`, hamburger → mobile
-  menu closing on link) → `bg-ink` `#home` photo hero (seed
-  `locks-hero`, "Premium Hair Salon" kicker, h1 "We will make you
-  stylish", tan pill "Book an Appointment" → `#contact`, white-outline
-  Play circle) → `-mt-16` info bar (ink strip: Phone 000 (123) 456
-  7890 / Address 198 West 21th Street, Suite 721 New York NY 10016 /
-  Hours Open Monday-Friday 8:00am - 9:00pm + tan X / Facebook /
-  Instagram social block) → white `#about` "Welcome to Locks A Hair
-  Salon" (Gem icon, Little Blind Text blurb) → white `#services` "Our
-  Services" 4 icon cards (Haircuts & Styling / Beard Treatment /
-  Coloring Services / Beard Waxing) → `bg-ink` "What We Do" 4 cards
-  (Hair Style / Trimming / Traditional Haircuts Mens / Hair Style for
-  Womens) → `bg-paper` `#pricing` "Plan & Pricing" 4 dashed rows
-  (Men's Haircut $20.00 / Children Haircut $29.00 / Beard Cut $20.00 /
-  Women's Haircut $49.91, Cookie-font prices) → `bg-ink` discount band
-  (seed `locks-discount`, "Save up to 25% Off" h2 + "All Services
-  Discount" + tan "Make an Appointment" → `#contact`) → white `#team`
-  "Our Hair Stylist" 4 initial-avatar cards (Tom Smith — Hair
-  Specialist / Mark Wilson — Beard Specialist / Patrick Jacobson — Hair
-  Stylist / Ivan Dorchsner — Barber) → `bg-ink` "Our Shop" 4 tiles
-  (Shaves 01–04, $150, "Add to cart" → `#contact`, seeds
-  `locks-shop-1…4`) → white `#gallery` "Our Gallery" 6 tiles
-  (`locks-gallery-1…6`) → `bg-ink` stats band (seed `locks-counter`:
-  705 Creative Makeup / 1000 Number of Awards / 3000 Happy Clients /
-  900 Piercing Done, Cookie-font figures) → white `#blog` "Recent from
-  blog" 3 cards (seeds `locks-blog-1…3`, "Men's hairstyle for all face
-  shapes", meta "Sept 10, 2018 · Admin · 3") → `bg-ink` `#contact`
-  footer (Locks. wordmark + About Us blurb, GitHub / X / LinkedIn
-  inline-SVG `BrandIcon`, Recent Blog 2 links, Services 5 links, Have
-  a Questions? MapPin/Phone/Mail rows, "© {year} Locks Hair Salon. All
-  rights reserved." + "More templates at Component Dock" credit);
-  locks `@theme` (brand `#ce9c6b` / `#b07d46`, brown `#785028`, ink
-  `#101010` / `#000000`, paper `#f8f9fa`, mist `#999999`,
-  `primary-50…900`) + Cookie / Poppins — the twin's exact Google Fonts
-  URL — via layout `<link>`, title via `metadata`; `'use client'` on
-  exactly 1 (Navbar), 13 server; 16 unique picsum seeds (`locks-hero`,
-  `locks-discount`, `locks-shop-1…4`, `locks-gallery-1…6`,
-  `locks-counter`, `locks-blog-1…3`); React reference
-  `/root/free-react-templates/apps/locks`, spec at
-  `openspec/specs/template-locks/spec.md` with a 9-item "Next.js port
-  deltas" section; the Trim row (Barber 209) flipped `[x]`.
+- **Iteration:** 174
+- **Current template:** `vitalis` — DONE (source "Aesthetic" — a
+  medical & cosmetic-surgery landing: teal `#13a2b7` accents on
+  near-black `#111111` bands — sticky navbar ("Vitalis." wordmark +
+  teal dot, 6 anchors Home / About / Services / Doctors / Blog /
+  Contact, teal "Appointment" → `#contact`, ☾/☀ dark toggle on
+  `document.documentElement`, hamburger → mobile menu closing on link)
+  → `#home` photo hero (seed `vitalis-hero`, "Medical & Cosmetic
+  Surgery" kicker, h1 "Take the world's best quality Treatment",
+  outline "Contact us" → `#contact`) → `bg-paper` `#about` Consultation
+  split ("Welcome to Vitalis" kicker, "Consultation" h2, "Find Best
+  Doctors With <span>VITALIS</span>", 30-years blurb, teal Play
+  circle, white card form: Name / Phone / Email / Service select
+  (Body procedures, Facial Procedures, Breast procedures, Skin care &
+  Beauty) → `role="status"` "Thank you!" + request-received copy) →
+  white "Why choose us" / "Offer for you" 4 icon cards (Advanced
+  equipment / Qualified doctors / Certified services / Emergency care)
+  → `bg-ink` `#services` photo band (seed `vitalis-band`) "Our
+  services" / "Offer for you" 4 procedure photo cards (Body procedures
+  / Facial Procedures / Breast procedures / Skin care & Beauty, seeds
+  `vitalis-body` / `vitalis-facial` / `vitalis-breast` /
+  `vitalis-skin`) → `bg-paper` `#doctors` "Our Team" / "Our Expert
+  Doctors" 3 cards (Caroline Grant, Dr. Maria Angel, Nathan Mullins —
+  Plastic surgeon, seeds `vitalis-doc1…3`) → white `#blog` "From the
+  blog" / "Skin care tips" 3 posts (seeds `vitalis-post1…3`, John Doe,
+  Dec 06, 2030) + outline "View all news" → `bg-ink` `#contact` footer
+  (Vitalis. wordmark + Subscribe newsletter form → "Thank you for
+  subscribing!", Company 5 links, Quick links 5 (Facial Fillers … Fat
+  Reduction), Contact Us rows Los Angeles Gournadi, 1230 Bariasl /
+  1-677-124-44227 / Support@gmail.com, GitHub / X / LinkedIn inline-SVG
+  `BrandIcon`, "© {year} Vitalis Clinic. All rights reserved." +
+  "More templates at Component Dock" credit); vitalis `@theme` (brand
+  `#13a2b7` / `#0d7f91`, brown `#785028`, ink `#111111` / `#000000`,
+  paper `#f8f9fa`, mist `#666666`, `primary-50…900`) + Poppins — the
+  twin's exact Google Fonts URL — via layout `<link>`, title via
+  `metadata`; `'use client'` on exactly 3 (Navbar, Consultation,
+  Footer), 5 server; 12 unique picsum seeds (`vitalis-hero`,
+  `vitalis-band`, `vitalis-body/facial/breast/skin`, `vitalis-doc1…3`,
+  `vitalis-post1…3`); React reference
+  `/root/free-react-templates/apps/vitalis`, spec at
+  `openspec/specs/template-vitalis/spec.md` with a 9-item "Next.js port
+  deltas" section; both Aesthetic rows (Beauty line 213, Medical line 2311) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 173):** see below
+- **Last gates (iteration 174):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Aesthetic → `vitalis`) and implement it spec-first, porting
+  (Akame → `gilded`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 174 — `vitalis` (2026-12-22), all run for real:
+
+- Claim commit `b694961` (both `Aesthetic` TEMPLATES.md rows — Beauty
+  line 213, Medical line 2311 — flipped `[~]` early, both flipped `[x]`
+  at bookkeeping — the React pipeline maps both rows to `vitalis`) —
+  spec first: `openspec/specs/template-vitalis/spec.md` — **12
+  requirements / 20 `#### Scenario:` blocks / 14-item checklist, all
+  checked** (Navbar incl. content + dark-toggle + mobile-menu; Hero
+  incl. content + photograph; Consultation incl. content + play button
+  - 4-field form + successful submit; Choose us incl. 4 cards; Services
+    incl. 4 cards + seeded photos + band photo; Team incl. 3 doctors +
+    roles + portraits; Blog incl. 3 posts + meta + view-all; Footer incl.
+    content + newsletter submit + copyright bar; Page composition incl.
+    landmarks + section order; title via `metadata`; Component Dock
+    attribution; clean provenance) plus a 9-item "Next.js port deltas"
+    section; `npx openspec validate --specs` **174 passed, 0 failed**.
+- Feature commit `37d2059` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/vitalis` — sticky `bg-ink/90`
+  navbar ("Vitalis." wordmark + teal dot, 6 anchors Home / About /
+  Services / Doctors / Blog / Contact, teal "Appointment" → `#contact`,
+  ☾/☀ dark toggle flipping `.dark` on `document.documentElement`,
+  hamburger → mobile menu closing on link) → `#home` photo hero (seed
+  `vitalis-hero`, opacity-50, "Medical & Cosmetic Surgery" kicker, h1
+  "Take the world's best quality Treatment", outline "Contact us" →
+  `#contact`) → `bg-paper` `#about` Consultation split ("Welcome to
+  Vitalis" kicker, "Consultation" h2, "Find Best Doctors With VITALIS",
+  30-years blurb, teal Play circle + "Watch how we work" caption,
+  white card `aria-label="Appointment form"`: Name / Phone / Email /
+  Service select with Calendar icon → submit → `role="status"` "Thank
+  you!" + request-received copy, form removed) → white "Why choose us"
+  / "Offer for you" 4 icon cards (Advanced equipment — Stethoscope,
+  Qualified doctors — Award, Certified services — ShieldCheck,
+  Emergency care — HeartPulse) → `bg-ink` `#services` photo band (seed
+  `vitalis-band`, opacity-20) "Our services" / "Offer for you" 4
+  procedure photo cards (Body procedures / Facial Procedures / Breast
+  procedures / Skin care & Beauty, seeds `vitalis-body/facial/breast/
+skin`, hover scale + brand hover) → `bg-paper` `#doctors` "Our Team"
+  / "Our Expert Doctors" 3 cards (Caroline Grant, Dr. Maria Angel,
+  Nathan Mullins — Plastic surgeon, seeds `vitalis-doc1…3`) → white
+  `#blog` "From the blog" / "Skin care tips" 3 cards (seeds
+  `vitalis-post1…3`, John Doe · Dec 06, 2030 with User/CalendarDays
+  meta, outline "View all news" → `#blog`) → `bg-ink` `#contact`
+  footer (Vitalis. wordmark, Subscribe blurb + newsletter form →
+  `role="status"` "Thank you for subscribing!", Company 5 links (About
+  Us / Departments / Find a Doctor / FAQ / News), Quick links 5
+  (Facial Fillers / Breast Surgery / Body Lifts / Face & Neck / Fat
+  Reduction), Contact Us MapPin/Phone/Mail rows — Los Angeles Gournadi,
+  1230 Bariasl / 1-677-124-44227 / Support@gmail.com — GitHub / X /
+  LinkedIn inline-SVG `BrandIcon`, "© {year} Vitalis Clinic. All rights
+  reserved." + "More templates at Component Dock" credit line); vitalis
+  `@theme` (brand `#13a2b7` / `#0d7f91`, brown `#785028`, ink
+  `#111111` / `#000000`, paper `#f8f9fa`, mist `#666666`,
+  `primary-50…900`) + Poppins — the twin's exact Google Fonts URL —
+  via layout `<link>` with `display=swap`, title via `metadata`; `'use
+client'` on exactly 3 (Navbar, Consultation, Footer), 5 server; 12
+  unique picsum seeds.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`); the
+  twin's `<meta name="description">` copy → `metadata.description`;
+  Poppins via `<link>` tags in the layout `<head>` with `display=swap`;
+  all navigation is same-page anchors so no `next/navigation`/
+  `next/link` (plain `<a>`); `'use client'` on exactly 3 (Navbar,
+  Consultation, Footer), 5 server; the twin's dark toggle mutates
+  `document.documentElement.classList` from a `useEffect` → identical
+  client behaviour, no `localStorage`, no pre-hydration script;
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines; ui
+  package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`), component tests
+  ported 1:1; `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh vitalis` → `==> OK: vitalis
+passed the per-app gate` (green after one tsc fix — unused imports in
+  `layout.test.tsx` — and one prettier reflow of `page.test.tsx`, then
+  re-verified green): tsc 0 · eslint 0 · vitest **10 files, 19/19**,
+  coverage **100%** (52/52 stmts, 13/13 branches, 30/30 funcs, 50/50
+  lines, "No files with missing coverage", 11 files fully covered) ·
+  `next build` → `apps/vitalis/out/index.html`, `<title>Vitalis —
+Medical &amp; Cosmetic Surgery Template</title>`, provenance grep
+  `colorlib` (case-insensitive) over `apps/vitalis` src + configs → 0
+  matches, whole-word source-name grep → 0 matches, no bad filenames,
+  `componentdock.com` present in `out/index.html`, 12 unique picsum
+  seeds in the export, Poppins stylesheet in the export, `'use client'`
+  on exactly 3 files (Navbar, Consultation, Footer).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1964 files, 4839/4839**, coverage **100%** (11615/11615
+  stmts, 3540/3540 branches, 6239/6239 funcs, 10982/10982 lines, "No
+  files with missing coverage", 2086 files fully covered, 1 empty file
+  skipped) · build **174 × Compiled successfully, 0 error lines**, 173
+  → **174** × `apps/*/out/index.html` · `npx openspec validate --specs`
+  **174 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Bookkeeping: README **174/2928** (404 checked lines / 174 unique /
+  121 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order
+  matches the computed checked-multi set exactly (121/121, `Aesthetic`
+  clause = Beauty + Medical appended after `The Barber`), the
+  ported-names parenthetical = 174 and equals the 174 `apps/` dirs
+  exactly, Templates-ported bullet = 174 ending `apps/vitalis`
+  (iteration 174)); both Aesthetic rows `[x]`; PIPELINE iteration 174
+  - this gate record; 0 `[~]` left.
+- Commits pushed: `b694961` claim · `71493d7` spec · `37d2059` feat:
+  port Aesthetic (vitalis) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/vitalis` ← ColorLib "Aesthetic" ← React ref
+  `/root/free-react-templates/apps/vitalis`
+- PIPELINE top-3 backlog: 1) Akame → `gilded`, 2) Camille → `peony`, 3) Divisima → `modish`
 
 Iteration 173 — `locks` (2026-12-22), all run for real:
 
