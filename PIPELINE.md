@@ -5,51 +5,162 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 164
-- **Current template:** `rouge` — DONE (source "Diva" — a dark,
-  photo-driven beauty-salon landing with hot-pink accents: transparent
-  navbar over the hero (`Rouge` uppercase wordmark, 4 anchors Home /
-  About / Services / Contact, ☾/☀ dark toggle, hamburger → mobile menu
-  closing on link) → `#home` full-screen photo hero (seed `rouge-hero`,
-  black/55, h1 "Be bold. / Be beautiful." + blurb + solid hot-pink "Make
-  an appointment" + outline "Our Services" buttons) → `bg-ink` `#about`
-  "Why Choose Us?" split (lead paragraph + 2×2 stat grid: +3500 Happy
-  Clients / 12 New Locations / +175 Great Employees / 56K Instagram
-  Followers) → `bg-gray-950` `#services` "Our Services" 6 icon cards
-  (Hair Dressing / Zen Massage / Manicure & Pedicure / Make Up / Tanning
-  Bed / Spa Treatments — Scissors / Flower2 / Sparkles / Brush / Gem /
-  Waves in rouge-600 circles) → `bg-ink` "Client Testimonials"
-  blockquote + "Maria Parker" with seeded circular avatar
-  (`rouge-reviewer`, rouge-400 ring) → `bg-gray-950` brands strip
-  (BELLA / VELOUR / LUMIÈRE / CHIC / AURA text marks) → `bg-ink`
-  `#contact` footer (Rouge. wordmark + rouge dot + blurb, MapPin/Phone/
-  Mail contact rows, Our Services 3 links → `#services`, Contact hours
-  - "Bookings by appointment", appointment form: 4 fields with
-    regex e-mail validation → `role="alert"` error / valid → `role="status"`
-    "Thanks! Your appointment request has been received." + cleared
-    fields, copyright "Copyright © {year} All rights reserved | Rouge" +
-    GitHub / X / LinkedIn inline-SVG `BrandIcon`, "More templates at
-    Component Dock" credit line); rouge `@theme` (rouge-50…900 hot pink
-    `#e22b63` / `#c11c4f` / `#f36d99`, primary-50…900, ink `#1e1e1e`) +
-    Jost (display) / Montserrat (body) — the twin's exact Google Fonts URL
-    — via layout `<link>`, title via `metadata`; `'use client'` on exactly
-    2 components (Navbar, Footer), 6 server; 2 unique picsum seeds
-    (`rouge-hero`, `rouge-reviewer`); React reference
-    `/root/free-react-templates/apps/rouge`, spec at
-    `openspec/specs/template-rouge/spec.md` with an 8-item "Next.js port
-    deltas" section; all 4 Diva rows (Barber 200, Beauty 218, Business
-    1040, Health Fitness 1919) flipped `[x]`.
+- **Iteration:** 165
+- **Current template:** `mane` — DONE (source "Haircare" — a light,
+  photo-driven hair-salon landing with tan/gold accents and a plum
+  footer: sticky blurred navbar (`Mane.` wordmark, 6 anchors Home /
+  Services / Team / Gallery / Pricing / Contact, "Book now" →
+  `#booking`, ☾/☀ dark toggle, hamburger → mobile menu closing on
+  link) → `#home` full-screen photo hero (seed `mane-hero`, black/60,
+  eyebrow "Welcome to our Salon", h1 "We are professional care for
+  your hair" + blurb + solid "For Men" / outline "For Women" buttons →
+  `#booking`) → `bg-paper` `#services` "Services Menu" 4 photo cards
+  (Haircut & Styling / Beard / Makeup / Body Treatment, seeds
+  `mane-service-1…4`, "Read more" → `#booking`) → `bg-paper`
+  `#booking` "Make an Appointment" split (intro paragraph + "Call Us:
+  012-3456-7890" + card form Name/Email/Phone: empty submit → three
+  `role="alert"` errors, valid → "Appointment requested!" + "Thanks,
+  {name}! Our team will call you back shortly to confirm your visit.")
+  → white `#team` "Makeup Artist" 5 cards (Danica Lewis / Nicole
+  Simon / Cloe Meyer / Rachel Clinton / Dave Buff, gradient initials +
+  roles) → white `#gallery` "Our gallery" 8 tiles
+  (`mane-gallery-1…8`, descriptive alts) → `bg-paper` `#pricing`
+  "Our Prices" 4 tiers ($50.00 / $34.50 / $54.50 / $89.50,
+  "/ session", "Get Offer" → `#booking`; Makeup featured `bg-plum`)
+  → photo `#testimonial` band (seed `mane-testimonial`, plum/90,
+  "Happy Customer" + 5 stars `aria-label="5 out of 5 stars"` +
+  blockquote → "JONT NICOLIN KOOK") → `bg-plum` `#contact` footer
+  (Scissors tile + Mane. wordmark + blurb, Information 3 links, Links
+  5 anchors, Have a Questions? address / phone / info@mane.example,
+  GitHub / X / LinkedIn inline-SVG `BrandIcon`, "Copyright © {year}
+  All rights reserved | Mane" + "More templates at Component Dock"
+  credit line); mane `@theme` (brand `#bf925b` / `#a3773f` / light
+  `#d4b183`, plum `#563b4c` / `#3d2b37`, paper `#f8f9fa`, ink
+  `#1a1a1a`, mist `#999999`, `primary-50…900`) + Barlow Condensed
+  (display) / Poppins (body) — the twin's exact Google Fonts URL —
+  via layout `<link>`, title via `metadata`; `'use client'` on
+  exactly 2 components (Navbar, Booking), 8 server; 14 unique picsum
+  seeds (`mane-hero`, `mane-service-1…4`, `mane-gallery-1…8`,
+  `mane-testimonial`); React reference
+  `/root/free-react-templates/apps/mane`, spec at
+  `openspec/specs/template-mane/spec.md` with an 8-item "Next.js port
+  deltas" section; all 3 Haircare rows (Barber 201, Beauty 222,
+  Business 1101) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 164):** see below
+- **Last gates (iteration 165):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Haircare → `mane`) and implement it spec-first, porting
+  (Hairsal → `tressly`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+## Gate results
+
+Iteration 165 — `mane` (2026-12-22), all run for real:
+
+- Claim commit `6e640cf` (all three `Haircare` TEMPLATES.md rows —
+  Barber line 201, Beauty line 222, Business line 1101 — flipped
+  `[~]` early; all three flipped `[x]` at bookkeeping — the React
+  pipeline maps every row to `mane`) — spec first:
+  `openspec/specs/template-mane/spec.md` — **13 requirements / 21
+  `#### Scenario:` blocks / 14-item checklist, all checked** (Navbar
+  incl. content + Book now CTA + dark-toggle + mobile-menu; Hero incl.
+  content + photo; Services incl. 4 photo cards; Booking incl. form /
+  invalid-submit / valid-submit; Team incl. 5 members; Gallery incl.
+  8 tiles; Pricing incl. 4 tiers + featured card; Testimonials incl.
+  content + five-star rating; Footer incl. content + socials /
+  copyright; Page composition incl. landmarks + section order;
+  Document title via `metadata`; Component Dock attribution; clean
+  provenance) plus an 8-item "Next.js port deltas" section;
+  `npx openspec validate --specs` **165 passed, 0 failed**.
+- Feature commit `159b9ce` (app + `package-lock.json`):
+  section-for-section from the React twin `apps/mane` — sticky
+  `bg-white/90` blurred navbar (`Mane.` wordmark + tan dot, 6 anchors
+  Home / Services / Team / Gallery / Pricing / Contact, rounded-full
+  "Book now" → `#booking`, ☾/☀ dark toggle, hamburger → mobile nav
+  closing on link) → `#home` full-screen photo hero (seed `mane-hero`,
+  black/60, eyebrow "Welcome to our Salon", h1 "We are professional
+  care for your hair" + blurb + solid tan "For Men" / outline "For
+  Women" → `#booking`) → `bg-paper` `#services` "Services Menu" 4
+  photo cards (Haircut & Styling / Beard / Makeup / Body Treatment,
+  seeds `mane-service-1…4`, "Read more" → `#booking`) → `bg-paper`
+  `#booking` "Make an Appointment" split (intro + Phone "Call Us:
+  012-3456-7890" + card form: Name / Email / Phone with plain-regex
+  e-mail check → `role="alert"` "Name is required." / "A valid email
+  address is required." / "A phone number is required." → "Appointment
+  requested!" + "Thanks, {name}! Our team will call you back shortly
+  to confirm your visit." + form removed) → white `#team` "Makeup
+  Artist" 5 cards (Danica Lewis / Nicole Simon / Cloe Meyer / Rachel
+  Clinton / Dave Buff, gradient initials + roles) → white `#gallery`
+  "Our gallery" 8 tiles (`mane-gallery-1…8`, hover scale) →
+  `bg-paper` `#pricing` "Our Prices" 4 tiers (Hair Style $50.00 /
+  Manicure Pedicure $34.50 / Makeup $54.50 featured `bg-plum` /
+  Body Treatment $89.50, "/ session" + check-mark features + "Get
+  Offer" → `#booking`) → photo `#testimonial` band (seed
+  `mane-testimonial`, plum/90, "Happy Customer" + 5 stars
+  `aria-label="5 out of 5 stars"` + blockquote → "JONT NICOLIN KOOK")
+  → `bg-plum` `#contact` footer (Scissors tile + Mane. wordmark +
+  blurb, Information FAQs / Privacy / Terms Condition, Links 5
+  anchors, Have a Questions? 203 Fake St. Mountain View… / +2 392
+  3929 210 / info@mane.example, GitHub / X / LinkedIn inline-SVG
+  `BrandIcon`, "Copyright © {year} All rights reserved | Mane" +
+  "More templates at Component Dock" credit line); mane `@theme`
+  (brand `#bf925b` / `#a3773f` / light `#d4b183`, plum `#563b4c` /
+  `#3d2b37`, paper `#f8f9fa`, ink `#1a1a1a`, mist `#999999`,
+  `primary-50…900`) + Barlow Condensed / Poppins via the twin's exact
+  Google Fonts URL in the layout `<head>` with `display=swap`, title
+  via `metadata`; `'use client'` on exactly 2 components (Navbar,
+  Booking), 8 server; 14 unique picsum seeds.
+- Documented deltas (8): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Barlow Condensed + Poppins via `<link>` tags in the layout `<head>`
+  with `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 2 (Navbar, Booking), 8 server; `index.css` → `globals.css`
+  with the Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (no zod —
+  the twin's form validates with a plain regex); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via
+  `metadata`); `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh mane` → `==> OK: mane passed
+the per-app gate` (green on run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **11 files, 33/33**, coverage **100%** (68/68 stmts, 27/27
+  branches, 34/34 funcs, 66/66 lines, "No files with missing
+  coverage", 12 files fully covered) · `next build` →
+  `apps/mane/out/index.html`, `<title>Mane — Hair Salon
+Template</title>`, provenance grep `colorlib|haircare`
+  (case-insensitive) over `apps/mane` (src + configs + `out/`) → 0
+  matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, 14 unique picsum seeds, `'use client'` on exactly
+  2 files (Navbar, Booking).
+- Full repo `npm run gate` → **GATE_EXIT=0** (02:24–03:18): tsc 0 ·
+  eslint 0 · vitest coverage **11036/11036 stmts, 3367/3367
+  branches, 5928/5928 funcs, 10429/10429 lines = 100%**, 1972 files
+  fully covered, 0 missing · **1859 files, 4616/4616** tests passed ·
+  build **165/165 `apps/*/out/index.html`, 165 × Compiled
+  successfully, 0 error lines** · `npx openspec validate --specs`
+  **165 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  spec + app.
+- Bookkeeping: README **165/2928** (382 checked lines / 165 unique /
+  114 multi-category names — verified programmatically against
+  TEMPLATES.md: counts match, the clause name set + order matches the
+  computed multi set exactly (`Haircare` clause = Barber, Beauty +
+  Business appended after `Diva`), the ported-names parenthetical =
+  165 and equals the 165 `apps/` dirs exactly, Templates-ported
+  bullet = 165 ending `apps/mane`); all 3 Haircare rows `[x]`;
+  PIPELINE iteration 165 + this gate record; 0 `[~]` left.
+- Commits pushed: `6e640cf` claim · `8fcaf21` spec · `159b9ce` feat:
+  port Haircare (mane) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/mane` ← ColorLib "Haircare" ← React ref
+  `/root/free-react-templates/apps/mane`
+- PIPELINE top-3 backlog: 1) Hairsal → `tressly`, 2) Hairsalone →
+  `snip`, 3) Hipstyle → `stylely`
 
 Iteration 164 — `rouge` (2026-12-22), all run for real:
 
