@@ -5,66 +5,149 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 168
-- **Current template:** `stylely` — DONE (source "Hipstyle" — a light
-  barber-shop landing with red accents: sticky `bg-white/90` blurred
-  navbar ("Stylely." wordmark with red dot, 6 anchors Home / About /
-  Services / Pricing / Team / Contact, ☾/☀ dark toggle (in-memory, no
-  persistence), hamburger → mobile menu closing on link, rounded "Book
-  Now" → `#appointment`) → `#home` coral-red hero ("Feel Like Home"
-  kicker, h1 "Good Look Guaranteed" + blurb, white "Book Now" →
-  `#appointment` / outline "Contact Us" → `#contact`, photo seed
-  `stylely-hero` with `rounded-tl-[10rem]`) → `bg-paper` `#about`
-  split (seed `stylely-about`, kicker "About Us", h2 "Connect with your
-  dream style", 2 paragraphs, "Read More" → `#services`) →
-  `bg-lavender` `#services` "Service Expectation" 3 icon cards (Stylish
-  Hair Cut / Wedding Hair / Color & Hair Wash — Scissors / Gem /
-  Palette in brand/10 circles, "Read More" → `#appointment`) → white
-  `#offers` "What We Offer" 4 photo cards (Best Equipment / Best Price /
-  Fitness Equipment / Fitness Training, seeds `stylely-offer-1…4`) →
-  `bg-paper` `#pricing` "Pricing Plan" 8 rows all $10.00 (Hair Cut /
-  Hair Color / Hair Straight / Shampoo / Hair Wash / Hair Shave /
-  Men's Facial / Wedding Style) → `bg-lavender` `#testimonials` "What
-  Clients Say" slider (Mosan Cameron — Executive of FedEx / Evelyn Hart
-  — Regular Client, prev/next with wrap-around) → white `#team` "Meet
-  Our Artist" 3 cards (Adam Billiard / Fred Macyard / Justin Stuard,
-  seeds `stylely-team-1…3`, GitHub / X / LinkedIn `BrandIcon`) →
-  `bg-paper` `#appointment` "Make an Appointment" card form (Name /
-  Email / Select service / Phone / Date / Select time / Your Note —
-  plain-regex e-mail check → 5 `role="alert"` errors → "Appointment
-  requested!" + "Thanks, {name}! …" + form removed) → `bg-paper`
-  `#blog` "Latest Style News" 3 cards (seeds `stylely-blog-1…3`,
-  "ART, ILLUSTRATION" + "Read More") → `bg-ink` `#contact` footer
-  (Scissors tile + Stylely. wordmark + About Us blurb, GitHub / X /
-  LinkedIn `BrandIcon`, Contact us MapPin/Phone/Mail — Los angeles,
-  United States · 659, Rocky beach bullevard, santa monica, USA · +44
-  6532 986 652 · Mon to Fri 9am to 6 pm, Newsletter form → `role="alert"`
-  "A valid email address is required." / valid → "Thanks for
-  subscribing!" + form removed, "Copyright © {year} All rights reserved
-  | Stylely" + "More templates at Component Dock" credit); stylely
-  `@theme` (brand `#f81c1c` / `#d91414` / light `#f44a40`, ink
-  `#30383b` / `#242b2e`, paper `#f9f9ff`, lavender `#f0e9ff`, mist
-  `#999999`, `primary-50…900`) + Rufina (display) / Roboto (body) —
-  the twin's exact Google Fonts URL — via layout `<link>`, title via
-  `metadata`; `'use client'` on exactly 4 components (Navbar,
-  Testimonials, Appointment, Footer), 7 server; 12 unique picsum seeds
-  (`stylely-hero`, `stylely-about`, `stylely-offer-1…4`,
-  `stylely-team-1…3`, `stylely-blog-1…3`); React reference
-  `/root/free-react-templates/apps/stylely`, spec at
-  `openspec/specs/template-stylely/spec.md` with a 9-item "Next.js port
-  deltas" section; all 4 Hipstyle rows (Barber, Bootstrap, Business,
-  Portfolio) flipped `[x]`.
+- **Iteration:** 169
+- **Current template:** `slick` — DONE (source "Narosundar" — a red-accented
+  barber landing: sticky `bg-white/90` blurred navbar ("Slick." wordmark
+  with red dot, 5 anchors Home / About / Services / Prices / Contact,
+  ☾/☀ dark toggle (in-memory, no persistence), hamburger → mobile menu
+  closing on link, blue "Free Quote" → `#contact`) → `#home` coal hero
+  (seed `slick-hero`, "Welcome to Slick" kicker, h1 "WE'RE THE LAST OF
+  BREED." + blurb, blue "Book Now" → `#prices` / outline "Free Quote" →
+  `#about`, rounded photo) → white `#about` split (seed `slick-about`,
+  "About Our Story" kicker, h2 "ABOUT Our STORY", 2 paragraphs, red
+  "View Prices" → `#prices`) → `bg-coal` `#prices` "Visit Our Tailor" /
+  "OUR TOP PRICES" 3 rows (Special Beard Treatment $15.00 / Color your
+  Beard $18.00 / Wax your Beard $12.00) → `bg-paper` "Everything Under
+  One Roof" / "All We Do for You" 2 photo panels (For Hair: Trim your
+  Hair / Special Hair Cut / Color your Hair / Style your Hair; For Beard:
+  Trim your Hair / Special Beard Treatment / Color your Beard / Wax your
+  Beard — each "From $10.00", seeds `slick-cat-hair` / `slick-cat-beard`)
+  → `bg-lavender` `#services` "What We Do Best" / "Our Services" 3 icon
+  cards (Stylish hair cut / Cut & hair style / Color & hair wash —
+  Scissors / Sparkles / Palette in brand/10 tiles) → white "Follow the
+  Craft" / "Instagram" 6 tiles (seeds `slick-insta-1…6`, hover scale) →
+  `bg-paper` "Word of Mouth" / "Customers Say About Us" 2 quote figures
+  (Wilma Mumduya / Jimmy Changa, brand initials circles) → `bg-coal`
+  `#contact` footer (Scissors tile + Slick. wordmark + blurb, GitHub / X
+  LinkedIn `BrandIcon` circles, Contact Info MapPin/Phone/Mail — 659,
+  Rocky beach bullevard, santa monica, USA · Los Angeles, United States ·
+  913-473-7000 · contact@slickbarber.com, Opening Hours Monday — Friday
+  9am — 6pm / Saturday 9am — 4pm / Sunday Closed, "Copyright © {year}
+  All rights reserved | Slick" + "More templates at Component Dock"
+  credit); slick `@theme` (brand `#fb0000` / `#d40000`, cta `#2845ba` /
+  `#1f3694`, coal `#150303` / `#0c0202`, paper `#f9f9ff`, lavender
+  `#f0e9ff`, mist `#999999`, `primary-50…900`) + Chivo (display) /
+  Open Sans (body) — the twin's exact Google Fonts URL — via layout
+  `<link>`, title via `metadata`; `'use client'` on exactly 1 component
+  (Navbar), 8 server; 10 unique picsum seeds
+  (`slick-hero`, `slick-about`, `slick-cat-hair`, `slick-cat-beard`,
+  `slick-insta-1…6`); React reference `/root/free-react-templates/apps/slick`,
+  spec at `openspec/specs/template-slick/spec.md` with a 9-item "Next.js
+  port deltas" section; both Narosundar rows (Barber 205, Bootstrap 5 611) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 168):** see below
+- **Last gates (iteration 169):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Narosundar → `slick`) and implement it spec-first, porting
+  (Pretty → `bloom`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 169 — `slick` (2026-12-22), all run for real:
+
+- Claim commit `babe77b` (both `Narosundar` TEMPLATES.md rows — Barber
+  line 205, Bootstrap 5 line 611 — flipped `[~]` early, both flipped
+  `[x]` at bookkeeping — the React pipeline maps both rows to `slick`) —
+  spec first: `openspec/specs/template-slick/spec.md` — **13
+  requirements / 18 `#### Scenario:` blocks / 13-item checklist, all
+  checked** (Navbar incl. content + dark-toggle + mobile-menu; Hero incl.
+  content + photograph; About incl. photo; Prices band incl. 3 rows;
+  Category panels incl. 2 panels + photos; Services incl. 3 cards;
+  Instagram incl. exactly 6 tiles; Testimonials incl. 2 quotes with
+  initials; Footer incl. content + hours + copyright bar; Page
+  composition incl. landmarks + section order; title via `metadata`;
+  Component Dock attribution; clean provenance) plus a 9-item "Next.js
+  port deltas" section; `npx openspec validate --specs` **169 passed,
+  0 failed**.
+- Feature commit `973749d` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/slick` — sticky `bg-white/90`
+  blurred navbar ("Slick." + red dot, 5 anchors Home / About / Services
+  / Prices / Contact, ☾/☀ dark toggle (in-memory, no persistence),
+  hamburger → mobile menu closing on link, blue "Free Quote" →
+  `#contact`) → coal `#home` hero (seed `slick-hero`, "Welcome to Slick"
+  kicker, "WE'RE THE LAST OF BREED." + blurb, blue "Book Now" →
+  `#prices` / outline "Free Quote" → `#about`, rounded photo) → white
+  `#about` split (seed `slick-about`, "About Our Story" kicker, "ABOUT
+  Our STORY" + 2 paragraphs, red "View Prices" → `#prices`) → `bg-coal`
+  `#prices` "OUR TOP PRICES" 3 rows ($15.00 / $18.00 / $12.00) →
+  `bg-paper` "All We Do for You" 2 photo panels (For Hair / For Beard,
+  4 services each all "From $10.00", seeds `slick-cat-hair` /
+  `slick-cat-beard`) → `bg-lavender` `#services` "Our Services" 3 icon
+  cards (Stylish hair cut / Cut & hair style / Color & hair wash —
+  Scissors / Sparkles / Palette) → white "Instagram" 6 tiles (seeds
+  `slick-insta-1…6`) → `bg-paper` "Customers Say About Us" 2 quote
+  figures (Wilma Mumduya / Jimmy Changa, initials circles) → `bg-coal`
+  `#contact` footer (Scissors tile + Slick. wordmark + blurb, GitHub / X
+  / LinkedIn `BrandIcon`, Contact Info rows, Opening Hours, "Copyright ©
+  {year} All rights reserved | Slick" + Component Dock credit); slick
+  `@theme` (brand `#fb0000` / `#d40000`, cta `#2845ba` / `#1f3694`,
+  coal `#150303` / `#0c0202`, paper `#f9f9ff`, lavender `#f0e9ff`,
+  mist `#999999`, `primary-50…900`) + Chivo / Open Sans — the twin's
+  exact Google Fonts URL — via layout `<link>`, title via `metadata`;
+  `'use client'` on exactly 1 (Navbar), 8 server; 10 unique picsum
+  seeds.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Chivo + Open Sans via `<link>` tags in the layout `<head>` with
+  `display=swap`; all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on exactly
+  1 (Navbar), 8 server (the footer's `new Date().getFullYear()` runs at
+  build time in the static export); the twin's dark toggle is in-memory
+  only (no `localStorage`) → no `typeof window` guard and no
+  pre-hydration script; `index.css` → `globals.css` with the Tailwind v4
+  `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (no forms → no zod); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`);
+  `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh slick` → `==> OK: slick passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **11 files, 21/21**, coverage **100%** (44/44 stmts, 9/9 branches,
+  29/29 funcs, 42/42 lines, "No files with missing coverage", 12 files
+  fully covered) · `next build` → `apps/slick/out/index.html`,
+  `<title>Slick — Barber Shop Template</title>`, provenance grep
+  `colorlib|narosundar` (case-insensitive) over `apps/slick` (src +
+  configs + `out/`) → 0 matches and no bad filenames, `componentdock.com`
+  present in `out/index.html`, 10 unique picsum seeds in the export,
+  `'use client'` on exactly 1 file (Navbar). One prettier fix
+  (`page.test.tsx` wrapping) after the gate → eslint + tsc + the slick
+  vitest+coverage run re-verified green.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1901 files, 4717/4717**, coverage **100%** (11300/11300
+  stmts, 3447/3447 branches, 6065/6065 funcs, 10677/10677 lines, "No
+  files with missing coverage") · build **169 × Compiled successfully,
+  169/169 `apps/*/out/index.html`, 0 error lines** · `npx openspec
+validate --specs` **169 passed, 0 failed** · prettier clean on README
+  - TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **169/2928** (392 checked lines / 169 unique /
+  117 multi-category names — verified programmatically against
+  TEMPLATES.md: header counts match, the clause name set + order matches
+  the computed multi set exactly (117/117, `Narosundar` clause = Barber +
+  Bootstrap 5 appended after `Hipstyle`), the ported-names parenthetical
+  = 169 and equals the 169 `apps/` dirs exactly, Templates-ported bullet
+  = 169 ending `apps/slick`); both Narosundar rows `[x]`; PIPELINE
+  iteration 169 + this gate record; 0 `[~]` left.
+- Commits pushed: `babe77b` claim · `5920e58` spec · `973749d` feat:
+  port Narosundar (slick) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/slick` ← ColorLib "Narosundar" ← React ref
+  `/root/free-react-templates/apps/slick`
+- PIPELINE top-3 backlog: 1) Pretty → `bloom`, 2) Remake → `sienna`, 3) The Barber → `amber`
+
+## Gate results (prior iterations)
 
 Iteration 168 — `stylely` (2026-12-22), all run for real:
 
