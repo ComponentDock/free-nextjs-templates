@@ -26,10 +26,10 @@ typography, and content types (no ColorLib assets copied).
 - **Original:** ColorLib "Camille" — free beauty salon website template
   (source: https://colorlib.com/wp/template/camille/).
 - **Live preview DOM analyzed:** `https://preview.colorlib.com/theme/camille/`
-  + stylesheet `css/style.css` (Bootstrap 4.3.1 base + custom theme). The
-  rendered DOM is the reference below; the TEMPLATES.md screenshot
-  (`camille-free-template.jpg`) confirms the visual design (light sections,
-  rose-pink accents, dark plum text).
+  - stylesheet `css/style.css` (Bootstrap 4.3.1 base + custom theme). The
+    rendered DOM is the reference below; the TEMPLATES.md screenshot
+    (`camille-free-template.jpg`) confirms the visual design (light sections,
+    rose-pink accents, dark plum text).
 - **Primary reference:** the React twin
   `/root/free-react-templates/apps/peony` — ported section-for-section
   (layout, copy, colors, fonts, responsive behaviour).
