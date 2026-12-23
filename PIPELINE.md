@@ -5,69 +5,117 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 178
-- **Current template:** `serenity` — DONE (source "Energen" — a spa &
-  beauty landing: gold `#d9bf77` accents on white/light `#f8f9fa` bands
-  with dark `#212529` testimony/counter/footer bands — sticky white
-  navbar ("Serenity." Prata wordmark + gold dot → `#home`, 7 anchors
-  Home / About / Treatments / Specialists / Pricing / Blog / Contact,
-  ☾/☀ dark toggle persisting `serenity-theme`, hamburger → mobile menu
-  closing on link) → `#home` full-height photo hero (seed
-  `serenity-hero-1`, white/70 wash, "Relax · Rejuvenate · Restore"
-  eyebrow, "Spa & Beauty Center" h1, gold rule, blurb, "Get in Touch" →
-  `#contact` / outline "Contact" → `#about`) → white `#about` "Benefits
-  of Doing Spa & Massage" 3 icon cards (Book Your Treatment —
-  CalendarCheck, Great Gift Packages — Gift, Special Offer & Deal — Tag)
-  → `bg-fog` `#services` "Spa & Wellness Services" 4 icon cards
-  (Aromatherapy — Flower2, Skin Care — Droplets, Herbal Spa — Leaf,
-  Body Massage — HandHeart) → white `#treatments` "Signature Treatments"
-  4 photo tiles (Salt & Aroma / Hydro / Hot Stone / Aroma, seeds
-  `serenity-treatment-1…4`, gradient captions) → `bg-fog` `#therapies`
-  "Massage Therapies" 4 icon cards (Relaxation — Waves, Athlete —
-  Dumbbell, Thai — Flame, Rose — Flower) → white `#pricing` "Pricing
-  Treatments" 3 cards (Year Card $449 / Monthly Card $200 / Weekly Card
-  $85 — For 1 Year/Month/Week, "Enjoy All The Features" + 4 checked
-  features, gold outline "Get Started" → `#contact`) → `bg-night`
-  photo `#testimony` band (seed `serenity-testimony`, opacity-30,
-  "Successful Stories" 3 blockquotes — Gabby Smith / Floyd Weather /
-  James Dee, "Spa Visitor") → `bg-night` photo `#counter` band (seed
-  `serenity-counter`, opacity-25: 2560 Happy Customers / 60 Treatments /
-  50 Years of Experience / 100 Lesson Conducted) → `bg-fog` `#blog`
-  "Recent Posts" 3 cards (seeds `serenity-blog-1…3` — Is wellness the
-  new luxury Sep 25, 2019 / Spa rituals for a calmer mind Sep 12, 2019 /
-  Why regular massage matters Aug 30, 2019, CalendarDays meta + Read
-  More → `#blog`) → white `#gallery` "See the latest photos" 8 lazy
-  tiles (seeds `serenity-gallery-1…8`, alt "Serenity spa photo 1…8") →
-  `bg-night` `#contact` footer (Serenity. wordmark + blurb + 4 inline-
-  SVG social circles Instagram / Twitter / Facebook / YouTube, Popular
-  Links 4 (Aromatherapy / Skin Care / Herbal Spa / Body Massage),
-  Quick Links 5 (About / Our Spa / Treatments / Specialists / Contact),
-  "Have a Questions?" MapPin/Phone/Mail rows — 203 Fake St. Mountain
-  View… / +2 392 3929 210 / info@yourdomain.com, "© {year} Serenity —
-  Free React Template" + "More templates at Component Dock" credit);
-  skip link → `#main` + `main#main`; serenity `@theme` (brand `#d9bf77`,
-  ink/night `#212529`, mist `#a6a6a6`, fog `#f8f9fa`, line `#e9ecef`,
-  `primary-50…900` gold scale) + Open Sans / Prata — the twin's exact
-  Google Fonts URL — via layout `<link>`, title via `metadata`; `'use
-client'` on exactly 1 (Navbar), 11 server; 18 unique picsum seeds in
-  the export (`serenity-hero-1`, `serenity-treatment-1…4`,
-  `serenity-testimony`, `serenity-counter`, `serenity-blog-1…3`,
-  `serenity-gallery-1…8`); React reference
-  `/root/free-react-templates/apps/serenity`, spec at
-  `openspec/specs/template-serenity/spec.md` with a 9-item "Next.js port
-  deltas" section; all three Energen rows (Beauty line 220, Bootstrap
-  line 389, Business line 1059) flipped `[x]`.
+- **Iteration:** 179
+- **Current template:** `pulp` — DONE (source "Erase" — a magazine /
+  fashion editorial landing: blue-gray `#69779b` brand + gold `#f8b500`
+  accents on white with dark `#212121` inverted rows/footer, Abril
+  Fatface display + Poppins body — transparent absolute header
+  ("Pulp" / "Magazine" wordmark + 3-bar hamburger) → fullscreen
+  near-black `rgba(0,0,0,0.99)` overlay menu (scale-in, faint picsum
+  bg `pulp-menu` + black/30 overlay, big Abril Fatface "Pulp" logo +
+  "Magazine" tagline, Home / About / Blog / Contact uppercase
+  letter-spaced links, Home active gold `#f8b500`, morphing-X close,
+  body-scroll lock) → `#home` full-height hero (20s background-color
+  cycle `#69779b → #f8b500 → #212121 → #064acb → #69779b`, photo
+  opacity-25 seed `pulp-hero-bg`, "Magazine" eyebrow, giant Abril
+  Fatface "Pulp" wordmark `bg-clip-text text-transparent` filled by
+  seed `pulp-wordmark`, "UK Edition" label) → `#editorial`
+  edge-to-edge 11 article rows (`grid md:grid-cols-2`, seeds
+  `pulp-article-1…11` + avatars `pulp-avatar-1…11`, 60px circular
+  avatar "Jamie Jonson" / "fashion.com", Abril Fatface headline link,
+  excerpt, pill "Read more" `bg-primary-500` + ArrowRight; rows 3 and
+  10 `bg-night` with the image flipped right as a `rounded-full`
+  circle) → `#contact` `bg-night` footer (Pulp logo + Vokalia blurb +
+  3 inline-SVG social circles Twitter / Facebook / Instagram, Recent
+  Blog ×2 seeds `pulp-recent-1/2` with July 12, 2018 / Admin / 19 meta,
+  Site Links Home / About / Model / Services / Blog, Have a
+  Questions? MapPin / Phone / Mail rows, "© {year} Pulp — Free React
+  Template" + "More templates at Component Dock" credit); skip link →
+  `#main` + `main#main`; `@theme` (brand `#69779b`, gold `#f8b500`,
+  night `#212121`, cobalt `#064acb`, ink/mist/fog/line neutrals,
+  `primary-50…900` blue-gray scale, `hero-cycle` keyframes) + Poppins
+  / Abril Fatface — the twin's exact Google Fonts URL — via layout
+  `<link>`, title via `metadata` ("Pulp — Magazine"); `'use client'`
+  on 2 (Menu — open state; NavOverlay — effect + links), 7 server;
+  27 unique picsum seeds in the export (`pulp-menu`, `pulp-hero-bg`,
+  `pulp-wordmark`, `pulp-article-1…11`, `pulp-avatar-1…11`,
+  `pulp-recent-1/2`); React reference
+  `/root/free-react-templates/apps/pulp`, spec at
+  `openspec/specs/template-pulp/spec.md` with a 4-item "Next.js port
+  deltas" section; all three Erase rows (Beauty line 221, Fashion
+  line 1786, Magazine line 2279) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 178):** see below
+- **Last gates (iteration 179):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Erase → `pulp`) and implement it spec-first, porting
+  (Instylr → `haute`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 179 — `pulp` (2026-12-23), all run for real:
+
+- Claim commits `19f3081` (Erase Beauty row line 221 `[~]`) + `e663b67`
+  (Fashion line 1786 + Magazine line 2279 `[~]` — the React pipeline
+  maps all three rows to `pulp`) — spec first:
+  `openspec/specs/template-pulp/spec.md` — **8 requirements / 12
+  `#### Scenario:` blocks / 13-item checklist, all checked** (Fullscreen
+  overlay incl. open / active / close; Header incl. content; Hero incl.
+  content; Editorial list incl. row content + read-more style + dark
+  rows; Footer incl. widgets; Page composition incl. title via
+  `metadata`; Component Dock attribution; clean provenance) plus a
+  4-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **179 passed, 0 failed**.
+- Feature port `975dd50`: section-for-section from React twin
+  `apps/pulp` — transparent absolute header (wordmark + 3-bar
+  hamburger) → fullscreen overlay menu (open state in client `Menu`,
+  scale-in reveal, gold active link, morphing-X close, body-scroll
+  lock) → full-height `#home` hero (20s background-color cycle
+  keyframes, photo + image-filled Abril Fatface "Pulp" wordmark via
+  `bg-clip-text`, "Magazine" / "UK Edition" labels) → `#editorial` 11
+  alternating image/text rows (author chips, pill "Read more", rows 3
+  and 10 inverted on `bg-night` with the image as a circle right) →
+  `#contact` `bg-night` 4-widget footer + Component Dock credit; skip
+  link + `main#main`; title via `metadata` ("Pulp — Magazine");
+  Poppins + Abril Fatface via the twin's exact Google Fonts URL;
+  `@theme` blue-gray scale + `hero-cycle` keyframes in `globals.css`;
+  `'use client'` on 2 (Menu, NavOverlay), 7 server; 27 unique picsum
+  seeds in the export.
+- Per-app `bash scripts/verify-app.sh pulp` → `==> OK: pulp passed the
+per-app gate` (green run 1; re-run green after prettier reformatted
+  `spec.md` + `page.test.tsx`): tsc 0 · eslint 0 · vitest **7 files,
+  28/28**, coverage **100%** (36/36 stmts, 24/24 branches, 21/21 funcs,
+  36/36 lines) · `next build` → `apps/pulp/out/index.html`,
+  `<title>Pulp — Magazine</title>`, provenance grep `colorlib`
+  (case-insensitive) over `apps/pulp` src + configs → 0 matches,
+  `componentdock.com` present in `out/index.html`, 27 unique picsum
+  seeds in the export, Poppins + Abril Fatface stylesheet in the
+  export, `'use client'` on exactly 2 files (Menu, NavOverlay).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **2018 files, 4969/4969**, coverage **100%** (11904/11904
+  stmts, 3625/3625 branches, 6415/6415 funcs, 11258/11258 lines, "No
+  files with missing coverage", 2145 files fully covered) · build
+  **179 × Compiled successfully**, `ls apps/*/out/index.html` → **179**,
+  0 error lines · `npx openspec validate --specs` **179 passed, 0
+  failed** · prettier clean on README + TEMPLATES + PIPELINE + spec +
+  app.
+- Bookkeeping: README **179/2928** (416 checked lines / 179 unique /
+  125 multi-category clauses — verified programmatically, ALL PASS:
+  clause set + order matches computed set, `Erase` clause = Beauty,
+  Fashion and Magazine appended after `Energen`, parenthetical = 179 =
+  the 179 `apps/` dirs and ends `pulp`, ported bullet ends
+  `apps/pulp` (iteration 179)); all three Erase rows `[x]`; PIPELINE
+  iteration 179 + this gate record; 0 `[~]` left.
+- Commits pushed: `19f3081` claim · `f2b03d0` spec · `e663b67` claim
+  (Fashion + Magazine rows) · `975dd50` feat: port Erase (pulp) ·
+  bookkeeping + this gate record — HEAD == origin/main, tree clean, 0
+  unpushed.
+- Template: `apps/pulp` ← ColorLib "Erase" ← React ref
+  `/root/free-react-templates/apps/pulp`
+- PIPELINE top-3 backlog: 1) Instylr → `haute`, 2) Kayelux → `terra`, 3) Makeupartist → `gloss`
 
 Iteration 178 — `serenity` (2026-12-23), all run for real:
 
