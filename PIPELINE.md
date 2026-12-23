@@ -5,56 +5,129 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 179
-- **Current template:** `pulp` — DONE (source "Erase" — a magazine /
-  fashion editorial landing: blue-gray `#69779b` brand + gold `#f8b500`
-  accents on white with dark `#212121` inverted rows/footer, Abril
-  Fatface display + Poppins body — transparent absolute header
-  ("Pulp" / "Magazine" wordmark + 3-bar hamburger) → fullscreen
-  near-black `rgba(0,0,0,0.99)` overlay menu (scale-in, faint picsum
-  bg `pulp-menu` + black/30 overlay, big Abril Fatface "Pulp" logo +
-  "Magazine" tagline, Home / About / Blog / Contact uppercase
-  letter-spaced links, Home active gold `#f8b500`, morphing-X close,
-  body-scroll lock) → `#home` full-height hero (20s background-color
-  cycle `#69779b → #f8b500 → #212121 → #064acb → #69779b`, photo
-  opacity-25 seed `pulp-hero-bg`, "Magazine" eyebrow, giant Abril
-  Fatface "Pulp" wordmark `bg-clip-text text-transparent` filled by
-  seed `pulp-wordmark`, "UK Edition" label) → `#editorial`
-  edge-to-edge 11 article rows (`grid md:grid-cols-2`, seeds
-  `pulp-article-1…11` + avatars `pulp-avatar-1…11`, 60px circular
-  avatar "Jamie Jonson" / "fashion.com", Abril Fatface headline link,
-  excerpt, pill "Read more" `bg-primary-500` + ArrowRight; rows 3 and
-  10 `bg-night` with the image flipped right as a `rounded-full`
-  circle) → `#contact` `bg-night` footer (Pulp logo + Vokalia blurb +
-  3 inline-SVG social circles Twitter / Facebook / Instagram, Recent
-  Blog ×2 seeds `pulp-recent-1/2` with July 12, 2018 / Admin / 19 meta,
-  Site Links Home / About / Model / Services / Blog, Have a
-  Questions? MapPin / Phone / Mail rows, "© {year} Pulp — Free React
-  Template" + "More templates at Component Dock" credit); skip link →
-  `#main` + `main#main`; `@theme` (brand `#69779b`, gold `#f8b500`,
-  night `#212121`, cobalt `#064acb`, ink/mist/fog/line neutrals,
-  `primary-50…900` blue-gray scale, `hero-cycle` keyframes) + Poppins
-  / Abril Fatface — the twin's exact Google Fonts URL — via layout
-  `<link>`, title via `metadata` ("Pulp — Magazine"); `'use client'`
-  on 2 (Menu — open state; NavOverlay — effect + links), 7 server;
-  27 unique picsum seeds in the export (`pulp-menu`, `pulp-hero-bg`,
-  `pulp-wordmark`, `pulp-article-1…11`, `pulp-avatar-1…11`,
-  `pulp-recent-1/2`); React reference
-  `/root/free-react-templates/apps/pulp`, spec at
-  `openspec/specs/template-pulp/spec.md` with a 4-item "Next.js port
-  deltas" section; all three Erase rows (Beauty line 221, Fashion
-  line 1786, Magazine line 2279) flipped `[x]`.
+- **Iteration:** 180
+- **Current template:** `haute` — DONE (source "Instylr" — a hot-pink
+  fashion landing: charcoal `#262626` header over white sections, brand
+  hot pink `#ff006c`, ink `#081624`, Poppins display + Roboto body —
+  charcoal navbar ("Haute" wordmark with pink `H` + "Fashion Forward"
+  tagline, 6 anchors Home / the Brand / Portfolio / Shop / Blog /
+  Contact, Pinterest / Facebook / Twitter icons, Dark/Light mode toggle
+  flipping `.dark` on `<html>`, hamburger → fullscreen charcoal
+  overlay menu closing on link) → full-height `#home` photo hero (3
+  seeded slides `haute-hero-1…3`, black/25 wash, "Style is forever"
+  h1, outlined "Read More" → `#brand`, numbered indicators
+  bottom-left with `aria-current` + round prev/next arrows
+  bottom-right, 6s autoplay) → white `#brand` intro split (seed
+  `haute-intro` photo left, "The Brand" pink eyebrow, footwear
+  quote h2, Haute-curates-looks paragraph, outlined dark "Read
+  More" → `#portfolio`) → white `#portfolio` 6-tile grid (seeds
+  `haute-portfolio-1…6`, aspect 4/5, hover white/80 overlay + 10px
+  ink border + "See More" h4, tiles 1 and 4 `lg:col-span-2`) →
+  white `#blog` "Recent Posts" 3 cards (seeds `haute-blog-1…3`,
+  77px "20 Jan" date badge, overlapping head block with "Fashion,
+  Event, Lifestyle" pink tags, Paris Fashion Week / About Our
+  Fashion App / Simple Blog Post titles + excerpts) → white footer
+  (Haute wordmark + Fashion Forward + blurb + 5 inline-SVG socials
+  Pinterest / Facebook / Twitter / Dribbble / Behance, Recent Posts
+  ×3 with "20 January 2019" pink dates, Useful Links 6 links,
+  Contact MapPin / Phone / Mail rows — 1180 Fashion Avenue, New
+  York, NY 10018 / +34 5667 77833 / hello@haute.templates,
+  "© {year} Haute — Free React Template" + "More templates at
+  Component Dock" credit); `@theme` (brand `#ff006c`, brand-deep
+  `#d4005c`, header `#262626`, ink `#081624`, mist `#71767b`,
+  copyright `#888888`, rule `#e3e3e3`, `primary-50…900` pink
+  scale, `@custom-variant dark`) + Poppins / Roboto — the twin's
+  exact Google Fonts URL — via layout `<link>` with `display=swap`,
+  title via `metadata` ("Haute — Fashion"); `'use client'` on 2
+  (Navbar — dark toggle + mobile-menu state; Hero — slide index +
+  autoplay), 4 server; 11 unique picsum seeds in the export
+  (`haute-hero-1`, `haute-intro`, `haute-portfolio-1…6`,
+  `haute-blog-1…3` — hero slides 2 and 3 render only after the
+  client-side slide change); React reference
+  `/root/free-react-templates/apps/haute`, spec at
+  `openspec/specs/template-haute/spec.md` with a 9-item "Next.js
+  port deltas" section; both Instylr rows (Beauty line 224,
+  Fashion line 1795) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 179):** see below
+- **Last gates (iteration 180):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Instylr → `haute`) and implement it spec-first, porting
+  (Kayelux → `terra`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 180 — `haute` (2026-12-23), all run for real:
+
+- Claim commit `6c42735` (both `Instylr` TEMPLATES.md rows — Beauty line
+  224, Fashion line 1795 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `haute`) — spec
+  first: `openspec/specs/template-haute/spec.md` — **9 requirements /
+  12 `#### Scenario:` blocks / 15-item checklist, all checked**
+  (Navbar incl. content + dark-mode toggle + mobile menu; Hero incl.
+  content + slider; Intro incl. content; Portfolio incl. tiles; Recent
+  posts incl. blog cards; Footer incl. widgets; Page composition incl.
+  landmarks + title via `metadata`; Component Dock attribution; clean
+  provenance) plus a 9-item "Next.js port deltas" section; `npx
+openspec validate --specs` **180 passed, 0 failed** (spec commit
+  `ed32208`).
+- Feature commit `4fa4ecc` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/haute` — charcoal navbar (Haute
+  wordmark with pink `H` + Fashion Forward tagline, 6 anchors, 3 social
+  icons, Dark/Light mode toggle flipping `.dark` on `<html>`, hamburger
+  → fullscreen charcoal overlay menu closing on link / social / close)
+  → full-height `#home` 3-slide photo hero (6s autoplay, numbered
+  indicators with `aria-current`, round prev/next with wrap-around,
+  "Style is forever" + outlined Read More) → white `#brand` intro split
+  (seeded photo, "The Brand" eyebrow, footwear quote, Haute paragraph)
+  → white `#portfolio` 6-tile grid (hover "See More" overlay, tiles 1
+  and 4 `lg:col-span-2`) → white `#blog` "Recent Posts" 3 cards (seeded
+  photos, "20 Jan" badge, pink tags, excerpts) → white footer (brand +
+  5 inline-SVG socials, Recent Posts ×3 pink dates, Useful Links,
+  Contact rows, "© {year} Haute — Free React Template" + Component Dock
+  credit); `@theme` (brand `#ff006c`, header `#262626`, ink `#081624`,
+  mist `#71767b`, `primary-50…900` pink scale, `@custom-variant dark`)
+  - Poppins / Roboto — the twin's exact Google Fonts URL — via layout
+    `<link>` with `display=swap`, title via `metadata` ("Haute —
+    Fashion"); `'use client'` on exactly 2 (Navbar, Hero), 4 server; 11
+    unique picsum seeds in the export.
+- Per-app `bash scripts/verify-app.sh haute` → `==> OK: haute passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **8 files, 22/22**, coverage **100%** (61/61 stmts, 11/11
+  branches, 38/38 funcs, 57/57 lines, "No files with missing
+  coverage", 9 files fully covered) · `next build` →
+  `apps/haute/out/index.html`, `<title>Haute — Fashion</title>`,
+  provenance grep `colorlib|instylr` (case-insensitive) over `apps/haute`
+  src + configs → 0 matches, `componentdock.com` present in
+  `out/index.html`, 11 unique picsum seeds in the export (13 in source —
+  hero slides 2/3 render only after the client-side slide change),
+  Poppins + Roboto stylesheet in the export, `'use client'` on exactly 2
+  files (Navbar, Hero). Prettier clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **2026 files, 4991/4991**, coverage **100%** (11965/11965
+  stmts, 3636/3636 branches, 6453/6453 funcs, 11315/11315 lines, "No
+  files with missing coverage", 2154 files fully covered, 1 empty file
+  skipped) · build **180 × Compiled successfully**, `ls
+apps/*/out/index.html` → **180**, 0 error lines · `npx openspec
+validate --specs` **180 passed, 0 failed** · prettier clean on README
+  - TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **180/2928** (418 checked lines / 180 unique /
+  126 multi-category clauses — verified programmatically, ALL PASS:
+  clause set + order + category text matches the computed set,
+  `Instylr` clause = Beauty and Fashion appended after `Erase`,
+  parenthetical = 180 = the 180 `apps/` dirs ending `haute`, ported
+  bullet ends `apps/haute` (iteration 180)); both Instylr rows `[x]`;
+  PIPELINE iteration 180 + this gate record; 0 `[~]` left.
+- Commits pushed: `6c42735` claim · `ed32208` spec · `4fa4ecc` feat:
+  port Instylr (haute) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/haute` ← ColorLib "Instylr" ← React ref
+  `/root/free-react-templates/apps/haute`
+- PIPELINE top-3 backlog: 1) Kayelux → `terra`, 2) Makeupartist →
+  `gloss`, 3) Medical Wordpress Themes → `medora`
 
 Iteration 179 — `pulp` (2026-12-23), all run for real:
 
