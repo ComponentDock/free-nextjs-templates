@@ -368,31 +368,31 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes.
-- [ ] `bash scripts/verify-app.sh allure` passes: typecheck → lint →
+- [x] `npx openspec validate --specs` passes.
+- [x] `bash scripts/verify-app.sh allure` passes: typecheck → lint →
       vitest (100% coverage) → static-export build.
-- [ ] Header — "Allure." wordmark, five uppercase nav links with purple
+- [x] Header — "Allure." wordmark, five uppercase nav links with purple
       active block, "Submit your portfolio" CTA, #5b0857 bottom border,
       fullscreen mobile menu opens/closes (incl. on link click).
-- [ ] Social rail — Facebook / Twitter / Instagram inline-SVG links.
-- [ ] Hero — full-screen graded photo, "Show Stopper." ≈130px headline,
+- [x] Social rail — Facebook / Twitter / Instagram inline-SVG links.
+- [x] Hero — full-screen graded photo, "Show Stopper." ≈130px headline,
       model subtitle, 01/02/03 indicators, white Previous/Next box,
       autoplay + wrap-around.
-- [ ] Intro — "Model Management." heading, two paragraphs, three
+- [x] Intro — "Model Management." heading, two paragraphs, three
       counters 173 / 2190 / 25 with labels, animated on scroll into view.
-- [ ] Models — rotated "-90°" "See the Models." title on the black band,
+- [x] Models — rotated "-90°" "See the Models." title on the black band,
       four filters (active purple), purple "+" see-all square, nine
       mixed-size tiles with distinct names + hover overlay.
-- [ ] Model of the week — rotated title band, photo slider with
+- [x] Model of the week — rotated title band, photo slider with
       Previous/Next, Samantha Smith profile, five stat rows, underlined
       "View Full Profile", purple "Bookings" button.
-- [ ] Contact — black block, "Contact us." heading, Name/E-mail/Message
+- [x] Contact — black block, "Contact us." heading, Name/E-mail/Message
       form, purple focus borders, "Send Message" → `role="status"`
       thank-you.
-- [ ] Footer — "Allure." logo, "Model Agency" tagline, copyright, four
+- [x] Footer — "Allure." logo, "Model Agency" tagline, copyright, four
       office columns (Milan / Paris / New York / London) with addresses
       and phone numbers.
-- [ ] Page composition — banner / main / contentinfo landmarks, section
+- [x] Page composition — banner / main / contentinfo landmarks, section
       order, title via `metadata`.
 - [x] All images are picsum-seeded placeholders (no source assets).
 - [x] Footer credits Component Dock with a link to
