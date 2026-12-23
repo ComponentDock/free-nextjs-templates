@@ -5,58 +5,176 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 176
-- **Current template:** `peony` — DONE (source "Camille" — a
-  beauty-salon landing: rose-pink `#f18c8e` accents on plum `#563b4c`
-  — sticky navbar ("Peony." script wordmark + rose dot, 6 anchors Home
-  / About / Services / Gallery / Pricing / Contact, rose "Book Now" →
-  `#booking`, ☾/☀ dark toggle, hamburger → mobile menu closing on
-  link) → `#home` 2-slide photo carousel (seeds `peony-hero-1/2`,
-  autoplay 6s with wrap-around, prev/next + "n / 2" counter, eyebrow
-  "Peony Salon" / "Natural Beauty", h1 "Get Pretty Look" / "Beauty
-  Salon", "Discover Now" → `#about`) → white `#about` split ("About
-  Us" / "A World Class Beauty Salon Company" + 4 feature cards —
-  Makeup / Hair Styling / Nails / Body Treatment — Brush / Scissors /
-  Hand / Flower2) → `bg-paper` `#services` "The beauty is not
-  luxurious imagination" 4 numbered cards (01 Manicure & Pedicure, 02
-  Haircut & Coloring, 03 Professional Makeup, 04 Body Spa, "Explore" →
-  `#booking`) → white `#booking` "Make an Appointment" 6-field form
-  (Name / Email / Service select / Phone / Date / Time → `role="status"`
-  "Thank you — your appointment request has been received.") → white
-  `#team` "Makeup Artist" / "Stylist" 5 initials-avatar cards (Danica
-  Lewis, Nicole Simon, Cloe Meyer, Rachel Clinton, Dave Buff) →
-  `bg-paper` `#gallery` "Working on a Salon" 8 seeded tiles (seeds
-  `peony-gallery-1…8`, Makeup/Model captions) → white `#pricing` "Our
-  Prices" 4 cards (Hair Style $50.00 / Manicure Pedicure $34.50 /
-  Makeup $54.50 / Body Treatment $89.50, feature lists, outline "Get
-  Offer" → `#booking`) → `bg-paper` `#testimony` "Happy Customer"
-  quote figure (Jeff Nucci) → `bg-plum` `#contact` footer (Peony.
-  wordmark + blurb, Information (FAQs / Privacy / Terms Condition),
-  Links (Home / About / Services / Work / Blog / Contact), Have a
-  Questions? (203 Fake St. Mountain View… / +2 392 3929 210 /
-  info@yourdomain.com), "© {year} Peony — Free React Template" +
-  "More templates at Component Dock" credit); peony `@theme` (brand
-  `#f18c8e` / `#d96a6c`, plum `#563b4c`, blush `#f7b9bb`, paper
-  `#f7f5f6`, mist `#6c757d`, `primary-50…900`) + Pacifico / Playfair
-  Display / Work Sans — the twin's exact Google Fonts URL — via layout
-  `<link>`, title via `metadata`; `'use client'` on exactly 3
-  (Navbar, Hero, Booking), 7 server; 10 unique picsum seeds
-  (`peony-hero-1/2`, `peony-gallery-1…8`; `peony-hero-2` renders only
-  after the client-side next-slide click so the static export carries
-  9); React reference `/root/free-react-templates/apps/peony`, spec at
-  `openspec/specs/template-peony/spec.md` with a 9-item "Next.js port
-  deltas" section; both Camille rows (Beauty line 217, Business line 982) flipped `[x]`.
+- **Iteration:** 177
+- **Current template:** `modish` — DONE (source "Divisima" — a fashion
+  eCommerce landing: hot-pink `#f51167` accents on white with a dark
+  `#282828` nav strip + footer — white top bar ("Modish." wordmark +
+  pink dot → `#home`, `role="search"` form with "Search on modish ...."
+  placeholder + Search button, "Sign In or Create Account" → `#home`,
+  cart link with "0" badge → `#top-selling`, hamburger → mobile menu
+  closing on link) → `bg-night` primary nav with 7 anchors (Home,
+  Women, Men, Jewelry + pink "New" tag, Shoes, Pages, Blog) → `#home`
+  2-slide photo carousel (seeds `modish-hero-1/2`, opacity-60 + black/40,
+  autoplay 6s, dots with wrap-around + "n / 2" counter, eyebrow "New
+  Arrivals" / "Hot Deal", h1 "denim jackets" / "summer dresses",
+  rotated `bg-brand` price badge "from $29" / "$45" / "Shop Now",
+  "Discover" → `#latest`, "Add to Cart" → `#top-selling`) → `#features`
+  3-column strip (Fast Secure Payments — Lock, Premium Products — Gem
+  highlighted `bg-brand`, Free & fast Delivery — Truck) → white
+  `#latest` "Latest Products" 6 cards (Flamboyant Pink Top $35 New,
+  Black and White Stripes Dress $35, Ivory Lace Blouse $42, Vintage Denim
+  Skirt $38 ON SALE, Cotton Poplin Top $25 New, Floral Maxi Dress $60 —
+  seeds `modish-product-1…6`, hover cart + wishlist buttons) → white
+  `#top-selling` "Browse Top Selling Products" 8 category pills (TOPS …
+  LEGGINGS) filtering 10 products (first 8 shown, "Load More" reveals
+  Knit Jumper + Ribbed Leggings then disappears; seeds
+  `modish-top-1…8` in the export) → `#banner` photo band (seed
+  `modish-banner`, white/40 wash, mint "New" badge, "New Arrivals"
+  eyebrow, "Striped Shirts" h2, pink "Shop Now" → `#latest`) →
+  `bg-night` `#contact` footer (Modish. wordmark, About blurb + 4
+  CreditCard icons, Questions two-column links (About Us / Track Orders
+  / Returns / Jobs / Shipping / Blog | Partners / Bloggers / Support /
+  Terms of Use / Press), Latest Posts ("what shoes to wear" Oct 21,
+  2018 / "trends this year" Oct 10, 2018 + Read More ×2), Contact
+  letter rows (C. Your Company Ltd / B. 1481 Creekside Lane Avila Beach,
+  CA 93424 / T. +53 345 7953 32453 / E. office@youremail.com), 7 inline-
+  SVG brand socials (Instagram / Google Plus / Pinterest / Facebook /
+  Twitter / YouTube / Tumblr), "© {year} Modish — Free React Template" +
+  "More templates at Component Dock" credit); modish `@theme` (brand
+  `#f51167` / `#ec105a`, blush `#f96790`, ink `#414141`, coal `#111111`,
+  night `#282828`, fog `#f0f0f0`, snow `#f8f8f8`, ash `#ebebeb`, mint
+  `#50e550`, mist `#8f8f8f`, `primary-50…900`) + Josefin Sans — the
+  twin's exact Google Fonts URL — via layout `<link>`, title via
+  `metadata`; `'use client'` on exactly 3 (Navbar, Hero, TopSelling), 5
+  server; 16 unique picsum seeds in the export (`modish-hero-1`,
+  `modish-product-1…6`, `modish-top-1…8`, `modish-banner`;
+  `modish-hero-2` renders only after the client-side dot click); React
+  reference `/root/free-react-templates/apps/modish`, spec at
+  `openspec/specs/template-modish/spec.md` with a 9-item "Next.js port
+  deltas" section; all three Divisima rows (Beauty line 219, Ecommerce
+  line 1651, Fashion line 1785) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 176):** see below
+- **Last gates (iteration 177):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Divisima → `modish`) and implement it spec-first, porting
+  (Energen → `serenity`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 177 — `modish` (2026-12-23), all run for real:
+
+- Claim commit `ec36c18` (all three `Divisima` TEMPLATES.md rows — Beauty
+  line 219, Ecommerce line 1651, Fashion line 1785 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `modish`) — spec first: `openspec/specs/template-modish/spec.md`
+  — **11 requirements / 18 `#### Scenario:` blocks / 14-item checklist,
+  all checked** (Top bar incl. search content + search submit + primary
+  nav/mobile menu; Hero carousel incl. content + slide navigation +
+  autoplay; Feature strip incl. 3 columns with the middle highlighted;
+  Latest products incl. 6 cards + tags; Top selling incl. initial grid +
+  load more + category filter; Promo banner incl. badge/eyebrow/headline/
+  CTA; Footer incl. widgets + social strip + copyright; Page composition
+  incl. landmarks + section order; title via `metadata`; Component Dock
+  attribution; clean provenance) plus a 9-item "Next.js port deltas"
+  section; `npx openspec validate --specs` **177 passed, 0 failed**.
+- Feature commit `c1498a8` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/modish` — white top bar ("Modish."
+  wordmark + pink dot → `#home`, `role="search"` form with "Search on
+  modish ...." placeholder + Search submit that does not navigate,
+  "Sign In or Create Account" → `#home`, cart link with "0" badge →
+  `#top-selling`, hamburger → mobile menu closing on link) → `bg-night`
+  primary nav with 7 anchors (Home, Women, Men, Jewelry + pink "New"
+  tag, Shoes, Pages, Blog) → `#home` 2-slide photo carousel (seeds
+  `modish-hero-1/2`, image opacity-60 + black/40, autoplay 6s, dots with
+  wrap-around + `aria-current` + "n / 2" counter, eyebrow "New Arrivals"
+  / "Hot Deal", h1 "denim jackets" / "summer dresses", copy, rotated
+  `bg-brand` price badge "from $29" / "$45" / "Shop Now", white
+  "Discover" → `#latest` / "Add to Cart" → `#top-selling`) →
+  `#features` 3-column strip (Fast Secure Payments — Lock, Premium
+  Products — Gem highlighted `bg-brand`, Free & fast Delivery — Truck) →
+  white `#latest` "Latest Products" 6 cards (Flamboyant Pink Top $35
+  New, Black and White Stripes Dress $35, Ivory Lace Blouse $42, Vintage
+  Denim Skirt $38 ON SALE, Cotton Poplin Top $25 New, Floral Maxi Dress
+  $60 — seeds `modish-product-1…6`, hover cart + wishlist buttons) →
+  white `#top-selling` "Browse Top Selling Products" 8 category pills
+  (TOPS, JUMPSUITS, LINGERIE, JEANS, DRESSES, COATS, JUMPERS, LEGGINGS —
+  `aria-pressed` filtering) over 10 products (first 8 shown, "Load More"
+  reveals Knit Jumper + Ribbed Leggings then disappears; seeds
+  `modish-top-1…8`) → `#banner` photo band (seed `modish-banner`,
+  white/40 wash, mint "New" badge, "New Arrivals" eyebrow, "Striped
+  Shirts" h2, pink "Shop Now" → `#latest`) → `bg-night` `#contact`
+  footer (Modish. wordmark, About blurb + 4 CreditCard icons, Questions
+  two-column links — About Us / Track Orders / Returns / Jobs / Shipping
+  / Blog | Partners / Bloggers / Support / Terms of Use / Press, Latest
+  Posts "what shoes to wear" Oct 21, 2018 / "trends this year" Oct 10,
+  2018 + Read More ×2, Contact letter rows C. Your Company Ltd / B. 1481
+  Creekside Lane Avila Beach, CA 93424 / T. +53 345 7953 32453 / E.
+  office@youremail.com, 7 inline-SVG brand socials Instagram / Google
+  Plus / Pinterest / Facebook / Twitter / YouTube / Tumblr, "© {year}
+  Modish — Free React Template" + "More templates at Component Dock"
+  credit); modish `@theme` (brand `#f51167` / `#ec105a`, blush
+  `#f96790`, ink `#414141`, coal `#111111`, night `#282828`, fog
+  `#f0f0f0`, snow `#f8f8f8`, ash `#ebebeb`, mint `#50e550`, mist
+  `#8f8f8f`, `primary-50…900`) + Josefin Sans — the twin's exact Google
+  Fonts URL — via layout `<link>` with `display=swap`, title via
+  `metadata`; `'use client'` on exactly 3 (Navbar, Hero, TopSelling), 5
+  server; 17 unique picsum seeds in source (`modish-hero-1/2`,
+  `modish-product-1…6`, `modish-top-1…8`, `modish-banner`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`, copy
+  kept verbatim from the twin's `index.html`); Josefin Sans via `<link>`
+  tags in the layout `<head>` (twin's exact Google Fonts URL); all
+  navigation is same-page anchors so no `next/navigation`/`next/link`
+  (plain `<a>`); `'use client'` on exactly 3 (Navbar — mobile-menu
+  state; Hero — slide index + autoplay interval; TopSelling — active
+  pill + visible count), 5 server; the twin has no dark-mode toggle (its
+  `dark:` classes never activate) → none added, `@custom-variant dark`
+  kept so the classes compile identically, no pre-hydration script;
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines; ui
+  package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`), component tests
+  ported 1:1; `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh modish` → `==> OK: modish passed
+the per-app gate` (green run 1): tsc 0 · eslint 0 · vitest **9 files,
+  28/28**, coverage **100%** (75/75 stmts, 32/32 branches, 44/44 funcs,
+  70/70 lines, "No files with missing coverage", 10 files fully covered)
+  · `next build` → `apps/modish/out/index.html`, `<title>Modish —
+Fashion Store</title>`, provenance grep `colorlib|divisima`
+  (case-insensitive) over `apps/modish` src + configs + `out/` → 0
+  matches and no bad filenames, `componentdock.com` present in
+  `out/index.html`, 16 unique picsum seeds in the export (`modish-hero-2`
+  renders only after the client-side dot click), Josefin Sans stylesheet
+  in the export, `'use client'` on exactly 3 files (Navbar, Hero,
+  TopSelling). One prettier reflow of the spec after the gate (app files
+  were already clean) → `npx openspec validate --specs` re-run **177
+  passed, 0 failed**, then the full repo gate below re-ran every app gate
+  step green.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1997 files, 4908/4908**, coverage **100%** (11800/11800
+  stmts, 3591/3591 branches, 6351/6351 funcs, 11156/11156 lines, "No
+  files with missing coverage", 2121 files fully covered) · build
+  **177 × Compiled successfully, 177 × `apps/*/out/index.html`**, 0
+  error lines · `npx openspec validate --specs` **177 passed, 0 failed**
+  · prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **177/2928** (410 checked lines / 177 unique /
+  123 multi-category clauses — verified programmatically, ALL PASS:
+  clause set + order matches the computed checked-multi set exactly,
+  `Divisima` clause = Beauty, Ecommerce and Fashion appended after
+  `Camille`, parenthetical = 177 = the 177 `apps/` dirs, ported bullet =
+  177 ending `apps/modish`); all three Divisima rows `[x]`; PIPELINE
+  iteration 177 + this gate record; 0 `[~]` left.
+- Commits pushed: `ec36c18` claim · `af4b791` spec · `c1498a8` feat:
+  port Divisima (modish) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/modish` ← ColorLib "Divisima" ← React ref
+  `/root/free-react-templates/apps/modish`
+- PIPELINE top-3 backlog: 1) Energen → `serenity`, 2) Erase → `pulp`, 3) Instylr → `haute`
 
 Iteration 176 — `peony` (2026-12-23), all run for real:
 
