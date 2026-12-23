@@ -5,59 +5,156 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 174
-- **Current template:** `vitalis` — DONE (source "Aesthetic" — a
-  medical & cosmetic-surgery landing: teal `#13a2b7` accents on
-  near-black `#111111` bands — sticky navbar ("Vitalis." wordmark +
-  teal dot, 6 anchors Home / About / Services / Doctors / Blog /
-  Contact, teal "Appointment" → `#contact`, ☾/☀ dark toggle on
-  `document.documentElement`, hamburger → mobile menu closing on link)
-  → `#home` photo hero (seed `vitalis-hero`, "Medical & Cosmetic
-  Surgery" kicker, h1 "Take the world's best quality Treatment",
-  outline "Contact us" → `#contact`) → `bg-paper` `#about` Consultation
-  split ("Welcome to Vitalis" kicker, "Consultation" h2, "Find Best
-  Doctors With <span>VITALIS</span>", 30-years blurb, teal Play
-  circle, white card form: Name / Phone / Email / Service select
-  (Body procedures, Facial Procedures, Breast procedures, Skin care &
-  Beauty) → `role="status"` "Thank you!" + request-received copy) →
-  white "Why choose us" / "Offer for you" 4 icon cards (Advanced
-  equipment / Qualified doctors / Certified services / Emergency care)
-  → `bg-ink` `#services` photo band (seed `vitalis-band`) "Our
-  services" / "Offer for you" 4 procedure photo cards (Body procedures
-  / Facial Procedures / Breast procedures / Skin care & Beauty, seeds
-  `vitalis-body` / `vitalis-facial` / `vitalis-breast` /
-  `vitalis-skin`) → `bg-paper` `#doctors` "Our Team" / "Our Expert
-  Doctors" 3 cards (Caroline Grant, Dr. Maria Angel, Nathan Mullins —
-  Plastic surgeon, seeds `vitalis-doc1…3`) → white `#blog` "From the
-  blog" / "Skin care tips" 3 posts (seeds `vitalis-post1…3`, John Doe,
-  Dec 06, 2030) + outline "View all news" → `bg-ink` `#contact` footer
-  (Vitalis. wordmark + Subscribe newsletter form → "Thank you for
-  subscribing!", Company 5 links, Quick links 5 (Facial Fillers … Fat
-  Reduction), Contact Us rows Los Angeles Gournadi, 1230 Bariasl /
-  1-677-124-44227 / Support@gmail.com, GitHub / X / LinkedIn inline-SVG
-  `BrandIcon`, "© {year} Vitalis Clinic. All rights reserved." +
-  "More templates at Component Dock" credit); vitalis `@theme` (brand
-  `#13a2b7` / `#0d7f91`, brown `#785028`, ink `#111111` / `#000000`,
-  paper `#f8f9fa`, mist `#666666`, `primary-50…900`) + Poppins — the
-  twin's exact Google Fonts URL — via layout `<link>`, title via
-  `metadata`; `'use client'` on exactly 3 (Navbar, Consultation,
-  Footer), 5 server; 12 unique picsum seeds (`vitalis-hero`,
-  `vitalis-band`, `vitalis-body/facial/breast/skin`, `vitalis-doc1…3`,
-  `vitalis-post1…3`); React reference
-  `/root/free-react-templates/apps/vitalis`, spec at
-  `openspec/specs/template-vitalis/spec.md` with a 9-item "Next.js port
-  deltas" section; both Aesthetic rows (Beauty line 213, Medical line 2311) flipped `[x]`.
+- **Iteration:** 175
+- **Current template:** `gilded` — DONE (source "Akame" — a
+  hair-salon landing: gold `#bca858` accents on `#252525` ink bands —
+  sticky navbar ("Gilded." wordmark + gold dot, 6 anchors Home / About
+  Us / Services / Portfolio / Blog / Contact, gold "Book Now" →
+  `#contact`, ☾/☀ dark toggle, hamburger → mobile menu closing on link)
+  → `#home` photo hero (seed `gilded-hero`, "We Care About Your Hair"
+  kicker, h1 "Beautiful Hair Comes From A Legendary.", "Hair Salon"
+  line, gold "Book An Appointment" → `#contact`) → white `#about`
+  split (seed `gilded-about`, "About Us" / "The House of Hair Salon &
+  Spa" + 2 paragraphs) → `bg-paper` `#services` "What we do" / "Our
+  Services" 3 icon cards (Coloring — Palette, Haircut — Scissors,
+  Hairstyle — Sparkles) → `bg-paper` "Our promise" / "Why Choose Us"
+  4 checklist items + seed `gilded-why` photo → white `#portfolio`
+  "Portfolio" / "Our Work" 6 seeded tiles (seeds
+  `gilded-work1…6`, hover "Hairstyle" caption) → `bg-paper` `#experts`
+  "Meet the team" / "Our Experts" 4 cards (Mila Hartley / Hairdresser,
+  Teigan Duran / Stylist, Tanya Ramsay / Hairstylist, Donna Carr /
+  Barber, seeds `gilded-exp1…4`) + `bg-ink` Award certificate band →
+  white `#blog` "From the journal" / "Latest News" 3 posts (seeds
+  `gilded-post1…3`, "Gilded Salon" · January 15, 2031 / January 08,
+  2031 / December 20, 2030) → `bg-paper` CTA band ("Make Gilded Your
+  Number One Choice" + gold "Book Now" → `#contact`) → `bg-ink`
+  `#contact` footer (Gilded. wordmark + blurb, GitHub / X / LinkedIn
+  inline-SVG `BrandIcon`, Opening times (Monday: Friday: 10.00 - 23.00,
+  Saturday: 10.00 - 19.00), Contact Us MapPin/Phone/Mail rows (123
+  Elegance Avenue, Salon District / (+12) 345 678 910 /
+  hello@componentdock.com), "© {year} Gilded Hair Salon. All rights
+  reserved." + "More templates at Component Dock" credit); gilded
+  `@theme` (brand `#bca858` / `#a08f3d`, brown `#785028`, ink
+  `#252525` / `#000000`, paper `#f6f9f9`, mist `#6e6e6e`,
+  `primary-50…900`) + Playfair Display + Open Sans — the twin's exact
+  Google Fonts URL — via layout `<link>`, title via `metadata`; `'use
+client'` on exactly 1 (Navbar), 9 server; 16 unique picsum seeds
+  (`gilded-hero`, `gilded-about`, `gilded-why`, `gilded-work1…6`,
+  `gilded-exp1…4`, `gilded-post1…3`); React reference
+  `/root/free-react-templates/apps/gilded`, spec at
+  `openspec/specs/template-gilded/spec.md` with a 9-item "Next.js port
+  deltas" section; the Beauty Akame row (line 214) flipped `[x]` (the
+  Creative line 1526 / Fashion line 1778 Akame rows map to
+  `shearglow` in the React pipeline and stay `[ ]`).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 174):** see below
+- **Last gates (iteration 175):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Akame → `gilded`) and implement it spec-first, porting
+  (Camille → `peony`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 175 — `gilded` (2026-12-23), all run for real:
+
+- Claim commit `596cbf3` (the Beauty `Akame` TEMPLATES.md row — line
+  214, the template's row for this pipeline — flipped `[~]` early,
+  flipped `[x]` at bookkeeping; the React pipeline maps the Creative
+  line 1526 / Fashion line 1778 `Akame` rows to `shearglow`, so they
+  stay `[ ]`) — spec first: `openspec/specs/template-gilded/spec.md` —
+  **14 requirements / 18 `#### Scenario:` blocks / 16-item checklist,
+  all checked** (Navbar incl. content + dark-toggle + mobile-menu;
+  Welcome hero incl. content + photograph; About incl. heading + copy +
+  photograph; Services incl. 3 cards; Why Choose Us incl. 4 items +
+  photograph; Our Work incl. 6 tiles; Experts incl. 4 members + roles +
+  portraits + certificate band; Blog incl. 3 posts + author/date; CTA
+  band incl. headline + button; Footer incl. content + opening times +
+  contact + socials + copyright bar; Page composition incl. landmarks +
+  section order; title via `metadata`; Component Dock attribution;
+  clean provenance) plus a 9-item "Next.js port deltas" section;
+  `npx openspec validate --specs` **175 passed, 0 failed**.
+- Feature commit `3467a4f` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/gilded` — sticky `bg-ink/90`
+  navbar ("Gilded." wordmark + gold dot, 6 anchors Home / About Us /
+  Services / Portfolio / Blog / Contact, gold "Book Now" → `#contact`,
+  ☾/☀ dark toggle flipping `.dark` on `document.documentElement`,
+  hamburger → mobile menu closing on link) → `#home` photo hero (seed
+  `gilded-hero`, opacity-40, "We Care About Your Hair" kicker, h1
+  "Beautiful Hair Comes From A Legendary.", "Hair Salon" line, gold
+  "Book An Appointment" → `#contact`) → white `#about` split (seed
+  `gilded-about`, "About Us" kicker, "The House of Hair Salon & Spa"
+  h2, 2 paragraphs) → `bg-paper` `#services` "What we do" / "Our
+  Services" 3 icon cards (Coloring — Palette, Haircut — Scissors,
+  Hairstyle — Sparkles) → `bg-paper` "Our promise" / "Why Choose Us" 4
+  CheckCircle2 items + seed `gilded-why` photo → white `#portfolio`
+  "Portfolio" / "Our Work" 6 seeded tiles (`gilded-work1…6`, hover
+  scale + "Hairstyle" gradient caption) → `bg-paper` `#experts` "Meet
+  the team" / "Our Experts" 4 cards (Mila Hartley / Hairdresser, Teigan
+  Duran / Stylist, Tanya Ramsay / Hairstylist, Donna Carr / Barber,
+  seeds `gilded-exp1…4`) + `bg-ink` Award certificate band → white
+  `#blog` "From the journal" / "Latest News" 3 cards (seeds
+  `gilded-post1…3`, "Gilded Salon" · January 15, 2031 / January 08,
+  2031 / December 20, 2030 with User/CalendarDays meta) → `bg-paper`
+  CTA band ("Make Gilded Your Number One Choice" + gold "Book Now" →
+  `#contact`) → `bg-ink` `#contact` footer (Gilded. wordmark + blurb,
+  GitHub / X / LinkedIn inline-SVG `BrandIcon`, Opening times rows,
+  Contact Us MapPin/Phone/Mail rows, "© {year} Gilded Hair Salon. All
+  rights reserved." + "More templates at Component Dock" credit);
+  gilded `@theme` (brand `#bca858` / `#a08f3d`, brown `#785028`, ink
+  `#252525` / `#000000`, paper `#f6f9f9`, mist `#6e6e6e`,
+  `primary-50…900`) + Playfair Display + Open Sans — the twin's exact
+  Google Fonts URL — via layout `<link>` with `display=swap`, title via
+  `metadata`; `'use client'` on exactly 1 (Navbar), 9 server; 16
+  unique picsum seeds.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`);
+  Playfair Display + Open Sans via `<link>` tags in the layout `<head>`
+  (twin's exact URL); all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 1 (Navbar), 9 server; the twin's dark toggle mutates
+  `document.documentElement.classList` from a `useEffect` → identical
+  client behaviour, no `localStorage`, no pre-hydration script;
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines;
+  ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`), component tests
+  ported 1:1; `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh gilded` → `==> OK: gilded passed
+the per-app gate` (green run 1): tsc 0 · eslint 0 · vitest **12
+  files, 18/18**, coverage **100%** (42/42 stmts, 9/9 branches, 28/28
+  funcs, 40/40 lines, no missing, 13 files fully covered) ·
+  `next build` → `apps/gilded/out/index.html`,
+  `<title>Gilded — Hair Salon Template</title>`, provenance grep
+  `colorlib` (case-insensitive) over `apps/gilded` src + configs → 0
+  matches, whole-word source-name grep → 0 matches, no bad filenames,
+  `componentdock.com` present in `out/index.html`, 16 unique picsum
+  seeds in the export, Playfair Display + Open Sans stylesheet in the
+  export, `'use client'` on exactly 1 file (Navbar).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1976 files, 4857/4857**, coverage **100%** (11657/11657
+  stmts, 3549/3549 branches, 6267/6267 funcs, 11022/11022 lines, "No
+  files with missing coverage", 2099 files fully covered, 1 empty
+  file skipped) · build **175 × Compiled successfully, 0 error lines**,
+  175 × `apps/*/out/index.html` · `npx openspec validate --specs`
+  **175 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Bookkeeping: README **175/2928** (405 checked lines / 175 unique /
+  121 multi-category clauses — verified programmatically: clause set +
+  order matches the computed checked-multi set exactly, parenthetical =
+  175 = the 175 `apps/` dirs, ported bullet = 175 ending
+  `apps/gilded`); Beauty Akame row `[x]`; PIPELINE iteration 175 + this
+  gate record; 0 `[~]` left.
+- Commits pushed: `596cbf3` claim · `ef75e0e` spec · `3467a4f` feat:
+  port Akame (gilded) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/gilded` ← ColorLib "Akame" ← React ref
+  `/root/free-react-templates/apps/gilded`
+- PIPELINE top-3 backlog: 1) Camille → `peony`, 2) Divisima →
+  `modish`, 3) Energen → `serenity`
 
 Iteration 174 — `vitalis` (2026-12-22), all run for real:
 
@@ -11460,9 +11557,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Aesthetic → `vitalis`
-2. Akame → `gilded`
-3. Camille → `peony`
+1. Camille → `peony`
+2. Divisima → `modish`
+3. Energen → `serenity`
 
 ## Open decisions
 
