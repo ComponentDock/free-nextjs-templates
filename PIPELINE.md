@@ -5,67 +5,133 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 181
-- **Current template:** `terra` — DONE (source "Kayelux" — a terracotta
-  beauty & spa landing: blush `#f8ebe6` + white sections, terracotta
-  `#e95b3a` accents, ink `#111111`, Prata display + Poppins body —
-  white navbar ("Terra" wordmark with terracotta `T`, 7 anchors Home /
-  About / Gallery / Services / Pricing / Blog / Contact, Twitter /
-  Facebook / Instagram icons, Dark/Light mode toggle flipping `.dark` on
-  `<html>`, hamburger → mobile panel closing on link) → blush `#home`
-  hero ("Welcome to Terra" eyebrow, "Beauty & Spa Wellness" h1, blind-
-  text paragraph, rounded "Make An Appointment" → `#contact`, seeded
-  photo `terra-hero`) → white `#about` intro ("Beauty Anywhere Anytime"
-  - "Our Services" → `#services` / "Make An Appointment" → `#contact`
-    pills) → blush `#services` 8 icon cards (Beauty Massage, Facial
-    Therapy, Skin Care, Parlor & Beauty, Eye Shadow, Relaxation Room,
-    MakeUp, Aroma Therapy) → dark `#featured` band 6 glass cards
-    ("Discover the Best Beauty Salon Center": Massage, Tea Therapy, Hand
-    & Foot Spa, Body Treatments, Facials, Waxing) → terracotta stats band
-    (60 Beauticians / 9,200 Happy Customers / 5,800 Treatments Done / 100
-    Awards Won) → white `#team` 4 member cards (Kaye Bruce, Lanie
-    William, Catherine Smith, Sonya Lopez — seeds `terra-team-1…4`, role
-    Beautician, 3 socials each) → blush `#gallery` 4 square tiles (seeds
-    `terra-gallery-1…4`, gradient figcaption "Beauty & Massage") → white
-    `#pricing` 3 blush cards (Basic $49 / Standard $79 / Premium $109,
-    4/5/6 checked features, rounded "Get Started" → `#contact`) → blush
-    `#contact` appointment band (copy left, white form card right: name /
-    email / subject select / message, "Send Message" → `role="status"`
-    thank-you) → terracotta testimony band (aria-label "What Customers
-    Saying", one quote at a time Elizabeth Anderson / Nathan Harris /
-    Sophia Miller, round prev/next wrap-around arrows) → white `#blog`
-    "Recent From Blog" 3 cards (seeds `terra-blog-1…3`, "Mar. 31, 2021 ·
-    3 Comments", Tips for Perfect Makeup titles + excerpts) → dark
-    `#111111` footer (Terra wordmark + blurb + 3 inline-SVG socials,
-    Services 8-link 2-column list, Recent Posts ×2, "Have a Questions?"
-    MapPin / Phone / Mail rows — 203 Fake St. Mountain View, San
-    Francisco, California, USA / +2 392 3929 210 / info@yourdomain.com,
-    "© {year} Terra — Free React Template" + "More templates at Component
-    Dock" credit); `@theme` (brand `#e95b3a`, brand-deep `#d14a2c`,
-    brand-soft `#f8ebe6`, ink `#111111`, muted `#6c757d`, cream
-    `#f8ebe6`, `primary-50…900` terracotta scale, `@custom-variant dark`)
-  - Poppins / Prata — the twin's exact Google Fonts URL — via layout
-    `<link>` with `display=swap`, title via `metadata` ("Terra — Beauty &
-    Spa Wellness"); `'use client'` on 3 (Navbar — dark toggle + mobile-
-    menu state; Appointment — form submitted state; Testimony — carousel
-    index), 10 server; 12 unique picsum seeds in the export
-    (`terra-hero`, `terra-team-1…4`, `terra-gallery-1…4`,
-    `terra-blog-1…3`); React reference
-    `/root/free-react-templates/apps/terra`, spec at
-    `openspec/specs/template-terra/spec.md` with a 9-item "Next.js port
-    deltas" section; all three Kayelux rows (Beauty line 225, Bootstrap 5
-    line 600, Business line 1141) flipped `[x]`.
+- **Iteration:** 182
+- **Current template:** `gloss` — DONE (source "Makeupartist" — a makeup
+  artist portfolio: maroon `#200204` + ink `#111111` bands, pink `#e65783`
+  accents, light `#f8f2f2` sections, Playfair Display display + Spartan
+  body — maroon navbar ("Gloss" wordmark with pink `G`, 6 anchors Home /
+  About / Services / Shop / Blog / Contact, Twitter / Facebook / Instagram
+  icons, Dark/Light mode toggle flipping `.dark` on `<html>`, hamburger →
+  mobile panel closing on link) → maroon `#home` hero ("Makeup Artist"
+  eyebrow, "Make your face the center of attention." h1 with pink second
+  half, copy, rounded "Contact us" → `#contact`, seeded photo
+  `gloss-hero` rounded-top) → light `#about` "Professional makeup" 4
+  cards (Daily makeup From $20.0 / Wedding makeup From $50.0 / Event
+  makeup From $30.0 / Creative Makeup From $70.0, letter avatars) → ink
+  `#services` 2 testimonial cards ("What clients say about my work":
+  Danielle Benton / Dani Alves, "Blogger/Client", identical quote, seeds
+  `gloss-client-1…2`) → white Projects "Latest projects" 7 tiles (seeds
+  `gloss-project-1…7`, all "Brown hair wave", gradient figcaption, last
+  tile spans 2 cols at `sm`) → light `#blog` "Makeup artist tips" 3 cards
+  (seeds `gloss-blog-1…3`, Rosie Chapman, Jun 15, 2020) → white `#shop`
+  "Beauty products" 4 tiles (seeds `gloss-shop-1…4`, "Leather shopper bag"
+  $49.00 / "Palettes", hover overlay Add to cart / Keep an eye on / Love,
+  rounded "View all products" → `#shop`) → maroon `#contact` "Book online
+  for 20% discount" (copy left, "Get a quote" form right: name / number
+  phone / email / choose-services select / message, "Book services" →
+  `role="status"` thank-you) → ink `#111111` footer (Gloss wordmark +
+  blurb + 3 inline-SVG socials, "Contact" MapPin / Phone / Mail rows — 509
+  Myrtle Ave, Brooklyn, NY 11205, USA / +1 718-783-1936, +1 718-783-1966
+  / Makeup.artist@gmail.com, "Follow us on" @gloss, "© {year} Gloss —
+  Free React Template" + "More templates at Component Dock" credit);
+  `@theme` (brand `#e65783`, brand-deep `#cf3f6d`, brand-soft `#fceef3`,
+  maroon `#200204`, ink `#111111`, muted `#888888`, cream `#f8f2f2`,
+  `primary-50…900` pink scale, `@custom-variant dark`)
+  - Spartan / Playfair Display — the twin's exact Google Fonts URL — via
+    layout `<link>` with `display=swap`, title via `metadata` ("Gloss —
+    Makeup Artist Portfolio Template"); `'use client'` on 2 (Navbar —
+    dark toggle + mobile-menu state; Cta — form submitted state), 8
+    server; 17 unique picsum seeds in the export (`gloss-hero`,
+    `gloss-project-1…7`, `gloss-client-1…2`, `gloss-blog-1…3`,
+    `gloss-shop-1…4`); React reference
+    `/root/free-react-templates/apps/gloss`, spec at
+    `openspec/specs/template-gloss/spec.md` with a 9-item "Next.js port
+    deltas" section; both Makeupartist rows (Beauty line 226, Ecommerce
+    line 1670) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 181):** see below
+- **Last gates (iteration 182):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Makeupartist → `gloss`) and implement it spec-first, porting
-  section-for-section from `/root/free-react-templates/apps/<name>`.
+  (Medical Wordpress Themes → `medora`) and implement it spec-first,
+  porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 182 — `gloss` (2026-12-23), all run for real:
+
+- Claim commit `59a9f66` (both `Makeupartist` TEMPLATES.md rows — Beauty
+  line 226, Ecommerce line 1670 — flipped `[~]` early, both flipped `[x]`
+  at bookkeeping — the React pipeline maps both rows to `gloss`) — spec
+  first: `openspec/specs/template-gloss/spec.md` — **12 requirements / 16
+  `#### Scenario:` blocks / 14-item checklist, all checked** (Navbar incl.
+  content + dark-mode toggle + mobile menu; Hero; makeup services 4 cards;
+  client testimonials 2 cards; portfolio 7 tiles; blog 3 cards; shop 4
+  tiles + hover actions; booking band incl. fields + submit status;
+  footer widgets; page composition incl. landmarks + title via
+  `metadata`; Component Dock attribution; clean provenance) plus a 9-item
+  "Next.js port deltas" section; `npx openspec validate --specs`
+  **182 passed, 0 failed** (spec commit `def7c79`, prettier-clean).
+- Feature commit `60a80da` (app + `package-lock.json`): section-for-
+  section from React twin `apps/gloss` — maroon navbar ("Gloss" wordmark
+  pink `G`, 6 anchors Home / About / Services / Shop / Blog / Contact,
+  Twitter / Facebook / Instagram icons, Dark/Light toggle flipping `.dark`
+  on `<html>`, hamburger → mobile panel closing on link) → maroon `#home`
+  hero ("Makeup Artist" eyebrow, "Make your face the center of attention."
+  h1 with pink second half, "Contact us" → `#contact`, rounded-top seeded
+  photo `gloss-hero`) → light `#about` "Professional makeup" 4 cards
+  (Daily makeup / Wedding makeup / Event makeup / Creative Makeup, From
+  $20.0 / $50.0 / $30.0 / $70.0, letter avatars) → ink `#services` 2
+  testimonial cards ("What clients say about my work": Danielle Benton /
+  Dani Alves, Blogger/Client, seeds `gloss-client-1…2`) → white "Latest
+  projects" 7 tiles (seeds `gloss-project-1…7`, "Brown hair wave",
+  gradient figcaption, last tile spans 2 cols at `sm`) → light `#blog`
+  "Makeup artist tips" 3 cards (seeds `gloss-blog-1…3`, Rosie Chapman,
+  Jun 15 2020) → white `#shop` "Beauty products" 4 tiles (seeds
+  `gloss-shop-1…4`, Leather shopper bag $49.00 / Palettes, hover overlay
+  Add to cart / Keep an eye on / Love, "View all products" → `#shop`) →
+  maroon `#contact` "Book online for 20% discount" (copy left, "Get a
+  quote" form right: name / number phone / email / choose-services /
+  message, "Book services" → `role="status"` thank-you) → ink `#111111`
+  footer (Gloss wordmark + blurb + 3 inline-SVG socials, Contact column —
+  509 Myrtle Ave, Brooklyn, NY 11205, USA / +1 718-783-1936, +1
+  718-783-1966 / Makeup.artist@gmail.com, "Follow us on" @gloss,
+  "© {year} Gloss — Free React Template" + Component Dock credit);
+  `@theme` (brand `#e65783`, brand-deep `#cf3f6d`, brand-soft `#fceef3`,
+  maroon `#200204`, ink `#111111`, muted `#888888`, cream `#f8f2f2`,
+  `primary-50…900` pink scale, `@custom-variant dark`) + Spartan /
+  Playfair Display — the twin's exact Google Fonts URL — via layout
+  `<link>` with `display=swap`, title via `metadata` ("Gloss — Makeup
+  Artist Portfolio Template"); `'use client'` on exactly 2 (Navbar —
+  dark toggle + mobile-menu state; Cta — form submitted state), 8 server;
+  17 unique picsum seeds in the export.
+- Per-app `bash scripts/verify-app.sh gloss` → `==> OK: gloss passed the
+per-app gate` (green on the first run): tsc 0 · eslint 0 · vitest **11
+  files, 18/18**, coverage **100%** (53/53 stmts, 13/13 branches, 32/32
+  funcs, 51/51 lines, no missing, 12 files fully covered) · `next build`
+  → `apps/gloss/out/index.html`, `<title>Gloss — Makeup Artist Portfolio
+Template</title>`, provenance grep `colorlib|kayelux|makeupartist` → 0
+  matches (src + export), `componentdock.com` present, 17 unique seeds,
+  Spartan+Playfair Display stylesheet, `'use client'` on exactly 2 files.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2052 files, 5033/5033**, coverage **100%** (12096/12096 stmts,
+  3660/3660 branches, 6530/6530 funcs, 11442/11442 lines, no missing,
+  2182 fully covered, 1 empty skipped) · build **182 × Compiled
+  successfully**, `apps/*/out/index.html` → **182**, 0 error lines ·
+  openspec **182 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **182/2928** (423 checked lines / 182 unique /
+  128 multi-category clauses — verified programmatically, **10/10 ALL
+  PASS**: counts, clause set+order+wording, `Makeupartist` clause =
+  Beauty and Ecommerce appended after `Kayelux`, parenthetical = 182
+  names with set == the 182 `apps/` dirs ending `gloss`, ported bullet
+  ends `apps/gloss`); both Makeupartist rows `[x]`, 0 `[~]` left;
+  PIPELINE → iteration 182 + gate record + Top backlog refreshed.
+
+- PIPELINE top-3 backlog: 1) Medical Wordpress Themes → `medora`, 2)
+  Modelo → `allure`, 3) Modist → `couture`
 
 Iteration 181 — `terra` (2026-12-23), all run for real:
 
@@ -12110,9 +12176,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Makeupartist → `gloss`
-2. Medical Wordpress Themes → `medora`
-3. Modelo → `allure`
+1. Medical Wordpress Themes → `medora`
+2. Modelo → `allure`
+3. Modist → `couture`
 
 ## Open decisions
 
