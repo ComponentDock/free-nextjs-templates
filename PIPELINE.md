@@ -5,65 +5,168 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 177
-- **Current template:** `modish` — DONE (source "Divisima" — a fashion
-  eCommerce landing: hot-pink `#f51167` accents on white with a dark
-  `#282828` nav strip + footer — white top bar ("Modish." wordmark +
-  pink dot → `#home`, `role="search"` form with "Search on modish ...."
-  placeholder + Search button, "Sign In or Create Account" → `#home`,
-  cart link with "0" badge → `#top-selling`, hamburger → mobile menu
-  closing on link) → `bg-night` primary nav with 7 anchors (Home,
-  Women, Men, Jewelry + pink "New" tag, Shoes, Pages, Blog) → `#home`
-  2-slide photo carousel (seeds `modish-hero-1/2`, opacity-60 + black/40,
-  autoplay 6s, dots with wrap-around + "n / 2" counter, eyebrow "New
-  Arrivals" / "Hot Deal", h1 "denim jackets" / "summer dresses",
-  rotated `bg-brand` price badge "from $29" / "$45" / "Shop Now",
-  "Discover" → `#latest`, "Add to Cart" → `#top-selling`) → `#features`
-  3-column strip (Fast Secure Payments — Lock, Premium Products — Gem
-  highlighted `bg-brand`, Free & fast Delivery — Truck) → white
-  `#latest` "Latest Products" 6 cards (Flamboyant Pink Top $35 New,
-  Black and White Stripes Dress $35, Ivory Lace Blouse $42, Vintage Denim
-  Skirt $38 ON SALE, Cotton Poplin Top $25 New, Floral Maxi Dress $60 —
-  seeds `modish-product-1…6`, hover cart + wishlist buttons) → white
-  `#top-selling` "Browse Top Selling Products" 8 category pills (TOPS …
-  LEGGINGS) filtering 10 products (first 8 shown, "Load More" reveals
-  Knit Jumper + Ribbed Leggings then disappears; seeds
-  `modish-top-1…8` in the export) → `#banner` photo band (seed
-  `modish-banner`, white/40 wash, mint "New" badge, "New Arrivals"
-  eyebrow, "Striped Shirts" h2, pink "Shop Now" → `#latest`) →
-  `bg-night` `#contact` footer (Modish. wordmark, About blurb + 4
-  CreditCard icons, Questions two-column links (About Us / Track Orders
-  / Returns / Jobs / Shipping / Blog | Partners / Bloggers / Support /
-  Terms of Use / Press), Latest Posts ("what shoes to wear" Oct 21,
-  2018 / "trends this year" Oct 10, 2018 + Read More ×2), Contact
-  letter rows (C. Your Company Ltd / B. 1481 Creekside Lane Avila Beach,
-  CA 93424 / T. +53 345 7953 32453 / E. office@youremail.com), 7 inline-
-  SVG brand socials (Instagram / Google Plus / Pinterest / Facebook /
-  Twitter / YouTube / Tumblr), "© {year} Modish — Free React Template" +
-  "More templates at Component Dock" credit); modish `@theme` (brand
-  `#f51167` / `#ec105a`, blush `#f96790`, ink `#414141`, coal `#111111`,
-  night `#282828`, fog `#f0f0f0`, snow `#f8f8f8`, ash `#ebebeb`, mint
-  `#50e550`, mist `#8f8f8f`, `primary-50…900`) + Josefin Sans — the
-  twin's exact Google Fonts URL — via layout `<link>`, title via
-  `metadata`; `'use client'` on exactly 3 (Navbar, Hero, TopSelling), 5
-  server; 16 unique picsum seeds in the export (`modish-hero-1`,
-  `modish-product-1…6`, `modish-top-1…8`, `modish-banner`;
-  `modish-hero-2` renders only after the client-side dot click); React
-  reference `/root/free-react-templates/apps/modish`, spec at
-  `openspec/specs/template-modish/spec.md` with a 9-item "Next.js port
-  deltas" section; all three Divisima rows (Beauty line 219, Ecommerce
-  line 1651, Fashion line 1785) flipped `[x]`.
+- **Iteration:** 178
+- **Current template:** `serenity` — DONE (source "Energen" — a spa &
+  beauty landing: gold `#d9bf77` accents on white/light `#f8f9fa` bands
+  with dark `#212529` testimony/counter/footer bands — sticky white
+  navbar ("Serenity." Prata wordmark + gold dot → `#home`, 7 anchors
+  Home / About / Treatments / Specialists / Pricing / Blog / Contact,
+  ☾/☀ dark toggle persisting `serenity-theme`, hamburger → mobile menu
+  closing on link) → `#home` full-height photo hero (seed
+  `serenity-hero-1`, white/70 wash, "Relax · Rejuvenate · Restore"
+  eyebrow, "Spa & Beauty Center" h1, gold rule, blurb, "Get in Touch" →
+  `#contact` / outline "Contact" → `#about`) → white `#about` "Benefits
+  of Doing Spa & Massage" 3 icon cards (Book Your Treatment —
+  CalendarCheck, Great Gift Packages — Gift, Special Offer & Deal — Tag)
+  → `bg-fog` `#services` "Spa & Wellness Services" 4 icon cards
+  (Aromatherapy — Flower2, Skin Care — Droplets, Herbal Spa — Leaf,
+  Body Massage — HandHeart) → white `#treatments` "Signature Treatments"
+  4 photo tiles (Salt & Aroma / Hydro / Hot Stone / Aroma, seeds
+  `serenity-treatment-1…4`, gradient captions) → `bg-fog` `#therapies`
+  "Massage Therapies" 4 icon cards (Relaxation — Waves, Athlete —
+  Dumbbell, Thai — Flame, Rose — Flower) → white `#pricing` "Pricing
+  Treatments" 3 cards (Year Card $449 / Monthly Card $200 / Weekly Card
+  $85 — For 1 Year/Month/Week, "Enjoy All The Features" + 4 checked
+  features, gold outline "Get Started" → `#contact`) → `bg-night`
+  photo `#testimony` band (seed `serenity-testimony`, opacity-30,
+  "Successful Stories" 3 blockquotes — Gabby Smith / Floyd Weather /
+  James Dee, "Spa Visitor") → `bg-night` photo `#counter` band (seed
+  `serenity-counter`, opacity-25: 2560 Happy Customers / 60 Treatments /
+  50 Years of Experience / 100 Lesson Conducted) → `bg-fog` `#blog`
+  "Recent Posts" 3 cards (seeds `serenity-blog-1…3` — Is wellness the
+  new luxury Sep 25, 2019 / Spa rituals for a calmer mind Sep 12, 2019 /
+  Why regular massage matters Aug 30, 2019, CalendarDays meta + Read
+  More → `#blog`) → white `#gallery` "See the latest photos" 8 lazy
+  tiles (seeds `serenity-gallery-1…8`, alt "Serenity spa photo 1…8") →
+  `bg-night` `#contact` footer (Serenity. wordmark + blurb + 4 inline-
+  SVG social circles Instagram / Twitter / Facebook / YouTube, Popular
+  Links 4 (Aromatherapy / Skin Care / Herbal Spa / Body Massage),
+  Quick Links 5 (About / Our Spa / Treatments / Specialists / Contact),
+  "Have a Questions?" MapPin/Phone/Mail rows — 203 Fake St. Mountain
+  View… / +2 392 3929 210 / info@yourdomain.com, "© {year} Serenity —
+  Free React Template" + "More templates at Component Dock" credit);
+  skip link → `#main` + `main#main`; serenity `@theme` (brand `#d9bf77`,
+  ink/night `#212529`, mist `#a6a6a6`, fog `#f8f9fa`, line `#e9ecef`,
+  `primary-50…900` gold scale) + Open Sans / Prata — the twin's exact
+  Google Fonts URL — via layout `<link>`, title via `metadata`; `'use
+client'` on exactly 1 (Navbar), 11 server; 18 unique picsum seeds in
+  the export (`serenity-hero-1`, `serenity-treatment-1…4`,
+  `serenity-testimony`, `serenity-counter`, `serenity-blog-1…3`,
+  `serenity-gallery-1…8`); React reference
+  `/root/free-react-templates/apps/serenity`, spec at
+  `openspec/specs/template-serenity/spec.md` with a 9-item "Next.js port
+  deltas" section; all three Energen rows (Beauty line 220, Bootstrap
+  line 389, Business line 1059) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 177):** see below
+- **Last gates (iteration 178):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Energen → `serenity`) and implement it spec-first, porting
+  (Erase → `pulp`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 178 — `serenity` (2026-12-23), all run for real:
+
+- Claim commit `508ba14` (all three `Energen` TEMPLATES.md rows — Beauty
+  line 220, Bootstrap line 389, Business line 1059 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `serenity`) — spec first: `openspec/specs/template-serenity/spec.md`
+  — **15 requirements / 17 `#### Scenario:` blocks / 14-item checklist,
+  all checked** (Navbar incl. content + dark-toggle persistence + mobile
+  menu; Hero incl. content + CTAs; Intro incl. 3 cards; Services incl.
+  4 cards; Treatments incl. 4 tiles; Therapies incl. 4 cards; Pricing
+  incl. 3 cards + prices + features; Testimony incl. 3 stories; Counter
+  incl. 4 stats; Blog incl. 3 cards + dates + Read More; Gallery incl.
+  8 tiles; Footer incl. link columns + contact + socials + copyright;
+  Page composition incl. skip link + section order; title via
+  `metadata`; Component Dock attribution; clean provenance) plus a
+  9-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **178 passed, 0 failed**.
+- Feature commit `070c5f0` (app + `package-lock.json`): section-for-
+  section from the React twin `apps/serenity` — sticky white navbar
+  ("Serenity." Prata wordmark + gold dot → `#home`, 7 anchors Home /
+  About / Treatments / Specialists / Pricing / Blog / Contact, ☾/☀
+  dark toggle persisting `serenity-theme` with the prerender guard,
+  hamburger → mobile menu closing on link) → `#home` full-height photo
+  hero (seed `serenity-hero-1`, white/70 wash, "Relax · Rejuvenate ·
+  Restore" eyebrow, "Spa & Beauty Center" h1, gold rule, blurb, "Get in
+  Touch" → `#contact` / outline "Contact" → `#about`) → white `#about`
+  "Benefits of Doing Spa & Massage" 3 icon cards → `bg-fog` `#services`
+  "Spa & Wellness Services" 4 icon cards → white `#treatments`
+  "Signature Treatments" 4 seeded photo tiles → `bg-fog` `#therapies`
+  "Massage Therapies" 4 icon cards → white `#pricing` "Pricing
+  Treatments" 3 cards ($449 / $200 / $85 with 4 checked features, gold
+  outline "Get Started" → `#contact`) → `bg-night` photo
+  `#testimony` "Successful Stories" 3 blockquotes → `bg-night` photo
+  `#counter` 4 stats → `bg-fog` `#blog` "Recent Posts" 3 cards → white
+  `#gallery` "See the latest photos" 8 lazy tiles → `bg-night`
+  `#contact` footer (Serenity. wordmark + blurb + 4 inline-SVG social
+  circles, Popular Links / Quick Links columns, "Have a Questions?"
+  MapPin/Phone/Mail rows, "© {year} Serenity — Free React Template" +
+  "More templates at Component Dock" credit); skip link → `#main` +
+  `main#main`; serenity `@theme` (brand `#d9bf77`, ink/night
+  `#212529`, mist `#a6a6a6`, fog `#f8f9fa`, line `#e9ecef`,
+  `primary-50…900` gold scale) + Open Sans / Prata — the twin's exact
+  Google Fonts URL — via layout `<link>` with `display=swap`, title via
+  `metadata`; `'use client'` on exactly 1 (Navbar), 11 server; 18
+  unique picsum seeds in the export (`serenity-hero-1`,
+  `serenity-treatment-1…4`, `serenity-testimony`, `serenity-counter`,
+  `serenity-blog-1…3`, `serenity-gallery-1…8`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`, copy
+  kept verbatim from the twin's `index.html`); Open Sans + Prata via
+  `<link>` tags in the layout `<head>` (twin's exact Google Fonts URL);
+  all navigation is same-page anchors so no `next/navigation`/`next/link`
+  (plain `<a>`); `'use client'` on exactly 1 (Navbar — mobile-menu
+  state + persisted dark-mode state), 11 server; the twin's
+  `useState(() => window.localStorage.getItem('serenity-theme') ===
+'dark')` guarded with `typeof window !== 'undefined'` because
+  static-export prerender runs it on the server (toggle effect,
+  persistence key and `.dark` behaviour identical, no pre-hydration
+  script); `index.css` → `globals.css` with the Tailwind v4 `@source`
+  lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (Hero + Pricing use `ButtonLink`);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`), component tests ported 1:1; `src/test/setup.ts` =
+  jest-dom + the twin's in-memory `localStorage` polyfill.
+- Per-app `bash scripts/verify-app.sh serenity` → `==> OK: serenity
+passed the per-app gate` (green run 2 — run 1 failed only on
+  `page.test.tsx`'s `getByRole('contentinfo')` matching the testimony
+  blockquotes' attribution `<footer>`s as well; fixed to select
+  `footer#contact` by id, no test weakened): tsc 0 · eslint 0 · vitest
+  **14 files, 33/33**, coverage **100%** (68/68 stmts, 10/10 branches,
+  43/43 funcs, 66/66 lines, no missing) · `next build` →
+  `apps/serenity/out/index.html`, `<title>Serenity — Spa &amp;
+Beauty</title>`, provenance grep `colorlib|energen` (case-insensitive)
+  over `apps/serenity` src + configs + `out/` → 0 matches and no bad
+  filenames, `componentdock.com` present in `out/index.html`, 18 unique
+  picsum seeds in the export, Open Sans + Prata stylesheet in the
+  export, `'use client'` on exactly 1 file (Navbar).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **2011 files, 4941/4941**, coverage **100%** (11868/11868
+  stmts, 3601/3601 branches, 6394/6394 funcs, 11222/11222 lines, "No
+  files with missing coverage", 2136 files fully covered) · build
+  **178 × Compiled successfully, 178 × `apps/*/out/index.html`**, 0
+  error lines · `npx openspec validate --specs` **178 passed, 0 failed**
+  · prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **178/2928** (413 checked lines / 178 unique /
+  124 multi-category clauses — verified programmatically, ALL PASS:
+  clause set + order matches computed set, `Energen` clause = Beauty,
+  Bootstrap and Business appended after `Divisima`, parenthetical = 178
+  = the 178 `apps/` dirs, ported bullet ends `apps/serenity`); all three
+  Energen rows `[x]`; PIPELINE iteration 178 + this gate record; 0
+  `[~]` left.
+- Commits pushed: `508ba14` claim · `5191dc3` spec · `070c5f0` feat:
+  port Energen (serenity) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/serenity` ← ColorLib "Energen" ← React ref
+  `/root/free-react-templates/apps/serenity`
+- PIPELINE top-3 backlog: 1) Erase → `pulp`, 2) Instylr → `haute`, 3) Kayelux → `terra`
 
 Iteration 177 — `modish` (2026-12-23), all run for real:
 
