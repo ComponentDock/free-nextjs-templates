@@ -6,7 +6,8 @@ Pulp is a single-page magazine/fashion editorial template in the
 free-nextjs-templates monorepo. It is the Next.js recreation of the ColorLib
 free "Erase" design (see TEMPLATES.md — the Erase row, first unchecked item
 at claim time), built under the monorepo stack: Next.js App Router + React 19
-+ Tailwind CSS 4 + TypeScript, statically exported (`output: 'export'`).
+
+- Tailwind CSS 4 + TypeScript, statically exported (`output: 'export'`).
 
 The original is a bold editorial magazine landing page: a transparent header
 with hamburger over a full-height hero dominated by a giant image-filled
@@ -40,7 +41,7 @@ assets copied).
   uppercase letter-spaced "MAGAZINE" label top-left and "UK EDITION"
   bottom-right, logo top-left + hamburger top-right; below, a split article
   card — dark portrait photo left, white content right with circular avatar
-  + "Jamie Jonson" + "FASHION.COM" + headline + "Read more" pill.
+  - "Jamie Jonson" + "FASHION.COM" + headline + "Read more" pill.
 - **Section order (1:1):** header (absolute, transparent, over the hero) →
   fullscreen overlay menu (opened by the hamburger; near-black
   `rgba(0,0,0,0.99)`, scale-in reveal, big display logo + Home/About/Blog/
@@ -278,32 +279,31 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npm run spec:validate` passes.
-- [ ] `bash scripts/verify-app.sh pulp` passes: typecheck → lint → vitest
+- [x] `npm run spec:validate` passes.
+- [x] `bash scripts/verify-app.sh pulp` passes: typecheck → lint → vitest
       (100% coverage) → build (static export produces `apps/pulp/out/`).
-- [ ] Section order matches the original 1:1 (header → hero → editorial
+- [x] Section order matches the original 1:1 (header → hero → editorial
       list (11 rows) → footer).
-- [ ] Design tokens applied: brand blue-gray #69779b (read-more pills,
+- [x] Design tokens applied: brand blue-gray #69779b (read-more pills,
       active menu underline, Recent Blog hover), gold #f8b500 (active menu
       link), dark #212121 (inverted rows, footer bg), Abril Fatface
       (wordmark, menu logo, footer logo) + Poppins (body/header/nav),
       uppercase letter-spaced micro-labels.
-- [ ] Header is transparent over the hero with logo + tagline + hamburger;
+- [x] Header is transparent over the hero with logo + tagline + hamburger;
       hamburger opens the fullscreen near-black overlay menu (scale-in) with
       Home/About/Blog/Contact, gold active link, and a close control.
-- [ ] Hero is full-height with the giant image-filled "Pulp" wordmark
+- [x] Hero is full-height with the giant image-filled "Pulp" wordmark
       (background-clip text), "Magazine" / "UK Edition" labels, and the
       animated background-color cycle.
-- [ ] Editorial list renders 11 alternating rows with 60px circular avatar
+- [x] Editorial list renders 11 alternating rows with 60px circular avatar
       chips, black headlines, excerpts, and pill "Read more" buttons; rows 3
       and 10 are dark with the image flipped to the right as a 400px circle.
-- [ ] Footer: 4 widgets (brand + 3 social circles, Recent Blog ×2 with
-      date/author/comments meta, Site Links, Have a Questions? contact rows)
-      + bottom bar with repo-standard credit.
-- [ ] All images are picsum-seeded placeholders (no ColorLib assets).
-- [ ] Document title "Pulp — Magazine" comes from the `metadata` export.
-- [ ] PR description records source template (Erase), preview URL, tokens,
+- [x] Footer: 4 widgets (brand + 3 social circles, Recent Blog ×2 with
+      date/author/comments meta, Site Links, Have a Questions? contact rows) + bottom bar with repo-standard credit.
+- [x] All images are picsum-seeded placeholders (no ColorLib assets).
+- [x] Document title "Pulp — Magazine" comes from the `metadata` export.
+- [x] PR description records source template (Erase), preview URL, tokens,
       and renames.
 - [x] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR
