@@ -5,59 +5,142 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 183
-- **Current template:** `medora` — DONE (source "Medical Wordpress Themes"
-  — a single-page medical clinic landing: light-grey utility bar (Fees &
-  Insurance / Request an Appointment anchors, decorative search, "Emergency
-  Line (+1) 555-0199-005") → sticky white header (Medora wordmark bold
-  blue, 6 caps anchors Home / About / Departments / Services / Doctors /
-  Contact with active blue underline, hamburger → fullscreen white mobile
-  panel closing on link) → `#home` full-width photo hero (seed
-  `medora-hero`, black/30 wash, right caption box `bg-black/55`: "Quality
-  Care" h1, "Your Health Is Our Priority.", paragraph, blue "Learn More"
-  → `#departments`) → blue gradient feature bar (`#0c65ae` → `#3a9ef3` →
-  `#6cb4f2`, 4 tiles: Departments / Medical Services / Find a Doctor /
-  Request an Appointment with lucide icons + subtexts, anchor-scroll) →
-  white `#about` "Welcome to Medora Clinic" (2 paragraphs + seed
-  `medora-clinic` photo) → `#f5f6f7` `#departments` "Our Departments" 6
-  cards (Cardiology / Pediatrics / Orthopedics / Neurology / Dental Care /
-  Emergency — HeartPulse / Baby / Bone / Brain / Smile / Ambulance) →
-  white `#doctors` "Meet Our Doctors" 4 cards (Dr. Emily Carter / Dr.
-  James Okafor / Dr. Sofia Marchetti / Dr. Daniel Reyes, seeds
-  `medora-doctor-1…4`) → `#f5f6f7` `#facilities` "Modern Medical
-  Facilities" (paragraph + "Schedule a Visit" → `#appointment` + seed
-  `medora-facility`) → white `#appointment` "Request an Appointment"
-  (zod-validated name / email / phone / department select / message form →
-  `role="status"` thank-you; Clinic Information column: 123 Wellness
-  Avenue, Medical District, Springfield / +1 (555) 019-9005 /
-  hello@medora.clinic / Mon–Sat: 8:00 AM – 8:00 PM · Sun: Closed) →
-  charcoal `#0f1b2d` footer (Medora wordmark + blurb + 4 inline-SVG
-  socials, Quick Links / Departments / Contact columns, `black/40` bar:
-  "© 2026 Medora. All rights reserved." + Component Dock credit);
-  `@theme` (brand `#1a73e8`, brand-dark `#1464cc`, ink `#111827`, body
-  `#374151`, mist `#4b5563`, paper `#f5f6f7`, charcoal `#0f1b2d`,
-  `primary-50…900` blue scale, `@custom-variant dark`); system sans
-  stack (the twin imports no web font — no Google Fonts link); title via
-  `metadata` ("Medora — Medical Clinic Template"); `'use client'` on
-  exactly 2 (Navbar — mobile-menu state; Appointment — form state + zod
-  validation), 9 server; 7 unique picsum seeds in the export
-  (`medora-hero`, `medora-clinic`, `medora-doctor-1…4`,
-  `medora-facility`); React reference
-  `/root/free-react-templates/apps/medora`, spec at
-  `openspec/specs/template-medora/spec.md` with a 9-item "Next.js port
-  deltas" section; all three Medical Wordpress Themes rows (Beauty 227,
-  Health Fitness 1946, Medical 2330) flipped `[x]`.
+- **Iteration:** 184
+- **Current template:** `allure` — DONE (source "Modelo" — a single-page
+  fashion model agency landing: fixed near-black header `#0b0208` with
+  `#5b0857` bottom border ("Allure." wordmark white + purple period, 5
+  uppercase nav links Home / About us / Models / News / Contact with a
+  purple `#690772` active block on Home, purple "Submit your portfolio"
+  block pinned bottom-right, hamburger → fullscreen menu with purple-dot
+  links + CTA closing on link) → fixed vertical social rail (Facebook /
+  Twitter / Instagram inline-SVG `BrandIcon`, hover purple) → `#home`
+  full-screen 3-slide hero (seeds `allure-hero-1…3`, `bg-brand/40` purple
+  wash, "Show Stopper." / "Runway Ready." / "The New Face." h1 ≈130px +
+  "Jessica Smith. 22. Model." / "Ava Johnson. 19. Model." / "Mia Chen. 24. Model." subtitles, square 01/02/03 indicators with `aria-current`,
+  white Previous/Next box bottom-right, 6s autoplay wrap-around) → white
+  `#about` intro ("Model Management." h2 + 2 paragraphs + 3 animated
+  counters — 173 Models @ The Agency / 2190 Modeling Contracts / 25 Model
+  Recruitors — counting up on IntersectionObserver, instant final values
+  when unavailable) → `#models` black 277px band with the -90° rotated
+  "See the Models." title, All / Female / Male / Children filters
+  (active `#751b7e`, `aria-pressed`), purple "+" see-all square, 9
+  mixed-size masonry tiles (seeds `allure-model-1…9`, distinct names,
+  `bg-black/85` hover overlay name + "View Portfolio") → white
+  aria-labelled "Model of the week" section (right-aligned rotated title
+  band, photo slider seeds `allure-week-1…3` with white Previous/Next box
+  - 6s autoplay, "Samantha Smith" h3 + blurb, Age 20 / Height 1.79m /
+    5'10" / Shoes 38 / Hair brown / Eyes brown stat rows, underlined
+    "View Full Profile", purple "Bookings" button) → 80%-width black
+    `#contact` block ("Contact us." h2, Name + E-mail inputs side by side +
+    Message textarea with `#ffe5e5` borders and purple focus, "Send
+    Message" → `role="status"` thank-you) → white footer ("Allure."
+    wordmark + "Model Agency" tagline + copyright, Milan / Paris / New
+    York / London office columns with addresses + phone, Component Dock
+    credit line); `@theme` (brand `#690772`, brand-deep `#751b7e`,
+    brand-dark `#5c0964`, header `#0b0208` + border `#5b0857`, ink
+    `#121212`, greys navtext `#505050` / copyright `#616161` / mist
+    `#777777` / fog `#949494` / placeholder `#a4a4a4` / tagline `#cecfd1`
+    / rule `#dcdce1`, `primary-50…900` purple scale, `@custom-variant
+dark`) + Roboto / Poppins — the twin's exact Google Fonts URL — via
+    layout `<link>` with `display=swap`, title via `metadata` ("Allure —
+    Model Agency"); `'use client'` on exactly 6 (Navbar — mobile-menu
+    state; Hero — slide index + autoplay; Intro — counter animation;
+    Models — category filter; WeekModel — photo slider; Contact —
+    submitted state), 3 server (SocialRail, Footer, BrandIcon); 15 distinct
+    picsum seeds in the source (hero-1…3, model-1…9, week-1…3) of which 11
+    render in the static export (hero-1, model-1…9, week-1 — the other
+    slides swap in client-side); React reference `/root/free-react-templates/apps/allure`,
+    spec at `openspec/specs/template-allure/spec.md` with a 9-item
+    "Next.js port deltas" section; all three Modelo rows (Beauty 228,
+    Business 1175, Fashion 1802) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 183):** see below
+- **Last gates (iteration 184):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Modelo → `allure`) and implement it spec-first,
+  (Modist → `couture`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 184 — `allure` (2026-12-23), all run for real:
+
+- Claim commit `0ec2a65` (all three `Modelo` TEMPLATES.md rows — Beauty
+  line 228, Business line 1175, Fashion line 1802 — flipped `[~]` early,
+  all flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `allure`) — spec first: `openspec/specs/template-allure/spec.md` —
+  **11 requirements / 17 `#### Scenario:` blocks / 14-item checklist,
+  all checked** (header incl. content + mobile menu; social rail incl.
+  links; hero slider incl. content + slide advance; intro incl. content +
+  counter animation; models grid incl. grid content + hover overlay +
+  filtering; model of the week incl. profile content; contact form incl.
+  content + submission; footer incl. content; page composition incl.
+  landmarks + title via `metadata`; Component Dock attribution; clean
+  provenance) plus a 9-item "Next.js port deltas" section; `npx openspec
+validate --specs` **184 passed, 0 failed** (spec commit `b63d56e`).
+- Feature commit `a6c1c50` (app + `package-lock.json`): section-for-
+  section from React twin `apps/allure` — fixed `#0b0208` header
+  (`#5b0857` border, "Allure." wordmark, 5 uppercase links with the
+  purple active block on Home, "Submit your portfolio" block bottom-
+  right, hamburger → fullscreen menu closing on link) → fixed left
+  social rail (Facebook / Twitter / Instagram inline-SVG) → `#home`
+  full-screen 3-slide hero (seeds `allure-hero-1…3`, purple `bg-brand/40`
+  wash, "Show Stopper." / "Runway Ready." / "The New Face." with model
+  subtitles, 01/02/03 indicators, white Previous/Next box, 6s autoplay
+  wrap-around) → white `#about` "Model Management." + 2 paragraphs + 3
+  counters (173 / 2190 / 25) animating on IntersectionObserver →
+  `#models` black band with the -90° rotated "See the Models." title, 4
+  filters (active `#751b7e`), purple "+" see-all square, 9 mixed-size
+  tiles (seeds `allure-model-1…9`, distinct names, black hover overlay
+  - "View Portfolio") → white "Model of the week" (rotated right-aligned
+    title band, photo slider `allure-week-1…3` with Previous/Next + 6s
+    autoplay, "Samantha Smith" + 5 stat rows, underlined "View Full
+    Profile", purple "Bookings" button) → 80% black `#contact` ("Contact
+    us." + Name/E-mail/Message form → `role="status"` thank-you) → white
+    footer ("Allure." + "Model Agency" tagline + copyright, Milan / Paris
+    / New York / London columns, Component Dock credit); `@theme` (brand
+    `#690772`, brand-deep `#751b7e`, header `#0b0208` + border `#5b0857`,
+    ink `#121212`, grey scale, `primary-50…900` purple scale,
+    `@custom-variant dark`) + Roboto / Poppins — the twin's exact Google
+    Fonts URL — via layout `<link>` with `display=swap`, title via
+    `metadata` ("Allure — Model Agency"); `'use client'` on exactly 6
+    (Navbar, Hero, Intro, Models, WeekModel, Contact), 3 server (SocialRail,
+    Footer, BrandIcon); 15 distinct picsum seeds in source, 11 in the
+    static export (hero-1, model-1…9, week-1).
+- Per-app `bash scripts/verify-app.sh allure` → `==> OK: allure passed
+the per-app gate` (green run 1, re-run green after prettier reflow): tsc
+  0 · eslint 0 · vitest **10 files, 28/28**, coverage **100%** (111/111
+  stmts, 29/29 branches, 52/52 funcs, 103/103 lines, "No files with
+  missing coverage", 11 files fully covered) · `next build` →
+  `apps/allure/out/index.html`, `<title>Allure — Model Agency</title>`,
+  provenance grep `colorlib|modelo` (case-insensitive) over `apps/allure`
+  src + configs → 0 matches, `componentdock.com` present in
+  `out/index.html`, 11 unique picsum seeds in the export, `'use client'`
+  on exactly 6 files (Navbar, Hero, Intro, Models, WeekModel, Contact).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2074 files, 5089/5089**, coverage **100%** (12271/12271 stmts,
+  3722/3722 branches, 6616/6616 funcs, 11607/11607 lines) · build **184
+  × Compiled successfully**, `apps/*/out/index.html` → **184**, 0 error
+  lines · openspec **184 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **184/2928** (429 checked lines / 184 unique /
+  130 multi-category clauses — verified programmatically, **7/7 ALL
+  PASS**: header counts, clause block == computed set (order + wording,
+  `Modelo` clause = Beauty, Business and Fashion appended after
+  `Medical Wordpress Themes`), parenthetical = 184 names with set == the
+  184 `apps/` dirs ending `allure`, ported bullet ends `apps/allure`
+  (iteration 184), 0 `[~]` left, three Modelo rows `[x]`); spec checklist
+  14/14; PIPELINE → iteration 184 + this gate record + Top backlog
+  refreshed.
+- Commits pushed: `0ec2a65` claim · `b63d56e` spec · `a6c1c50` feat:
+  port Modelo (allure) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/allure` ← ColorLib "Modelo" ← React ref
+  `/root/free-react-templates/apps/allure`
+- PIPELINE top-3 backlog: 1) Modist → `couture`, 2) Muscle → `pump`, 3)
+  Shopmax → `drapely`
 
 Iteration 183 — `medora` (2026-12-23), all run for real:
 
