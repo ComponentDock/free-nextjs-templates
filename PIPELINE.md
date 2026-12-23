@@ -5,58 +5,171 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 175
-- **Current template:** `gilded` — DONE (source "Akame" — a
-  hair-salon landing: gold `#bca858` accents on `#252525` ink bands —
-  sticky navbar ("Gilded." wordmark + gold dot, 6 anchors Home / About
-  Us / Services / Portfolio / Blog / Contact, gold "Book Now" →
-  `#contact`, ☾/☀ dark toggle, hamburger → mobile menu closing on link)
-  → `#home` photo hero (seed `gilded-hero`, "We Care About Your Hair"
-  kicker, h1 "Beautiful Hair Comes From A Legendary.", "Hair Salon"
-  line, gold "Book An Appointment" → `#contact`) → white `#about`
-  split (seed `gilded-about`, "About Us" / "The House of Hair Salon &
-  Spa" + 2 paragraphs) → `bg-paper` `#services` "What we do" / "Our
-  Services" 3 icon cards (Coloring — Palette, Haircut — Scissors,
-  Hairstyle — Sparkles) → `bg-paper` "Our promise" / "Why Choose Us"
-  4 checklist items + seed `gilded-why` photo → white `#portfolio`
-  "Portfolio" / "Our Work" 6 seeded tiles (seeds
-  `gilded-work1…6`, hover "Hairstyle" caption) → `bg-paper` `#experts`
-  "Meet the team" / "Our Experts" 4 cards (Mila Hartley / Hairdresser,
-  Teigan Duran / Stylist, Tanya Ramsay / Hairstylist, Donna Carr /
-  Barber, seeds `gilded-exp1…4`) + `bg-ink` Award certificate band →
-  white `#blog` "From the journal" / "Latest News" 3 posts (seeds
-  `gilded-post1…3`, "Gilded Salon" · January 15, 2031 / January 08,
-  2031 / December 20, 2030) → `bg-paper` CTA band ("Make Gilded Your
-  Number One Choice" + gold "Book Now" → `#contact`) → `bg-ink`
-  `#contact` footer (Gilded. wordmark + blurb, GitHub / X / LinkedIn
-  inline-SVG `BrandIcon`, Opening times (Monday: Friday: 10.00 - 23.00,
-  Saturday: 10.00 - 19.00), Contact Us MapPin/Phone/Mail rows (123
-  Elegance Avenue, Salon District / (+12) 345 678 910 /
-  hello@componentdock.com), "© {year} Gilded Hair Salon. All rights
-  reserved." + "More templates at Component Dock" credit); gilded
-  `@theme` (brand `#bca858` / `#a08f3d`, brown `#785028`, ink
-  `#252525` / `#000000`, paper `#f6f9f9`, mist `#6e6e6e`,
-  `primary-50…900`) + Playfair Display + Open Sans — the twin's exact
-  Google Fonts URL — via layout `<link>`, title via `metadata`; `'use
-client'` on exactly 1 (Navbar), 9 server; 16 unique picsum seeds
-  (`gilded-hero`, `gilded-about`, `gilded-why`, `gilded-work1…6`,
-  `gilded-exp1…4`, `gilded-post1…3`); React reference
-  `/root/free-react-templates/apps/gilded`, spec at
-  `openspec/specs/template-gilded/spec.md` with a 9-item "Next.js port
-  deltas" section; the Beauty Akame row (line 214) flipped `[x]` (the
-  Creative line 1526 / Fashion line 1778 Akame rows map to
-  `shearglow` in the React pipeline and stay `[ ]`).
+- **Iteration:** 176
+- **Current template:** `peony` — DONE (source "Camille" — a
+  beauty-salon landing: rose-pink `#f18c8e` accents on plum `#563b4c`
+  — sticky navbar ("Peony." script wordmark + rose dot, 6 anchors Home
+  / About / Services / Gallery / Pricing / Contact, rose "Book Now" →
+  `#booking`, ☾/☀ dark toggle, hamburger → mobile menu closing on
+  link) → `#home` 2-slide photo carousel (seeds `peony-hero-1/2`,
+  autoplay 6s with wrap-around, prev/next + "n / 2" counter, eyebrow
+  "Peony Salon" / "Natural Beauty", h1 "Get Pretty Look" / "Beauty
+  Salon", "Discover Now" → `#about`) → white `#about` split ("About
+  Us" / "A World Class Beauty Salon Company" + 4 feature cards —
+  Makeup / Hair Styling / Nails / Body Treatment — Brush / Scissors /
+  Hand / Flower2) → `bg-paper` `#services` "The beauty is not
+  luxurious imagination" 4 numbered cards (01 Manicure & Pedicure, 02
+  Haircut & Coloring, 03 Professional Makeup, 04 Body Spa, "Explore" →
+  `#booking`) → white `#booking` "Make an Appointment" 6-field form
+  (Name / Email / Service select / Phone / Date / Time → `role="status"`
+  "Thank you — your appointment request has been received.") → white
+  `#team` "Makeup Artist" / "Stylist" 5 initials-avatar cards (Danica
+  Lewis, Nicole Simon, Cloe Meyer, Rachel Clinton, Dave Buff) →
+  `bg-paper` `#gallery` "Working on a Salon" 8 seeded tiles (seeds
+  `peony-gallery-1…8`, Makeup/Model captions) → white `#pricing` "Our
+  Prices" 4 cards (Hair Style $50.00 / Manicure Pedicure $34.50 /
+  Makeup $54.50 / Body Treatment $89.50, feature lists, outline "Get
+  Offer" → `#booking`) → `bg-paper` `#testimony` "Happy Customer"
+  quote figure (Jeff Nucci) → `bg-plum` `#contact` footer (Peony.
+  wordmark + blurb, Information (FAQs / Privacy / Terms Condition),
+  Links (Home / About / Services / Work / Blog / Contact), Have a
+  Questions? (203 Fake St. Mountain View… / +2 392 3929 210 /
+  info@yourdomain.com), "© {year} Peony — Free React Template" +
+  "More templates at Component Dock" credit); peony `@theme` (brand
+  `#f18c8e` / `#d96a6c`, plum `#563b4c`, blush `#f7b9bb`, paper
+  `#f7f5f6`, mist `#6c757d`, `primary-50…900`) + Pacifico / Playfair
+  Display / Work Sans — the twin's exact Google Fonts URL — via layout
+  `<link>`, title via `metadata`; `'use client'` on exactly 3
+  (Navbar, Hero, Booking), 7 server; 10 unique picsum seeds
+  (`peony-hero-1/2`, `peony-gallery-1…8`; `peony-hero-2` renders only
+  after the client-side next-slide click so the static export carries
+  9); React reference `/root/free-react-templates/apps/peony`, spec at
+  `openspec/specs/template-peony/spec.md` with a 9-item "Next.js port
+  deltas" section; both Camille rows (Beauty line 217, Business line 982) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 175):** see below
+- **Last gates (iteration 176):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Camille → `peony`) and implement it spec-first, porting
+  (Divisima → `modish`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 176 — `peony` (2026-12-23), all run for real:
+
+- Claim commit `74ad0d4` (both `Camille` TEMPLATES.md rows — Beauty
+  line 217, Business line 982 — flipped `[~]` early, both flipped `[x]`
+  at bookkeeping — the React pipeline maps both rows to `peony`) —
+  spec first: `openspec/specs/template-peony/spec.md` — **14
+  requirements / 18 `#### Scenario:` blocks / 16-item checklist, all
+  checked** (Navbar incl. content + dark-toggle + mobile-menu; Hero
+  carousel incl. content + slide-navigation + autoplay; About incl.
+  heading + 4 features; Services incl. 4 numbered cards + Explore;
+  Booking incl. fields + service selector + confirmation; Stylist team
+  incl. 5 members + roles + initials avatars; Gallery incl. 8 tiles;
+  Pricing incl. 4 cards + prices + Get Offer; Testimony incl. quote +
+  attribution; Footer incl. content + columns + contact + copyright;
+  Page composition incl. landmarks + section order; title via
+  `metadata`; Component Dock attribution; clean provenance) plus a
+  9-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **176 passed, 0 failed**.
+- Feature commit (app + `package-lock.json`): section-for-section from
+  the React twin `apps/peony` — sticky `bg-white/90` navbar ("Peony."
+  script wordmark + rose dot, 6 anchors Home / About / Services /
+  Gallery / Pricing / Contact, rose "Book Now" → `#booking`, ☾/☀ dark
+  toggle flipping `.dark` on `document.documentElement`, hamburger →
+  mobile menu closing on link) → `#home` 2-slide photo carousel (seeds
+  `peony-hero-1/2`, opacity-40, autoplay 6s with wrap-around,
+  prev/next arrows + "n / 2" counter, aria-live region, eyebrow "Peony
+  Salon" / "Natural Beauty", h1 "Get Pretty Look" / "Beauty Salon",
+  "Discover Now" → `#about`) → white `#about` split ("About Us" kicker,
+  "A World Class Beauty Salon Company" h2, copy, brand rule, 4 feature
+  cards — Makeup / Hair Styling / Nails / Body Treatment — Brush /
+  Scissors / Hand / Flower2) → `bg-paper` `#services` "Services" /
+  "The beauty is not luxurious imagination" 4 numbered cards (01
+  Manicure & Pedicure, 02 Haircut & Coloring, 03 Professional Makeup,
+  04 Body Spa — script numerals in blush, "Explore" → `#booking`) →
+  white `#booking` "Booking" / "Make an Appointment" card form (Name /
+  Email required, Service select with the 4 services, Phone / Date /
+  Time → submit → `role="status"` "Thank you — your appointment
+  request has been received." + form removed) → white `#team` "Makeup
+  Artist" / "Stylist" 5 initials-avatar cards (Danica Lewis / Hair
+  Stylist, Nicole Simon / Nail Master, Cloe Meyer / Director, Rachel
+  Clinton / Hair Stylist, Dave Buff / Barber) → `bg-paper` `#gallery`
+  "Gallery" / "Working on a Salon" 8 seeded tiles (`peony-gallery-1…8`,
+  hover scale + plum Makeup/Model caption) → white
+  `#pricing` "Pricing" / "Our Prices" 4 cards (Hair Style $50.00 / Manicure
+  Pedicure $34.50 / Makeup $54.50 / Body Treatment $89.50 — /session,
+  5 feature rows each, outline "Get Offer" → `#booking`) → `bg-paper`
+  `#testimony` "Testimonial" / "Happy Customer" figure (Quote icon +
+  blockquote + "Jeff Nucci") → `bg-plum` `#contact` footer (Peony.
+  wordmark + blurb, Information FAQs / Privacy / Terms Condition, Links
+  Home / About / Services / Work / Blog / Contact, Have a Questions?
+  203 Fake St. Mountain View, San Francisco, California, USA / +2 392
+  3929 210 / info@yourdomain.com, "© {year} Peony — Free React
+  Template" + "More templates at Component Dock" credit); peony
+  `@theme` (brand `#f18c8e` / `#d96a6c`, plum `#563b4c`, blush
+  `#f7b9bb`, paper `#f7f5f6`, mist `#6c757d`, `primary-50…900`) +
+  Pacifico / Playfair Display / Work Sans — the twin's exact Google
+  Fonts URL — via layout `<link>` with `display=swap`, title via
+  `metadata`; `'use client'` on exactly 3 (Navbar, Hero, Booking), 7
+  server; 10 unique picsum seeds (`peony-hero-1/2`,
+  `peony-gallery-1…8`).
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`, copy
+  kept verbatim from the twin's `index.html`); Pacifico + Playfair
+  Display + Work Sans via `<link>` tags in the layout `<head>` (twin's
+  exact URL); all navigation is same-page anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 3 (Navbar — dark toggle + mobile-menu state; Hero — slide
+  index + autoplay interval; Booking — submitted state), 7 server; the
+  twin's dark toggle mutates `document.documentElement.classList` from
+  a `useEffect` → identical client behaviour, no `localStorage`, no
+  pre-hydration script; `index.css` → `globals.css` with the Tailwind
+  v4 `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`; `App.test.tsx` → `page.test.tsx` +
+  `layout.test.tsx` (title asserted via `metadata`), component tests
+  ported 1:1; `src/test/setup.ts` = jest-dom only.
+- Per-app `bash scripts/verify-app.sh peony` → `==> OK: peony passed
+the per-app gate` (green run 1): tsc 0 · eslint 0 · vitest **12 files,
+  23/23**, coverage **100%** (68/68 stmts, 10/10 branches, 40/40 funcs,
+  64/64 lines, no missing, 12 files fully covered) · `next build` →
+  `apps/peony/out/index.html`, `<title>Peony — Beauty Salon
+Template</title>`, provenance grep `colorlib|camille`
+  (case-insensitive) over `apps/peony` src + configs → 0 matches, no
+  bad filenames, `componentdock.com` present in `out/index.html`, 9
+  unique picsum seeds in the export (the 10th, `peony-hero-2`, renders
+  only after the client-side next-slide click), Pacifico + Playfair
+  Display + Work Sans stylesheet in the export, `'use client'` on
+  exactly 3 files (Navbar, Hero, Booking). One prettier reflow of the
+  app + spec after the gate → tsc 0 + eslint 0 + the peony
+  vitest+coverage run re-verified green + `next build` re-run green +
+  provenance re-grep 0.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **1988 files, 4880/4880**, coverage **100%** (11725/11725
+  stmts, 3559/3559 branches, 6307/6307 funcs, 11086/11086 lines, no
+  missing) · build **176 × Compiled successfully, 0 error lines**, 176
+  × `apps/*/out/index.html` · `npx openspec validate --specs`
+  **176 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Bookkeeping: README **176/2928** (407 checked lines / 176 unique /
+  122 multi-category clauses — verified programmatically: clause set +
+  order matches the computed checked-multi set exactly, `Camille`
+  clause = Beauty + Business appended after `Aesthetic`, parenthetical
+  = 176 = the 176 `apps/` dirs, ported bullet = 176 ending
+  `apps/peony`); both Camille rows `[x]`; PIPELINE iteration 176 + this
+  gate record; 0 `[~]` left.
+- Commits pushed: `74ad0d4` claim · `85fb55f` spec · feature commit ·
+  bookkeeping + this gate record — HEAD == origin/main, tree clean, 0
+  unpushed.
+- Template: `apps/peony` ← ColorLib "Camille" ← React ref
+  `/root/free-react-templates/apps/peony`
+- PIPELINE top-3 backlog: 1) Divisima → `modish`, 2) Energen →
+  `serenity`, 3) Erase → `pulp`
 
 Iteration 175 — `gilded` (2026-12-23), all run for real:
 
