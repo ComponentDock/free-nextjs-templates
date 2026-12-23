@@ -5,60 +5,158 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 180
-- **Current template:** `haute` — DONE (source "Instylr" — a hot-pink
-  fashion landing: charcoal `#262626` header over white sections, brand
-  hot pink `#ff006c`, ink `#081624`, Poppins display + Roboto body —
-  charcoal navbar ("Haute" wordmark with pink `H` + "Fashion Forward"
-  tagline, 6 anchors Home / the Brand / Portfolio / Shop / Blog /
-  Contact, Pinterest / Facebook / Twitter icons, Dark/Light mode toggle
-  flipping `.dark` on `<html>`, hamburger → fullscreen charcoal
-  overlay menu closing on link) → full-height `#home` photo hero (3
-  seeded slides `haute-hero-1…3`, black/25 wash, "Style is forever"
-  h1, outlined "Read More" → `#brand`, numbered indicators
-  bottom-left with `aria-current` + round prev/next arrows
-  bottom-right, 6s autoplay) → white `#brand` intro split (seed
-  `haute-intro` photo left, "The Brand" pink eyebrow, footwear
-  quote h2, Haute-curates-looks paragraph, outlined dark "Read
-  More" → `#portfolio`) → white `#portfolio` 6-tile grid (seeds
-  `haute-portfolio-1…6`, aspect 4/5, hover white/80 overlay + 10px
-  ink border + "See More" h4, tiles 1 and 4 `lg:col-span-2`) →
-  white `#blog` "Recent Posts" 3 cards (seeds `haute-blog-1…3`,
-  77px "20 Jan" date badge, overlapping head block with "Fashion,
-  Event, Lifestyle" pink tags, Paris Fashion Week / About Our
-  Fashion App / Simple Blog Post titles + excerpts) → white footer
-  (Haute wordmark + Fashion Forward + blurb + 5 inline-SVG socials
-  Pinterest / Facebook / Twitter / Dribbble / Behance, Recent Posts
-  ×3 with "20 January 2019" pink dates, Useful Links 6 links,
-  Contact MapPin / Phone / Mail rows — 1180 Fashion Avenue, New
-  York, NY 10018 / +34 5667 77833 / hello@haute.templates,
-  "© {year} Haute — Free React Template" + "More templates at
-  Component Dock" credit); `@theme` (brand `#ff006c`, brand-deep
-  `#d4005c`, header `#262626`, ink `#081624`, mist `#71767b`,
-  copyright `#888888`, rule `#e3e3e3`, `primary-50…900` pink
-  scale, `@custom-variant dark`) + Poppins / Roboto — the twin's
-  exact Google Fonts URL — via layout `<link>` with `display=swap`,
-  title via `metadata` ("Haute — Fashion"); `'use client'` on 2
-  (Navbar — dark toggle + mobile-menu state; Hero — slide index +
-  autoplay), 4 server; 11 unique picsum seeds in the export
-  (`haute-hero-1`, `haute-intro`, `haute-portfolio-1…6`,
-  `haute-blog-1…3` — hero slides 2 and 3 render only after the
-  client-side slide change); React reference
-  `/root/free-react-templates/apps/haute`, spec at
-  `openspec/specs/template-haute/spec.md` with a 9-item "Next.js
-  port deltas" section; both Instylr rows (Beauty line 224,
-  Fashion line 1795) flipped `[x]`.
+- **Iteration:** 181
+- **Current template:** `terra` — DONE (source "Kayelux" — a terracotta
+  beauty & spa landing: blush `#f8ebe6` + white sections, terracotta
+  `#e95b3a` accents, ink `#111111`, Prata display + Poppins body —
+  white navbar ("Terra" wordmark with terracotta `T`, 7 anchors Home /
+  About / Gallery / Services / Pricing / Blog / Contact, Twitter /
+  Facebook / Instagram icons, Dark/Light mode toggle flipping `.dark` on
+  `<html>`, hamburger → mobile panel closing on link) → blush `#home`
+  hero ("Welcome to Terra" eyebrow, "Beauty & Spa Wellness" h1, blind-
+  text paragraph, rounded "Make An Appointment" → `#contact`, seeded
+  photo `terra-hero`) → white `#about` intro ("Beauty Anywhere Anytime"
+  - "Our Services" → `#services` / "Make An Appointment" → `#contact`
+    pills) → blush `#services` 8 icon cards (Beauty Massage, Facial
+    Therapy, Skin Care, Parlor & Beauty, Eye Shadow, Relaxation Room,
+    MakeUp, Aroma Therapy) → dark `#featured` band 6 glass cards
+    ("Discover the Best Beauty Salon Center": Massage, Tea Therapy, Hand
+    & Foot Spa, Body Treatments, Facials, Waxing) → terracotta stats band
+    (60 Beauticians / 9,200 Happy Customers / 5,800 Treatments Done / 100
+    Awards Won) → white `#team` 4 member cards (Kaye Bruce, Lanie
+    William, Catherine Smith, Sonya Lopez — seeds `terra-team-1…4`, role
+    Beautician, 3 socials each) → blush `#gallery` 4 square tiles (seeds
+    `terra-gallery-1…4`, gradient figcaption "Beauty & Massage") → white
+    `#pricing` 3 blush cards (Basic $49 / Standard $79 / Premium $109,
+    4/5/6 checked features, rounded "Get Started" → `#contact`) → blush
+    `#contact` appointment band (copy left, white form card right: name /
+    email / subject select / message, "Send Message" → `role="status"`
+    thank-you) → terracotta testimony band (aria-label "What Customers
+    Saying", one quote at a time Elizabeth Anderson / Nathan Harris /
+    Sophia Miller, round prev/next wrap-around arrows) → white `#blog`
+    "Recent From Blog" 3 cards (seeds `terra-blog-1…3`, "Mar. 31, 2021 ·
+    3 Comments", Tips for Perfect Makeup titles + excerpts) → dark
+    `#111111` footer (Terra wordmark + blurb + 3 inline-SVG socials,
+    Services 8-link 2-column list, Recent Posts ×2, "Have a Questions?"
+    MapPin / Phone / Mail rows — 203 Fake St. Mountain View, San
+    Francisco, California, USA / +2 392 3929 210 / info@yourdomain.com,
+    "© {year} Terra — Free React Template" + "More templates at Component
+    Dock" credit); `@theme` (brand `#e95b3a`, brand-deep `#d14a2c`,
+    brand-soft `#f8ebe6`, ink `#111111`, muted `#6c757d`, cream
+    `#f8ebe6`, `primary-50…900` terracotta scale, `@custom-variant dark`)
+  - Poppins / Prata — the twin's exact Google Fonts URL — via layout
+    `<link>` with `display=swap`, title via `metadata` ("Terra — Beauty &
+    Spa Wellness"); `'use client'` on 3 (Navbar — dark toggle + mobile-
+    menu state; Appointment — form submitted state; Testimony — carousel
+    index), 10 server; 12 unique picsum seeds in the export
+    (`terra-hero`, `terra-team-1…4`, `terra-gallery-1…4`,
+    `terra-blog-1…3`); React reference
+    `/root/free-react-templates/apps/terra`, spec at
+    `openspec/specs/template-terra/spec.md` with a 9-item "Next.js port
+    deltas" section; all three Kayelux rows (Beauty line 225, Bootstrap 5
+    line 600, Business line 1141) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 180):** see below
+- **Last gates (iteration 181):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Kayelux → `terra`) and implement it spec-first, porting
+  (Makeupartist → `gloss`) and implement it spec-first, porting
   section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 181 — `terra` (2026-12-23), all run for real:
+
+- Claim commit `668bcf6` (all three `Kayelux` TEMPLATES.md rows — Beauty
+  line 225, Bootstrap 5 line 600, Business line 1141 — flipped `[~]`
+  early, all flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `terra`) — spec first: `openspec/specs/template-terra/spec.md`
+  — **16 requirements / 20 `#### Scenario:` blocks / 18-item checklist,
+  all checked** (Navbar incl. content + dark-mode toggle + mobile menu;
+  Hero incl. content; Intro incl. content; Services incl. 8 cards;
+  Featured incl. 6 items; Stats incl. 4 values; Team incl. 4 members;
+  Gallery incl. 4 tiles; Pricing incl. prices; Appointment incl. fields +
+  submit status; Testimony incl. content + carousel; Blog incl. 3 cards;
+  Footer incl. widgets; Page composition incl. landmarks + title via
+  `metadata`; Component Dock attribution; clean provenance) plus a 9-item
+  "Next.js port deltas" section; `npx openspec validate --specs` **181
+  passed, 0 failed** (spec commit `02b8429`).
+- Feature commit `31dad72` (app + `package-lock.json`): section-for-
+  section from React twin `apps/terra` — white navbar (Terra wordmark
+  with terracotta `T`, 7 anchors Home / About / Gallery / Services /
+  Pricing / Blog / Contact, Twitter / Facebook / Instagram icons,
+  Dark/Light mode toggle flipping `.dark` on `<html>`, hamburger →
+  mobile panel closing on link) → blush `#home` hero ("Welcome to
+  Terra" eyebrow, "Beauty & Spa Wellness" h1, blind-text copy, rounded
+  "Make An Appointment" → `#contact`, seeded photo `terra-hero`) →
+  white `#about` intro ("Beauty Anywhere Anytime" + Our Services /
+  Make An Appointment pills) → blush `#services` 8 lucide icon cards →
+  dark `#featured` band 6 glass cards ("Discover the Best Beauty Salon
+  Center") → terracotta stats band (60 / 9,200 / 5,800 / 100) → white
+  `#team` 4 member cards (seeds `terra-team-1…4`, Beautician role, 3
+  socials each) → blush `#gallery` 4 square tiles (seeds
+  `terra-gallery-1…4`, gradient figcaption) → white `#pricing` 3 blush
+  cards (Basic $49 / Standard $79 / Premium $109, checked features,
+  "Get Started" → `#contact`) → blush `#contact` appointment band
+  (name / email / subject select / message form, "Send Message" →
+  `role="status"` thank-you) → terracotta testimony band (one quote at
+  a time, round prev/next wrap-around) → white `#blog` "Recent From
+  Blog" 3 cards (seeds `terra-blog-1…3`) → dark `#111111` footer
+  (Terra wordmark + blurb + 3 inline-SVG socials, Services 8-link
+  2-column list, Recent Posts ×2, "Have a Questions?" MapPin / Phone /
+  Mail rows, "© {year} Terra — Free React Template" + Component Dock
+  credit); `@theme` (brand `#e95b3a`, brand-deep `#d14a2c`, brand-soft
+  `#f8ebe6`, ink `#111111`, muted `#6c757d`, `primary-50…900`
+  terracotta scale, `@custom-variant dark`) + Poppins / Prata — the
+  twin's exact Google Fonts URL — via layout `<link>` with
+  `display=swap`, title via `metadata` ("Terra — Beauty & Spa
+  Wellness"); `'use client'` on exactly 3 (Navbar — dark toggle +
+  mobile-menu state; Appointment — submitted state; Testimony —
+  carousel index), 10 server; 12 unique picsum seeds in the export
+  (`terra-hero`, `terra-team-1…4`, `terra-gallery-1…4`,
+  `terra-blog-1…3`).
+- Per-app `bash scripts/verify-app.sh terra` → `==> OK: terra passed
+the per-app gate` (run 2 green — run 1 failed only on
+  `page.test.tsx`'s section-order assertion, which listed ids for the
+  two aria-labelled id-less bands, and a duplicate React key warning in
+  the footer's identical Recent Posts titles; fixed the expectation to
+  the reference's actual ids + `aria-label` assertions and keyed the
+  list items by index, no test weakened): tsc 0 · eslint 0 · vitest
+  **15 files, 24/24**, coverage **100%** (78/78 stmts, 11/11 branches,
+  45/45 funcs, 76/76 lines, "No files with missing coverage", 16 files
+  fully covered) · `next build` → `apps/terra/out/index.html`,
+  `<title>Terra — Beauty &amp; Spa Wellness</title>`, provenance grep
+  `colorlib|kayelux` (case-insensitive) over `apps/terra` src + configs
+  → 0 matches, `componentdock.com` present in `out/index.html`, 12
+  unique picsum seeds in the export, Prata + Poppins stylesheet in the
+  export, `'use client'` on exactly 3 files (Navbar, Appointment,
+  Testimony). Prettier clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 ·
+  vitest **2041 files, 5015/5015**, coverage **100%** (12043/12043
+  stmts, 3647/3647 branches, 6498/6498 funcs, 11391/11391 lines, "No
+  files with missing coverage", 2170 files fully covered, 1 empty file
+  skipped) · build **181 × Compiled successfully**,
+  `ls apps/*/out/index.html` → **181**, 0 error lines · `npx openspec
+validate --specs` **181 passed, 0 failed** · prettier clean on README
+  - TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **181/2928** (421 checked lines / 181 unique /
+  127 multi-category clauses — verified programmatically, ALL PASS: 16
+  checks — clause set + order + wording matches the computed set,
+  `Kayelux` clause = Beauty, Bootstrap 5 and Business appended after
+  `Instylr`, parenthetical = 181 names with set == the 181 `apps/` dirs
+  ending `terra`, ported bullet ends `apps/terra` (iteration 181)); all
+  three Kayelux rows `[x]`, 0 `[~]` left; PIPELINE iteration 181 + this
+  gate record + Top backlog refreshed (Makeupartist / Medical Wordpress
+  Themes / Modelo).
+- Commits pushed: `668bcf6` claim · `02b8429` spec · `31dad72` feat:
+  port Kayelux (terra) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/terra` ← ColorLib "Kayelux" ← React ref
+  `/root/free-react-templates/apps/terra`
+- PIPELINE top-3 backlog: 1) Makeupartist → `gloss`, 2) Medical
+  Wordpress Themes → `medora`, 3) Modelo → `allure`
 
 Iteration 180 — `haute` (2026-12-23), all run for real:
 
@@ -12012,9 +12110,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Camille → `peony`
-2. Divisima → `modish`
-3. Energen → `serenity`
+1. Makeupartist → `gloss`
+2. Medical Wordpress Themes → `medora`
+3. Modelo → `allure`
 
 ## Open decisions
 
