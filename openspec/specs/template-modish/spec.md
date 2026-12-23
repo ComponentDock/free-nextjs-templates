@@ -55,7 +55,7 @@ typography, and content types (no ColorLib assets copied).
      payment icons, Questions two-column links (11 items), Latest Posts
      (2 posts with dates + Read More), Contact letter rows (C. / B. / T.
      / E.), 7 brand social links, "© {year} Modish — Free React Template"
-     + Component Dock credit.
+     - Component Dock credit.
 - **Design tokens extracted from the twin's `@theme` (measured from the
   original `css/style.css`):**
   - Brand: **#f51167** (hot pink — buttons, tags, accents) + dark
@@ -67,10 +67,10 @@ typography, and content types (no ColorLib assets copied).
   - Buttons: rounded-full, uppercase tracking; hot-pink filled primary,
     white/outline hero CTAs, dark outline "Load More".
 - **Recreation decisions:** port the twin's structure verbatim (top bar
-  + dark nav strip, 2-slide hero with rotated price badge, feature strip,
-  two product grids, promo banner, widget footer); all raster images
-  picsum-seeded (`picsum.photos/seed/modish-*/w/h`); Google Fonts via
-  `<link>` in the layout.
+  - dark nav strip, 2-slide hero with rotated price badge, feature strip,
+    two product grids, promo banner, widget footer); all raster images
+    picsum-seeded (`picsum.photos/seed/modish-*/w/h`); Google Fonts via
+    `<link>` in the layout.
 
 Modish lives in `apps/modish` and uses shared components from
 `packages/ui` (Button, ButtonLink, cn).
