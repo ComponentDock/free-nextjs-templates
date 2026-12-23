@@ -55,8 +55,8 @@ colors, typography, and content types (no source assets copied).
   5. Welcome (`#about`): white, "Welcome to Medora Clinic" + two paragraphs
      left, seeded building photo right.
   6. Departments (`#departments`): light `#f5f6f7` band, "Our Departments"
-     + 6 white cards (Cardiology, Pediatrics, Orthopedics, Neurology,
-     Dental Care, Emergency) with lucide icons.
+     - 6 white cards (Cardiology, Pediatrics, Orthopedics, Neurology,
+       Dental Care, Emergency) with lucide icons.
   7. Doctors (`#doctors`): white band, "Meet Our Doctors" + 4 cards
      (seeds `medora-doctor-1…4`, name + blue specialty).
   8. Facilities (`#facilities`): light band, "Modern Medical Facilities"
@@ -66,9 +66,9 @@ colors, typography, and content types (no source assets copied).
      error messages, `role="status"` confirmation) + "Clinic Information"
      list (address, phone, email, hours).
   10. Footer: dark navy `#0f1b2d` — brand column (Medora wordmark + blurb
-      + 4 inline-SVG socials), Quick Links, Departments, Contact columns,
-      `black/40` bottom bar with "© 2026 Medora. All rights reserved." +
-      Component Dock credit.
+      - 4 inline-SVG socials), Quick Links, Departments, Contact columns,
+        `black/40` bottom bar with "© 2026 Medora. All rights reserved." +
+        Component Dock credit.
 - **Design tokens:** brand blue `#1a73e8`, accent-alt hover `#1464cc`,
   ink `#111827`, body `#374151`, mist `#4b5563`, paper `#f5f6f7`,
   charcoal `#0f1b2d`, primary-50…900 scale around the brand blue; system
@@ -330,29 +330,29 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes.
-- [ ] `bash scripts/verify-app.sh medora` passes: typecheck → lint → vitest
+- [x] `npx openspec validate --specs` passes.
+- [x] `bash scripts/verify-app.sh medora` passes: typecheck → lint → vitest
       (100% coverage) → static-export build.
-- [ ] Utility bar — "Fees & Insurance", "Request an Appointment" →
+- [x] Utility bar — "Fees & Insurance", "Request an Appointment" →
       `#appointment`, decorative search, emergency line.
-- [ ] Sticky header — "Medora" wordmark, six caps links with active
+- [x] Sticky header — "Medora" wordmark, six caps links with active
       underline, mobile menu opens/closes and closes on link.
-- [ ] Hero — full-width photo, dark overlay caption ("Quality Care" /
+- [x] Hero — full-width photo, dark overlay caption ("Quality Care" /
       "Your Health Is Our Priority."), blue "Learn More" → `#departments`.
-- [ ] Feature bar — 4 tiles on the blue gradient band with icons, labels,
+- [x] Feature bar — 4 tiles on the blue gradient band with icons, labels,
       subtexts, anchors.
-- [ ] Welcome — "Welcome to Medora Clinic", two paragraphs, building photo.
-- [ ] Departments — "Our Departments" + six titled cards with icons.
-- [ ] Doctors — "Meet Our Doctors" + four cards with seeded portraits.
-- [ ] Facilities — "Modern Medical Facilities", paragraph, "Schedule a
+- [x] Welcome — "Welcome to Medora Clinic", two paragraphs, building photo.
+- [x] Departments — "Our Departments" + six titled cards with icons.
+- [x] Doctors — "Meet Our Doctors" + four cards with seeded portraits.
+- [x] Facilities — "Modern Medical Facilities", paragraph, "Schedule a
       Visit", photo.
-- [ ] Appointment — validated form (name/email/phone/department/message),
+- [x] Appointment — validated form (name/email/phone/department/message),
       success status, clinic details alongside.
-- [ ] Footer — dark navy with wordmark, Quick Links / Departments /
+- [x] Footer — dark navy with wordmark, Quick Links / Departments /
       Contact columns, copyright + Component Dock credit.
-- [ ] Page composition — banner / main / contentinfo landmarks, section
+- [x] Page composition — banner / main / contentinfo landmarks, section
       order, title via `metadata`.
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR

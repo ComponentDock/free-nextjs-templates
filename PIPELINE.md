@@ -5,60 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 182
-- **Current template:** `gloss` — DONE (source "Makeupartist" — a makeup
-  artist portfolio: maroon `#200204` + ink `#111111` bands, pink `#e65783`
-  accents, light `#f8f2f2` sections, Playfair Display display + Spartan
-  body — maroon navbar ("Gloss" wordmark with pink `G`, 6 anchors Home /
-  About / Services / Shop / Blog / Contact, Twitter / Facebook / Instagram
-  icons, Dark/Light mode toggle flipping `.dark` on `<html>`, hamburger →
-  mobile panel closing on link) → maroon `#home` hero ("Makeup Artist"
-  eyebrow, "Make your face the center of attention." h1 with pink second
-  half, copy, rounded "Contact us" → `#contact`, seeded photo
-  `gloss-hero` rounded-top) → light `#about` "Professional makeup" 4
-  cards (Daily makeup From $20.0 / Wedding makeup From $50.0 / Event
-  makeup From $30.0 / Creative Makeup From $70.0, letter avatars) → ink
-  `#services` 2 testimonial cards ("What clients say about my work":
-  Danielle Benton / Dani Alves, "Blogger/Client", identical quote, seeds
-  `gloss-client-1…2`) → white Projects "Latest projects" 7 tiles (seeds
-  `gloss-project-1…7`, all "Brown hair wave", gradient figcaption, last
-  tile spans 2 cols at `sm`) → light `#blog` "Makeup artist tips" 3 cards
-  (seeds `gloss-blog-1…3`, Rosie Chapman, Jun 15, 2020) → white `#shop`
-  "Beauty products" 4 tiles (seeds `gloss-shop-1…4`, "Leather shopper bag"
-  $49.00 / "Palettes", hover overlay Add to cart / Keep an eye on / Love,
-  rounded "View all products" → `#shop`) → maroon `#contact` "Book online
-  for 20% discount" (copy left, "Get a quote" form right: name / number
-  phone / email / choose-services select / message, "Book services" →
-  `role="status"` thank-you) → ink `#111111` footer (Gloss wordmark +
-  blurb + 3 inline-SVG socials, "Contact" MapPin / Phone / Mail rows — 509
-  Myrtle Ave, Brooklyn, NY 11205, USA / +1 718-783-1936, +1 718-783-1966
-  / Makeup.artist@gmail.com, "Follow us on" @gloss, "© {year} Gloss —
-  Free React Template" + "More templates at Component Dock" credit);
-  `@theme` (brand `#e65783`, brand-deep `#cf3f6d`, brand-soft `#fceef3`,
-  maroon `#200204`, ink `#111111`, muted `#888888`, cream `#f8f2f2`,
-  `primary-50…900` pink scale, `@custom-variant dark`)
-  - Spartan / Playfair Display — the twin's exact Google Fonts URL — via
-    layout `<link>` with `display=swap`, title via `metadata` ("Gloss —
-    Makeup Artist Portfolio Template"); `'use client'` on 2 (Navbar —
-    dark toggle + mobile-menu state; Cta — form submitted state), 8
-    server; 17 unique picsum seeds in the export (`gloss-hero`,
-    `gloss-project-1…7`, `gloss-client-1…2`, `gloss-blog-1…3`,
-    `gloss-shop-1…4`); React reference
-    `/root/free-react-templates/apps/gloss`, spec at
-    `openspec/specs/template-gloss/spec.md` with a 9-item "Next.js port
-    deltas" section; both Makeupartist rows (Beauty line 226, Ecommerce
-    line 1670) flipped `[x]`.
+- **Iteration:** 183
+- **Current template:** `medora` — DONE (source "Medical Wordpress Themes"
+  — a single-page medical clinic landing: light-grey utility bar (Fees &
+  Insurance / Request an Appointment anchors, decorative search, "Emergency
+  Line (+1) 555-0199-005") → sticky white header (Medora wordmark bold
+  blue, 6 caps anchors Home / About / Departments / Services / Doctors /
+  Contact with active blue underline, hamburger → fullscreen white mobile
+  panel closing on link) → `#home` full-width photo hero (seed
+  `medora-hero`, black/30 wash, right caption box `bg-black/55`: "Quality
+  Care" h1, "Your Health Is Our Priority.", paragraph, blue "Learn More"
+  → `#departments`) → blue gradient feature bar (`#0c65ae` → `#3a9ef3` →
+  `#6cb4f2`, 4 tiles: Departments / Medical Services / Find a Doctor /
+  Request an Appointment with lucide icons + subtexts, anchor-scroll) →
+  white `#about` "Welcome to Medora Clinic" (2 paragraphs + seed
+  `medora-clinic` photo) → `#f5f6f7` `#departments` "Our Departments" 6
+  cards (Cardiology / Pediatrics / Orthopedics / Neurology / Dental Care /
+  Emergency — HeartPulse / Baby / Bone / Brain / Smile / Ambulance) →
+  white `#doctors` "Meet Our Doctors" 4 cards (Dr. Emily Carter / Dr.
+  James Okafor / Dr. Sofia Marchetti / Dr. Daniel Reyes, seeds
+  `medora-doctor-1…4`) → `#f5f6f7` `#facilities` "Modern Medical
+  Facilities" (paragraph + "Schedule a Visit" → `#appointment` + seed
+  `medora-facility`) → white `#appointment` "Request an Appointment"
+  (zod-validated name / email / phone / department select / message form →
+  `role="status"` thank-you; Clinic Information column: 123 Wellness
+  Avenue, Medical District, Springfield / +1 (555) 019-9005 /
+  hello@medora.clinic / Mon–Sat: 8:00 AM – 8:00 PM · Sun: Closed) →
+  charcoal `#0f1b2d` footer (Medora wordmark + blurb + 4 inline-SVG
+  socials, Quick Links / Departments / Contact columns, `black/40` bar:
+  "© 2026 Medora. All rights reserved." + Component Dock credit);
+  `@theme` (brand `#1a73e8`, brand-dark `#1464cc`, ink `#111827`, body
+  `#374151`, mist `#4b5563`, paper `#f5f6f7`, charcoal `#0f1b2d`,
+  `primary-50…900` blue scale, `@custom-variant dark`); system sans
+  stack (the twin imports no web font — no Google Fonts link); title via
+  `metadata` ("Medora — Medical Clinic Template"); `'use client'` on
+  exactly 2 (Navbar — mobile-menu state; Appointment — form state + zod
+  validation), 9 server; 7 unique picsum seeds in the export
+  (`medora-hero`, `medora-clinic`, `medora-doctor-1…4`,
+  `medora-facility`); React reference
+  `/root/free-react-templates/apps/medora`, spec at
+  `openspec/specs/template-medora/spec.md` with a 9-item "Next.js port
+  deltas" section; all three Medical Wordpress Themes rows (Beauty 227,
+  Health Fitness 1946, Medical 2330) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 182):** see below
+- **Last gates (iteration 183):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Medical Wordpress Themes → `medora`) and implement it spec-first,
+  (Modelo → `allure`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 183 — `medora` (2026-12-23), all run for real:
+
+- Claim commit `6f00c93` (the Beauty `Medical Wordpress Themes`
+  TEMPLATES.md row — line 227 — flipped `[~]` early; all three rows
+  (Beauty 227, Health Fitness 1946, Medical 2330) flipped `[x]` at
+  bookkeeping — the React pipeline maps every row to `medora`) — spec
+  first: `openspec/specs/template-medora/spec.md` — **13 requirements /
+  16 `#### Scenario:` blocks / 15-item checklist, all checked** (utility
+  bar incl. content; sticky header incl. content + mobile menu; hero incl.
+  content + CTA; quick-access feature bar incl. tiles; welcome incl.
+  content; departments incl. grid; doctors incl. cards; facilities incl.
+  content; appointment incl. validation + clinic details; footer incl.
+  widgets; page composition incl. landmarks + title via `metadata`;
+  Component Dock attribution; clean provenance) plus a 9-item "Next.js
+  port deltas" section; `npx openspec validate --specs` **183 passed, 0
+  failed** (spec commit `4772632`).
+- Feature commit `6a5668f` (app + `package-lock.json`): section-for-
+  section from React twin `apps/medora` — light-grey utility bar (Fees &
+  Insurance → `#departments`, Request an Appointment → `#appointment`,
+  decorative search, Emergency Line (+1) 555-0199-005) → sticky white
+  header (Medora wordmark bold blue, 6 caps anchors Home / About /
+  Departments / Services / Doctors / Contact with active blue underline,
+  hamburger → fullscreen white mobile panel closing on link) → `#home`
+  full-width photo hero (seed `medora-hero`, black/30 wash, right
+  `bg-black/55` caption: "Quality Care" h1, "Your Health Is Our
+  Priority.", paragraph, blue "Learn More" → `#departments`) → blue
+  gradient feature band (`#0c65ae` → `#3a9ef3` → `#6cb4f2`, 4 tiles —
+  Departments / Medical Services / Find a Doctor / Request an Appointment
+  — lucide Building2 / BookOpen / UserSearch / CalendarCheck, anchors) →
+  white `#about` "Welcome to Medora Clinic" (2 paragraphs + seed
+  `medora-clinic`) → `#f5f6f7` `#departments` "Our Departments" 6 cards
+  (Cardiology / Pediatrics / Orthopedics / Neurology / Dental Care /
+  Emergency — HeartPulse / Baby / Bone / Brain / Smile / Ambulance) →
+  white `#doctors` "Meet Our Doctors" 4 cards (Dr. Emily Carter /
+  Cardiologist, Dr. James Okafor / Pediatrician, Dr. Sofia Marchetti /
+  Orthopedic Surgeon, Dr. Daniel Reyes / Neurologist, seeds
+  `medora-doctor-1…4`) → `#f5f6f7` `#facilities` "Modern Medical
+  Facilities" (copy + "Schedule a Visit" → `#appointment` + seed
+  `medora-facility`) → white `#appointment` "Request an Appointment"
+  (zod-validated name / email / phone / department select / message →
+  per-field errors → `role="status"` thank-you + reset; "Clinic
+  Information" column — 123 Wellness Avenue, Medical District,
+  Springfield / +1 (555) 019-9005 / hello@medora.clinic / Mon–Sat: 8:00
+  AM – 8:00 PM · Sun: Closed) → charcoal `#0f1b2d` footer (Medora
+  wordmark + blurb + 4 inline-SVG socials, Quick Links / Departments /
+  Contact columns, `black/40` bar: "© 2026 Medora. All rights reserved."
+  - Component Dock credit); `@theme` (brand `#1a73e8`, brand-dark
+    `#1464cc`, ink `#111827`, body `#374151`, mist `#4b5563`, paper
+    `#f5f6f7`, charcoal `#0f1b2d`, `primary-50…900` blue scale,
+    `@custom-variant dark`); system sans stack — the twin imports no web
+    font, so no Google Fonts link; title via `metadata` ("Medora — Medical
+    Clinic Template"); `'use client'` on exactly 2 (Navbar — mobile-menu
+    state; Appointment — form state + zod validation), 9 server; 7 unique
+    picsum seeds in the export (`medora-hero`, `medora-clinic`,
+    `medora-doctor-1…4`, `medora-facility`).
+- Per-app `bash scripts/verify-app.sh medora` → `==> OK: medora passed
+the per-app gate` (green on the first run): tsc 0 · eslint 0 · vitest
+  **12 files, 28/28**, coverage **100%** (64/64 stmts, 33/33 branches,
+  34/34 funcs, 62/62 lines, "No files with missing coverage", 13 files
+  fully covered) · `next build` → `apps/medora/out/index.html`,
+  `<title>Medora — Medical Clinic Template</title>`, provenance grep
+  `colorlib|medical-wordpress|healthflex|medicus` (case-insensitive)
+  over `apps/medora` src + configs → 0 matches and no bad filenames,
+  `componentdock.com` present in `out/index.html`, 7 unique picsum seeds
+  in the export, `'use client'` on exactly 2 files (Navbar, Appointment).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2064 files, 5061/5061**, coverage **100%** (12160/12160 stmts,
+  3693/3693 branches, 6564/6564 funcs, 11504/11504 lines, "No files with
+  missing coverage", 2195 fully covered) · build **183 × Compiled
+  successfully**, `apps/*/out/index.html` → **183**, 0 error lines ·
+  openspec **183 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **183/2928** (426 checked lines / 183 unique /
+  129 multi-category clauses — verified programmatically, **9/9 ALL
+  PASS**: counts, clause set + order + wording, `Medical Wordpress
+Themes` clause = Beauty, Health Fitness and Medical appended after
+  `Makeupartist`, parenthetical = 182 + `medora` with set == the 183
+  `apps/` dirs, ported bullet ends `apps/medora` (iteration 183)); all
+  three Medical rows `[x]`, 0 `[~]` left; spec checklist 15/15 checked;
+  PIPELINE → iteration 183 + this gate record + Top backlog refreshed.
+- Commits pushed: `6f00c93` claim · `4772632` spec · `6a5668f` feat:
+  port Medical Wordpress Themes (medora) · bookkeeping + this gate
+  record — HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/medora` ← ColorLib "Medical Wordpress Themes" ← React
+  ref `/root/free-react-templates/apps/medora`
+- PIPELINE top-3 backlog: 1) Modelo → `allure`, 2) Modist → `couture`, 3) Muscle → `pump`
 
 Iteration 182 — `gloss` (2026-12-23), all run for real:
 
