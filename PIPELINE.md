@@ -5,65 +5,130 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 184
-- **Current template:** `allure` — DONE (source "Modelo" — a single-page
-  fashion model agency landing: fixed near-black header `#0b0208` with
-  `#5b0857` bottom border ("Allure." wordmark white + purple period, 5
-  uppercase nav links Home / About us / Models / News / Contact with a
-  purple `#690772` active block on Home, purple "Submit your portfolio"
-  block pinned bottom-right, hamburger → fullscreen menu with purple-dot
-  links + CTA closing on link) → fixed vertical social rail (Facebook /
-  Twitter / Instagram inline-SVG `BrandIcon`, hover purple) → `#home`
-  full-screen 3-slide hero (seeds `allure-hero-1…3`, `bg-brand/40` purple
-  wash, "Show Stopper." / "Runway Ready." / "The New Face." h1 ≈130px +
-  "Jessica Smith. 22. Model." / "Ava Johnson. 19. Model." / "Mia Chen. 24. Model." subtitles, square 01/02/03 indicators with `aria-current`,
-  white Previous/Next box bottom-right, 6s autoplay wrap-around) → white
-  `#about` intro ("Model Management." h2 + 2 paragraphs + 3 animated
-  counters — 173 Models @ The Agency / 2190 Modeling Contracts / 25 Model
-  Recruitors — counting up on IntersectionObserver, instant final values
-  when unavailable) → `#models` black 277px band with the -90° rotated
-  "See the Models." title, All / Female / Male / Children filters
-  (active `#751b7e`, `aria-pressed`), purple "+" see-all square, 9
-  mixed-size masonry tiles (seeds `allure-model-1…9`, distinct names,
-  `bg-black/85` hover overlay name + "View Portfolio") → white
-  aria-labelled "Model of the week" section (right-aligned rotated title
-  band, photo slider seeds `allure-week-1…3` with white Previous/Next box
-  - 6s autoplay, "Samantha Smith" h3 + blurb, Age 20 / Height 1.79m /
-    5'10" / Shoes 38 / Hair brown / Eyes brown stat rows, underlined
-    "View Full Profile", purple "Bookings" button) → 80%-width black
-    `#contact` block ("Contact us." h2, Name + E-mail inputs side by side +
-    Message textarea with `#ffe5e5` borders and purple focus, "Send
-    Message" → `role="status"` thank-you) → white footer ("Allure."
-    wordmark + "Model Agency" tagline + copyright, Milan / Paris / New
-    York / London office columns with addresses + phone, Component Dock
-    credit line); `@theme` (brand `#690772`, brand-deep `#751b7e`,
-    brand-dark `#5c0964`, header `#0b0208` + border `#5b0857`, ink
-    `#121212`, greys navtext `#505050` / copyright `#616161` / mist
-    `#777777` / fog `#949494` / placeholder `#a4a4a4` / tagline `#cecfd1`
-    / rule `#dcdce1`, `primary-50…900` purple scale, `@custom-variant
-dark`) + Roboto / Poppins — the twin's exact Google Fonts URL — via
-    layout `<link>` with `display=swap`, title via `metadata` ("Allure —
-    Model Agency"); `'use client'` on exactly 6 (Navbar — mobile-menu
-    state; Hero — slide index + autoplay; Intro — counter animation;
-    Models — category filter; WeekModel — photo slider; Contact —
-    submitted state), 3 server (SocialRail, Footer, BrandIcon); 15 distinct
-    picsum seeds in the source (hero-1…3, model-1…9, week-1…3) of which 11
-    render in the static export (hero-1, model-1…9, week-1 — the other
-    slides swap in client-side); React reference `/root/free-react-templates/apps/allure`,
-    spec at `openspec/specs/template-allure/spec.md` with a 9-item
-    "Next.js port deltas" section; all three Modelo rows (Beauty 228,
-    Business 1175, Fashion 1802) flipped `[x]`.
+- **Iteration:** 185
+- **Current template:** `couture` — DONE (source "Modist" — a single-page
+  fashion shop landing: black header (`#000000`) with the "Couture"
+  wordmark (pink `C`), 5 uppercase links Home / Shop / About / Blog /
+  Contact (white, pink hover), ShoppingBag icon + cart count "0",
+  "Dark mode" / "Light mode" toggle flipping `.dark` on `<html>`, hamburger
+  → fullscreen black mobile menu (same 5 links, closing on
+  link) → `#home` full-screen hero (seed `couture-1` at 70% opacity, left
+  `bg-brand/60` pink `#f1b8c4` half-panel, vertical side texts "Couture —
+  Time to get dress" / "Since — 1985", "Le Stylist" h1 ≈120px + "Wear Your
+  Dress" h2) → `#shop` white "Trending" 6 tiles (seeds `couture-2…7`,
+  "Young Woman Wearing Dress" $120.00, tiles 2 and 5 with a pink "30%"
+  badge and struck $120.00 beside $80.00) → `#about` cream "Couture
+  Online Fashion Shop" ("Online" pink) + 2 Little-Blind-Text paragraphs →
+  cream "Our Products" 4 tiles (seeds `couture-10…13`, $120.00, underlined
+  "Add to cart" → `#shop`) → black "Summer Sale" photo band (seed
+  `couture-7`, 60% opacity) → cream "Testimony" (pink Quote icon, Duden
+  blockquote, "Roger Scott" / "Customer") → `#blog` white "Recent Blog" 3
+  cards (seeds `couture-20…22`, identical title, "Dec 6, 2018" · "Admin" ·
+  3 with Calendar / User / MessageCircle meta) → black stats band (seed
+  `couture-8` at 40%): 10000+ Happy Customers / 100+ Branches / 1000+
+  Partner / 100+ Awards in pink → cream "We want you to express yourself"
+  3 white cards (Refund Policy — RotateCcw, Premium Packaging — Package,
+  Superior Quality — ShieldCheck) → black "Subscribe to our Newsletter"
+  (required e-mail + pink Subscribe → `role="status"` "Thanks for
+  subscribing!", form removed) → cream footer (Couture wordmark + blurb,
+  Menu 4 links / Help 5 links, "Have a Questions?" MapPin / Phone / Mail —
+  203 Fake St. Mountain View, San Francisco, California, USA / +2 392 3929
+  210 / info@yourdomain.com, "Copyright © 2026 Couture. All rights
+  reserved." + Component Dock credit); `@theme` (brand `#f1b8c4`,
+  brand-deep `#d998a8`, ink `#212529`, mist `#6c757d`, cream `#f8f9fa`,
+  rule `#e9ecef`, `primary-50…900` pink scale, `@custom-variant dark`) +
+  Roboto Condensed / Lato — the twin's exact Google Fonts URL — via layout
+  `<link>` with `display=swap`, title via `metadata` ("Couture — Fashion
+  Shop Template"); `'use client'` on exactly 2 (Navbar — dark toggle +
+  mobile-menu state; Subscribe — submitted state), 10 server; 15 distinct
+  picsum seeds (couture-1, 2…8, 10…13, 20…22 — `couture-7` is shared by
+  the sixth trending tile and the sale band), all 15 in the static export;
+  React reference `/root/free-react-templates/apps/couture`, spec at
+  `openspec/specs/template-couture/spec.md` with a 9-item "Next.js port
+  deltas" section; all three Modist rows (Beauty 229, Ecommerce 1673,
+  Fashion 1803) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 184):** see below
+- **Last gates (iteration 185):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Modist → `couture`) and implement it spec-first,
+  (Muscle → `pump`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 185 — `couture` (2026-12-23), all run for real:
+
+- Claim commit `0e911bf` (all three `Modist` TEMPLATES.md rows — Beauty
+  line 229, Ecommerce line 1673, Fashion line 1803 — flipped `[~]` early,
+  all flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `couture`) — spec first: `openspec/specs/template-couture/spec.md` —
+  **15 requirements / 18 `#### Scenario:` blocks / 17-item checklist, all
+  checked** (Navbar incl. content + dark-mode toggle + mobile menu; Hero
+  incl. content + side texts + photo; Trending incl. tiles + prices +
+  sale badges; Intro incl. content; Our products incl. tiles + Add to
+  cart; Sale band incl. heading + photo; Testimony incl. quote +
+  attribution; Blog incl. cards + meta; Stats counter incl. values;
+  Services incl. cards; Newsletter incl. fields + submit status; Footer
+  incl. wordmark + columns + contact + copyright; Page composition incl.
+  landmarks + title via `metadata`; Component Dock attribution; clean
+  provenance) plus a 9-item "Next.js port deltas" section; `npx openspec
+validate --specs` **185 passed, 0 failed** (spec commit `8001249`).
+- Feature commit `bc2b480` (app + `package-lock.json`): section-for-
+  section from React twin `apps/couture` — black header ("Couture"
+  wordmark with pink `C`, 5 uppercase links, ShoppingBag + "0", dark-mode
+  toggle, hamburger → fullscreen black mobile menu closing on link) →
+  `#home` full-screen hero (seed `couture-1`, pink left half-panel,
+  vertical side texts, "Le Stylist" / "Wear Your Dress") → `#shop` white
+  "Trending" 6 tiles (seeds `couture-2…7`, two 30% badges with $80.00
+  sale price) → `#about` cream "Couture Online Fashion Shop" + 2
+  paragraphs → cream "Our Products" 4 tiles (seeds `couture-10…13`, Add
+  to cart) → black "Summer Sale" photo band (seed `couture-7`) → cream
+  "Testimony" (Duden quote, Roger Scott / Customer) → `#blog` "Recent
+  Blog" 3 cards (seeds `couture-20…22`, meta row) → black stats band
+  (seed `couture-8`, 4 stats) → cream services trio (Refund Policy /
+  Premium Packaging / Superior Quality) → black newsletter band (form →
+  `role="status"` thank-you) → cream footer (wordmark + blurb, Menu /
+  Help columns, contact rows, copyright + Component Dock credit);
+  `@theme` pink palette + Roboto Condensed / Lato via the twin's exact
+  Google Fonts `<link>`; title via `metadata` ("Couture — Fashion Shop
+  Template"); `'use client'` on exactly 2 (Navbar, Subscribe), 10 server;
+  15 seeds in source, 15 in export.
+
+- Per-app `bash scripts/verify-app.sh couture` → `==> OK: couture passed
+the per-app gate` (green run 2 — run 1 failed only on a TS6133 unused
+  `within` import in `Navbar.test.tsx`, removed without weakening the
+  test): tsc 0 · eslint 0 · vitest **14 files, 29/29**, coverage **100%**
+  (49/49 stmts, 14/14 branches, 32/32 funcs, 47/47 lines, "No files with
+  missing coverage", 14 files fully covered) · `next build` →
+  `apps/couture/out/index.html`, `<title>Couture — Fashion Shop
+Template</title>`, provenance grep `colorlib|modist` (case-insensitive)
+  over `apps/couture` src + configs + `out/` → 0 matches, no bad
+  filenames, `componentdock.com` present in `out/index.html`, 15 unique
+  picsum seeds in the export, `'use client'` on exactly 2 files (Navbar,
+  Subscribe). Prettier clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2088 files, 5118/5118**, coverage **100%** (12320/12320 stmts,
+  3736/3736 branches, 6648/6648 funcs, 11654/11654 lines, "No files with
+  missing coverage") · build **185 × Compiled successfully**,
+  `apps/*/out/index.html` → **185**, 0 error lines · openspec **185
+  passed, 0 failed** · prettier clean on README + TEMPLATES + spec + app.
+- Bookkeeping: README **185/2928** (432 checked lines / 185 unique /
+  131 multi-category clauses — verified programmatically, **11/11 ALL
+  PASS**: header counts, clause block == computed set (order + wording,
+  `Modist` clause = Beauty, Ecommerce and Fashion appended after
+  `Modelo`), parenthetical = 185 names == the 185 `apps/` dirs, no
+  duplicates, ported bullet ends `apps/couture` (iteration 185), 0 `[~]`
+  left, three Modist rows `[x]`, `apps/couture` exists); spec checklist
+  17/17; PIPELINE → iteration 185 + this gate record + backlog refreshed.
+- Commits pushed: `0e911bf` claim · `8001249` spec · `bc2b480` feat: port
+  Modist (couture) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/couture` ← ColorLib "Modist" ← React ref
+  `/root/free-react-templates/apps/couture`
+- PIPELINE top-3 backlog: 1) Muscle → `pump`, 2) Shopmax → `drapely`, 3) Stylistic → `pose`
 
 Iteration 184 — `allure` (2026-12-23), all run for real:
 
