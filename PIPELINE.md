@@ -66,7 +66,7 @@ Iteration 187 — `drapely` (2026-12-24), all run for real:
   line 234, Ecommerce line 1682, Fashion line 1811 — flipped `[~]`
   early, all flipped `[x]` at bookkeeping — the React pipeline maps every
   row to `drapely`) — spec first: `openspec/specs/template-drapely/spec.md`
-  — **9 requirements / 15 `#### Scenario:` blocks / 6-item checklist, all
+  — **8 requirements / 15 `#### Scenario:` blocks / 6-item checklist, all
   checked** (Navbar incl. content + mobile menu + search toggle; Split
   hero bands incl. content; The Collections incl. collage; Product grids
   incl. popular grid + most-rated carousel; Footer and attribution incl.
