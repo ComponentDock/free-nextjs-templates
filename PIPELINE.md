@@ -5,66 +5,140 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 192
-- **Current template:** `wedlock` — DONE (source "Wordpress Wedding Themes" —
-  a ColorLib roundup item with no live demo of its own; the React twin was
-  built from the TEMPLATES.md screenshot + the roundup's featured theme, and
-  this port copies that twin section-for-section: fixed transparent header
-  turning `bg-white/95 backdrop-blur-lg` past 24px scroll — compact top row
-  (phone `+1 840 841 25 69`, `hello@wedlock.example`), circular monogram "W"
-  - serif "Wedlock" wordmark → `#home`, 4 anchors (Our story → `#story`,
-    Photos → `#photos`, When & Where → `#when-where`, Events → `#events`),
-    "Pages" dropdown (About Us / Our Story / RSVP Page / Location / Services /
-    Our Team / FAQ / Pricing / Contacts, all → `#home`, `aria-expanded`),
-    hamburger → dropdown mobile menu closing on link / Escape → `#home`
-    full-bleed photo hero (seed `wedlock-1`, `bg-black/50`): tracked "Creative
-    director" eyebrow, serif h1 "We believe that love is a celebration to be
-    cherished, and we are honored to create your dream wedding.", accent "About
-    Us" → `#story` + white-outline "View More" → `#photos` + round glass PLAY
-    (`aria-label` "Play the wedding film") → cream `#story` services band:
-    magenta italic h3 "We make any idea and wish come true", serif h1 "We
-    arrange the perfect weddings" + blurb, 4 cards (Wedding Planning / Event
-    Styling / Photography / Music & Dance) with accent lucide circles, hover
-    lift + accent border → white `#photos` gallery: h1 "Your memories" + 6
-    seeded photos (`wedlock-2…7`, hover scale + accent wash) → `bg-night-900`
-    `#when-where` strip: h1 "Get ready with us", exactly 6 items (The Dress /
-    The Venue / The Cake / Photography / Music / Honeymoon) → `bg-mauve-100`
-    testimonials: h1 "Feedback from our happy couples", 3 white quote cards
-    (Emma & James / Sofia & Daniel / Mia & Oliver) → white `#events` stories:
-    h1 "Wedding stories", 3 cards (`wedlock-8…10`, magenta category, serif
-    title, accent "Read more") → `bg-night-800` newsletter: h2 "Subscribe for
-    the updates!", email form → `role="status"` thank-you, invalid email →
-    `role="alert"` and no submit → `bg-night-900` footer: monogram wordmark →
-    `#home`, blurb, office block (Germany — 785 15h Street, Office 478 Berlin,
-    De 81566 · `hello@wedlock.example` · `+1 840 841 25 69`), Links column
-    (Home / Services / About Us / Portfolio / Contacts), newsletter widget,
-    "© {year} Wedlock. All rights reserved." + "More templates at Component
-    Dock" → `https://www.componentdock.com/`; `@theme` (accent-500 `#e74923`,
-    accent-700 `#c9320e`, magenta-500 `#d60058`, ink-900/700/500,
-    night-900/800 `#040817`/`#000912`, cream-100/200 `#f3ebe3`/`#e3d7cc`,
-    mauve-100/200 `#ece6ea`/`#ded4d9`, accent-50…900 + magenta-100…900 scales,
-    `@custom-variant dark` — no toggle in the twin) + DM Sans 400–700 + Playfair
-    Display 400/600/700 — the twin's exact Google Fonts URL — via layout
-    `<link>` with `display=swap`, title via `metadata` ("Wedlock — Wedding &
-    Event Planner"); `'use client'` on exactly 2 (Navbar — scroll + menu +
-    dropdown state, Newsletter — form state), 7 server components (Hero,
-    Services, Gallery, GetReady, Testimonials, Stories, Footer); 10 distinct
-    picsum seeds (`wedlock-1…10`) in source and all 10 in the static export;
-    React reference `/root/free-react-templates/apps/wedlock`, spec at
-    `openspec/specs/template-wedlock/spec.md` with a 10-item "Next.js port
-    deltas" section; both Wordpress Wedding Themes rows (Beauty 239, Wedding
-  3194. flipped `[x]`.
+- **Iteration:** 193
+- **Current template:** `shanti` — DONE (source ColorLib "Yogalax" — a yoga
+  & wellness landing page ported section-for-section from the React twin:
+  fixed transparent navbar turning white past 24px scroll (Flower2 icon +
+  "Shanti" wordmark → `#home`, Home active with mauve underline, links
+  Classes / Schedule / About / Blog / Contact, "Menu" toggler → dark
+  `#090808` mobile panel closing on link / Escape) → `#home` full-viewport
+  typewriter hero (seed `shanti-1`, 45deg mauve wash on 68% width at
+  opacity-30, weight-200 h1 rotating "Inspiration For Joyful Living." /
+  "Effective Therapy Against Stress." / "Flexibility is A Second Power.",
+  "Do Yoga today for a better tomorrow", pill "15 Day Free Trial" →
+  `#classes`) → `#about` cover-photo intro (seed `shanti-2`, "Why You Should
+  Go To Yoga", 5 CheckCircle2 mauve benefits) → `bg-soft-100` `#classes`
+  services (4 cards, 100px `#f7ebf3` circles, HeartPulse / Flower2 / Brain /
+  Sparkles) → `#schedule` programs ("Yoga Classes" + "Choose Your Level &
+  Focus", six 400px photo cards `shanti-3…8`, mauve hover overlay + white
+  text reveal) → `bg-soft-100` `#membership` pricing (Year $449 / Monthly
+  $200 / Weekly $85 cards, "Enjoy All The Features" lists, full-width pill
+  "Get Started") → `#testimonials` carousel (5 slides — Sarah Mitchell,
+  David Chen, Amelia Rodriguez, James Thompson, Emily Watson — mauve quote
+  badge, round avatar, prev / next + 5 dots) → `bg-night-900` `#counter`
+  band (seed `shanti-counter`, mauve gradient overlay, IntersectionObserver
+  count-up: 5000 Happy Customers / 4560 Yoga Workshops / 570 Years of
+  Experience / 900 Lesson Conducted) → `bg-soft-100` `#blog` (3 cards with
+  overlapping white date cards, mauve day 31 / 27 / 26 December 2018, seeds
+  `shanti-9…11`) → `#gallery` (4 tiles `shanti-12…15`, hover 60px mauve
+  circle + white Instagram icon) → signature mauve `#d291bc` footer
+  (Flower2 + "Shanti", 203 Fake St. Mountain View address, Twitter /
+  Facebook / Instagram circles, "© {year} Shanti. All rights reserved." +
+  "More templates at Component Dock" → `https://www.componentdock.com/`);
+  `@theme` (mauve-50…900 incl. 500 `#d291bc` / 100 `#f7ebf3`, night-900
+  `#090808`, body-500/700 `#b3b3b3` / `#4d4d4d`, soft-100 `#f8f9fa`,
+  `@custom-variant dark`) + Work Sans 200–600 via layout `<link>` (the
+  twin's exact Google Fonts URL), title via `metadata` ("Shanti — Yoga &
+  Wellness"); `'use client'` on exactly 4 (Navbar, Hero, Testimonials,
+  Counter), 8 server components; 17 distinct picsum seeds in the static
+  export (`shanti-1…15`, `shanti-counter`, `shanti-customer-1`); React
+  reference `/root/free-react-templates/apps/shanti`, spec at
+  `openspec/specs/template-shanti/spec.md` (14 requirements / 19 scenarios /
+  8-item checklist); all three `Yogalax` rows (Beauty 240, Fashion 1821,
+  Health Fitness 1976) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 192):** see below
+- **Last gates (iteration 193):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Yogalax -> `shanti`) and implement it spec-first,
+  (Andrea -> `memoir`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
+- **Note (iteration 193):** TEMPLATES.md checkbox drift from early runs was
+  corrected — 26 stale `[ ]` rows of already-ported templates flipped `[x]`
+  (11 partially-claimed names plus Nova ×2, Villa ×2, Landing, Orbit ×3 whose
+  apps shipped in iterations 3/4/7/12); README status counts regenerated to
+  **197 / 2928 (481 checked lines)**. A first pass wrongly also flipped
+  Ignite / Lagoon / Shutter / Violet — React maps those ColorLib names to
+  skyward / cargomate / expose / vogue, which this repo has not ported; the
+  12 rows were reverted (see the iteration 193 gate record).
 
 ## Gate results
+
+Iteration 193 — `shanti` (2026-12-24), all run for real:
+
+- Claim commit `60cc138` (all three `Yogalax` TEMPLATES.md rows — Beauty line
+  240, Fashion line 1821, Health Fitness line 1976 — flipped `[~]` early,
+  all flipped `[x]` at bookkeeping — React maps every row to `shanti`) —
+  spec first: `openspec/specs/template-shanti/spec.md` — **14 requirements /
+  19 `#### Scenario:` blocks / 8-item checklist, all checked** (Navbar incl.
+  content + scrolled + mobile; Hero incl. typewriter phrases; Intro incl.
+  5-item checklist; Services incl. 4 cards; Programs incl. header + 6 cards +
+  hover reveal; Pricing incl. cards + feature lists; Testimonials incl.
+  accessible controls; Counter incl. count-up; Blog; Gallery; Mauve footer;
+  Page composition incl. title via `metadata`; Component Dock attribution;
+  clean provenance) plus a 10-item "Next.js port deltas" section; `npx
+openspec validate --specs` **193 passed, 0 failed** (spec commit
+  `1c17f59`).
+- Feature commit `3526185` (app + `package-lock.json`): section-for-section
+  from React twin `apps/shanti` — the full section walk is recorded in the
+  State entry above; framework deltas (10, in the spec): `index.html` /
+  `main.tsx` / `App.tsx` → `layout.tsx` / `page.tsx`; the twin's
+  `document.title` effect → `metadata` (title + description verbatim from
+  the twin's `index.html`); Work Sans 200–600 via `<link>` tags in the
+  layout `<head>` (twin's exact Google Fonts URL — `next/font` not used, its
+  loader does not run under vitest); all navigation is same-page anchors so
+  no `next/navigation` / `next/link` (plain `<a>`); `'use client'` on
+  exactly 4 files (Navbar — scroll/menu state, Hero — typewriter state,
+  Testimonials — carousel state, Counter — IntersectionObserver state), the
+  other 8 components + `page` / `layout` server-side; `src/index.css` →
+  `src/app/globals.css` with the Tailwind v4 `@source` lines; the twin's
+  `@theme` mauve / night / body / soft tokens + `@custom-variant dark` port
+  unchanged; `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn`
+  in Navbar + Testimonials, `ButtonLink` in Hero + Pricing); footer
+  copyright → the repo convention "© {year} Shanti. All rights reserved."
+  - the same Component Dock credit line; no `localStorage`,
+    `src/test/setup.ts` = jest-dom only; `App.test.tsx` → `page.test.tsx`
+    (composition + attribution) + `layout.test.tsx` (title asserted via
+    `metadata`), component tests ported 1:1 (fake timers for the typewriter,
+    IntersectionObserver stub for the counter).
+- Per-app `bash scripts/verify-app.sh shanti` → `==> OK: shanti passed the
+per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest **13
+  files, 30/30**, coverage **100%** (122/122 stmts, 50/50 branches, 55/55
+  funcs, 111/111 lines, "No files with missing coverage", 14 files fully
+  covered) · `next build` → `apps/shanti/out/index.html`, `<title>Shanti —
+Yoga &amp; Wellness</title>`, Work Sans stylesheet present in the export,
+  `componentdock.com` present, 17 unique picsum seeds in the export,
+  provenance grep `colorlib|yogalax` (case-insensitive) over src + configs +
+  `out/index.html` → 0, `'use client'` on exactly 4 files. Prettier clean on
+  the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2185 files, 5422/5422**, coverage **100%** (12921/12921 stmts,
+  3939/3939 branches, 6968/6968 funcs, 12207/12207 lines, no file with
+  missing coverage) · build **193 × Compiled successfully**, 0 error lines ·
+  openspec **193 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Checklist drift fix (verified 13/13 by script): 26 stale `[ ]` rows of
+  already-ported templates flipped `[x]` — 11 partially-claimed names
+  (Solarshift, Solestyle, Sparkleclean, The Grand Azure, The Hustle Hour,
+  Automotive, Autorepair, Autoroad, Hvac, Barber, Akame) plus Nova ×2, Villa
+  ×2, Landing, Orbit ×3 (apps shipped in iterations 3/4/7/12 with their
+  duplicate catalog rows left unchecked). README regenerated: **197 / 2928
+  marked, 481 checked lines, 151 multi-category clauses** (no partially
+  claimed names remain; every React row whose demo slug has a Next app is
+  checked; every Next app is covered by a checked name). A first pass also
+  flipped Ignite, Lagoon, Shutter and Violet — wrong, React maps those
+  ColorLib names to skyward / cargomate / expose / vogue which are NOT
+  ported here (Next's apps ignite / lagoon / shutter / violet come from
+  Youthconnect / Colorlib Error 404 17 / Elena Voss / Sierra); those 12 rows
+  were reverted before the final counts.
+- Commits pushed: `60cc138` claim · `1c17f59` spec · `3526185` feat: port
+  Yogalax (shanti) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/shanti` ← ColorLib "Yogalax" ← React ref
+  `/root/free-react-templates/apps/shanti`
+- PIPELINE top-3 backlog: 1) Andrea → `memoir`, 2) Article → `feature`, 3) Avision → `dispatch`
 
 Iteration 192 — `wedlock` (2026-12-24), all run for real:
 
@@ -13084,9 +13158,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Yogalax → `shanti`
-2. Andrea → `memoir`
-3. Article → `feature`
+1. Andrea → `memoir`
+2. Article → `feature`
+3. Avision → `dispatch`
 
 ## Open decisions
 
