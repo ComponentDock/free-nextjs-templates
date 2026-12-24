@@ -44,15 +44,15 @@ bookkeeping time.
 
 ### Tokens (from the twin's `src/index.css`)
 
-| token                | value       | used for                                     |
-| -------------------- | ----------- | -------------------------------------------- |
-| accent-500           | `#e74923`   | CTAs, links, icons, hovers (hover-700 `#c9320e`) |
-| accent-100…900       | orange-red scale | shared `ui` Button/ButtonLink `primary` variants |
-| magenta-500          | `#d60058`   | secondary accent — teaser italic, story category (hover-700 `#bd004d`) |
-| ink-900/700/500      | `#0e0d0e`/`#3c3b3b`/`#3f3d47` | headings and body text |
-| night-900/800        | `#040817`/`#000912` | dark section bands (preparation strip, footer, newsletter) |
-| cream-100/200        | `#f3ebe3`/`#e3d7cc` | warm light section backgrounds (services)    |
-| mauve-100/200        | `#ece6ea`/`#ded4d9` | testimonial band                             |
+| token           | value                         | used for                                                               |
+| --------------- | ----------------------------- | ---------------------------------------------------------------------- |
+| accent-500      | `#e74923`                     | CTAs, links, icons, hovers (hover-700 `#c9320e`)                       |
+| accent-100…900  | orange-red scale              | shared `ui` Button/ButtonLink `primary` variants                       |
+| magenta-500     | `#d60058`                     | secondary accent — teaser italic, story category (hover-700 `#bd004d`) |
+| ink-900/700/500 | `#0e0d0e`/`#3c3b3b`/`#3f3d47` | headings and body text                                                 |
+| night-900/800   | `#040817`/`#000912`           | dark section bands (preparation strip, footer, newsletter)             |
+| cream-100/200   | `#f3ebe3`/`#e3d7cc`           | warm light section backgrounds (services)                              |
+| mauve-100/200   | `#ece6ea`/`#ded4d9`           | testimonial band                                                       |
 
 Fonts: body **DM Sans** (400/500/600/700) + headings **Playfair Display**
 (400/600/700), loaded via the twin's exact Google Fonts `<link>` with
@@ -62,7 +62,7 @@ accent fill; the hero PLAY control is a round glass pill.
 ### Section order (1:1, from the React twin `App.tsx`)
 
 1. `header` — fixed transparent-over-photo (solid `bg-white/95
-   backdrop-blur-lg` after scrolling past 24px): compact top contact row
+backdrop-blur-lg` after scrolling past 24px): compact top contact row
    (phone `+1 840 841 25 69`, `hello@wedlock.example`), circular monogram
    "W" + "Wedlock" wordmark → `#home`, 4 anchors (Our story → `#story`,
    Photos → `#photos`, When & Where → `#when-where`, Events → `#events`),
@@ -245,7 +245,7 @@ and a newsletter widget.
 - **WHEN** the footer is displayed
 - **THEN** it SHALL show the office block ("Germany — 785 15h Street,
   Office 478 Berlin, De 81566", `hello@wedlock.example`, `+1 840 841 25
-  69`)
+69`)
 - **AND** a Links column SHALL show Home / Services / About Us /
   Portfolio / Contacts
 - **AND** a newsletter input SHALL render
