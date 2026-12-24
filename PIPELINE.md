@@ -5,58 +5,155 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 188
-- **Current template:** `pose` — DONE (source "Stylistic" — a dark, cinematic
-  model-agency single-pager: sticky `#212529` navbar (Sparkles badge in a
-  `#f34573` circle, "Pose" wordmark + "MODEL AGENCY" small caps, 5 uppercase
-  links Home / Models / Services / Blog / Contact with Home in pink, ☾/☀
-  dark toggle persisting `pose-dark`, hamburger → mobile panel closing on
-  link / Escape) → `#home` photo hero (seed `pose-hero`, `bg-ink/70` wash,
-  "Welcome to" eyebrow, Vidaloka `h1` "Pose", "A Professional Model Agency"
-  tagline, pink pill "Become A Model" → `#appointment`) → `#models` white
-  4-card grid (Andrea Smith / Nicole Wall / Cindy Smith / Jannah Doe, seeds
-  `pose-featured-1…4`, Height 185 · Bust 79 · Waist 40 · Hips 87 · Shoe 40)
-  → `#about` split (seed `pose-about`, "Hello! Pose" + pink tagline + 2
-  lorem paragraphs) → `#services` `#343a40` band ("What We Do" / "Services"
-  4 cards — Fashion Shows, Corporate Events, Commercial Photo Shots,
-  Exhibitions/Trade Shows — each with a pink `.icon-circle` lucide icon) →
-  `#top-models` white "Our Talents" / "Our Tops Model's" 10-tile grid
-  (Andrea, Cassy, Angela, May, Nicole, Jannah, Mariel, Maria, Ozawa, Maine —
-  seeds `pose-top-1…10`) → `#blog` `#f8f9fa` "Journal" / "Recent Blog" 3
-  cards (seeds `pose-blog-1…3`, May 17 / 12 / 8, 2019 · Admin · 3, Read
-  More) → `#testimony` `#212529` photo band (seed `pose-testimony`,
-  opacity-30, Vokalia/Consonantia quote, Mike Lewis / Architect) →
-  `#appointment` `#191919` "Get In Touch" / "Contact Us" (Agency Details —
-  198 West 21th Street, Suite 721, New York NY 10016 / + 1235 2355 98 /
-  info@yoursite.com / yoursite.com — plus "Become A Model?" and "Model
-  Courses" blocks) → `#quote` `#343a40` "Request a Quote" + "Know more" pill
-  → `#appointment` → `#212529` 4-column footer (Pose blurb + facebook /
-  twitter / instagram `BrandIcon`s, Recent Blog 3 links, Site Links 5,
-  "Have a Questions?" rows, copyright line, "More templates at Component
-  Dock" → `https://www.componentdock.com/`); `@theme` (`#f34573` brand,
-  `#212529` ink, `#191919` night, `#343a40` dark, `#6c757d` mist, `#f8f9fa`
-  cloud, `primary-50…900` pink scale, `@custom-variant dark`) + Vidaloka /
-  Poppins — the twin's exact Google Fonts URL — via layout `<link>` with
-  `display=swap`, title via `metadata` ("Pose — Model Agency"); `'use
-client'` on exactly 1 (Navbar — mobile-menu state + persisted dark-mode
-  state with the `typeof window` prerender guard), 11 server; 20 distinct
-  picsum seeds (pose-hero, pose-featured-1…4, pose-about, pose-top-1…10,
-  pose-blog-1…3, pose-testimony), all 20 in the static export; React
-  reference `/root/free-react-templates/apps/pose`, spec at
-  `openspec/specs/template-pose/spec.md` with a 10-item "Next.js port
-  deltas" section; all three Stylistic rows (Beauty 235, Business 1268,
-  Fashion 1814) flipped `[x]`.
+- **Iteration:** 189
+- **Current template:** `catwalk` — DONE (source "Topmodel" — a light,
+  dusty-rose model-agency landing page: white/blur navbar (Cat**walk**
+  wordmark with brand `walk`, 4 links Home / About / Models / Blog,
+  "Contact Us" brand button -> `#contact`, "Dark mode / Light mode" toggle
+  flipping `.dark` on `<html>`) -> `#home` full-height photo hero
+  (`catwalk-hero`, `bg-black/30` wash, "Top Model" eyebrow, h1 "Your
+  Career of A Model", "We Are Professional Model Agency Based in London",
+  custom CTA "Contact Us" -> `#contact` with peach-light underline +
+  peach-deep arrow block) -> brand search band (`bg-brand` #daa592:
+  "Search A Model" + 5 selects Height 5.5-6 / Bust 85-110cm / Weist
+  65-90 / Hips 90-115 / Eye Amber/Blue/Brown/Gray/Green/Black + ink
+  "Search" button; submit applies filters to the model grid) -> Services
+  "Our Services / What we do" 4 circular-icon cards (Finding Agency,
+  Types of Modeling, Freelance, Search Models) -> photo stats strip
+  (`catwalk-stats`, opacity-40 + black/50 wash: Models 1,200 / Agency 60
+  / Awards 45 / Events 32) -> `#about` paper split (`catwalk-about`:
+  "Welcome to Catwalk" / "We Are Model Agency" + 3 feature rows - Fashion
+  Shows, Photosessions, Model Video) -> `#models` "Model / Popular Model"
+  6 photo cards (Patricia Becket, Emily Stewart, Sofia Scott, Chloe
+  Johnson, Victoria Henderson, Ella Turner - seeds `catwalk-model-1…6`,
+  `bg-brand/90` hover overlay with Age / Height / Bust / Waist / Hips /
+  Shoes / Eyes, empty state `role="status"` "No models match your
+  search.") -> Testimonials "My satisfied customer says" index carousel
+  (Garreth Smith/Agent, Garreth Smith/Model, Victoria Adams/Creative
+  Director, round prev/next wrap-around) -> Events paper split
+  (`catwalk-events`: "Events" / "Latest Fashion Shows" + 2 paragraphs +
+  brand "Join us" -> `#contact`) -> `#blog` "Our latest update / Case
+  Study" 3 cards (seeds `catwalk-blog-1…3`, "sept. 17 / 12 / 05, 2019 ·
+  Admin · 3 / 2 / 5 comments", Read more) -> `footer#contact` peach
+  (`bg-peach` #cd866c: About Me blurb, Popular Links 4, Quick Links 5,
+  "Have a Questions?" - 203 Fake St. Mountain View, San Francisco,
+  California, USA / +2 392 3929 210 / info@yourdomain.com - copyright +
+  4 inline-SVG socials Facebook / Twitter / Dribbble / Behance, "More
+  templates at Component Dock" -> `https://www.componentdock.com/`);
+  `@theme` (brand `#daa592`, peach `#cd866c`, peach-deep `#d59883`,
+  peach-light `#dfb2a1`, mist `#6c757d`, ink `#212529`, paper `#f8f9fa`,
+  `primary-50…900` dusty-rose scale, `@custom-variant dark`) + Poppins
+  300-700 - the twin's exact Google Fonts URL - via layout `<link>` with
+  `display=swap`, title via `metadata` ("Catwalk — Model Agency
+  Template"); `'use client'` on exactly 4 (page — `filters` state shared
+  by SearchBar + Models, Navbar — dark toggle, SearchBar — form state,
+  Testimonials — carousel index), 8 plain modules; 13 distinct picsum
+  seeds (`catwalk-hero`, `catwalk-stats`, `catwalk-about`,
+  `catwalk-model-1…6`, `catwalk-events`, `catwalk-blog-1…3`), all 13 in
+  the static export; React reference `/root/free-react-templates/apps/catwalk`,
+  spec at `openspec/specs/template-catwalk/spec.md` with a 10-item
+  "Next.js port deltas" section; all four Topmodel rows (Beauty 236,
+  Bootstrap 520, Business 1285, Fashion 1820) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 188):** see below
+- **Last gates (iteration 189):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Topmodel → `catwalk`) and implement it spec-first,
+  (Vogue -> `lustre`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 189 — `catwalk` (2026-12-24), all run for real:
+
+- Claim commit `cacbe2a` (all four `Topmodel` TEMPLATES.md rows — Beauty
+  line 236, Bootstrap line 520, Business line 1285, Fashion line 1820 —
+  flipped `[~]` early, all flipped `[x]` at bookkeeping — the React
+  pipeline maps every row to `catwalk`) — spec first:
+  `openspec/specs/template-catwalk/spec.md` — **14 requirements / 19
+  `#### Scenario:` blocks / 6-item checklist, all checked** (Navbar incl.
+  content + dark-mode toggle; Hero incl. content + background; Model
+  search bar incl. content + filters models; Services incl. cards; Stats
+  strip incl. values; About incl. content; Model cards incl. stats +
+  empty state; Testimonials incl. content + wrap-around navigation;
+  Events incl. content + photo; Blog incl. cards; Footer incl. columns +
+  contact + socials; Page composition incl. landmarks + title via
+  `metadata`; Component Dock attribution; clean provenance) plus a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **189 passed, 0 failed** (spec commit `9d7f2d7`).
+- Feature commit `aa8b119` (app + `package-lock.json`): section-for-
+  section from React twin `apps/catwalk` — white/blur navbar (Cat**walk**
+  wordmark → `#home`, 4 links, "Contact Us" → `#contact`, ui `Button`
+  ghost dark toggle flipping `.dark` on `<html>`) → `#home` photo hero
+  (seed `catwalk-hero`, black/30 wash, "Top Model" eyebrow, h1 "Your
+  Career of A Model", peach custom CTA → `#contact`) → `bg-brand`
+  search band ("Search A Model" + 5 selects + ink Search button →
+  `filters` state shared with the grid) → Services 4 circular-icon cards
+  → photo stats strip (1,200 / 60 / 45 / 32) → `#about` paper split (3
+  feature rows) → `#models` 6 photo cards with `bg-brand/90` hover stats
+  overlay + `role="status"` empty state → Testimonials prev/next
+  wrap-around carousel → Events paper split + "Join us" → `#blog` 3
+  case-study cards → peach footer (About Me / Popular Links / Quick
+  Links / Have a Questions? + copyright + 4 inline-SVG socials +
+  Component Dock credit); `@theme` (brand `#daa592`, peach `#cd866c`,
+  peach-deep `#d59883`, peach-light `#dfb2a1`, mist `#6c757d`, ink
+  `#212529`, paper `#f8f9fa`, `primary-50…900` dusty-rose scale,
+  `@custom-variant dark`) + Poppins 300–700 — the twin's exact Google
+  Fonts URL — via layout `<link>` with `display=swap`, title via
+  `metadata` ("Catwalk — Model Agency Template"); `'use client'` on
+  exactly 4 (page — `filters` state shared by SearchBar + Models, Navbar
+  — dark toggle, SearchBar — form state, Testimonials — carousel index),
+  8 plain modules; 13 distinct picsum seeds in source, all 13 in the
+  static export.
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`; twin's `<title>` + `<meta description>` →
+  `metadata.title` / `metadata.description` (copy verbatim from the
+  twin's `index.html`); Poppins via `<link>` tags in the layout `<head>`
+  (twin's exact Google Fonts URL); all navigation is same-page anchors
+  so no `next/navigation`/`next/link` (plain `<a>`); `App.tsx`'s
+  `filters` state (SearchBar + Models share it) moves into `page.tsx` →
+  `'use client'` (the `apps/embark` precedent), 4 client files total;
+  the twin's `document.title` effect dropped → title in `metadata`; dark
+  toggle (`useState` + `useEffect`, no storage) ports unchanged — no
+  `localStorage`, no prerender guard, `src/test/setup.ts` = jest-dom
+  only; `index.css` → `globals.css` with the Tailwind v4 `@source`
+  lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`Button` in the Navbar); `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`),
+  component tests ported 1:1.
+- Per-app `bash scripts/verify-app.sh catwalk` → `==> OK: catwalk
+passed the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **14 files, 42/42**, coverage **100%** (72/72 stmts, 14/14
+  branches, 38/38 funcs, 65/65 lines, "No files with missing coverage",
+  15 files fully covered) · `next build` → `apps/catwalk/out/index.html`,
+  `<title>Catwalk — Model Agency Template</title>`, provenance grep
+  `colorlib|topmodel` (case-insensitive) over `apps/catwalk` src + configs
+  - `out/` → 0 matches, `componentdock.com` present in `out/index.html`,
+    13 unique picsum seeds in the export, Poppins stylesheet in the export,
+    `'use client'` on exactly 4 files (page, Navbar, SearchBar,
+    Testimonials), no bad filenames. Prettier clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2140 files, 5285/5285**, coverage **100%** (12607/12607 stmts,
+  3826/3826 branches, 6812/6812 funcs, 11919/11919 lines, "No files with
+  missing coverage", 2277 files fully covered) · build **189 × Compiled
+  successfully**, `apps/*/out/index.html` → **189** · `npx openspec
+validate --specs` **189 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **189/2928** (445 checked lines / 189 unique / 135
+  multi-category clauses — verified programmatically: clause order +
+  wording == the computed set exactly, `Topmodel` clause = Beauty,
+  Bootstrap, Business and Fashion, parenthetical = 189 names == the 189
+  `apps/` dirs, ported bullet ends `apps/catwalk` (iteration 189), 0
+  `[~]` left, four Topmodel rows `[x]`); spec checklist 6/6; PIPELINE →
+  iteration 189 + this gate record + backlog refreshed.
+- Commits pushed: `cacbe2a` claim · `9d7f2d7` spec · `aa8b119` feat:
+  port Topmodel (catwalk) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/catwalk` ← ColorLib "Topmodel" ← React ref
+  `/root/free-react-templates/apps/catwalk`
+- PIPELINE top-3 backlog: 1) Vogue → `lustre`, 2) Wellspa → `halcyon`, 3) Wordpress Wedding Themes → `wedlock`
 
 Iteration 188 — `pose` (2026-12-24), all run for real:
 
