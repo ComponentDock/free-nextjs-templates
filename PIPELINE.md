@@ -5,66 +5,156 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 193
-- **Current template:** `shanti` — DONE (source ColorLib "Yogalax" — a yoga
-  & wellness landing page ported section-for-section from the React twin:
-  fixed transparent navbar turning white past 24px scroll (Flower2 icon +
-  "Shanti" wordmark → `#home`, Home active with mauve underline, links
-  Classes / Schedule / About / Blog / Contact, "Menu" toggler → dark
-  `#090808` mobile panel closing on link / Escape) → `#home` full-viewport
-  typewriter hero (seed `shanti-1`, 45deg mauve wash on 68% width at
-  opacity-30, weight-200 h1 rotating "Inspiration For Joyful Living." /
-  "Effective Therapy Against Stress." / "Flexibility is A Second Power.",
-  "Do Yoga today for a better tomorrow", pill "15 Day Free Trial" →
-  `#classes`) → `#about` cover-photo intro (seed `shanti-2`, "Why You Should
-  Go To Yoga", 5 CheckCircle2 mauve benefits) → `bg-soft-100` `#classes`
-  services (4 cards, 100px `#f7ebf3` circles, HeartPulse / Flower2 / Brain /
-  Sparkles) → `#schedule` programs ("Yoga Classes" + "Choose Your Level &
-  Focus", six 400px photo cards `shanti-3…8`, mauve hover overlay + white
-  text reveal) → `bg-soft-100` `#membership` pricing (Year $449 / Monthly
-  $200 / Weekly $85 cards, "Enjoy All The Features" lists, full-width pill
-  "Get Started") → `#testimonials` carousel (5 slides — Sarah Mitchell,
-  David Chen, Amelia Rodriguez, James Thompson, Emily Watson — mauve quote
-  badge, round avatar, prev / next + 5 dots) → `bg-night-900` `#counter`
-  band (seed `shanti-counter`, mauve gradient overlay, IntersectionObserver
-  count-up: 5000 Happy Customers / 4560 Yoga Workshops / 570 Years of
-  Experience / 900 Lesson Conducted) → `bg-soft-100` `#blog` (3 cards with
-  overlapping white date cards, mauve day 31 / 27 / 26 December 2018, seeds
-  `shanti-9…11`) → `#gallery` (4 tiles `shanti-12…15`, hover 60px mauve
-  circle + white Instagram icon) → signature mauve `#d291bc` footer
-  (Flower2 + "Shanti", 203 Fake St. Mountain View address, Twitter /
-  Facebook / Instagram circles, "© {year} Shanti. All rights reserved." +
-  "More templates at Component Dock" → `https://www.componentdock.com/`);
-  `@theme` (mauve-50…900 incl. 500 `#d291bc` / 100 `#f7ebf3`, night-900
-  `#090808`, body-500/700 `#b3b3b3` / `#4d4d4d`, soft-100 `#f8f9fa`,
-  `@custom-variant dark`) + Work Sans 200–600 via layout `<link>` (the
-  twin's exact Google Fonts URL), title via `metadata` ("Shanti — Yoga &
-  Wellness"); `'use client'` on exactly 4 (Navbar, Hero, Testimonials,
-  Counter), 8 server components; 17 distinct picsum seeds in the static
-  export (`shanti-1…15`, `shanti-counter`, `shanti-customer-1`); React
-  reference `/root/free-react-templates/apps/shanti`, spec at
-  `openspec/specs/template-shanti/spec.md` (14 requirements / 19 scenarios /
-  8-item checklist); all three `Yogalax` rows (Beauty 240, Fashion 1821,
-  Health Fitness 1976) flipped `[x]`.
+- **Iteration:** 194
+- **Current template:** `memoir` — DONE (source ColorLib "Andrea" — a
+  three-column editorial lifestyle blog ported section-for-section from
+  the React twin: fixed top-left Menu/X toggle (`aria-expanded` +
+  `aria-controls="memoir-sidebar"`, Escape closes) → fixed white left
+  sidebar `w-80` (nav Home active with sky underline + Fashion / Travel /
+  About / Contact, Abril Fatface "Memoir / by A. Moore" wordmark over a
+  sky-gradient card, "Subscribe for newsletter" form with Send icon —
+  invalid → `role="alert"`, valid → `role="status"` thank-you, copyright
+  line "Copyright © {year} All rights reserved | made with ♥ by Free
+  React Templates") → `main` `lg:pl-80` two-column body: 12 blog entries
+  (circular picsum thumbs `memoir-1…12`, Lora 2xl titles, meta row date /
+  folder category / comments, excerpt, sky "Read More" + arrow) →
+  pagination (`‹` 1–5 `›` 40px circles, active filled `bg-sky-500`,
+  clamped prev/next) beside the `bg-soft-100` widget column (search
+  "Type a keyword and hit enter", Categories Fashion 6 / Technology 8 /
+  Travel 2 / Food 2 / Photography 7, Popular Articles 3 × 80px thumbs
+  `memoir-popular-1…3` with date/author/comments, 8-pill Tag Cloud,
+  dark sky→night gradient Newsletter card with black/60 overlay + white
+  pill Subscribe (alert/status states), Archives December 2018 (10) …
+  May 2018 (5), Paragraph widget) → `contentinfo` credit bar "More
+  templates at Component Dock" → `https://www.componentdock.com/`;
+  `@theme` (sky-100…900 incl. 500 `#1eafed`, night-900 `#0b2533`, ink-900
+  `rgba(0,0,0,0.8)`, body-900 `#212529`, meta-500 `#bfbfbf`, line-200/300
+  `#dee2e6`/`#e6e6e6`, cloud-500 `#ccc`, soft-100/200 `#f8f9fa`/`#fafafa`,
+  `@custom-variant dark`) + Abril Fatface / Lora / Poppins via layout
+  `<link>` (the twin's exact Google Fonts URL), title via `metadata`
+  ("Memoir — Lifestyle Blog"); `'use client'` on exactly 4 (Layout —
+  toggle state, Sidebar — subscribe form, Pagination — page state,
+  Widgets — newsletter form), 7 server components (BlogList, page,
+  layout + 4 test files are separate); 15 distinct picsum seeds in the
+  export (`memoir-1…12`, `memoir-popular-1…3`); React reference
+  `/root/free-react-templates/apps/memoir`, spec at
+  `openspec/specs/template-memoir/spec.md` (8 requirements / 21 scenarios /
+  11-item checklist, all checked); all three `Andrea` rows (Blog 244,
+  Bootstrap 336, Fashion 1779) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 193):** see below
+- **Last gates (iteration 194):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Andrea -> `memoir`) and implement it spec-first,
+  (Article -> `feature`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
-- **Note (iteration 193):** TEMPLATES.md checkbox drift from early runs was
-  corrected — 26 stale `[ ]` rows of already-ported templates flipped `[x]`
-  (11 partially-claimed names plus Nova ×2, Villa ×2, Landing, Orbit ×3 whose
-  apps shipped in iterations 3/4/7/12); README status counts regenerated to
-  **197 / 2928 (481 checked lines)**. A first pass wrongly also flipped
-  Ignite / Lagoon / Shutter / Violet — React maps those ColorLib names to
-  skyward / cargomate / expose / vogue, which this repo has not ported; the
-  12 rows were reverted (see the iteration 193 gate record).
 
 ## Gate results
+
+Iteration 194 — `memoir` (2026-12-24), all run for real:
+
+- Claim commit `93f69d1` (all three `Andrea` TEMPLATES.md rows — Blog line
+  244, Bootstrap line 336, Fashion line 1779 — flipped `[~]` early, all
+  flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `memoir`) — spec first: `openspec/specs/template-memoir/spec.md` —
+  **8 requirements / 21 `#### Scenario:` blocks / 11-item checklist, all
+  checked** (Fixed sidebar incl. structure + nav + wordmark/subscribe +
+  copyright; toggle/off-canvas incl. semantics + open/close + mobile
+  default; blog list incl. entry layout + 12 distinct entries + mobile
+  stacking; pagination incl. circles + clamped navigation; widget column
+  incl. search/categories + popular articles + tag cloud + newsletter +
+  archives/paragraph; page composition incl. landmarks + title via
+  `metadata`; Component Dock attribution; clean provenance) plus a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **194 passed, 0 failed** (spec commit `88e5d88`).
+- Feature commit (app + `package-lock.json`): section-for-section from
+  React twin `apps/memoir` — fixed top-left Menu/X toggle button
+  (`aria-expanded` / `aria-controls="memoir-sidebar"` /
+  `aria-label="Toggle sidebar"`, Escape closes, other keys ignored) →
+  fixed white left sidebar `w-80` `border-r border-line-300`, off-canvas
+  `-translate-x-full` at mobile / always visible `lg:translate-x-0`
+  (nav 5 links with Home `text-sky-500 after:bg-sky-500` underline,
+  Abril Fatface "Memoir / by A. Moore" over the
+  `from-sky-200 via-sky-100 to-white` card, "Subscribe for newsletter"
+  form — invalid → `role="alert"` "Please enter a valid email address.",
+  valid → `role="status"` thank-you + reset —, copyright with Heart icon
+  "Copyright © {year} All rights reserved | made with ♥ by Free React
+  Templates") → `main lg:pl-80` flex body: `BlogList` 12 entries
+  (`memoir-1…12` circular `h-38 w-38 rounded-full` picsum, Lora 2xl
+  titles, Calendar/Folder/MessageCircle meta, excerpt, sky "Read More" +
+  ArrowRight) → `Pagination` (Previous, 1–5, Next — 40px `border-sky-500`
+  circles, active filled `bg-sky-500`, `aria-current`, clamped 1..5)
+  beside the `bg-soft-100` widget column (search `#fafafa` + magnifier,
+  Categories with counts, Popular Articles 3 × 80px `memoir-popular-1…3`
+  with Calendar/User/MessageCircle meta, 8-pill Tag Cloud
+  `border-cloud-500` → hover black, Newsletter
+  `from-sky-800 via-sky-900 to-night-900` + `bg-black/60` overlay with
+  alert/status subscribe states, Archives 6 rows with counts, Paragraph)
+  → `contentinfo` credit bar "More templates at Component Dock" →
+  `https://www.componentdock.com/`; `@theme` (sky-100…900 incl. 500
+  `#1eafed`, night-900 `#0b2533`, ink-900 `rgba(0,0,0,0.8)`, body-900
+  `#212529`, meta-500 `#bfbfbf`, line-200/300, cloud-500 `#ccc`,
+  soft-100/200, `--font-display/serif/sans`, `@custom-variant dark`) +
+  Abril Fatface / Lora / Poppins via layout `<link>` (the twin's exact
+  Google Fonts URL), title via `metadata` ("Memoir — Lifestyle Blog");
+  `'use client'` on exactly 4 (Layout, Sidebar, Pagination, Widgets), 3
+  plain modules server (BlogList, page, layout); 15 distinct picsum
+  seeds in source and all 15 in the static export.
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx` (App; the twin's `document.title` effect →
+  `metadata.title` + `metadata.description` verbatim from its
+  `index.html`); Abril Fatface + Lora + Poppins via `<link>` tags (the
+  twin's exact Google Fonts URL; `next/font` not used — its loader does
+  not run under vitest); all navigation is same-page `#` anchors so no
+  `next/navigation`/`next/link` (plain `<a>`); `'use client'` on exactly
+  4 files, `page`/`layout` server; `src/index.css` → `src/app/globals.css`
+  with the Tailwind v4 `@source` lines, `@theme` + `@custom-variant dark`
+  - both base rules ported unchanged; `@free-react-templates/ui` →
+    `@free-nextjs-templates/ui` (`cn` in Layout, Sidebar, Pagination,
+    Widgets); sidebar copyright verbatim from the twin, footer credit bar
+    unchanged (no invented full-width footer); no `localStorage`,
+    `src/test/setup.ts` = jest-dom only; `App.test.tsx` →
+    `page.test.tsx` (composition + attribution; title assertion moves to
+    `layout.test.tsx` against the `metadata` export) + the five component
+    tests ported 1:1 — one assertion rewritten: the twin's
+    `queryByText(/Colorlib/i)` absence check (a source-site string that is
+    banned inside `apps/*`, comments and tests included) became a check
+    that the copyright paragraph contains no attribution link.
+- Per-app `bash scripts/verify-app.sh memoir` → `==> OK: memoir passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **7 files, 26/26**, coverage **100%** (69/69 stmts, 24/24 branches,
+  27/27 funcs, 67/67 lines, "No files with missing coverage", 7 files
+  fully covered) · `next build` → `apps/memoir/out/index.html`,
+  `<title>Memoir — Lifestyle Blog</title>`, Abril Fatface + Lora +
+  Poppins stylesheet present, `componentdock.com` present, 15 unique
+  picsum seeds, provenance grep `colorlib|andrea` (case-insensitive)
+  over src + configs + `out/` → 0 and no bad filenames, `'use client'`
+  on exactly 4 files (Layout, Sidebar, Pagination, Widgets). Prettier
+  clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2192 files, 5448/5448**, coverage **100%** (12990/12990 stmts,
+  3963/3963 branches, 6995/6995 funcs, 12274/12274 lines) · build **194 ×
+  Compiled successfully**, `apps/*/out/index.html` → **194**, 0 error
+  lines · `npx openspec validate --specs` **194 passed, 0 failed** ·
+  prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **198 / 2928 (484 checked lines, 152 multi-category
+  clauses)** — verified programmatically, **ALL PASS**: header counts ==
+  actual rows (484) with 0 `[~]` left, clause set + order + wording ==
+  the computed set (the new `Andrea` clause "Blog, Bootstrap and Fashion"
+  inserted after `Yogalax` — the block pairs each name with the FOLLOWING
+  line's categories, so the first insertion mispaired Nova/Andrea and was
+  swapped back), the apps parenthetical (194 names) == the 194 `apps/`
+  dirs exactly, ported bullet ends `apps/memoir` (iteration 194); spec
+  checklist 11/11; PIPELINE → iteration 194 + this gate record + backlog
+  refreshed.
+- Commits pushed: `93f69d1` claim · `88e5d88` spec · feature commit ·
+  bookkeeping + this gate record — HEAD == origin/main, tree clean, 0
+  unpushed.
+- Template: `apps/memoir` ← ColorLib "Andrea" ← React ref
+  `/root/free-react-templates/apps/memoir`
+- PIPELINE top-3 backlog: 1) Article → `feature`, 2) Avision → `dispatch`, 3) Axole → `inkwell`
 
 Iteration 193 — `shanti` (2026-12-24), all run for real:
 

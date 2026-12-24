@@ -380,38 +380,38 @@ all deliberate and framework-driven:
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes (spec committed before any
+- [x] `npx openspec validate --specs` passes (spec committed before any
       implementation).
-- [ ] `bash scripts/verify-app.sh memoir` passes: typecheck → lint → vitest
+- [x] `bash scripts/verify-app.sh memoir` passes: typecheck → lint → vitest
       100% coverage → static-export build.
-- [ ] Section order matches the React twin 1:1 (toggle → fixed sidebar
+- [x] Section order matches the React twin 1:1 (toggle → fixed sidebar
       [nav, wordmark, subscribe, copyright] → main [12 entries,
       pagination] → widgets [search, categories, popular, tags,
       newsletter, archives, paragraph] → footer credit bar).
-- [ ] Design tokens applied: sky accent `#1eafed`, ink `rgba(0,0,0,0.8)`,
+- [x] Design tokens applied: sky accent `#1eafed`, ink `rgba(0,0,0,0.8)`,
       body `#212529`, meta `#bfbfbf`, borders `#dee2e6` / `#e6e6e6` /
       `#ccc`, surfaces `#fff` / `#f8f9fa` / `#fafafa`, overlay text
       `rgba(255,255,255,0.7)` — all via `@theme`.
-- [ ] Abril Fatface (wordmark), Lora (headings) and Poppins (body) loaded
+- [x] Abril Fatface (wordmark), Lora (headings) and Poppins (body) loaded
       via the twin's Google Fonts `<link>` in the root layout; static
       export contains the stylesheet and `<title>Memoir — Lifestyle
-    Blog</title>`.
-- [ ] Sidebar fixed left with nav (Home active sky underline), Abril
+Blog</title>`.
+- [x] Sidebar fixed left with nav (Home active sky underline), Abril
       Fatface wordmark card, subscribe form with Send icon + alert/status
       states, copyright line; toggle with `aria-expanded` /
       `aria-controls`, Escape close, off-canvas by default on mobile.
-- [ ] Blog list exactly 12 distinct entries with circular picsum
+- [x] Blog list exactly 12 distinct entries with circular picsum
       thumbnails (`memoir-1…12`), serif titles, meta rows, excerpts and
       "Read More" arrows; pagination 1–5 circles with clamped prev/next.
-- [ ] Widgets: search placeholder, categories with counts, 3 popular
+- [x] Widgets: search placeholder, categories with counts, 3 popular
       articles (`memoir-popular-1…3`) with distinct titles, 8 tag pills,
       dark newsletter card with success/error states, archives with the
       fixed December row, paragraph widget.
-- [ ] `'use client'` on exactly 4 files (Layout, Sidebar, Pagination,
+- [x] `'use client'` on exactly 4 files (Layout, Sidebar, Pagination,
       Widgets); `page` and `layout` are server components.
-- [ ] Footer links Component Dock with `href`
+- [x] Footer links Component Dock with `href`
       `https://www.componentdock.com/`.
-- [ ] No references to the source site (name, domain or URL) in any app
+- [x] No references to the source site (name, domain or URL) in any app
       file or filename — provenance stays in this spec, TEMPLATES.md and
       the commit text; all three TEMPLATES.md rows flipped `[x]` at
       bookkeeping.
