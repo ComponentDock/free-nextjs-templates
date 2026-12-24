@@ -40,17 +40,17 @@ time.
 
 ### Tokens (from the reference `css/style.css`)
 
-| token         | value                     | used for                                          |
-| ------------- | ------------------------- | ------------------------------------------------- |
-| brand         | `#ee4266`                 | active nav link, section-title rule, cart badge   |
-| ink           | `#25262a`                 | logo border, nav links, price, footer headings    |
-| black         | `#000000`                 | hero/section headings, CTA, category pill hover   |
-| body          | `#8c92a0`                 | body copy, 16px / weight 300 / line-height 1.7    |
-| muted         | `#b3b3b3`                 | struck-through original price                     |
-| surface       | `#f9f9f9`                 | hero band + product card backgrounds              |
-| line          | `#edf0f5`                 | footer / block rules                              |
-| card gray     | `#ced4da`                 | "25 items" count inside the category pill         |
-| star          | `#ffc107`                 | rating stars (Bootstrap `text-warning`)           |
+| token     | value     | used for                                        |
+| --------- | --------- | ----------------------------------------------- |
+| brand     | `#ee4266` | active nav link, section-title rule, cart badge |
+| ink       | `#25262a` | logo border, nav links, price, footer headings  |
+| black     | `#000000` | hero/section headings, CTA, category pill hover |
+| body      | `#8c92a0` | body copy, 16px / weight 300 / line-height 1.7  |
+| muted     | `#b3b3b3` | struck-through original price                   |
+| surface   | `#f9f9f9` | hero band + product card backgrounds            |
+| line      | `#edf0f5` | footer / block rules                            |
+| card gray | `#ced4da` | "25 items" count inside the category pill       |
+| star      | `#ffc107` | rating stars (Bootstrap `text-warning`)         |
 
 Type scale / shapes:
 
