@@ -235,7 +235,7 @@
 - [x] **Stylistic** — [colorlib](https://colorlib.com/wp/template/stylistic/) · [react demo](https://componentdock-demo-pose.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/stylistic-free-template.jpg)
 - [x] **Topmodel** — [colorlib](https://colorlib.com/wp/template/topmodel/) · [react demo](https://componentdock-demo-catwalk.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/topmodel-free-template.jpg)
 - [x] **Vogue** — [colorlib](https://colorlib.com/wp/template/vogue/) · [react demo](https://componentdock-demo-lustre.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/vogue-free-template.jpg)
-- [ ] **Wellspa** — [colorlib](https://colorlib.com/wp/template/wellspa/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wellspa-free-template.jpg) · [react demo](https://componentdock-demo-halcyon.surge.sh)
+- [~] **Wellspa** — [colorlib](https://colorlib.com/wp/template/wellspa/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wellspa-free-template.jpg) · [react demo](https://componentdock-demo-halcyon.surge.sh)
 - [ ] **Wordpress Wedding Themes** — [colorlib](https://colorlib.com/wp/template/wordpress-wedding-themes/) · [react demo](https://componentdock-demo-wedlock.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wedding-wordpress-themes.jpg)
 - [ ] **Yogalax** — [colorlib](https://colorlib.com/wp/template/yogalax/) · [react demo](https://componentdock-demo-shanti.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yogalax-free-template.jpg)
 
