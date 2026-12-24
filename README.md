@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 189 / 2928 marked in `TEMPLATES.md` (445 checked lines — `Dogger`
+- **Checklist:** 190 / 2928 marked in `TEMPLATES.md` (446 checked lines — `Dogger`
   is listed in the Animal and One Page categories, `Doglife`
   is listed in the Animal, Business and One Page categories, `Farmie`
   is listed in the Animal and Business categories, `Horse Club`
@@ -296,5 +296,6 @@ verification gates, self-review). Supporting docs:
   `apps/couture` (iteration 185), `apps/pump` (iteration 186), `apps/drapely`
   (iteration 187), `apps/pose`
   (iteration 188), `apps/catwalk`
-  (iteration 189).
+  (iteration 189), `apps/lustre`
+  (iteration 190).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

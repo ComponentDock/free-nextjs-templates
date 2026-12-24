@@ -5,66 +5,169 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 189
-- **Current template:** `catwalk` — DONE (source "Topmodel" — a light,
-  dusty-rose model-agency landing page: white/blur navbar (Cat**walk**
-  wordmark with brand `walk`, 4 links Home / About / Models / Blog,
-  "Contact Us" brand button -> `#contact`, "Dark mode / Light mode" toggle
-  flipping `.dark` on `<html>`) -> `#home` full-height photo hero
-  (`catwalk-hero`, `bg-black/30` wash, "Top Model" eyebrow, h1 "Your
-  Career of A Model", "We Are Professional Model Agency Based in London",
-  custom CTA "Contact Us" -> `#contact` with peach-light underline +
-  peach-deep arrow block) -> brand search band (`bg-brand` #daa592:
-  "Search A Model" + 5 selects Height 5.5-6 / Bust 85-110cm / Weist
-  65-90 / Hips 90-115 / Eye Amber/Blue/Brown/Gray/Green/Black + ink
-  "Search" button; submit applies filters to the model grid) -> Services
-  "Our Services / What we do" 4 circular-icon cards (Finding Agency,
-  Types of Modeling, Freelance, Search Models) -> photo stats strip
-  (`catwalk-stats`, opacity-40 + black/50 wash: Models 1,200 / Agency 60
-  / Awards 45 / Events 32) -> `#about` paper split (`catwalk-about`:
-  "Welcome to Catwalk" / "We Are Model Agency" + 3 feature rows - Fashion
-  Shows, Photosessions, Model Video) -> `#models` "Model / Popular Model"
-  6 photo cards (Patricia Becket, Emily Stewart, Sofia Scott, Chloe
-  Johnson, Victoria Henderson, Ella Turner - seeds `catwalk-model-1…6`,
-  `bg-brand/90` hover overlay with Age / Height / Bust / Waist / Hips /
-  Shoes / Eyes, empty state `role="status"` "No models match your
-  search.") -> Testimonials "My satisfied customer says" index carousel
-  (Garreth Smith/Agent, Garreth Smith/Model, Victoria Adams/Creative
-  Director, round prev/next wrap-around) -> Events paper split
-  (`catwalk-events`: "Events" / "Latest Fashion Shows" + 2 paragraphs +
-  brand "Join us" -> `#contact`) -> `#blog` "Our latest update / Case
-  Study" 3 cards (seeds `catwalk-blog-1…3`, "sept. 17 / 12 / 05, 2019 ·
-  Admin · 3 / 2 / 5 comments", Read more) -> `footer#contact` peach
-  (`bg-peach` #cd866c: About Me blurb, Popular Links 4, Quick Links 5,
-  "Have a Questions?" - 203 Fake St. Mountain View, San Francisco,
-  California, USA / +2 392 3929 210 / info@yourdomain.com - copyright +
-  4 inline-SVG socials Facebook / Twitter / Dribbble / Behance, "More
-  templates at Component Dock" -> `https://www.componentdock.com/`);
-  `@theme` (brand `#daa592`, peach `#cd866c`, peach-deep `#d59883`,
-  peach-light `#dfb2a1`, mist `#6c757d`, ink `#212529`, paper `#f8f9fa`,
-  `primary-50…900` dusty-rose scale, `@custom-variant dark`) + Poppins
-  300-700 - the twin's exact Google Fonts URL - via layout `<link>` with
-  `display=swap`, title via `metadata` ("Catwalk — Model Agency
-  Template"); `'use client'` on exactly 4 (page — `filters` state shared
-  by SearchBar + Models, Navbar — dark toggle, SearchBar — form state,
-  Testimonials — carousel index), 8 plain modules; 13 distinct picsum
-  seeds (`catwalk-hero`, `catwalk-stats`, `catwalk-about`,
-  `catwalk-model-1…6`, `catwalk-events`, `catwalk-blog-1…3`), all 13 in
-  the static export; React reference `/root/free-react-templates/apps/catwalk`,
-  spec at `openspec/specs/template-catwalk/spec.md` with a 10-item
-  "Next.js port deltas" section; all four Topmodel rows (Beauty 236,
-  Bootstrap 520, Business 1285, Fashion 1820) flipped `[x]`.
+- **Iteration:** 190
+- **Current template:** `lustre` — DONE (source "Vogue" — a gold-accented
+  hair-salon landing page: fixed transparent navbar turning `bg-black/85`
+  past 40px ("Lustre **hair**" wordmark → `#home`, 5 links Home / About
+  Us / Services / Articles / Contact, gold "Book an Appointment" button
+  opening the slide-in panel, ☾/☀ dark toggle flipping `.dark` on
+  `<html>`, hamburger → mobile panel closing on link) → `#home`
+  full-screen photo hero (`lustre-hero`, `bg-black/40` wash, "Our best
+  offers" kicker, h1 "The hair that you dream" with gold "dream", lorem
+  copy, gold underlined "View our offers" → `#services`, "Scroll Down" +
+  mouse icon, "01./02./03." indicator with gold progress bar, round
+  prev/next wrap-around) → `#services` fixed photo band
+  (`lustre-services`, `bg-black/60`): "Our Services" + blurb, 6 gold
+  cards (Hair Dressing / Ombre Hair / Hair Coloring / Treatments /
+  Cutting & Trimming / Keratin Straightening) with circular white/20
+  lucide icons, hover → `bg-gray-90` + gold heading → Testimonials
+  fixed photo band (`lustre-testimonials`, `bg-black/60`): "Testimonials"
+  - blurb, white (`dark:bg-gray-90`) card with round photo
+    (`lustre-t1/t2/t3`, 53px ring), gold Quote icon, titles Great Service
+    / Amazing Stylists / Best Salon in Town, quote, gold "Jessica Smith,
+    Client", round prev/next wrap-around + gold "load more" →
+    `footer#contact` fixed photo band (`lustre-footer`, `bg-black/70`):
+    "Get in touch" + blurb, Contact Info (203 Fake St. Mountain View,
+    San Francisco, California, USA / tel +2 392 3929 210 / info@yourdomain.com)
+  - 6 inline-SVG social circles (Pinterest / Facebook / Twitter /
+    Dribbble / Behance / LinkedIn) and "Leave a comment" form (Name /
+    E-mail / Subject / Message → `role="status"` "Thank you! Your message
+    has been sent.") + copyright "© {year} Lustre. All rights reserved."
+  - "More templates at Component Dock" → `https://www.componentdock.com/`
+    → AppointmentPanel slide-in `role="dialog"` "Book an appointment"
+    (Full Name / Email Address / Phone Number / Desired Date / Select
+    Service — Select Service, Service 1–4 — gold "Send Request" →
+    `role="status"` "Thank you! Your appointment request has been sent.";
+    backdrop + close button; reopening resets the confirmation);
+    `@theme` (gold-300 `#ffc84d`, gold-400 `#ffbb00`, gold-500 `#ffae00`,
+    gold-600 `#e69c00`, ink `#1a1a1a`, ink-soft `#2a2a2a`, smoke
+    `#767271`, `@custom-variant dark`) + Montserrat 400–800 - the twin's
+    exact Google Fonts URL - via layout `<link>` with `display=swap`,
+    title via `metadata` ("Lustre — Hair Salon Template"); `'use client'`
+    on exactly 6 (page — `appointmentOpen` shared by Navbar +
+    AppointmentPanel, Navbar — dark + scroll + menu state, Hero — slide
+    index, Testimonials — quote index, Footer — form state,
+    AppointmentPanel — submission state), 2 plain modules (Services,
+    SocialLinks); 8 distinct picsum seeds in source (`lustre-hero`,
+    `lustre-services`, `lustre-t1…3`, `lustre-testimonials`,
+    `lustre-footer`), 5 in the static export (t2/t3 render only after the
+    client-side carousel click); React reference
+    `/root/free-react-templates/apps/lustre`, spec at
+    `openspec/specs/template-lustre/spec.md` with a 10-item "Next.js port
+    deltas" section; the single Vogue row (Beauty line 237) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 189):** see below
+- **Last gates (iteration 190):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Vogue -> `lustre`) and implement it spec-first,
+  (Wellspa -> `halcyon`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 190 — `lustre` (2026-12-24), all run for real:
+
+- Claim commit `e71fda9` (the single `Vogue` TEMPLATES.md row — Beauty
+  line 237 — flipped `[~]` early, flipped `[x]` at bookkeeping — the
+  React pipeline maps it to `lustre`) — spec first:
+  `openspec/specs/template-lustre/spec.md` — **10 requirements / 22
+  `#### Scenario:` blocks / 6-item checklist, all checked** (Navbar incl.
+  content + dark-mode toggle + scroll-aware background + mobile menu +
+  appointment request; Hero incl. content + background + slide
+  navigation; Services incl. cards + background; Testimonials incl.
+  content + wrap-around navigation; Contact footer incl. content +
+  comment-form confirmation + background; Appointment panel incl. content
+  - submission + close/reset; Social links incl. content; Page
+    composition incl. landmarks + title via `metadata`; Component Dock
+    attribution; clean provenance) plus a 10-item "Next.js port deltas"
+    section; `npx openspec validate --specs` **190 passed, 0 failed**
+    (spec commit `dca1cd8`).
+- Feature commit `7adef62` (app + `package-lock.json`): section-for-
+  section from React twin `apps/lustre` — fixed transparent navbar
+  turning `bg-black/85` past 40px (Lustre **hair** wordmark → `#home`,
+  5 links Home / About Us / Services / Articles / Contact, gold "Book an
+  Appointment" button, ☾/☀ dark toggle flipping `.dark` on `<html>`,
+  hamburger → mobile panel closing on link) → `#home` full-screen photo
+  hero (seed `lustre-hero`, `bg-black/40` wash, "Our best offers" kicker,
+  h1 "The hair that you dream" with gold "dream", gold underlined "View
+  our offers" → `#services`, "Scroll Down" + mouse icon, "01./02./03."
+  indicator with gold progress bar, round prev/next wrap-around) →
+  `#services` fixed photo band (seed `lustre-services`, `bg-black/60`):
+  "Our Services" + blurb, 6 gold cards (Hair Dressing / Ombre Hair /
+  Hair Coloring / Treatments / Cutting & Trimming / Keratin
+  Straightening) with circular white/20 lucide icons, hover →
+  `bg-gray-90` + gold heading → Testimonials fixed photo band (seed
+  `lustre-testimonials`, `bg-black/60`): white `dark:bg-gray-90` card
+  with round photo (seeds `lustre-t1…3`), gold Quote icon, titles Great
+  Service / Amazing Stylists / Best Salon in Town, gold "Jessica Smith,
+  Client", round prev/next wrap-around + gold "load more" →
+  `footer#contact` fixed photo band (seed `lustre-footer`, `bg-black/70`):
+  "Get in touch", Contact Info (203 Fake St. Mountain View, San
+  Francisco, California, USA · tel `+2 392 3929 210` ·
+  info@yourdomain.com) + 6 inline-SVG social circles, "Leave a comment"
+  form → `role="status"` thank-you, "© {year} Lustre. All rights
+  reserved." + "More templates at Component Dock" →
+  `https://www.componentdock.com/` → AppointmentPanel slide-in
+  `role="dialog"` (Full Name / Email Address / Phone Number / Desired
+  Date / Select Service, gold "Send Request" → status confirmation,
+  backdrop + close, reopening resets); `@theme` (gold-300 `#ffc84d`,
+  gold-400 `#ffbb00`, gold-500 `#ffae00`, gold-600 `#e69c00`, ink
+  `#1a1a1a`, ink-soft `#2a2a2a`, smoke `#767271`, `@custom-variant
+dark`) + Montserrat 400–800 — the twin's exact Google Fonts URL — via
+  layout `<link>` with `display=swap`, title via `metadata` ("Lustre —
+  Hair Salon Template"); `'use client'` on exactly 6 (page —
+  `appointmentOpen` shared by Navbar + AppointmentPanel, Navbar, Hero,
+  Testimonials, Footer, AppointmentPanel), 2 plain modules (Services,
+  SocialLinks); 8 distinct picsum seeds in source, 5 in the static
+  export (t2/t3 render only after the client-side carousel click).
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`; twin's `<title>` + `<meta description>` →
+  `metadata.title` / `metadata.description` (copy verbatim from the
+  twin's `index.html`); Montserrat via `<link>` tags in the layout
+  `<head>` (twin's exact Google Fonts URL); all navigation is same-page
+  anchors so no `next/navigation`/`next/link` (plain `<a>`); `App.tsx`'s
+  `appointmentOpen` state (Navbar + AppointmentPanel share it) moves
+  into `page.tsx` → `'use client'` (the `apps/embark` precedent), 6
+  client files total; the twin's `document.title` effect dropped → title
+  in `metadata`; dark toggle + scroll listener port unchanged — no
+  `localStorage`, no prerender guard, `src/test/setup.ts` = jest-dom
+  only; `index.css` → `globals.css` with the Tailwind v4 `@source`
+  lines; no ui package import needed in this app; `App.test.tsx` →
+  `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`),
+  component tests ported 1:1.
+- Per-app `bash scripts/verify-app.sh lustre` → `==> OK: lustre passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 ·
+  vitest **9 files, 26/26**, coverage **100%** (74/74 stmts, 18/18
+  branches, 37/37 funcs, 67/67 lines, "No files with missing coverage",
+  9 files fully covered) · `next build` → `apps/lustre/out/index.html`,
+  `<title>Lustre — Hair Salon Template</title>`, provenance grep
+  `colorlib|vogue` (case-insensitive) over `apps/lustre` src + configs +
+  `out/` → 0 matches, `componentdock.com` present in `out/index.html`,
+  5 unique picsum seeds in the export, Montserrat stylesheet in the
+  export, `'use client'` on exactly 6 files (page, Navbar, Hero,
+  Testimonials, Footer, AppointmentPanel). Prettier clean on the app +
+  spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2149 files, 5311/5311**, coverage **100%** (12681/12681 stmts,
+  3844/3844 branches, 6849/6849 funcs, 11986/11986 lines, "No files with
+  missing coverage", 2286 files fully covered) · build **190 ×
+  Compiled successfully**, `apps/*/out/index.html` → **190** · openspec
+  **190 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Bookkeeping: README **190/2928** (446 checked lines / 190 unique / 135
+  multi-category clauses — verified programmatically: Vogue is a
+  single-category Beauty row so the multi-category clause list is
+  unchanged, parenthetical == the 190 `apps/` dirs, ported bullet ends
+  `apps/lustre`, 0 `[~]` left); spec checklist 6/6; PIPELINE → iteration
+  190 + this gate record + backlog refreshed.
+- Commits pushed: `e71fda9` claim · `dca1cd8` spec · `7adef62` feat:
+  port Vogue (lustre) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/lustre` ← ColorLib "Vogue" ← React ref
+  `/root/free-react-templates/apps/lustre`
+- PIPELINE top-3 backlog: 1) Wellspa → `halcyon`, 2) Wordpress Wedding Themes → `wedlock`, 3) Yogalax → `shanti`
 
 Iteration 189 — `catwalk` (2026-12-24), all run for real:
 
