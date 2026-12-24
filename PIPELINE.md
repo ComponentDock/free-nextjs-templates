@@ -5,59 +5,172 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 185
-- **Current template:** `couture` — DONE (source "Modist" — a single-page
-  fashion shop landing: black header (`#000000`) with the "Couture"
-  wordmark (pink `C`), 5 uppercase links Home / Shop / About / Blog /
-  Contact (white, pink hover), ShoppingBag icon + cart count "0",
-  "Dark mode" / "Light mode" toggle flipping `.dark` on `<html>`, hamburger
-  → fullscreen black mobile menu (same 5 links, closing on
-  link) → `#home` full-screen hero (seed `couture-1` at 70% opacity, left
-  `bg-brand/60` pink `#f1b8c4` half-panel, vertical side texts "Couture —
-  Time to get dress" / "Since — 1985", "Le Stylist" h1 ≈120px + "Wear Your
-  Dress" h2) → `#shop` white "Trending" 6 tiles (seeds `couture-2…7`,
-  "Young Woman Wearing Dress" $120.00, tiles 2 and 5 with a pink "30%"
-  badge and struck $120.00 beside $80.00) → `#about` cream "Couture
-  Online Fashion Shop" ("Online" pink) + 2 Little-Blind-Text paragraphs →
-  cream "Our Products" 4 tiles (seeds `couture-10…13`, $120.00, underlined
-  "Add to cart" → `#shop`) → black "Summer Sale" photo band (seed
-  `couture-7`, 60% opacity) → cream "Testimony" (pink Quote icon, Duden
-  blockquote, "Roger Scott" / "Customer") → `#blog` white "Recent Blog" 3
-  cards (seeds `couture-20…22`, identical title, "Dec 6, 2018" · "Admin" ·
-  3 with Calendar / User / MessageCircle meta) → black stats band (seed
-  `couture-8` at 40%): 10000+ Happy Customers / 100+ Branches / 1000+
-  Partner / 100+ Awards in pink → cream "We want you to express yourself"
-  3 white cards (Refund Policy — RotateCcw, Premium Packaging — Package,
-  Superior Quality — ShieldCheck) → black "Subscribe to our Newsletter"
-  (required e-mail + pink Subscribe → `role="status"` "Thanks for
-  subscribing!", form removed) → cream footer (Couture wordmark + blurb,
-  Menu 4 links / Help 5 links, "Have a Questions?" MapPin / Phone / Mail —
-  203 Fake St. Mountain View, San Francisco, California, USA / +2 392 3929
-  210 / info@yourdomain.com, "Copyright © 2026 Couture. All rights
-  reserved." + Component Dock credit); `@theme` (brand `#f1b8c4`,
-  brand-deep `#d998a8`, ink `#212529`, mist `#6c757d`, cream `#f8f9fa`,
-  rule `#e9ecef`, `primary-50…900` pink scale, `@custom-variant dark`) +
-  Roboto Condensed / Lato — the twin's exact Google Fonts URL — via layout
-  `<link>` with `display=swap`, title via `metadata` ("Couture — Fashion
-  Shop Template"); `'use client'` on exactly 2 (Navbar — dark toggle +
-  mobile-menu state; Subscribe — submitted state), 10 server; 15 distinct
-  picsum seeds (couture-1, 2…8, 10…13, 20…22 — `couture-7` is shared by
-  the sixth trending tile and the sale band), all 15 in the static export;
-  React reference `/root/free-react-templates/apps/couture`, spec at
-  `openspec/specs/template-couture/spec.md` with a 9-item "Next.js port
-  deltas" section; all three Modist rows (Beauty 229, Ecommerce 1673,
-  Fashion 1803) flipped `[x]`.
+- **Iteration:** 186
+- **Current template:** `pump` — DONE (source "Muscle" — a single-page
+  gym & fitness landing: sticky ink header (`#1a1d21`-family `#212529`)
+  with the gradient "P" tile + "Pump" wordmark, 7 uppercase links Home /
+  Program / Coaches / Schedule / About / Blog / Contact (Home active
+  pink), search button, dark-mode toggle persisting `pump-dark` in
+  `localStorage`, hamburger → mobile panel closing on link → `#home`
+  4-slide photo hero (seeds `pump-hero-1…4`, ink/70 wash, eyebrow +
+  h1 per slide — "Fuel Your Body Fitness"/"Challenge Yourself" first,
+  "Be One Of Us"/"Join The Community", "Challenge Yourself"/"Get Your
+  Body Fit", "Get Your Body Fit"/"Train With The Best", gradient "Get
+  Started" → `#program`, prev/next + dots, 6s autoplay wrap-around) →
+  `#program` white "What We Do?" split (seed `pump-services`, 4 icon
+  cards Analyze Your Goal / Work Hard On It / Improve Your Performance /
+  Achieve Your Perfect Body) → ink/80 photo stats band (seed
+  `pump-stats`: 800 Happy Customers / 350 Perfect Bodies / 2,500 Working
+  Hours / 500 Success Stories) → `#about` cloud "Welcome To Our Gym"
+  (paragraph + 3 check highlights, seed `pump-about`) → `#coaches`
+  cloud "Our Coaches" 4 cards (Mark Brook / Owner / Head Coach, Sarah
+  Henderson / Fitness Coach, George Hump / Bodybuilding Coach, Victor
+  Hump / Cardio Coach, seeds `pump-coach-1…4`, facebook/twitter/
+  instagram buttons) → `#schedule` white "Workout Classes" 4 cards
+  (Body Building / Aerobic Classes / Weight Lifting / Yoga Classes,
+  seeds `pump-class-1…4`, overlaid gradient icon, "Learn More") →
+  cloud "Membership Plans" 3 cards (One Day Training $7 /Day, Pay Every
+  Month $65 /Month featured gradient, 1 Year Membership $125 /Year,
+  check features, "Get Started" → `#contact`) → ink/85 photo testimony
+  band (seed `pump-testimony`, "Successful Stories", 3 starred glass
+  figures: Gabby Smith / Customer, John Carter / Gym Member, Mia Turner
+  / CrossFit Athlete) → `#blog` cloud "Recent Blog" 3 cards (seeds
+  `pump-blog-1…3`, "Young Women Doing Abdominal" Dec 23 2018 · 3
+  Comments, "5 Exercises To Fix Your Posture" Dec 19 · 5, "Meal Prep
+  For A Lean Week" Dec 12 · 2, Admin meta, "Read More") → `#contact`
+  brand→orange gradient "Book a Appointment" (First Name / Last Name /
+  Date / Time / Phone / Message → confirmation "Thanks, {firstName}!
+  We'll confirm your appointment shortly.", form removed) → white
+  "Instagram" 6 square tiles (seeds `pump-gallery-1…6`, instagram hover
+  overlay) → `#1a1d21` footer (About Us column — Pump h2 + blurb + 3
+  social buttons, Recent Blog 3 links, Services 4 links, "Have a
+  Questions?" MapPin / Phone / Mail — 203 Fake St. Mountain View, San
+  Francisco, California, USA / +2 392 3929 210 / info@pump.example,
+  "© 2026 Pump — All rights reserved" + Component Dock credit);
+  `@theme` (brand `#fd0054`, brand-orange `#fd6b00`, ink `#212529`,
+  mist `#999999`, cloud `#f8f9fa`, night `#1a1d21`, `primary-50…900`
+  pink scale, `@custom-variant dark`) + Barlow Semi Condensed — the
+  twin's exact Google Fonts URL — via layout `<link>` with
+  `display=swap`, title via `metadata` ("Pump — Gym & Fitness"); `'use
+client'` on exactly 3 (Navbar — persisted dark toggle + mobile-menu
+  state; Hero — slide index + autoplay; Appointment — form state), 11
+  server; 25 distinct picsum seeds (pump-hero-1…4, pump-services,
+  pump-stats, pump-about, pump-coach-1…4, pump-class-1…4,
+  pump-testimony, pump-blog-1…3, pump-gallery-1…6), all 25 in the
+  static export; React reference `/root/free-react-templates/apps/pump`,
+  spec at `openspec/specs/template-pump/spec.md` with a 9-item
+  "Next.js port deltas" section; all three Muscle rows (Beauty 230,
+  Bootstrap 463, Health Fitness 1950) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 185):** see below
+- **Last gates (iteration 186):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Muscle → `pump`) and implement it spec-first,
+  (Shopmax → `drapely`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 186 — `pump` (2026-12-24), all run for real:
+
+- Claim commit `8439362` (all three `Muscle` TEMPLATES.md rows — Beauty
+  line 230, Bootstrap line 463, Health Fitness line 1950 — flipped `[~]`
+  early, all flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `pump`) — spec first: `openspec/specs/template-pump/spec.md` —
+  **16 requirements / 20 `#### Scenario:` blocks / 18-item checklist, all
+  checked** (Navbar incl. content + dark-mode toggle + mobile menu; Hero
+  incl. content + slide navigation + autoplay; Services incl. cards;
+  Stats incl. values; About incl. content; Coaches incl. cards; Workout
+  classes incl. cards; Membership plans incl. prices; Testimony incl.
+  content; Blog incl. cards + meta; Appointment incl. fields + successful
+  booking; Instagram gallery incl. tiles; Footer incl. columns + contact
+  - copyright; Page composition incl. landmarks + title via `metadata`;
+    Component Dock attribution; clean provenance) plus a 9-item "Next.js
+    port deltas" section; `npx openspec validate --specs` **186 passed, 0
+    failed** (spec commit `937f2ad`).
+- Feature commit `f11cf10` (app + `package-lock.json`): section-for-
+  section from React twin `apps/pump` — sticky ink header (gradient "P"
+  tile + "Pump" wordmark → `#home`, 7 uppercase links Home / Program /
+  Coaches / Schedule / About / Blog / Contact with Home active pink,
+  search button, dark toggle persisting `pump-dark`, hamburger → mobile
+  panel closing on link) → `#home` 4-slide photo hero (seeds
+  `pump-hero-1…4`, ink/70 wash, eyebrow + h1 per slide, gradient "Get
+  Started" → `#program`, prev/next + dots, 6s autoplay wrap-around) →
+  `#program` white "What We Do?" split (seed `pump-services`, 4 icon
+  cards) → ink/80 photo stats band (seed `pump-stats`, 800 / 350 / 2,500
+  / 500) → `#about` cloud "Welcome To Our Gym" (paragraph + 3 check
+  highlights, seed `pump-about`) → `#coaches` cloud "Our Coaches" 4
+  cards (seeds `pump-coach-1…4`, 3 social buttons each) → `#schedule`
+  white "Workout Classes" 4 cards (seeds `pump-class-1…4`, overlaid
+  gradient icon, Learn More) → cloud "Membership Plans" 3 cards ($7 /
+  $65 featured / $125, Get Started → `#contact`) → ink/85 photo
+  testimony band (seed `pump-testimony`, 3 starred glass figures) →
+  `#blog` cloud "Recent Blog" 3 cards (seeds `pump-blog-1…3`, dates ·
+  Admin · comments, Read More) → `#contact` brand→orange gradient "Book
+  a Appointment" (6 fields → "Thanks, {firstName}!" confirmation, form
+  removed) → white "Instagram" 6 tiles (seeds `pump-gallery-1…6`,
+  instagram hover overlay) → `#1a1d21` footer (About Us / Recent Blog /
+  Services columns, contact rows, "© 2026 Pump — All rights reserved" +
+  Component Dock credit); `@theme` (brand `#fd0054`, brand-orange
+  `#fd6b00`, ink `#212529`, mist `#999999`, cloud `#f8f9fa`, night
+  `#1a1d21`, `primary-50…900` pink scale, `@custom-variant dark`) +
+  Barlow Semi Condensed — the twin's exact Google Fonts URL — via layout
+  `<link>` with `display=swap`, title via `metadata` ("Pump — Gym &
+  Fitness"); `'use client'` on exactly 3 (Navbar, Hero, Appointment),
+  11 server; 25 distinct picsum seeds in source, all 25 in the static
+  export.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`, copy
+  kept verbatim from the twin's `index.html`); Barlow Semi Condensed via
+  `<link>` tags in the layout `<head>` (twin's exact Google Fonts URL);
+  all navigation is same-page anchors so no `next/navigation`/`next/link`
+  (plain `<a>`); `'use client'` on exactly 3 (Navbar — persisted dark
+  toggle + mobile-menu state; Hero — slide index + autoplay interval;
+  Appointment — form state), 11 server; the twin's Navbar reads
+  `window.localStorage` in the `useState` initializer → guarded with
+  `typeof window !== 'undefined'` (static-export prerender runs it on the
+  server; key `pump-dark`, toggle/persistence/cleanup identical, no
+  pre-hydration script); `index.css` → `globals.css` with the Tailwind
+  v4 `@source` lines; ui package renamed `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (Navbar, Hero, Pricing use `cn`);
+  `App.test.tsx` → `page.test.tsx` + `layout.test.tsx` (title asserted
+  via `metadata`), component tests ported 1:1; `src/test/setup.ts` =
+  jest-dom + the twin's in-memory `localStorage` polyfill.
+- Per-app `bash scripts/verify-app.sh pump` → `==> OK: pump passed the
+per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **15 files, 42/42**, coverage **100%** (94/94 stmts, 31/31 branches,
+  55/55 funcs, 89/89 lines, "No files with missing coverage", 16 files
+  fully covered) · `next build` → `apps/pump/out/index.html`,
+  `<title>Pump — Gym &amp; Fitness</title>`, provenance grep
+  `colorlib|muscle` (case-insensitive) over `apps/pump` src + configs +
+  `out/` → 0 matches, `componentdock.com` present in `out/index.html`, 25
+  unique picsum seeds in the export, `'use client'` on exactly 3 files
+  (Navbar, Hero, Appointment). Prettier clean on the app + spec (spec
+  reflowed once after the first check).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2103 files, 5160/5160**, coverage **100%** (12414/12414 stmts,
+  3767/3767 branches, 6703/6703 funcs, 11743/11743 lines, "No files with
+  missing coverage", 2236 fully covered, 1 empty skipped) · build **186
+  × Compiled successfully**, `apps/*/out/index.html` → **186** ·
+  openspec **186 passed, 0 failed** · prettier clean on README +
+  TEMPLATES + spec + app (PIPELINE reflowed after the gate record
+  insertion).
+- Bookkeeping: README **186/2928** (435 checked lines / 186 unique / 132
+  multi-category clauses — verified programmatically, **11/11 ALL PASS**,
+  incl. `Muscle` clause = Beauty, Bootstrap and Health Fitness appended
+  after `Modist`, parenthetical = the 186 `apps/` dirs ending `pump`,
+  ported bullet ends `apps/pump` (iteration 186), 0 `[~]` left, three
+  Muscle rows `[x]`); spec checklist 18/18; PIPELINE → iteration 186 +
+  this gate record + backlog refreshed.
+- Commits pushed: `8439362` claim · `937f2ad` spec · `f11cf10` feat: port
+  Muscle (pump) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/pump` ← ColorLib "Muscle" ← React ref
+  `/root/free-react-templates/apps/pump`
+- PIPELINE top-3 backlog: 1) Shopmax → `drapely`, 2) Stylistic → `pose`, 3) Topmodel → `catwalk`
 
 Iteration 185 — `couture` (2026-12-23), all run for real:
 
