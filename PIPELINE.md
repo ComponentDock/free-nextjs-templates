@@ -5,60 +5,152 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 187
-- **Current template:** `drapely` — DONE (source "Shopmax" — a single-page
-  fashion/footwear storefront: sticky white navbar (boxed "Drapely"
-  wordmark, 5 uppercase links Home / Shop / Catalog / New Arrivals /
-  Contact with Home caret, search toggle revealing a "Search products"
-  field, wishlist + shopping-bag icons with a `#ee4266` "2" badge,
-  hamburger below lg → mobile panel closing on link) → `#home` split
-  hero on `#f9f9f9` (seed `drapely-hero-arrivals`, eyebrow "#New Summer
-  Collection 2019", 50/62px black-90 uppercase h1 "Arrivals Sales",
-  black "Shop Now" → `#popular`) → `#collections` "Discover / The
-  Collections" (4px `#ee4266` rule title, large Women tile + stacked
-  Men / Shoes tiles, seeds `drapely-collections-women/men/shoes`, white
-  hover-to-black pills with "25 items") → `#popular` "Popular Products"
-  6-card grid (Fog Runner $20, Cobalt Heels $28 was $46, Washed Denim
-  Jacket $28 was $46 + 5 stars, Olive Leather Tote $28 was $46, Stone
-  Linen Shirt $28 was $46, Amber Puffer $58 — seeds
-  `drapely-fog-runner`, `drapely-cobalt-heels`, `drapely-denim-jacket`,
-  `drapely-leather-tote`, `drapely-linen-shirt`, `drapely-amber-puffer`)
-  → `#most-rated` centered "Most Rated" 3-card window over 5 rated
-  products (prev/next wrap-around) → `#new-shoes` second split hero
-  (seed `drapely-hero-shoes`, h1 "New Shoes") → `#contact` four-block
-  footer (Promo card — seed `drapely-promo-shirt`, "Finding Your Perfect
-  Shirts This Summer" / "Promo from July 15 — 25, 2019"; Quick Links 3
-  sub-columns / 10 links; Contact Info — 203 Fake St. Mountain View,
-  San Francisco, California, USA / +2 392 3929 210 / hello@drapely.store;
-  Subscribe email form → `role="status"` "Thanks for subscribing — new
-  arrivals are on their way."; "Copyright © {year} Drapely — All rights
-  reserved | Made with ♥ by Component Dock" credit); `@theme` (brand
-  `#ee4266`, ink `#25262a`, body `#8c92a0`, surface `#f9f9f9`, line
-  `#edf0f5`, price-old `#b3b3b3`, star `#ffc107`, `primary-50…700`
-  pink scale) + Inter — the twin's exact Google Fonts URL — via layout
-  `<link>` with `display=swap`, title via `metadata` ("Drapely — Fashion
-  Store Template"); `'use client'` on exactly 3 (Navbar — menu + search
-  state; MostRated — carousel window; Footer — subscribe form), 6
-  server; 14 distinct picsum seeds (drapely-hero-arrivals,
-  drapely-hero-shoes, drapely-collections-women/men/shoes,
-  drapely-fog-runner, drapely-cobalt-heels, drapely-denim-jacket,
-  drapely-leather-tote, drapely-linen-shirt, drapely-amber-puffer,
-  drapely-promo-shirt), all 14 in the static export; React reference
-  `/root/free-react-templates/apps/drapely`, spec at
-  `openspec/specs/template-drapely/spec.md` with a 9-item "Next.js port
-  deltas" section; all three Shopmax rows (Beauty 234, Ecommerce 1682,
-  Fashion 1811) flipped `[x]`.
+- **Iteration:** 188
+- **Current template:** `pose` — DONE (source "Stylistic" — a dark, cinematic
+  model-agency single-pager: sticky `#212529` navbar (Sparkles badge in a
+  `#f34573` circle, "Pose" wordmark + "MODEL AGENCY" small caps, 5 uppercase
+  links Home / Models / Services / Blog / Contact with Home in pink, ☾/☀
+  dark toggle persisting `pose-dark`, hamburger → mobile panel closing on
+  link / Escape) → `#home` photo hero (seed `pose-hero`, `bg-ink/70` wash,
+  "Welcome to" eyebrow, Vidaloka `h1` "Pose", "A Professional Model Agency"
+  tagline, pink pill "Become A Model" → `#appointment`) → `#models` white
+  4-card grid (Andrea Smith / Nicole Wall / Cindy Smith / Jannah Doe, seeds
+  `pose-featured-1…4`, Height 185 · Bust 79 · Waist 40 · Hips 87 · Shoe 40)
+  → `#about` split (seed `pose-about`, "Hello! Pose" + pink tagline + 2
+  lorem paragraphs) → `#services` `#343a40` band ("What We Do" / "Services"
+  4 cards — Fashion Shows, Corporate Events, Commercial Photo Shots,
+  Exhibitions/Trade Shows — each with a pink `.icon-circle` lucide icon) →
+  `#top-models` white "Our Talents" / "Our Tops Model's" 10-tile grid
+  (Andrea, Cassy, Angela, May, Nicole, Jannah, Mariel, Maria, Ozawa, Maine —
+  seeds `pose-top-1…10`) → `#blog` `#f8f9fa` "Journal" / "Recent Blog" 3
+  cards (seeds `pose-blog-1…3`, May 17 / 12 / 8, 2019 · Admin · 3, Read
+  More) → `#testimony` `#212529` photo band (seed `pose-testimony`,
+  opacity-30, Vokalia/Consonantia quote, Mike Lewis / Architect) →
+  `#appointment` `#191919` "Get In Touch" / "Contact Us" (Agency Details —
+  198 West 21th Street, Suite 721, New York NY 10016 / + 1235 2355 98 /
+  info@yoursite.com / yoursite.com — plus "Become A Model?" and "Model
+  Courses" blocks) → `#quote` `#343a40` "Request a Quote" + "Know more" pill
+  → `#appointment` → `#212529` 4-column footer (Pose blurb + facebook /
+  twitter / instagram `BrandIcon`s, Recent Blog 3 links, Site Links 5,
+  "Have a Questions?" rows, copyright line, "More templates at Component
+  Dock" → `https://www.componentdock.com/`); `@theme` (`#f34573` brand,
+  `#212529` ink, `#191919` night, `#343a40` dark, `#6c757d` mist, `#f8f9fa`
+  cloud, `primary-50…900` pink scale, `@custom-variant dark`) + Vidaloka /
+  Poppins — the twin's exact Google Fonts URL — via layout `<link>` with
+  `display=swap`, title via `metadata` ("Pose — Model Agency"); `'use
+client'` on exactly 1 (Navbar — mobile-menu state + persisted dark-mode
+  state with the `typeof window` prerender guard), 11 server; 20 distinct
+  picsum seeds (pose-hero, pose-featured-1…4, pose-about, pose-top-1…10,
+  pose-blog-1…3, pose-testimony), all 20 in the static export; React
+  reference `/root/free-react-templates/apps/pose`, spec at
+  `openspec/specs/template-pose/spec.md` with a 10-item "Next.js port
+  deltas" section; all three Stylistic rows (Beauty 235, Business 1268,
+  Fashion 1814) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 187):** see below
+- **Last gates (iteration 188):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Stylistic → `pose`) and implement it spec-first,
+  (Topmodel → `catwalk`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 188 — `pose` (2026-12-24), all run for real:
+
+- Claim commit `86a8399` (all three `Stylistic` TEMPLATES.md rows — Beauty
+  line 235, Business line 1268, Fashion line 1814 — flipped `[~]` early,
+  all flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `pose`) — spec first: `openspec/specs/template-pose/spec.md` — **14
+  requirements / 19 `#### Scenario:` blocks / 6-item checklist, all
+  checked** (Navbar incl. content + dark-mode toggle + mobile menu; Hero
+  incl. content + background; Featured models incl. cards; About incl.
+  content; Services incl. cards; Top models incl. tiles; Blog incl. cards;
+  Testimony incl. quote + attribution; Appointment incl. contact content;
+  Quote band incl. content; Footer and attribution incl. blocks +
+  Component Dock; Page composition incl. landmarks + title via `metadata`;
+  Source hygiene; Responsive behavior) plus a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` **188 passed, 0
+  failed** (spec commit `041cab7`).
+- Feature commit `2a6acaf` (app + `package-lock.json`): section-for-
+  section from React twin `apps/pose` — sticky `#212529` navbar (pink
+  Sparkles badge + "Pose / MODEL AGENCY" wordmark → `#home`, 5 uppercase
+  links with Home in brand pink, ☾/☀ dark toggle persisting `pose-dark`,
+  hamburger → mobile panel closing on link / Escape) → `#home` photo hero
+  (seed `pose-hero`, `bg-ink/70` wash, "Welcome to" eyebrow, Vidaloka
+  extrabold uppercase `h1` "Pose", "A Professional Model Agency" tagline,
+  pink pill "Become A Model" → `#appointment`) → `#models` 4-card grid
+  (Andrea Smith / Nicole Wall / Cindy Smith / Jannah Doe, seeds
+  `pose-featured-1…4`, Height 185 / Bust 79 / Waist 40 / Hips 87 / Shoe 40) → `#about` split (seed `pose-about`, "Hello! Pose" + pink tagline +
+  2 lorem paragraphs) → `#services` `#343a40` band ("What We Do" /
+  "Services" 4 cards with pink `.icon-circle` lucide icons) →
+  `#top-models` "Our Talents" / "Our Tops Model's" 10-tile grid (seeds
+  `pose-top-1…10`) → `#blog` `#f8f9fa` "Journal" / "Recent Blog" 3 cards
+  (seeds `pose-blog-1…3`, May 17 / 12 / 8, 2019 · Admin · 3, Read More) →
+  `#testimony` photo band (seed `pose-testimony`, opacity-30, quote + Mike
+  Lewis / Architect) → `#appointment` `#191919` "Get In Touch" /
+  "Contact Us" (Agency Details 4 rows + "Become A Model?" + "Model
+  Courses") → `#quote` "Request a Quote" + "Know more" pill → `#appointment`
+  → `#212529` 4-column footer (Pose blurb + 3 `BrandIcon` socials, Recent
+  Blog, Site Links, "Have a Questions?", copyright + "More templates at
+  Component Dock" → `https://www.componentdock.com/`); `@theme` (brand
+  `#f34573`, ink `#212529`, night `#191919`, dark `#343a40`, mist
+  `#6c757d`, cloud `#f8f9fa`, `primary-50…900` pink scale,
+  `@custom-variant dark`) + Vidaloka / Poppins — the twin's exact Google
+  Fonts URL — via layout `<link>` with `display=swap`, title via
+  `metadata` ("Pose — Model Agency"); `'use client'` on exactly 1
+  (Navbar), 11 server; 20 distinct picsum seeds in source, all 20 in the
+  static export.
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `document.title` effect →
+  `metadata.title` (+ meta description → `metadata.description`, copy
+  kept verbatim from the twin's `index.html`); Poppins + Vidaloka via
+  `<link>` tags in the layout `<head>` (twin's exact Google Fonts URL);
+  all navigation is same-page anchors so no `next/navigation`/`next/link`
+  (plain `<a>`); `'use client'` on exactly 1 (Navbar — mobile-menu state
+  - persisted dark-mode state), 11 server; the twin's
+    `useState(() => window.localStorage.getItem('pose-dark') === '1')`
+    guarded with `typeof window !== 'undefined'` (static-export prerender
+    runs it on the server; key `pose-dark`, toggle/persistence/cleanup
+    identical, no pre-hydration script); `index.css` → `globals.css` with
+    the Tailwind v4 `@source` lines; ui package renamed
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn`,
+    `ButtonLink`); `App.test.tsx` → `page.test.tsx` + `layout.test.tsx`
+    (title asserted via `metadata`), component tests ported 1:1;
+    `src/test/setup.ts` = jest-dom + the twin's in-memory `localStorage`
+    polyfill.
+- Per-app `bash scripts/verify-app.sh pose` → `==> OK: pose passed the
+per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **13 files, 45/45**, coverage **100%** (62/62 stmts, 19/19 branches,
+  37/37 funcs, 57/57 lines, "No files with missing coverage", 14 files
+  fully covered) · `next build` → `apps/pose/out/index.html`,
+  `<title>Pose — Model Agency</title>`, provenance grep
+  `colorlib|stylistic` (case-insensitive) over `apps/pose` src + configs +
+  `out/` → 0 matches, `componentdock.com` present in `out/index.html`, 20
+  unique picsum seeds in the export, Poppins + Vidaloka stylesheet in the
+  export, `'use client'` on exactly 1 file (Navbar). Prettier clean on
+  the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2126 files, 5243/5243**, coverage **100%** (12535/12535 stmts,
+  3812/3812 branches, 6774/6774 funcs, 11854/11854 lines, "No files with
+  missing coverage", 2262 fully covered, 1 empty skipped) · build **188 ×
+  Compiled successfully**, `apps/*/out/index.html` → **188** · openspec
+  **188 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Bookkeeping: README **188/2928** (441 checked lines / 188 unique / 134
+  multi-category clauses — verified programmatically, **10/10 ALL PASS**,
+  incl. `Stylistic` clause = Beauty, Business and Fashion appended after
+  `Shopmax`, parenthetical == the 188 `apps/` dirs, ported bullet ends
+  `apps/pose`, 0 `[~]` left); spec checklist 6/6; PIPELINE → iteration
+  188 + this gate record + backlog refreshed.
+- Commits pushed: `86a8399` claim · `041cab7` spec · `2a6acaf` feat: port
+  Stylistic (pose) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/pose` ← ColorLib "Stylistic" ← React ref
+  `/root/free-react-templates/apps/pose`
+- PIPELINE top-3 backlog: 1) Topmodel → `catwalk`, 2) Vogue → `lustre`, 3) Wellspa → `halcyon`
 
 Iteration 187 — `drapely` (2026-12-24), all run for real:
 
