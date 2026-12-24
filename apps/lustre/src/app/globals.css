@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+/* Tailwind v4 only auto-scans within the app folder — point at the app
+   root and at the shared UI package so `packages/ui` classes are kept. */
+@source '../..';
+@source '../../../../packages/ui/src';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Lustre brand colors — from the reference stylesheet: a hair-salon theme
+     with brand gold #ffae00 (appointment button,
+     service-card bg, form buttons, links, author lines) and a brighter
+     #ffbb00 (hover states, active nav underline, logo highlight), dark
+     #1a1a1a (headings), #2a2a2a (button text on gold), #454545 (copyright),
+     and muted grays #767271 / #737373 (input underlines). */
+  --color-gold-300: #ffc84d;
+  --color-gold-400: #ffbb00;
+  --color-gold-500: #ffae00;
+  --color-gold-600: #e69c00;
+
+  /* Dark copy (#1a1a1a) and muted copy. */
+  --color-ink: #1a1a1a;
+  --color-ink-soft: #2a2a2a;
+  --color-smoke: #767271;
+
+  /* Montserrat (body + headings) via Google Fonts <link> in layout.tsx —
+     matching the reference single-family typography. */
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
