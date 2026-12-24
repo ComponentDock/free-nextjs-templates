@@ -5,58 +5,167 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 191
-- **Current template:** `halcyon` — DONE (source "Wellspa" — a light spa &
-  wellness single page: fixed dark-slate navbar (`bg-slate/95 backdrop-blur`)
-  with serif "Halcyon**.**" wordmark (peach dot) → `#home`, 6 links Home /
-  About / Services / Gallery / Blog / Contact (Home active in peach with
-  `aria-current="page"`), "Dark mode"/"Light mode" toggle flipping `.dark`
-  on `<html>`, hamburger → full-screen `bg-slate` overlay closing on link or
-  close button → `#home` full-height photo hero (`halcyon-hero`,
-  `bg-black/30` wash): serif h1 "Spa Which You Love", "Relax, restore, and
-  renew…" copy, peach pill "Learn More" → `#about` → `#about` paper split:
-  serif h2 "Halcyon Spa & Wellness", bold sub-paragraph, paragraph, 4
-  circular socials (Twitter / Instagram / Facebook / LinkedIn), 2
-  overlapping photos (`halcyon-about-1/2`, second offset down) → `#services`
-  white band: "Our Services" + peach underline bar, 4 cards
-  (`halcyon-service-1…4` — Body Shrub / Relax Massage / Facial Spa / Body
-  Shrub) → discount `bg-brand/10` band: peach serif "Get 20% discount" +
-  lead + peach pill "Contact us" → `#footer` → photo features band
-  (`halcyon-features`, `bg-black/60`): white "Spa Features" + peach bar, 4
-  bordered cards (Relaxing Massage / Candle / Bathrobe / Hot Stones) with
-  peach lucide icons, hover → `bg-white/10` → `#testimonials` paper band:
-  carousel (`halcyon-testimonial-1…3` — Mike Fisher / Sarah Miles / Amelia
-  Clarke; round photo + quote + name) with round Prev/Next wrap-around →
-  big-quote white split: serif quote with peach quote marks + "— Jean Doe,
-  Spa Customer" + the same 2 overlapping photos → `footer` photo band
-  (`halcyon-footer`, `bg-black/70`): serif wordmark → `#home`, 4 links
-  (Home / About / Services / Contact), dark-variant social circles,
-  "© 2026 All rights reserved | Made with ♥ by Free React Templates" +
-  "More templates at Component Dock" → `https://www.componentdock.com/`;
-  `@theme` (brand `#ffa188`, brand-dark `#ff8362`, slate `#364d59`, ink
-  `#212529`, paper `#f8f9fa`, line `#ced4da`, mist `#6c757d`,
-  primary-50…900 peach scale, `@custom-variant dark`) + Muli 400/600/700 +
-  Playfair Display 400/700/900 — the twin's exact Google Fonts URL — via
-  layout `<link>` with `display=swap`, title via `metadata` ("Halcyon — Spa
-  & Wellness Template"); `'use client'` on exactly 2 (Navbar — dark + menu
-  state, Testimonials — carousel index), `page`/`layout` + 8 components
-  server-side; 12 distinct picsum seeds in source, 10 in the static export
-  (testimonial-2/3 render only after the carousel click); React reference
-  `/root/free-react-templates/apps/halcyon`, spec at
-  `openspec/specs/template-halcyon/spec.md` with a 10-item "Next.js port
-  deltas" section; all four Wellspa rows (Beauty 238, Bootstrap 535,
-  Business 1306, Health Fitness 1967) flipped `[x]`.
+- **Iteration:** 192
+- **Current template:** `wedlock` — DONE (source "Wordpress Wedding Themes" —
+  a ColorLib roundup item with no live demo of its own; the React twin was
+  built from the TEMPLATES.md screenshot + the roundup's featured theme, and
+  this port copies that twin section-for-section: fixed transparent header
+  turning `bg-white/95 backdrop-blur-lg` past 24px scroll — compact top row
+  (phone `+1 840 841 25 69`, `hello@wedlock.example`), circular monogram "W"
+  - serif "Wedlock" wordmark → `#home`, 4 anchors (Our story → `#story`,
+    Photos → `#photos`, When & Where → `#when-where`, Events → `#events`),
+    "Pages" dropdown (About Us / Our Story / RSVP Page / Location / Services /
+    Our Team / FAQ / Pricing / Contacts, all → `#home`, `aria-expanded`),
+    hamburger → dropdown mobile menu closing on link / Escape → `#home`
+    full-bleed photo hero (seed `wedlock-1`, `bg-black/50`): tracked "Creative
+    director" eyebrow, serif h1 "We believe that love is a celebration to be
+    cherished, and we are honored to create your dream wedding.", accent "About
+    Us" → `#story` + white-outline "View More" → `#photos` + round glass PLAY
+    (`aria-label` "Play the wedding film") → cream `#story` services band:
+    magenta italic h3 "We make any idea and wish come true", serif h1 "We
+    arrange the perfect weddings" + blurb, 4 cards (Wedding Planning / Event
+    Styling / Photography / Music & Dance) with accent lucide circles, hover
+    lift + accent border → white `#photos` gallery: h1 "Your memories" + 6
+    seeded photos (`wedlock-2…7`, hover scale + accent wash) → `bg-night-900`
+    `#when-where` strip: h1 "Get ready with us", exactly 6 items (The Dress /
+    The Venue / The Cake / Photography / Music / Honeymoon) → `bg-mauve-100`
+    testimonials: h1 "Feedback from our happy couples", 3 white quote cards
+    (Emma & James / Sofia & Daniel / Mia & Oliver) → white `#events` stories:
+    h1 "Wedding stories", 3 cards (`wedlock-8…10`, magenta category, serif
+    title, accent "Read more") → `bg-night-800` newsletter: h2 "Subscribe for
+    the updates!", email form → `role="status"` thank-you, invalid email →
+    `role="alert"` and no submit → `bg-night-900` footer: monogram wordmark →
+    `#home`, blurb, office block (Germany — 785 15h Street, Office 478 Berlin,
+    De 81566 · `hello@wedlock.example` · `+1 840 841 25 69`), Links column
+    (Home / Services / About Us / Portfolio / Contacts), newsletter widget,
+    "© {year} Wedlock. All rights reserved." + "More templates at Component
+    Dock" → `https://www.componentdock.com/`; `@theme` (accent-500 `#e74923`,
+    accent-700 `#c9320e`, magenta-500 `#d60058`, ink-900/700/500,
+    night-900/800 `#040817`/`#000912`, cream-100/200 `#f3ebe3`/`#e3d7cc`,
+    mauve-100/200 `#ece6ea`/`#ded4d9`, accent-50…900 + magenta-100…900 scales,
+    `@custom-variant dark` — no toggle in the twin) + DM Sans 400–700 + Playfair
+    Display 400/600/700 — the twin's exact Google Fonts URL — via layout
+    `<link>` with `display=swap`, title via `metadata` ("Wedlock — Wedding &
+    Event Planner"); `'use client'` on exactly 2 (Navbar — scroll + menu +
+    dropdown state, Newsletter — form state), 7 server components (Hero,
+    Services, Gallery, GetReady, Testimonials, Stories, Footer); 10 distinct
+    picsum seeds (`wedlock-1…10`) in source and all 10 in the static export;
+    React reference `/root/free-react-templates/apps/wedlock`, spec at
+    `openspec/specs/template-wedlock/spec.md` with a 10-item "Next.js port
+    deltas" section; both Wordpress Wedding Themes rows (Beauty 239, Wedding
+  3194. flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 191):** see below
+- **Last gates (iteration 192):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Wordpress Wedding Themes -> `wedlock`) and implement it spec-first,
+  (Yogalax -> `shanti`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 192 — `wedlock` (2026-12-24), all run for real:
+
+- Claim commit `a3d77a5` (both `Wordpress Wedding Themes` TEMPLATES.md rows —
+  Beauty line 239, Wedding line 3194 — flipped `[~]` early, both flipped
+  `[x]` at bookkeeping — the React pipeline maps both rows to `wedlock`) —
+  spec first: `openspec/specs/template-wedlock/spec.md` — **11 requirements /
+  13 `#### Scenario:` blocks / 6-item checklist, all checked** (Header incl.
+  top row + anchors + Pages dropdown + fixed-on-scroll + mobile menu; Hero
+  incl. eyebrow + headline + About Us / View More / PLAY buttons; Services
+  incl. teaser + heading + 4 cards; Gallery incl. 6 photos + hover; Prep
+  strip incl. exactly 6 items; Testimonials incl. 3 couples; Stories incl.
+  3 cards; Newsletter incl. valid/invalid submit states; Footer incl. office
+  block + Links + newsletter + copyright; Page composition incl. landmarks +
+  title via `metadata`; Component Dock attribution; clean provenance) plus a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  **192 passed, 0 failed** (spec commit `96f3596`, prettier-reflowed in the
+  feature commit).
+- Feature commit `163dfa4` (app + `package-lock.json`): section-for-section
+  from React twin `apps/wedlock` — fixed transparent header turning
+  `bg-white/95 backdrop-blur-lg` past 24px (monogram "W" + "Wedlock"
+  wordmark → `#home`, anchors Our story / Photos / When & Where / Events,
+  "Pages" dropdown with `aria-expanded`, hamburger → dropdown menu closing
+  on link / Escape) → `#home` full-bleed photo hero (seed `wedlock-1`,
+  `bg-black/50`, "Creative director" eyebrow, serif h1 "We believe that love
+  is a celebration to be cherished, and we are honored to create your dream
+  wedding.", accent "About Us" → `#story`, outline "View More" → `#photos`,
+  round glass PLAY) → cream `#story` services band (magenta italic h3 "We
+  make any idea and wish come true", h1 "We arrange the perfect weddings" +
+  blurb, 4 cards Wedding Planning / Event Styling / Photography / Music &
+  Dance) → white `#photos` gallery (h1 "Your memories", 6 seeded photos
+  `wedlock-2…7`, hover scale + accent wash) → `bg-night-900` `#when-where`
+  strip (h1 "Get ready with us", 6 items The Dress / The Venue / The Cake /
+  Photography / Music / Honeymoon) → `bg-mauve-100` testimonials (h1
+  "Feedback from our happy couples", quote cards Emma & James / Sofia &
+  Daniel / Mia & Oliver) → white `#events` stories (h1 "Wedding stories",
+  3 cards `wedlock-8…10` with magenta category + accent "Read more") →
+  `bg-night-800` newsletter (h2 "Subscribe for the updates!", email form →
+  `role="status"` thank-you, invalid → `role="alert"`, no submit) →
+  `bg-night-900` footer (monogram wordmark → `#home`, blurb, office block —
+  Germany — 785 15h Street, Office 478 Berlin, De 81566 / hello@wedlock.example
+  / +1 840 841 25 69 —, Links column Home / Services / About Us / Portfolio /
+  Contacts, newsletter widget, "© {year} Wedlock. All rights reserved." +
+  "More templates at Component Dock" → `https://www.componentdock.com/`);
+  `@theme` (accent-500 `#e74923`, accent-700 `#c9320e`, magenta-500
+  `#d60058`, ink-900/700/500, night-900/800, cream-100/200, mauve-100/200,
+  accent + magenta scales, `@custom-variant dark`) + DM Sans 400–700 +
+  Playfair Display 400/600/700 — the twin's exact Google Fonts URL — via
+  layout `<link>` with `display=swap`, title via `metadata` ("Wedlock —
+  Wedding & Event Planner"); `'use client'` on exactly 2 (Navbar,
+  Newsletter), 7 server components; 10 distinct picsum seeds
+  (`wedlock-1…10`) in source, all 10 in the static export.
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`; twin's `<title>` + `<meta description>` →
+  `metadata.title` / `metadata.description` (copy verbatim from the twin's
+  `index.html`); DM Sans + Playfair Display via `<link>` tags in the layout
+  `<head>` (twin's exact Google Fonts URL); all navigation is same-page
+  anchors so no `next/navigation`/`next/link` (plain `<a>`); `App.tsx`
+  held no shared state (only the `document.title` effect — dropped for
+  `metadata`) so `page.tsx` stays a server component, `'use client'` on
+  exactly 2 (Navbar — scroll/menu/dropdown state, Newsletter — form state);
+  twin has no dark-mode toggle → none added, `@custom-variant dark` kept so
+  `dark:` classes compile identically; no `localStorage`,
+  `src/test/setup.ts` = jest-dom only; `index.css` → `globals.css` with the
+  Tailwind v4 `@source` lines; `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in Navbar, `ButtonLink` + `Button` in
+  Hero, `Button` in Newsletter); `App.test.tsx` → `page.test.tsx` (composition
+  - attribution) + `layout.test.tsx` (title asserted via `metadata`),
+    component tests ported 1:1.
+- Per-app `bash scripts/verify-app.sh wedlock` → `==> OK: wedlock passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **11 files, 33/33**, coverage **100%** (73/73 stmts, 32/32 branches,
+  35/35 funcs, 68/68 lines, "No files with missing coverage", 11 files
+  fully covered) · `next build` → `apps/wedlock/out/index.html`,
+  `<title>Wedlock — Wedding &amp; Event Planner</title>`, provenance grep
+  `colorlib|wordpress-wedding-themes|wedding-wordpress` (case-insensitive)
+  over `apps/wedlock` src + configs + `out/` → 0, `componentdock.com`
+  present in `out/index.html`, 10 unique picsum seeds in source and all 10
+  in the export, DM Sans + Playfair Display stylesheet in the export,
+  `'use client'` on exactly 2 files (Navbar, Newsletter). Prettier clean on
+  the app + spec (spec reflowed once after the first check).
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2172 files, 5392/5392**, coverage **100%** (12799/12799 stmts,
+  3889/3889 branches, 6913/6913 funcs, 12096/12096 lines, "No files with
+  missing coverage", 2309 files fully covered) · build **192 × Compiled
+  successfully**, `apps/*/out/index.html` → **192**, 0 error lines ·
+  openspec **192 passed, 0 failed** · prettier clean on README + TEMPLATES +
+  PIPELINE + spec + app.
+- Bookkeeping: README **192/2928** (452 checked lines / 192 unique / 137
+  multi-category clauses — verified programmatically, **12/12 ALL PASS**:
+  counts, clause set + order + wording, `Wordpress Wedding Themes` clause =
+  Beauty and Wedding appended after `Wellspa`, parenthetical == the 192
+  `apps/` dirs ending `wedlock`, ported bullet ends `apps/wedlock`
+  (iteration 192), 0 `[~]` left, both rows `[x]`); spec checklist 6/6;
+  PIPELINE → iteration 192 + this gate record + backlog refreshed.
+- Commits pushed: `a3d77a5` claim · `96f3596` spec · `163dfa4` feat: port
+  Wordpress Wedding Themes (wedlock) · bookkeeping + this gate record —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/wedlock` ← ColorLib "Wordpress Wedding Themes" ← React
+  ref `/root/free-react-templates/apps/wedlock`
+- PIPELINE top-3 backlog: 1) Yogalax → `shanti`, 2) Andrea → `memoir`, 3) Article → `feature`
 
 Iteration 191 — `halcyon` (2026-12-24), all run for real:
 
@@ -12975,9 +13084,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Wordpress Wedding Themes → `wedlock`
-2. Yogalax → `shanti`
-3. Andrea → `memoir`
+1. Yogalax → `shanti`
+2. Andrea → `memoir`
+3. Article → `feature`
 
 ## Open decisions
 
