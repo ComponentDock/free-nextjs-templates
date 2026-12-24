@@ -5,73 +5,144 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 186
-- **Current template:** `pump` — DONE (source "Muscle" — a single-page
-  gym & fitness landing: sticky ink header (`#1a1d21`-family `#212529`)
-  with the gradient "P" tile + "Pump" wordmark, 7 uppercase links Home /
-  Program / Coaches / Schedule / About / Blog / Contact (Home active
-  pink), search button, dark-mode toggle persisting `pump-dark` in
-  `localStorage`, hamburger → mobile panel closing on link → `#home`
-  4-slide photo hero (seeds `pump-hero-1…4`, ink/70 wash, eyebrow +
-  h1 per slide — "Fuel Your Body Fitness"/"Challenge Yourself" first,
-  "Be One Of Us"/"Join The Community", "Challenge Yourself"/"Get Your
-  Body Fit", "Get Your Body Fit"/"Train With The Best", gradient "Get
-  Started" → `#program`, prev/next + dots, 6s autoplay wrap-around) →
-  `#program` white "What We Do?" split (seed `pump-services`, 4 icon
-  cards Analyze Your Goal / Work Hard On It / Improve Your Performance /
-  Achieve Your Perfect Body) → ink/80 photo stats band (seed
-  `pump-stats`: 800 Happy Customers / 350 Perfect Bodies / 2,500 Working
-  Hours / 500 Success Stories) → `#about` cloud "Welcome To Our Gym"
-  (paragraph + 3 check highlights, seed `pump-about`) → `#coaches`
-  cloud "Our Coaches" 4 cards (Mark Brook / Owner / Head Coach, Sarah
-  Henderson / Fitness Coach, George Hump / Bodybuilding Coach, Victor
-  Hump / Cardio Coach, seeds `pump-coach-1…4`, facebook/twitter/
-  instagram buttons) → `#schedule` white "Workout Classes" 4 cards
-  (Body Building / Aerobic Classes / Weight Lifting / Yoga Classes,
-  seeds `pump-class-1…4`, overlaid gradient icon, "Learn More") →
-  cloud "Membership Plans" 3 cards (One Day Training $7 /Day, Pay Every
-  Month $65 /Month featured gradient, 1 Year Membership $125 /Year,
-  check features, "Get Started" → `#contact`) → ink/85 photo testimony
-  band (seed `pump-testimony`, "Successful Stories", 3 starred glass
-  figures: Gabby Smith / Customer, John Carter / Gym Member, Mia Turner
-  / CrossFit Athlete) → `#blog` cloud "Recent Blog" 3 cards (seeds
-  `pump-blog-1…3`, "Young Women Doing Abdominal" Dec 23 2018 · 3
-  Comments, "5 Exercises To Fix Your Posture" Dec 19 · 5, "Meal Prep
-  For A Lean Week" Dec 12 · 2, Admin meta, "Read More") → `#contact`
-  brand→orange gradient "Book a Appointment" (First Name / Last Name /
-  Date / Time / Phone / Message → confirmation "Thanks, {firstName}!
-  We'll confirm your appointment shortly.", form removed) → white
-  "Instagram" 6 square tiles (seeds `pump-gallery-1…6`, instagram hover
-  overlay) → `#1a1d21` footer (About Us column — Pump h2 + blurb + 3
-  social buttons, Recent Blog 3 links, Services 4 links, "Have a
-  Questions?" MapPin / Phone / Mail — 203 Fake St. Mountain View, San
-  Francisco, California, USA / +2 392 3929 210 / info@pump.example,
-  "© 2026 Pump — All rights reserved" + Component Dock credit);
-  `@theme` (brand `#fd0054`, brand-orange `#fd6b00`, ink `#212529`,
-  mist `#999999`, cloud `#f8f9fa`, night `#1a1d21`, `primary-50…900`
-  pink scale, `@custom-variant dark`) + Barlow Semi Condensed — the
-  twin's exact Google Fonts URL — via layout `<link>` with
-  `display=swap`, title via `metadata` ("Pump — Gym & Fitness"); `'use
-client'` on exactly 3 (Navbar — persisted dark toggle + mobile-menu
-  state; Hero — slide index + autoplay; Appointment — form state), 11
-  server; 25 distinct picsum seeds (pump-hero-1…4, pump-services,
-  pump-stats, pump-about, pump-coach-1…4, pump-class-1…4,
-  pump-testimony, pump-blog-1…3, pump-gallery-1…6), all 25 in the
-  static export; React reference `/root/free-react-templates/apps/pump`,
-  spec at `openspec/specs/template-pump/spec.md` with a 9-item
-  "Next.js port deltas" section; all three Muscle rows (Beauty 230,
-  Bootstrap 463, Health Fitness 1950) flipped `[x]`.
+- **Iteration:** 187
+- **Current template:** `drapely` — DONE (source "Shopmax" — a single-page
+  fashion/footwear storefront: sticky white navbar (boxed "Drapely"
+  wordmark, 5 uppercase links Home / Shop / Catalog / New Arrivals /
+  Contact with Home caret, search toggle revealing a "Search products"
+  field, wishlist + shopping-bag icons with a `#ee4266` "2" badge,
+  hamburger below lg → mobile panel closing on link) → `#home` split
+  hero on `#f9f9f9` (seed `drapely-hero-arrivals`, eyebrow "#New Summer
+  Collection 2019", 50/62px black-90 uppercase h1 "Arrivals Sales",
+  black "Shop Now" → `#popular`) → `#collections` "Discover / The
+  Collections" (4px `#ee4266` rule title, large Women tile + stacked
+  Men / Shoes tiles, seeds `drapely-collections-women/men/shoes`, white
+  hover-to-black pills with "25 items") → `#popular` "Popular Products"
+  6-card grid (Fog Runner $20, Cobalt Heels $28 was $46, Washed Denim
+  Jacket $28 was $46 + 5 stars, Olive Leather Tote $28 was $46, Stone
+  Linen Shirt $28 was $46, Amber Puffer $58 — seeds
+  `drapely-fog-runner`, `drapely-cobalt-heels`, `drapely-denim-jacket`,
+  `drapely-leather-tote`, `drapely-linen-shirt`, `drapely-amber-puffer`)
+  → `#most-rated` centered "Most Rated" 3-card window over 5 rated
+  products (prev/next wrap-around) → `#new-shoes` second split hero
+  (seed `drapely-hero-shoes`, h1 "New Shoes") → `#contact` four-block
+  footer (Promo card — seed `drapely-promo-shirt`, "Finding Your Perfect
+  Shirts This Summer" / "Promo from July 15 — 25, 2019"; Quick Links 3
+  sub-columns / 10 links; Contact Info — 203 Fake St. Mountain View,
+  San Francisco, California, USA / +2 392 3929 210 / hello@drapely.store;
+  Subscribe email form → `role="status"` "Thanks for subscribing — new
+  arrivals are on their way."; "Copyright © {year} Drapely — All rights
+  reserved | Made with ♥ by Component Dock" credit); `@theme` (brand
+  `#ee4266`, ink `#25262a`, body `#8c92a0`, surface `#f9f9f9`, line
+  `#edf0f5`, price-old `#b3b3b3`, star `#ffc107`, `primary-50…700`
+  pink scale) + Inter — the twin's exact Google Fonts URL — via layout
+  `<link>` with `display=swap`, title via `metadata` ("Drapely — Fashion
+  Store Template"); `'use client'` on exactly 3 (Navbar — menu + search
+  state; MostRated — carousel window; Footer — subscribe form), 6
+  server; 14 distinct picsum seeds (drapely-hero-arrivals,
+  drapely-hero-shoes, drapely-collections-women/men/shoes,
+  drapely-fog-runner, drapely-cobalt-heels, drapely-denim-jacket,
+  drapely-leather-tote, drapely-linen-shirt, drapely-amber-puffer,
+  drapely-promo-shirt), all 14 in the static export; React reference
+  `/root/free-react-templates/apps/drapely`, spec at
+  `openspec/specs/template-drapely/spec.md` with a 9-item "Next.js port
+  deltas" section; all three Shopmax rows (Beauty 234, Ecommerce 1682,
+  Fashion 1811) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 186):** see below
+- **Last gates (iteration 187):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Shopmax → `drapely`) and implement it spec-first,
+  (Stylistic → `pose`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 187 — `drapely` (2026-12-24), all run for real:
+
+- Claim commit `4ee2fb8` (all three `Shopmax` TEMPLATES.md rows — Beauty
+  line 234, Ecommerce line 1682, Fashion line 1811 — flipped `[~]`
+  early, all flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `drapely`) — spec first: `openspec/specs/template-drapely/spec.md`
+  — **9 requirements / 15 `#### Scenario:` blocks / 6-item checklist, all
+  checked** (Navbar incl. content + mobile menu + search toggle; Split
+  hero bands incl. content; The Collections incl. collage; Product grids
+  incl. popular grid + most-rated carousel; Footer and attribution incl.
+  blocks + subscribe confirmation + Component Dock; Page composition incl.
+  landmarks + title via `metadata`; Source hygiene; Responsive behavior)
+  plus a 9-item "Next.js port deltas" section; `npx openspec validate
+--specs` **187 passed, 0 failed** (spec commit `c3d930f`).
+- Feature commit `02ea478` (app + `package-lock.json`): section-for-
+  section from React twin `apps/drapely` — sticky white navbar (boxed
+  wordmark, 5 uppercase links with Home caret, search toggle → "Search
+  products" field, wishlist + bag with pink "2" badge, hamburger → mobile
+  panel closing on link) → `#home` split hero (seed
+  `drapely-hero-arrivals`, "#New Summer Collection 2019" eyebrow,
+  "Arrivals Sales" 50/62px black h1, black "Shop Now" → `#popular`) →
+  `#collections` "Discover / The Collections" (large Women + stacked
+  Men/Shoes tiles, seeds `drapely-collections-women/men/shoes`, white →
+  black hover pills with "25 items") → `#popular` "Popular Products"
+  6-card grid (4 struck-through $46.00 prices, one 5-star card, seeds
+  `drapely-fog-runner` … `drapely-amber-puffer`) → `#most-rated`
+  centered 3-card window over 5 rated products (prev/next wrap-around) →
+  `#new-shoes` second split hero (seed `drapely-hero-shoes`, "New Shoes")
+  → `#contact` footer (Promo card seed `drapely-promo-shirt`, Quick Links
+  3 columns / 10 links, Contact Info with tel: link, Subscribe form →
+  `role="status"` thank-you, "Component Dock" credit); `@theme`
+  (`#ee4266` pink scale) + Inter — the twin's exact Google Fonts URL —
+  via layout `<link>` with `display=swap`, title via `metadata`
+  ("Drapely — Fashion Store Template"); `'use client'` on exactly 3
+  (Navbar, MostRated, Footer), 6 server; 14 seeds in source, all 14 in
+  the export.
+- Documented deltas (9): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`, twin's `<title>` + `<meta description>` →
+  `metadata.title` / `metadata.description` (copy verbatim from the
+  twin's `index.html`); Inter via `<link>` tags in the layout `<head>`
+  (twin's exact Google Fonts URL); all navigation is same-page anchors
+  so no `next/navigation`/`next/link` (plain `<a>`); `'use client'` on
+  exactly 3 (Navbar — menu + search state; MostRated — carousel window;
+  Footer — subscribe form state), 6 server; no dark mode in the twin →
+  no `@custom-variant dark`; `index.css` → `globals.css` with the
+  Tailwind v4 `@source` lines; ui package renamed
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn`,
+  `ButtonLink`); `App.test.tsx` → `page.test.tsx` + `layout.test.tsx`
+  (title asserted via `metadata`), component tests ported 1:1;
+  `src/test/setup.ts` = jest-dom + the twin's in-memory `localStorage`
+  polyfill.
+- Per-app `bash scripts/verify-app.sh drapely` → `==> OK: drapely
+passed the per-app gate` (green run 1; re-run green after a prettier
+  reflow of 5 files): tsc 0 · eslint 0 · vitest **10 files, 38/38**,
+  coverage **100%** (59/59 stmts, 26/26 branches, 34/34 funcs, 54/54
+  lines, "No files with missing coverage", 12 files fully covered) ·
+  `next build` → `apps/drapely/out/index.html`, `<title>Drapely —
+Fashion Store Template</title>`, provenance grep
+  `colorlib|shopmax` (case-insensitive) over `apps/drapely` src +
+  configs + `out/` → 0 matches, `componentdock.com` present in
+  `out/index.html`, 14 unique picsum seeds in source and 14 in the
+  export, `'use client'` on exactly 3 files (Navbar, MostRated, Footer).
+  Prettier clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2113 files, 5198/5198**, coverage **100%** (12473/12473 stmts,
+  3793/3793 branches, 6737/6737 funcs, 11797/11797 lines, "No files with
+  missing coverage", 2248 fully covered) · build **187 × Compiled
+  successfully**, `apps/*/out/index.html` → **187** · `npx openspec
+validate --specs` **187 passed, 0 failed** · prettier clean on README
+  - TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **187/2928** (438 checked lines / 187 unique / 133
+  multi-category clauses — verified programmatically, **10/10 ALL PASS**,
+  incl. `Shopmax` clause = Beauty, Ecommerce and Fashion appended after
+  `Muscle`, parenthetical == the 187 `apps/` dirs, ported bullet ends
+  `apps/drapely`, 0 `[~]` left, three Shopmax rows `[x]`); spec
+  checklist 6/6; PIPELINE → iteration 187 + this gate record + backlog
+  refreshed.
+- Commits pushed: `4ee2fb8` claim · `c3d930f` spec · `02ea478` feat:
+  port Shopmax (drapely) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/drapely` ← ColorLib "Shopmax" ← React ref
+  `/root/free-react-templates/apps/drapely`
+- PIPELINE top-3 backlog: 1) Stylistic → `pose`, 2) Topmodel → `catwalk`, 3) Vogue → `lustre`
 
 Iteration 186 — `pump` (2026-12-24), all run for real:
 
