@@ -5,67 +5,156 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 190
-- **Current template:** `lustre` — DONE (source "Vogue" — a gold-accented
-  hair-salon landing page: fixed transparent navbar turning `bg-black/85`
-  past 40px ("Lustre **hair**" wordmark → `#home`, 5 links Home / About
-  Us / Services / Articles / Contact, gold "Book an Appointment" button
-  opening the slide-in panel, ☾/☀ dark toggle flipping `.dark` on
-  `<html>`, hamburger → mobile panel closing on link) → `#home`
-  full-screen photo hero (`lustre-hero`, `bg-black/40` wash, "Our best
-  offers" kicker, h1 "The hair that you dream" with gold "dream", lorem
-  copy, gold underlined "View our offers" → `#services`, "Scroll Down" +
-  mouse icon, "01./02./03." indicator with gold progress bar, round
-  prev/next wrap-around) → `#services` fixed photo band
-  (`lustre-services`, `bg-black/60`): "Our Services" + blurb, 6 gold
-  cards (Hair Dressing / Ombre Hair / Hair Coloring / Treatments /
-  Cutting & Trimming / Keratin Straightening) with circular white/20
-  lucide icons, hover → `bg-gray-90` + gold heading → Testimonials
-  fixed photo band (`lustre-testimonials`, `bg-black/60`): "Testimonials"
-  - blurb, white (`dark:bg-gray-90`) card with round photo
-    (`lustre-t1/t2/t3`, 53px ring), gold Quote icon, titles Great Service
-    / Amazing Stylists / Best Salon in Town, quote, gold "Jessica Smith,
-    Client", round prev/next wrap-around + gold "load more" →
-    `footer#contact` fixed photo band (`lustre-footer`, `bg-black/70`):
-    "Get in touch" + blurb, Contact Info (203 Fake St. Mountain View,
-    San Francisco, California, USA / tel +2 392 3929 210 / info@yourdomain.com)
-  - 6 inline-SVG social circles (Pinterest / Facebook / Twitter /
-    Dribbble / Behance / LinkedIn) and "Leave a comment" form (Name /
-    E-mail / Subject / Message → `role="status"` "Thank you! Your message
-    has been sent.") + copyright "© {year} Lustre. All rights reserved."
-  - "More templates at Component Dock" → `https://www.componentdock.com/`
-    → AppointmentPanel slide-in `role="dialog"` "Book an appointment"
-    (Full Name / Email Address / Phone Number / Desired Date / Select
-    Service — Select Service, Service 1–4 — gold "Send Request" →
-    `role="status"` "Thank you! Your appointment request has been sent.";
-    backdrop + close button; reopening resets the confirmation);
-    `@theme` (gold-300 `#ffc84d`, gold-400 `#ffbb00`, gold-500 `#ffae00`,
-    gold-600 `#e69c00`, ink `#1a1a1a`, ink-soft `#2a2a2a`, smoke
-    `#767271`, `@custom-variant dark`) + Montserrat 400–800 - the twin's
-    exact Google Fonts URL - via layout `<link>` with `display=swap`,
-    title via `metadata` ("Lustre — Hair Salon Template"); `'use client'`
-    on exactly 6 (page — `appointmentOpen` shared by Navbar +
-    AppointmentPanel, Navbar — dark + scroll + menu state, Hero — slide
-    index, Testimonials — quote index, Footer — form state,
-    AppointmentPanel — submission state), 2 plain modules (Services,
-    SocialLinks); 8 distinct picsum seeds in source (`lustre-hero`,
-    `lustre-services`, `lustre-t1…3`, `lustre-testimonials`,
-    `lustre-footer`), 5 in the static export (t2/t3 render only after the
-    client-side carousel click); React reference
-    `/root/free-react-templates/apps/lustre`, spec at
-    `openspec/specs/template-lustre/spec.md` with a 10-item "Next.js port
-    deltas" section; the single Vogue row (Beauty line 237) flipped `[x]`.
+- **Iteration:** 191
+- **Current template:** `halcyon` — DONE (source "Wellspa" — a light spa &
+  wellness single page: fixed dark-slate navbar (`bg-slate/95 backdrop-blur`)
+  with serif "Halcyon**.**" wordmark (peach dot) → `#home`, 6 links Home /
+  About / Services / Gallery / Blog / Contact (Home active in peach with
+  `aria-current="page"`), "Dark mode"/"Light mode" toggle flipping `.dark`
+  on `<html>`, hamburger → full-screen `bg-slate` overlay closing on link or
+  close button → `#home` full-height photo hero (`halcyon-hero`,
+  `bg-black/30` wash): serif h1 "Spa Which You Love", "Relax, restore, and
+  renew…" copy, peach pill "Learn More" → `#about` → `#about` paper split:
+  serif h2 "Halcyon Spa & Wellness", bold sub-paragraph, paragraph, 4
+  circular socials (Twitter / Instagram / Facebook / LinkedIn), 2
+  overlapping photos (`halcyon-about-1/2`, second offset down) → `#services`
+  white band: "Our Services" + peach underline bar, 4 cards
+  (`halcyon-service-1…4` — Body Shrub / Relax Massage / Facial Spa / Body
+  Shrub) → discount `bg-brand/10` band: peach serif "Get 20% discount" +
+  lead + peach pill "Contact us" → `#footer` → photo features band
+  (`halcyon-features`, `bg-black/60`): white "Spa Features" + peach bar, 4
+  bordered cards (Relaxing Massage / Candle / Bathrobe / Hot Stones) with
+  peach lucide icons, hover → `bg-white/10` → `#testimonials` paper band:
+  carousel (`halcyon-testimonial-1…3` — Mike Fisher / Sarah Miles / Amelia
+  Clarke; round photo + quote + name) with round Prev/Next wrap-around →
+  big-quote white split: serif quote with peach quote marks + "— Jean Doe,
+  Spa Customer" + the same 2 overlapping photos → `footer` photo band
+  (`halcyon-footer`, `bg-black/70`): serif wordmark → `#home`, 4 links
+  (Home / About / Services / Contact), dark-variant social circles,
+  "© 2026 All rights reserved | Made with ♥ by Free React Templates" +
+  "More templates at Component Dock" → `https://www.componentdock.com/`;
+  `@theme` (brand `#ffa188`, brand-dark `#ff8362`, slate `#364d59`, ink
+  `#212529`, paper `#f8f9fa`, line `#ced4da`, mist `#6c757d`,
+  primary-50…900 peach scale, `@custom-variant dark`) + Muli 400/600/700 +
+  Playfair Display 400/700/900 — the twin's exact Google Fonts URL — via
+  layout `<link>` with `display=swap`, title via `metadata` ("Halcyon — Spa
+  & Wellness Template"); `'use client'` on exactly 2 (Navbar — dark + menu
+  state, Testimonials — carousel index), `page`/`layout` + 8 components
+  server-side; 12 distinct picsum seeds in source, 10 in the static export
+  (testimonial-2/3 render only after the carousel click); React reference
+  `/root/free-react-templates/apps/halcyon`, spec at
+  `openspec/specs/template-halcyon/spec.md` with a 10-item "Next.js port
+  deltas" section; all four Wellspa rows (Beauty 238, Bootstrap 535,
+  Business 1306, Health Fitness 1967) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 190):** see below
+- **Last gates (iteration 191):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Wellspa -> `halcyon`) and implement it spec-first,
+  (Wordpress Wedding Themes -> `wedlock`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 191 — `halcyon` (2026-12-24), all run for real:
+
+- Claim commits `38c777c` + `f56053c` (all four `Wellspa` TEMPLATES.md rows
+  — Beauty line 238, Bootstrap line 535, Business line 1306, Health Fitness
+  line 1967 — flipped `[~]` early, all flipped `[x]` at bookkeeping — the
+  React pipeline maps every row to `halcyon`) — spec first:
+  `openspec/specs/template-halcyon/spec.md` — **13 requirements / 18
+  `#### Scenario:` blocks / 6-item checklist, all checked** (Navbar incl.
+  content + active link + dark-mode toggle; Mobile menu incl. open + close;
+  Hero incl. content + background; About incl. content + socials +
+  overlapping photos; Services incl. content; Discount incl. content;
+  Features incl. content + hover state; Testimonials incl. content +
+  carousel navigation; Big quote incl. content; Footer incl. content; Page
+  composition incl. landmarks + title via `metadata`; Component Dock
+  attribution; clean provenance) plus a 10-item "Next.js port deltas"
+  section; `npx openspec validate --specs` **191 passed, 0 failed** (spec
+  commit `4717d05`).
+- Feature commit `dc75d03` (app + `package-lock.json`): section-for-section
+  from React twin `apps/halcyon` — fixed dark-slate navbar
+  (`bg-slate/95 backdrop-blur`, serif "Halcyon**.**" wordmark → `#home`, 6
+  links with Home active in peach + `aria-current`, "Dark mode"/"Light mode"
+  toggle flipping `.dark` on `<html>`, hamburger → full-screen overlay
+  closing on link / close button) → `#home` full-height photo hero (seed
+  `halcyon-hero`, `bg-black/30` wash, serif h1 "Spa Which You Love",
+  "Relax, restore, and renew…" copy, peach pill "Learn More" → `#about`) →
+  `#about` paper split (serif h2 "Halcyon Spa & Wellness", bold
+  sub-paragraph, paragraph, 4 circular socials, 2 overlapping photos
+  `halcyon-about-1/2`) → `#services` white band ("Our Services" + peach
+  bar, 4 cards `halcyon-service-1…4`: Body Shrub / Relax Massage / Facial
+  Spa / Body Shrub) → `bg-brand/10` discount band (peach serif "Get 20%
+  discount" + lead + peach pill "Contact us" → `#footer`) → photo features
+  band (`halcyon-features`, `bg-black/60`, white "Spa Features" + peach bar,
+  4 bordered cards Relaxing Massage / Candle / Bathrobe / Hot Stones with
+  peach lucide icons, hover → `bg-white/10`) → `#testimonials` paper band
+  (carousel `halcyon-testimonial-1…3` — Mike Fisher / Sarah Miles / Amelia
+  Clarke — round Prev/Next wrap-around) → big-quote white split (serif
+  quote with peach marks + "— Jean Doe, Spa Customer" + the same 2
+  overlapping photos) → `footer` photo band (`halcyon-footer`,
+  `bg-black/70`, serif wordmark → `#home`, 4 links, dark-variant social
+  circles, "© 2026 All rights reserved | Made with ♥ by Free React
+  Templates" + "More templates at Component Dock" →
+  `https://www.componentdock.com/`); `@theme` (brand `#ffa188`,
+  brand-dark `#ff8362`, slate `#364d59`, ink `#212529`, paper `#f8f9fa`,
+  line `#ced4da`, mist `#6c757d`, primary-50…900 peach scale,
+  `@custom-variant dark`) + Muli 400/600/700 + Playfair Display
+  400/700/900 — the twin's exact Google Fonts URL — via layout `<link>`
+  with `display=swap`, title via `metadata` ("Halcyon — Spa & Wellness
+  Template"); `'use client'` on exactly 2 (Navbar, Testimonials),
+  `page`/`layout` + 8 components server-side; 12 distinct picsum seeds in
+  source, 10 in the static export (testimonial-2/3 render only after the
+  carousel click).
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx`; twin's `<title>` + `<meta description>` →
+  `metadata.title` / `metadata.description` (copy verbatim from the twin's
+  `index.html`); Muli + Playfair Display via `<link>` tags in the layout
+  `<head>` (twin's exact Google Fonts URL); all navigation is same-page
+  anchors so no `next/navigation`/`next/link` (plain `<a>`); `App.tsx`
+  holds no shared state so `page.tsx` stays a server component,
+  `'use client'` on exactly 2 files; the twin's `document.title` effect
+  dropped → title in `metadata`; dark toggle ports unchanged — no
+  `localStorage`, no prerender guard, `src/test/setup.ts` = jest-dom only;
+  `index.css` → `globals.css` with the Tailwind v4 `@source` lines;
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in Navbar
+  - SocialLinks, `ButtonLink` in Hero + Discount); `App.test.tsx` →
+    `page.test.tsx` + `layout.test.tsx` (title asserted via `metadata`),
+    component tests ported 1:1.
+- Per-app `bash scripts/verify-app.sh halcyon` → `==> OK: halcyon passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **12 files, 48/48**, coverage **100%** (45/45 stmts, 13/13 branches,
+  29/29 funcs, 42/42 lines, "No files with missing coverage", 12 files
+  fully covered) · `next build` → `apps/halcyon/out/index.html`,
+  `<title>Halcyon — Spa &amp; Wellness Template</title>`, provenance grep
+  `colorlib|wellspa` (case-insensitive) over src + configs + `out/` → 0,
+  `componentdock.com` present in `out/index.html`, 10 unique picsum seeds
+  in the export (12 in source), Muli + Playfair Display stylesheet in the
+  export, `'use client'` on exactly 2 files (Navbar, Testimonials).
+  Prettier clean on the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2161 files, 5359/5359**, coverage **100%** (12726/12726 stmts,
+  3857/3857 branches, 6878/6878 funcs, 12028/12028 lines, "No files with
+  missing coverage") · build **191 × Compiled successfully**,
+  `apps/*/out/index.html` → **191** · openspec **191 passed, 0 failed** ·
+  prettier clean on README + TEMPLATES + PIPELINE + spec + app.
+- Bookkeeping: README **191/2928** (450 checked lines / 191 unique / 136
+  multi-category clauses — verified programmatically: Wellspa clause =
+  "Beauty, Bootstrap, Business and Health Fitness", parenthetical == the
+  191 `apps/` dirs (also fixed iteration 190's omission: `lustre` was
+  missing from that list), ported bullet ends `apps/halcyon` (iteration
+  191), 0 `[~]` left); spec checklist 6/6; PIPELINE → iteration 191 + this
+  gate record + backlog refreshed (the bottom "Top backlog" section was
+  stale since ~iteration 183 — reset to the real first three `- [ ]`).
+- Commits pushed: `38c777c` + `f56053c` claim · `4717d05` spec · `dc75d03`
+  feat: port Wellspa (halcyon) · bookkeeping + this gate record — HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/halcyon` ← ColorLib "Wellspa" ← React ref
+  `/root/free-react-templates/apps/halcyon`
+- PIPELINE top-3 backlog: 1) Wordpress Wedding Themes → `wedlock`, 2) Yogalax → `shanti`, 3) Andrea → `memoir`
 
 Iteration 190 — `lustre` (2026-12-24), all run for real:
 
@@ -12886,9 +12975,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Medical Wordpress Themes → `medora`
-2. Modelo → `allure`
-3. Modist → `couture`
+1. Wordpress Wedding Themes → `wedlock`
+2. Yogalax → `shanti`
+3. Andrea → `memoir`
 
 ## Open decisions
 

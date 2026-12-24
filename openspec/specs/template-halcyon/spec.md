@@ -355,9 +355,9 @@ the commit text.
 
 ## Verification checklist
 
-- [ ] React twin ported section-for-section (sections, copy, tokens, seeds)
-- [ ] Tests written before implementation (one `describe` per component)
-- [ ] 100% lines/functions/branches/statements for `apps/halcyon`
-- [ ] `bash scripts/verify-app.sh halcyon` green
-- [ ] Footer links Component Dock, no source-site strings in the app
-- [ ] `npx openspec validate --specs` passes
+- [x] React twin ported section-for-section (sections, copy, tokens, seeds)
+- [x] Tests written before implementation (one `describe` per component)
+- [x] 100% lines/functions/branches/statements for `apps/halcyon`
+- [x] `bash scripts/verify-app.sh halcyon` green
+- [x] Footer links Component Dock, no source-site strings in the app
+- [x] `npx openspec validate --specs` passes
