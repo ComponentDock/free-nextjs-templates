@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+/* Tailwind v4 only auto-scans within the app folder — point at the app
+   root and at the shared UI package so `packages/ui` classes are kept. */
+@source '../..';
+@source '../../../../packages/ui/src';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Catwalk brand dusty-rose/terracotta — from the design stylesheet
+     (css/style.css): .bg-primary, .btn.btn-primary,
+     subheadings and model-card hover overlays (#daa592). */
+  --color-brand: #daa592;
+
+  /* Peach scale — footer background (.ftco-footer #cd866c), custom CTA
+     text (#cd866c), CTA bottom border (.btn-custom #dfb2a1) and CTA
+     accent bar (.btn-custom:after #d59883). */
+  --color-peach: #cd866c;
+  --color-peach-deep: #d59883;
+  --color-peach-light: #dfb2a1;
+
+  /* Body text (#6c757d). */
+  --color-mist: #6c757d;
+
+  /* Near-black headings/text (#212529). */
+  --color-ink: #212529;
+
+  /* Light section background (bg-light #f8f9fa). */
+  --color-paper: #f8f9fa;
+
+  /* Primary scale so shared ui Button `primary` variants resolve to the
+     dusty rose. */
+  --color-primary-50: #faf6f4;
+  --color-primary-100: #f5ebe5;
+  --color-primary-200: #ead6cb;
+  --color-primary-300: #ddb9a8;
+  --color-primary-400: #d09c85;
+  --color-primary-500: #daa592;
+  --color-primary-600: #c48e78;
+  --color-primary-700: #a87460;
+  --color-primary-800: #8c5f4f;
+  --color-primary-900: #745043;
+
+  /* Original font: "Poppins" (weights 300–700) via Google Fonts
+     (loaded in layout.tsx). */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
