@@ -57,7 +57,7 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 199 / 2928 marked in `TEMPLATES.md` (485 checked lines — `Dogger`
+- **Checklist:** 200 / 2928 marked in `TEMPLATES.md` (488 checked lines — `Dogger`
   is listed in the Animal and One Page categories, `Doglife`
   is listed in the Animal, Business and One Page categories, `Farmie`
   is listed in the Animal and Business categories, `Horse Club`
@@ -206,12 +206,13 @@ verification gates, self-review). Supporting docs:
   is listed in the Beauty, Bootstrap, Business and Health Fitness categories, `Wordpress Wedding Themes`
   is listed in the Beauty and Wedding categories, `Yogalax`
   is listed in the Beauty, Fashion and Health Fitness categories, `Andrea`
-  is listed in the Blog, Bootstrap and Fashion categories, `Nova`
+  is listed in the Blog, Bootstrap and Fashion categories, `Avision`
+  is listed in the Blog, Bootstrap and Magazine categories, `Nova`
   is listed in the Bootstrap 5 and Health Fitness categories, `Villa`
   is listed in the Hotel and Travel categories, `Orbit`
   is listed in the One Page, Portfolio and Resume categories)
 
-  (`drift`, `orbit`, `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`, `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`, `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`, `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`, `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`, `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`, `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`, `trestle`, `keystone`, `foundry`, `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`, `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`, `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`, `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`, `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`, `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`, `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`, `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`, `verdict`, `freightly`, `sentient`, `dealflow`, `zenith`, `sooth`, `hush`, `coverly`, `aegis`, `moda`, `helios`, `treadly`, `gleam`, `movere`, `seacliff`, `airwave`, `cura`, `roamly`, `vaultly`, `deskly`, `ignite`, `motorly`, `torquely`, `roadly`, `rently`, `fixly`, `drively`, `gearly`, `clutch`, `clipper`, `crewcut`, `razor`, `shear`, `dapper`, `buzz`, `taper`, `rouge`, `mane`, `tressly`, `snip`, `stylely`, `slick`, `bloom`, `sienna`, `amber`, `locks`, `vitalis`, `gilded`, `peony`, `modish`, `serenity`, `pulp`, `haute`, `terra`, `gloss`, `medora`, `allure`, `couture`, `pump`, `drapely`, `pose`, `catwalk`, `lustre`, `halcyon`, `wedlock`, `shanti`, `memoir`, `feature`).
+  (`drift`, `orbit`, `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`, `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`, `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`, `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`, `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`, `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`, `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`, `trestle`, `keystone`, `foundry`, `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`, `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`, `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`, `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`, `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`, `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`, `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`, `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`, `verdict`, `freightly`, `sentient`, `dealflow`, `zenith`, `sooth`, `hush`, `coverly`, `aegis`, `moda`, `helios`, `treadly`, `gleam`, `movere`, `seacliff`, `airwave`, `cura`, `roamly`, `vaultly`, `deskly`, `ignite`, `motorly`, `torquely`, `roadly`, `rently`, `fixly`, `drively`, `gearly`, `clutch`, `clipper`, `crewcut`, `razor`, `shear`, `dapper`, `buzz`, `taper`, `rouge`, `mane`, `tressly`, `snip`, `stylely`, `slick`, `bloom`, `sienna`, `amber`, `locks`, `vitalis`, `gilded`, `peony`, `modish`, `serenity`, `pulp`, `haute`, `terra`, `gloss`, `medora`, `allure`, `couture`, `pump`, `drapely`, `pose`, `catwalk`, `lustre`, `halcyon`, `wedlock`, `shanti`, `memoir`, `feature`, `dispatch`).
 
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
@@ -325,5 +326,6 @@ verification gates, self-review). Supporting docs:
   (iteration 192), `apps/shanti`
   (iteration 193), `apps/memoir`
   (iteration 194), `apps/feature`
-  (iteration 195).
+  (iteration 195), `apps/dispatch`
+  (iteration 196).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).

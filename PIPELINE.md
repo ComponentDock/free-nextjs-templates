@@ -5,69 +5,66 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 195
-- **Current template:** `feature` — DONE (source ColorLib "Article" — a
-  single-page editorial lifestyle blog ported section-for-section from the
-  React twin: white navbar (Grand Hotel 40px "Feature" + orange "." wordmark
-  → `#home`, uppercase 12px menu with Home active — orange `#F6490D`,
-  underline, `aria-current="page"` — Blog hover/focus dropdown
-  Commercial / Apartment / House / Building on a white card with the twin's
-  shadow and `aria-expanded` (blurring outside closes it), Lifestyle /
-  Travels / Gallery / About Me, round Moon/Sun toggle flipping `.dark` on
-  `<html>` with unmount cleanup, menu hidden below `lg` — no hamburger) →
-  650px 4-slide hero (`feature-hero-1…4`, `bg-black/10` overlay, bottom-left
-  block with an orange 60×60 Fira Sans badge 1–4, Lora 28px title `pl-20`,
-  gold Sparkle + orange uppercase date `tracking-[0.28em]`, round prev/next
-  - numbered 1–4 dots with `aria-current`, inactive slides `aria-hidden`,
-    wrap-around) → `main` grid `lg:grid-cols-[2fr_1fr]`: 4 `article` entries
-    on `#fafafa` cards separated by `border-line-300` (entry 1 a 2-image
-    carousel `feature-blog-1a/1b` with prev/next, entries 2–3 single 400px
-    covers `feature-blog-2/3`, entry 4 a video placeholder `feature-blog-4`
-    300/400px with `bg-black/50 → 70` hover overlay + 90×90 play), each with
-    a `-left-10` share rail (Share + Facebook/Twitter/Google inline-SVG
-    `BrandIcon`), uppercase orange category pair joined by " | ", centered
-    28px italic Lora title, meta row (Calendar date · User "By Stephy" ·
-    MessageCircle "5 Comments"), entry-1 body with a 110px Georgia drop cap +
-    italic blockquote + ordered + unordered lists, italic "Continue Reading"
-    → square pagination `«` 1 2 3 4 `»` (40px `rounded-[2px]`,
-    `border-line-page`, active `bg-brand-500` + `shadow-[0_2px_10px_-5px_black]`,
-    clamped disabled arrows) beside the widget sidebar (`#fafafa` search box
-    with an orange square submit button, About Me with a 50×2px orange
-    underline, `feature-about` 350px photo + 4 BrandIcons, 4 DISTINCT Recent
-    Post cards `feature-recent-1…4` (120×100 thumb, 19px italic Lora title),
-    Categories 4 dashed-divider rows, Video Post `feature-video` 250px +
-    play, 19-tag cloud shared with the footer via `src/components/tag-cloud.ts`,
-    Gallery `feature-gal-1…8` 170px tiles with a hover overlay + Search icon,
-    Blockquote, Paragraph, Subscribe form → invalid `role="alert"` "Please
-    enter a valid email address." + `aria-invalid`, valid `role="status"`
-    "Thanks for subscribing!") → Instagram strip `feature-insta-1…8`
-    (2/4/8 columns × 200px, hover overlay) → `#F6F6F6` footer (Navigational
-    7 links, Recent Post 4 date+title entries, Tags 19, "Copyright © {year}
-    All rights reserved | Made with ♥ by Component Dock" →
-    `https://www.componentdock.com/`) → BackToTop appearing past 400px;
-    `@theme` (brand-400/500/600 `#f75b26` / `#f6490d` / `#dd3f08`, gold-400
-    `#f7af1d`, ink-body `#333333`, ink-heading `#4d4d4d`, ink-soft
-    `rgba(0,0,0,0.7)`, meta-500 `#808080`, card-100 `#fafafa`, footer-100
-    `#f6f6f6`, line-300/dash/page `#e6e6e6`/`#d9d9d9`/`#b3b3b3`,
-    `--font-display/serif/sans/numeral`, `@custom-variant dark`) + Grand
-    Hotel / Lora / Open Sans / Fira Sans via layout `<link>` (the twin's
-    exact Google Fonts URL), title via `metadata` ("Feature — Editorial
-    Blog"); `'use client'` on exactly 6 (Navbar — dark + dropdown state,
-    HeroSlider — slide index, BlogList — gallery carousel index, Pagination —
-    active page, Sidebar — subscribe form, BackToTop — scroll listener), 5
-    server modules (InstagramStrip, Footer, BrandIcon, page, layout); 32
-    distinct picsum seeds in source, 30 in the static export
-    (`feature-blog-1` belongs to the gallery entry's data and
-    `feature-blog-1b` renders only after the carousel click); React
-    reference `/root/free-react-templates/apps/feature`, spec at
-    `openspec/specs/template-feature/spec.md` (11 requirements / 29 scenarios
-    / 19-item checklist, all checked); the single `Article` row (Blog line
-  245. flipped `[x]`.
+- **Iteration:** 196
+- **Current template:** `dispatch` — DONE (source ColorLib "Avision" — a
+  single-page magazine / lifestyle blog ported section-for-section from the
+  React twin: fixed header (Ubuntu 20px uppercase "dispatch" wordmark →
+  `#home`, Home/Fashion/Gadgets/Lifestyle/Video/Contact with Home active
+  white + `aria-current`, `+10°` Cloud + 262×46 `bg-white/20` radius-5
+  search "Type to Search...", Moon/Sun toggle persisting
+  `localStorage['dispatch-dark']`, hamburger below `lg` → `bg-black/60`
+  backdrop + `w-72` dialog with search and links hover `#937c6f`;
+  transparent → `bg-black/75` + shadow past 40px scroll) → 100vh 3-slide
+  hero (`dispatch-1…3`, `bg-black/50` overlay, block at `top-[45%]`:
+  `#899091` pill, Work Sans 36px `leading-[1.27]` headline, "Continue
+  Reading" + ArrowRight; lg-only 3-col similar-posts strip + right-edge
+  "next" panel hover `bg-black/50`; prev/next `bg-black/40` hover
+  `bg-pill` + dots with `aria-current`, inactive `aria-hidden`, 6s
+  auto-advance wrap-around) → `main` grid `lg:grid-cols-[3fr_1fr]`:
+  "Don't Miss" (7 cards — 1 large `aspect-[17/10]` + image / background /
+  text-only variants, radius-6px images) + "What's Trending" (7 cards) +
+  "Most Popular Videos" (`bg-dark #1f1f1f`, `lg:grid-cols-[1fr_263px]`:
+  `aspect-video` player with `bg-black/30` + 88px `#2ddf80` play circle +
+  title + views·date; 4-row playlist 96×64 thumbs, active row
+  `aria-current` white title + green marker swaps the player) + "Latest
+  Articles" (8 visible → Load More pages of 8, pill 118×36 disabled at 14)
+  — each section headed by a SectionPanel (Ubuntu 18px bold title + 5
+  `bg-chip` filter pills `aria-pressed` + "more" `aria-expanded` expanding
+  6 extras, collapsing on select, empty state "No articles found in this
+  category.") — beside the `bg-chip` sidebar (Top Stories carousel of 2
+  story rows `author · date`, 340px `-15%` ad "Shop the sale", Newest
+  Videos carousel, square "Turbulent Mind" ad, Future Events carousel with
+  70×70 day/month boxes; round prev/next arrows wrap around) → `bg-dark`
+  footer (logo, 6 `bg-white/10` roundels hover `bg-accent` with inline-SVG
+  BrandIcon glyphs, "Copyright © {year} All rights reserved | This
+  template is made with ♥ by Free Next.js Templates", `#111111` Subscribe
+  panel — `#888888` underline input + ArrowRight submit → zod invalid
+  `role="alert"` "Please enter a valid email address." + `aria-invalid`,
+  clear-on-type, valid `role="status"` "Thanks for subscribing!" — plus
+  the credit line "More templates at Component Dock" →
+  `https://www.componentdock.com/`); `@theme` (pill `#899091`, accent
+  `#2ddf80`, tan `#937c6f`, page `#f7f7f7`, chip `#ededed`, dark
+  `#1f1f1f`, ink `#111111`, muted `#a5a5a5`, line `#d7d7d7`, subline
+  `#888888`, `--font-display` Ubuntu / `--font-sans` Work Sans,
+  `@custom-variant dark`) + Ubuntu/Work Sans via layout `<link>` (the
+  twin's exact Google Fonts URL), title via `metadata` ("Dispatch —
+  Magazine & Lifestyle Blog"); `'use client'` on exactly 8 (Navbar —
+  scroll/dark/menu, HeroSlider — slide index + interval, TaggedGrid and
+  LatestArticles — filters + more + paging, VideoSection — active video,
+  PostCarousel — carousel index, Sidebar — `renderItem` callbacks cannot
+  cross the server boundary, SubscribeForm — zod states), 6 server modules
+  (SectionPanel, ArticleCard, BrandIcon, Footer, page, layout); 34 picsum
+  seeds in `data.ts`, 30 rendered into the export (Top Stories / Newest
+  Videos rows 3–4 appear only after the carousel cycles); React reference
+  `/root/free-react-templates/apps/dispatch`, spec at
+  `openspec/specs/template-dispatch/spec.md` (10 requirements / 26
+  scenarios / 18-item checklist, all checked); the 3 Avision rows (Blog
+  line 246, Bootstrap line 348, Magazine line 2275) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 195):** see below
+- **Last gates (iteration 196):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Avision -> `dispatch`) and implement it spec-first,
+  (Axole -> `inkwell`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
