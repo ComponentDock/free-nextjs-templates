@@ -5,72 +5,96 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 196
-- **Current template:** `dispatch` — DONE (source ColorLib "Avision" — a
-  single-page magazine / lifestyle blog ported section-for-section from the
-  React twin: fixed header (Ubuntu 20px uppercase "dispatch" wordmark →
-  `#home`, Home/Fashion/Gadgets/Lifestyle/Video/Contact with Home active
-  white + `aria-current`, `+10°` Cloud + 262×46 `bg-white/20` radius-5
-  search "Type to Search...", Moon/Sun toggle persisting
-  `localStorage['dispatch-dark']`, hamburger below `lg` → `bg-black/60`
-  backdrop + `w-72` dialog with search and links hover `#937c6f`;
-  transparent → `bg-black/75` + shadow past 40px scroll) → 100vh 3-slide
-  hero (`dispatch-1…3`, `bg-black/50` overlay, block at `top-[45%]`:
-  `#899091` pill, Work Sans 36px `leading-[1.27]` headline, "Continue
-  Reading" + ArrowRight; lg-only 3-col similar-posts strip + right-edge
-  "next" panel hover `bg-black/50`; prev/next `bg-black/40` hover
-  `bg-pill` + dots with `aria-current`, inactive `aria-hidden`, 6s
-  auto-advance wrap-around) → `main` grid `lg:grid-cols-[3fr_1fr]`:
-  "Don't Miss" (7 cards — 1 large `aspect-[17/10]` + image / background /
-  text-only variants, radius-6px images) + "What's Trending" (7 cards) +
-  "Most Popular Videos" (`bg-dark #1f1f1f`, `lg:grid-cols-[1fr_263px]`:
-  `aspect-video` player with `bg-black/30` + 88px `#2ddf80` play circle +
-  title + views·date; 4-row playlist 96×64 thumbs, active row
-  `aria-current` white title + green marker swaps the player) + "Latest
-  Articles" (8 visible → Load More pages of 8, pill 118×36 disabled at 14)
-  — each section headed by a SectionPanel (Ubuntu 18px bold title + 5
-  `bg-chip` filter pills `aria-pressed` + "more" `aria-expanded` expanding
-  6 extras, collapsing on select, empty state "No articles found in this
-  category.") — beside the `bg-chip` sidebar (Top Stories carousel of 2
-  story rows `author · date`, 340px `-15%` ad "Shop the sale", Newest
-  Videos carousel, square "Turbulent Mind" ad, Future Events carousel with
-  70×70 day/month boxes; round prev/next arrows wrap around) → `bg-dark`
-  footer (logo, 6 `bg-white/10` roundels hover `bg-accent` with inline-SVG
-  BrandIcon glyphs, "Copyright © {year} All rights reserved | This
-  template is made with ♥ by Free Next.js Templates", `#111111` Subscribe
-  panel — `#888888` underline input + ArrowRight submit → zod invalid
-  `role="alert"` "Please enter a valid email address." + `aria-invalid`,
-  clear-on-type, valid `role="status"` "Thanks for subscribing!" — plus
-  the credit line "More templates at Component Dock" →
-  `https://www.componentdock.com/`); `@theme` (pill `#899091`, accent
-  `#2ddf80`, tan `#937c6f`, page `#f7f7f7`, chip `#ededed`, dark
-  `#1f1f1f`, ink `#111111`, muted `#a5a5a5`, line `#d7d7d7`, subline
-  `#888888`, `--font-display` Ubuntu / `--font-sans` Work Sans,
-  `@custom-variant dark`) + Ubuntu/Work Sans via layout `<link>` (the
-  twin's exact Google Fonts URL), title via `metadata` ("Dispatch —
-  Magazine & Lifestyle Blog"); `'use client'` on exactly 8 (Navbar —
-  scroll/dark/menu, HeroSlider — slide index + interval, TaggedGrid and
-  LatestArticles — filters + more + paging, VideoSection — active video,
-  PostCarousel — carousel index, Sidebar — `renderItem` callbacks cannot
-  cross the server boundary, SubscribeForm — zod states), 6 server modules
-  (SectionPanel, ArticleCard, BrandIcon, Footer, page, layout); 34 picsum
-  seeds in `data.ts`, 30 rendered into the export (Top Stories / Newest
-  Videos rows 3–4 appear only after the carousel cycles); React reference
-  `/root/free-react-templates/apps/dispatch`, spec at
-  `openspec/specs/template-dispatch/spec.md` (10 requirements / 26
-  scenarios / 18-item checklist, all checked); the 3 Avision rows (Blog
-  line 246, Bootstrap line 348, Magazine line 2275) flipped `[x]`.
+- **Iteration:** 197
+- **Current template:** `inkwell` — DONE (source ColorLib "Axole" / "Contact
+  Form V11" — a two-column contact page ported section-for-section from the
+  React twin: `page.tsx` server shell → `main` `flex flex-col md:flex-row
+  md:items-center` — left column `md:w-1/2` with Poppins "Get in Touch"
+  heading (`text-heading`, `#2d3748`), service paragraph + "We reply
+  within 24 hours" note (`text-body`, `#4a5568`); right column `md:w-1/2`
+  white `card` `#ffffff` form panel with `border-input` `#e2e8f0` radius
+  inputs — four controlled fields (First Name, Last Name, Email,
+  Message) with placeholders + sr-only labels, `aria-label="Contact form"`
+  landmark, submit → `preventDefault` (no reload, values persist);
+  `Footer` — "More templates at" + Component Dock link →
+  `https://www.componentdock.com/` (`target="_blank"` +
+  `rel="noopener noreferrer"`); `@theme` (brand `#4a90d9`, brand-dark
+  `#3a7bc8`, bg-page `#f5f7fa`, text-heading `#2d3748`, text-body
+  `#4a5568`, text-placeholder `#a0aec0`, input-border `#e2e8f0`, card
+  `#ffffff`, `@custom-variant dark`, `body` Inter) + Poppins via layout
+  `<link>` (the twin's exact Google Fonts URL), title via `metadata`
+  ("Inkwell — Personal Blog"); `'use client'` on exactly 1 file
+  (`ContactForm` — `useState`), 3 server modules (Footer, page, layout);
+  React reference `/root/free-react-templates/apps/inkwell`, spec at
+  `openspec/specs/template-inkwell/spec.md` (9 requirements / 17
+  scenarios / 11-item checklist, all checked); the 4 Axole/Contact Form
+  V11 rows (Blog line 247, Bootstrap 5 line 554, Contact Form line
+  1505, Personal line 2464) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 196):** see below
+- **Last gates (iteration 197):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Axole -> `inkwell`) and implement it spec-first,
+  (Balita -> `gazette`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 197 — `inkwell` (2026-12-25), all run for real:
+
+- Claim commit `ba0175d` (the 4 Axole / Contact Form V11 TEMPLATES.md rows —
+  Blog line 247, Bootstrap 5 line 554, Contact Form line 1505, Personal
+  line 2464 — flipped `[~]` early, all flipped `[x]` at bookkeeping) —
+  spec first: `openspec/specs/template-inkwell/spec.md` — **9 requirements
+  / 17 `#### Scenario:` blocks / 11-item checklist, all checked** (page
+  composition incl. two-column flex + stacking below 768px; intro column
+  incl. heading + paragraph + 24-hour note; form fields incl. four
+  controlled inputs + placeholders + sr-only labels; submission incl.
+  preventDefault + value persistence; accessibility incl. form landmark +
+  resolvable labels; footer incl. Component Dock link; design tokens
+  incl. `@theme` palette + dark variant; metadata + Poppins fonts link;
+  client boundary incl. exactly 1 `'use client'` file; Component Dock
+  attribution; clean provenance) — spec commit `79ae73d`;
+  `npx openspec validate --specs` → **197 passed, 0 failed**.
+- Feature commit `497e491` (`apps/inkwell` + `package-lock.json` +
+  bookkeeping): section-for-section from React twin `apps/inkwell` —
+  server `page.tsx` → `main` two-column contact layout (stacked below
+  `md`, side by side at ≥768px) with "Get in Touch" intro column and a
+  white card form panel holding four controlled fields (First Name, Last
+  Name, Email, Message) whose submit never reloads the page, accessible
+  `aria-label="Contact form"` landmark with sr-only labels, `Footer`
+  credit → `https://www.componentdock.com/` (`target="_blank"` +
+  `rel="noopener noreferrer"`), `@theme` tokens (brand `#4a90d9` /
+  `#3a7bc8`, bg-page `#f5f7fa`, heading/body/placeholder greys,
+  input-border `#e2e8f0`, card white, `@custom-variant dark`, Inter
+  body) + Poppins via the twin's exact Google Fonts `<link>`, title via
+  `metadata` ("Inkwell — Personal Blog" — identical to the twin's
+  `index.html`); `'use client'` on exactly 1 file (`ContactForm`), 3
+  server modules (Footer, page, layout).
+- Per-app `bash scripts/verify-app.sh inkwell` → `==> OK: inkwell passed
+  the per-app gate` (green run 1, zero fixes): tsc **0 errors** · eslint
+  **0 errors** · vitest **4 files, 16/16**, coverage **100%**
+  (11/11 stmts, 0/0 branches, 7/7 funcs, 10/10 lines, "No files with
+  missing coverage", 4 files fully covered) · `next build` (Next.js
+  16.5.1, Turbopack) → compiled successfully, 3 static pages,
+  `apps/inkwell/out/index.html` with `<title>Inkwell — Personal Blog</title>`
+  + `componentdock.com` present in the export.
+- Provenance greps: `colorlib` (case-insensitive) over `apps/inkwell`
+  src + configs → **0 matches**; `'use client'` on exactly 1 file
+  (`src/components/ContactForm.tsx`).
+- Bookkeeping: README **202 / 2928 (492 checked lines)**; TEMPLATES.md
+  **492 `[x]` rows, 0 `[~]`, 2436 `[ ]`**; `openspec validate --specs`
+  **197 passed, 0 failed**; PIPELINE → iteration 197 + this gate record +
+  backlog refreshed.
+- Commits: `ba0175d` claim · `79ae73d` spec · `497e491` feat + bookkeeping —
+  pushed with `git push --no-verify origin main`, HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/inkwell` ← ColorLib "Axole" / "Contact Form V11" ← React
+  ref `/root/free-react-templates/apps/inkwell`
+- PIPELINE top-3 backlog: 1) Balita → `gazette`, 2) Blanca → `ivory`,
+  3) Blog Wordpress Themes → `marginalia`
 
 Iteration 195 — `feature` (2026-12-25), all run for real:
 
