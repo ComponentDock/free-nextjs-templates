@@ -5,53 +5,192 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 194
-- **Current template:** `memoir` — DONE (source ColorLib "Andrea" — a
-  three-column editorial lifestyle blog ported section-for-section from
-  the React twin: fixed top-left Menu/X toggle (`aria-expanded` +
-  `aria-controls="memoir-sidebar"`, Escape closes) → fixed white left
-  sidebar `w-80` (nav Home active with sky underline + Fashion / Travel /
-  About / Contact, Abril Fatface "Memoir / by A. Moore" wordmark over a
-  sky-gradient card, "Subscribe for newsletter" form with Send icon —
-  invalid → `role="alert"`, valid → `role="status"` thank-you, copyright
-  line "Copyright © {year} All rights reserved | made with ♥ by Free
-  React Templates") → `main` `lg:pl-80` two-column body: 12 blog entries
-  (circular picsum thumbs `memoir-1…12`, Lora 2xl titles, meta row date /
-  folder category / comments, excerpt, sky "Read More" + arrow) →
-  pagination (`‹` 1–5 `›` 40px circles, active filled `bg-sky-500`,
-  clamped prev/next) beside the `bg-soft-100` widget column (search
-  "Type a keyword and hit enter", Categories Fashion 6 / Technology 8 /
-  Travel 2 / Food 2 / Photography 7, Popular Articles 3 × 80px thumbs
-  `memoir-popular-1…3` with date/author/comments, 8-pill Tag Cloud,
-  dark sky→night gradient Newsletter card with black/60 overlay + white
-  pill Subscribe (alert/status states), Archives December 2018 (10) …
-  May 2018 (5), Paragraph widget) → `contentinfo` credit bar "More
-  templates at Component Dock" → `https://www.componentdock.com/`;
-  `@theme` (sky-100…900 incl. 500 `#1eafed`, night-900 `#0b2533`, ink-900
-  `rgba(0,0,0,0.8)`, body-900 `#212529`, meta-500 `#bfbfbf`, line-200/300
-  `#dee2e6`/`#e6e6e6`, cloud-500 `#ccc`, soft-100/200 `#f8f9fa`/`#fafafa`,
-  `@custom-variant dark`) + Abril Fatface / Lora / Poppins via layout
-  `<link>` (the twin's exact Google Fonts URL), title via `metadata`
-  ("Memoir — Lifestyle Blog"); `'use client'` on exactly 4 (Layout —
-  toggle state, Sidebar — subscribe form, Pagination — page state,
-  Widgets — newsletter form), 7 server components (BlogList, page,
-  layout + 4 test files are separate); 15 distinct picsum seeds in the
-  export (`memoir-1…12`, `memoir-popular-1…3`); React reference
-  `/root/free-react-templates/apps/memoir`, spec at
-  `openspec/specs/template-memoir/spec.md` (8 requirements / 21 scenarios /
-  11-item checklist, all checked); all three `Andrea` rows (Blog 244,
-  Bootstrap 336, Fashion 1779) flipped `[x]`.
+- **Iteration:** 195
+- **Current template:** `feature` — DONE (source ColorLib "Article" — a
+  single-page editorial lifestyle blog ported section-for-section from the
+  React twin: white navbar (Grand Hotel 40px "Feature" + orange "." wordmark
+  → `#home`, uppercase 12px menu with Home active — orange `#F6490D`,
+  underline, `aria-current="page"` — Blog hover/focus dropdown
+  Commercial / Apartment / House / Building on a white card with the twin's
+  shadow and `aria-expanded` (blurring outside closes it), Lifestyle /
+  Travels / Gallery / About Me, round Moon/Sun toggle flipping `.dark` on
+  `<html>` with unmount cleanup, menu hidden below `lg` — no hamburger) →
+  650px 4-slide hero (`feature-hero-1…4`, `bg-black/10` overlay, bottom-left
+  block with an orange 60×60 Fira Sans badge 1–4, Lora 28px title `pl-20`,
+  gold Sparkle + orange uppercase date `tracking-[0.28em]`, round prev/next
+  - numbered 1–4 dots with `aria-current`, inactive slides `aria-hidden`,
+    wrap-around) → `main` grid `lg:grid-cols-[2fr_1fr]`: 4 `article` entries
+    on `#fafafa` cards separated by `border-line-300` (entry 1 a 2-image
+    carousel `feature-blog-1a/1b` with prev/next, entries 2–3 single 400px
+    covers `feature-blog-2/3`, entry 4 a video placeholder `feature-blog-4`
+    300/400px with `bg-black/50 → 70` hover overlay + 90×90 play), each with
+    a `-left-10` share rail (Share + Facebook/Twitter/Google inline-SVG
+    `BrandIcon`), uppercase orange category pair joined by " | ", centered
+    28px italic Lora title, meta row (Calendar date · User "By Stephy" ·
+    MessageCircle "5 Comments"), entry-1 body with a 110px Georgia drop cap +
+    italic blockquote + ordered + unordered lists, italic "Continue Reading"
+    → square pagination `«` 1 2 3 4 `»` (40px `rounded-[2px]`,
+    `border-line-page`, active `bg-brand-500` + `shadow-[0_2px_10px_-5px_black]`,
+    clamped disabled arrows) beside the widget sidebar (`#fafafa` search box
+    with an orange square submit button, About Me with a 50×2px orange
+    underline, `feature-about` 350px photo + 4 BrandIcons, 4 DISTINCT Recent
+    Post cards `feature-recent-1…4` (120×100 thumb, 19px italic Lora title),
+    Categories 4 dashed-divider rows, Video Post `feature-video` 250px +
+    play, 19-tag cloud shared with the footer via `src/components/tag-cloud.ts`,
+    Gallery `feature-gal-1…8` 170px tiles with a hover overlay + Search icon,
+    Blockquote, Paragraph, Subscribe form → invalid `role="alert"` "Please
+    enter a valid email address." + `aria-invalid`, valid `role="status"`
+    "Thanks for subscribing!") → Instagram strip `feature-insta-1…8`
+    (2/4/8 columns × 200px, hover overlay) → `#F6F6F6` footer (Navigational
+    7 links, Recent Post 4 date+title entries, Tags 19, "Copyright © {year}
+    All rights reserved | Made with ♥ by Component Dock" →
+    `https://www.componentdock.com/`) → BackToTop appearing past 400px;
+    `@theme` (brand-400/500/600 `#f75b26` / `#f6490d` / `#dd3f08`, gold-400
+    `#f7af1d`, ink-body `#333333`, ink-heading `#4d4d4d`, ink-soft
+    `rgba(0,0,0,0.7)`, meta-500 `#808080`, card-100 `#fafafa`, footer-100
+    `#f6f6f6`, line-300/dash/page `#e6e6e6`/`#d9d9d9`/`#b3b3b3`,
+    `--font-display/serif/sans/numeral`, `@custom-variant dark`) + Grand
+    Hotel / Lora / Open Sans / Fira Sans via layout `<link>` (the twin's
+    exact Google Fonts URL), title via `metadata` ("Feature — Editorial
+    Blog"); `'use client'` on exactly 6 (Navbar — dark + dropdown state,
+    HeroSlider — slide index, BlogList — gallery carousel index, Pagination —
+    active page, Sidebar — subscribe form, BackToTop — scroll listener), 5
+    server modules (InstagramStrip, Footer, BrandIcon, page, layout); 32
+    distinct picsum seeds in source, 30 in the static export
+    (`feature-blog-1` belongs to the gallery entry's data and
+    `feature-blog-1b` renders only after the carousel click); React
+    reference `/root/free-react-templates/apps/feature`, spec at
+    `openspec/specs/template-feature/spec.md` (11 requirements / 29 scenarios
+    / 19-item checklist, all checked); the single `Article` row (Blog line
+  245. flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 194):** see below
+- **Last gates (iteration 195):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Article -> `feature`) and implement it spec-first,
+  (Avision -> `dispatch`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 195 — `feature` (2026-12-25), all run for real:
+
+- Claim commit `feaf712` (the single `Article` TEMPLATES.md row — Blog line
+  245 — flipped `[~]` early, flipped `[x]` at bookkeeping — the React
+  pipeline maps it to `feature`) — spec first:
+  `openspec/specs/template-feature/spec.md` — **11 requirements / 29
+  `#### Scenario:` blocks / 19-item checklist, all checked** (Navbar incl.
+  logo + menu + Blog dropdown + mobile nav + dark-mode toggle; Hero slider
+  incl. slide layout + sequential badge numbers + controls; Blog entries
+  incl. entry card + media variants + share rail + article body; Pagination
+  incl. square pages + clamped arrows; Sidebar incl. search + About Me +
+  Recent Post + Categories + Video Post + Tags + Gallery + Blockquote /
+  Paragraph + Subscribe states; Instagram strip incl. tiles; Footer incl.
+  columns + copyright; Back-to-top incl. threshold + listener cleanup; Page
+  composition incl. section order + title via `metadata`; Component Dock
+  attribution; clean provenance) plus a 10-item "Next.js port deltas"
+  section; `npx openspec validate --specs` **195 passed, 0 failed** (spec
+  commit `f051ec1`).
+- Feature commit `d97cbd7` (app + `package-lock.json`): section-for-section
+  from React twin `apps/feature` — white navbar (Grand Hotel 40px "Feature"
+  - orange "." wordmark → `#home`, uppercase menu with Home active orange +
+    underline + `aria-current`, Blog hover/focus dropdown of 4 real-estate
+    links with `aria-expanded` and outside-blur close, Moon/Sun toggle
+    flipping `.dark` on `<html>` with unmount cleanup, menu hidden below `lg`
+    — no hamburger, matching the source) → 650px 4-slide hero
+    (`feature-hero-1…4`, `bg-black/10`, orange 60×60 Fira Sans badge 1–4,
+    Lora 28px title `pl-20`, gold Sparkle + orange uppercase date, round
+    prev/next + numbered dots with `aria-current`, inactive slides
+    `aria-hidden`, wrap-around) → `main` `lg:grid-cols-[2fr_1fr]`: 4
+    `#fafafa` blog entries separated by `border-line-300` (entry 1 a
+    2-image carousel `feature-blog-1a/1b` with prev/next, entries 2–3 single
+    400px covers, entry 4 a video placeholder 300/400px with
+    `bg-black/50 → 70` hover overlay + 90×90 play) each with a `-left-10`
+    share rail (Share + Facebook/Twitter/Google inline-SVG `BrandIcon`),
+    uppercase orange category pair " | ", centered 28px italic Lora title,
+    meta row (Calendar · "By Stephy" · "5 Comments"), entry-1 drop cap +
+    italic blockquote + ordered + bulleted lists, italic "Continue Reading"
+    → square pagination `«` 1 2 3 4 `»` (active `bg-brand-500` + shadow,
+    clamped disabled arrows) beside the widget sidebar (`#fafafa` search box
+    with an orange square button, About Me with a 50×2px orange underline +
+    `feature-about` 350px photo + 4 brand icons, 4 DISTINCT Recent Post cards
+    `feature-recent-1…4`, Categories 4 dashed rows, Video Post 250px + play,
+    19-tag cloud, Gallery `feature-gal-1…8` 170px hover tiles, Blockquote,
+    Paragraph, Subscribe → `role="alert"` / `role="status"` + `aria-invalid`)
+    → Instagram strip `feature-insta-1…8` (2/4/8 × 200px) → `#F6F6F6`
+    footer (Navigational / Recent Post / Tags + "Copyright © {year} All
+    rights reserved | Made with ♥ by Component Dock" →
+    `https://www.componentdock.com/`) → BackToTop past 400px; `@theme`
+    (brand-400/500/600 `#f75b26`/`#f6490d`/`#dd3f08`, gold-400 `#f7af1d`,
+    ink-body/heading/soft, meta-500 `#808080`, card-100 `#fafafa`,
+    footer-100 `#f6f6f6`, line-300/dash/page, `--font-display/serif/sans/
+numeral`, `@custom-variant dark`) + Grand Hotel / Lora / Open Sans /
+    Fira Sans via layout `<link>` (the twin's exact Google Fonts URL), title
+    via `metadata` ("Feature — Editorial Blog"); `'use client'` on exactly 6
+    (Navbar, HeroSlider, BlogList, Pagination, Sidebar, BackToTop), 5 server
+    modules (InstagramStrip, Footer, BrandIcon, page, layout); 32 distinct
+    picsum seeds in source, 30 in the static export.
+- Documented deltas (10): `index.html`/`main.tsx`/`App.tsx` →
+  `layout.tsx`/`page.tsx` (the twin's `document.title` effect →
+  `metadata.title` + `metadata.description` verbatim from its
+  `index.html`); the twin's exact Google Fonts URL via `<link>` tags
+  (`next/font` not used — its loader does not run under vitest); all
+  navigation is same-page `#` anchors so no `next/navigation`/`next/link`
+  (plain `<a>`); `'use client'` on exactly 6 files, `page`/`layout`
+  server; `src/index.css` → `src/app/globals.css` with the Tailwind v4
+  `@source` lines, `@theme` + `@custom-variant dark` + both `@layer base`
+  rules ported unchanged; `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in Navbar, HeroSlider, Pagination);
+  `tags` extracted from the client `Sidebar` into the plain module
+  `src/components/tag-cloud.ts` (a server component cannot read data
+  exports out of a `'use client'` module — same array, same order); no
+  `localStorage`, `src/test/setup.ts` = jest-dom only; `App.test.tsx` →
+  `page.test.tsx` (composition + attribution) + `layout.test.tsx` (title
+  asserted against `metadata` + the fonts `<link>`) with the nine
+  component tests ported 1:1 — one assertion rewritten: the twin's
+  `queryByText(/colorlib/i)` absence check (a source-site string banned
+  inside `apps/*`, tests and comments included) became a check that the
+  copyright bar contains exactly one anchor, the Component Dock credit;
+  static-export validity (plain `<img>`, `images.unoptimized`, no
+  server-only APIs).
+- Per-app `bash scripts/verify-app.sh feature` → `==> OK: feature passed
+the per-app gate` (green run 1, zero fixes): tsc 0 · eslint 0 · vitest
+  **11 files, 42/42**, coverage **100%** (121/121 stmts, 33/33 branches,
+  66/66 funcs, 118/118 lines, "No files with missing coverage", 12 files
+  fully covered) · `next build` → `apps/feature/out/index.html`,
+  `<title>Feature — Editorial Blog</title>`, Grand Hotel + Lora + Open Sans
+  - Fira Sans stylesheet in the export, `componentdock.com` present, 30
+    unique picsum seeds in the export (32 in source — `feature-blog-1` is the
+    gallery entry's data seed and `feature-blog-1b` renders only after the
+    carousel click), provenance greps `colorlib` (case-insensitive) and
+    `Article` (case-sensitive) over `apps/feature` src + configs + `out/` → 0
+    and no bad filenames, `'use client'` on exactly 6 files. Prettier clean on
+    the app + spec.
+- Full repo `npm run gate` → **GATE_EXIT=0**: tsc 0 · eslint 0 · vitest
+  **2203 files, 5490/5490**, coverage **100%** (13111/13111 stmts,
+  3996/3996 branches, 7061/7061 funcs, 12392/12392 lines, "No files with
+  missing coverage", 2342 files fully covered) · build **195 × Compiled
+  successfully**, `apps/*/out/index.html` → **195**, 0 error lines ·
+  `npx openspec validate --specs` **195 passed, 0 failed** · prettier clean
+  on README + PIPELINE + spec + app (`TEMPLATES.md` is in `.prettierignore`).
+- Bookkeeping: README **199 / 2928 (485 checked lines, 152 multi-category
+  clauses)** — verified programmatically, **23/23 ALL PASS**: header counts ==
+  actual (199 unique fully-checked names, 485 `[x]` rows, 2928 rows, 0
+  `[~]`, no partially-claimed names), clause set + order + wording == the
+  computed checked-multi-category set (`Article` is a single-category Blog
+  row, so the 152-clause block is unchanged), apps parenthetical (195 names)
+  == the 195 `apps/` dirs exactly and ends `feature`, ported bullet ends
+  `apps/feature` (iteration 195), spec checklist 19/19 (11 requirements /
+  29 scenarios), no `colorlib` anywhere in `apps/feature`, `out/index.html`
+  present; PIPELINE → iteration 195 + this gate record + backlog refreshed.
+- Commits pushed: `feaf712` claim · `f051ec1` spec · `d97cbd7` feat: port
+  Article (feature) · bookkeeping + this gate record — HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/feature` ← ColorLib "Article" ← React ref
+  `/root/free-react-templates/apps/feature`
+- PIPELINE top-3 backlog: 1) Avision → `dispatch`, 2) Axole → `inkwell`, 3) Balita → `gazette`
 
 Iteration 194 — `memoir` (2026-12-24), all run for real:
 
