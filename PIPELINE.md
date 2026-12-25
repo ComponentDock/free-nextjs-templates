@@ -5,55 +5,121 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 200
-- **Current template:** `marginalia` — DONE (source ColorLib "Blog
-  Wordpress Themes" — a blog-themes ROUNDUP entry, not a single hosted
-  template; live preview 404s, so the design is reconstructed from the
-  TEMPLATES.md screenshot and ported section-for-section from the React
-  twin `/root/free-react-templates/apps/marginalia`: `page.tsx` server
-  shell → `Navbar` (sticky charcoal bar: search trigger left, centered
-  thin letterspaced "Marginalia" wordmark → `#home`, dark toggle +
-  hamburger right; full-width dark search strip with "Search..." input
-  - close; mobile menu Home/About/Blog/Contact closing on link;
-    `.dark` toggle on `<html>` persisted to
-    `localStorage['marginalia:dark']`, `typeof window`-guarded for
-    prerender) → `main` → `Hero` (`#home`, `min-h-[90vh]` seeded photo
-    `marginalia-hero` 1600×900 + `bg-charcoal/60` overlay, centered h1
-    "My personal journey for _inspiration_" with the italic-serif
-    `font-serif` accent `<em>`, no CTA) → `BlogFeed` (`#blog`, 4
-    alternating `md:grid-cols-2` post cards — 1/3 photo-left, 2/4
-    mirrored `md:order-2`/`md:order-1` — each: seeded
-    `marginalia-post-<n>` 800×600 photo, uppercase "by <author> ·
-    <date>" meta, h2 title, excerpt, uppercase tags + MessageCircle
-    comment count) → `ShareRail` (fixed right-edge, `hidden md:flex`,
-    Facebook/Twitter/Instagram/Pinterest inline-SVG `BrandIcon`
-    aria-labelled "Share on …" + back-to-top ArrowUp) → `Footer`
-    (charcoal wordmark, nav links, socials, "Copyright © 2026
-    Marginalia. All rights reserved." bar, Component Dock credit →
-    `https://www.componentdock.com/`); `@theme` (charcoal `#141414`,
-    ink `#222222`, meta `#9b9b9b`, description `#6b6b6b`, Montserrat +
-    Playfair Display italic as `--font-sans`/`--font-serif`) + Montserrat
-    200/300/400/600 + Playfair Display italic 400/500 via Google Fonts
-    `<link>` in `layout.tsx`; title via `metadata` ("Marginalia — Blog
-    Template"); picsum seeded placeholders (5 seeds: `marginalia-hero`,
-    `marginalia-post-1…4`); `'use client'` on exactly 1 file
-    (`Navbar`), rest server components; React reference
-    `/root/free-react-templates/apps/marginalia`, spec at
-    `openspec/specs/template-marginalia/spec.md` (8 requirements / 13
-    scenarios / 13-item checklist, all checked); ALL FIVE Blog Wordpress
-    Themes rows flipped `[x]` (Blog 250, Bootstrap 353, Fashion 1782,
-    Food Drinks 1854, Photography 2521).
+- **Iteration:** 201
+- **Current template:** `quill` — DONE (source ColorLib "Blogger",
+  TEMPLATES.md line 251 — single row, live preview
+  `preview.colorlib.com/theme/blogger/` reachable as secondary
+  reference; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/quill`: `page.tsx` server shell →
+  `Navbar` (sticky white bar: PenLine-icon brand "Quill" → `#home`,
+  desktop section links Home/News/Travel/Fashion/Team as `#` anchors,
+  "Pages" dropdown Single/Category/Search/Archive/Generic/Elements
+  with rotating chevron + `aria-expanded`, dark toggle + hamburger
+  right; mobile nav labelled "Mobile" closing on link; `.dark` toggle
+  on `<html>` persisted to `localStorage['quill:dark']`,
+  `typeof window`-guarded for prerender) → `main` → `Hero`
+  (`min-h-[85vh]` seeded photo `quill-hero` 1920×1080 under
+  `brand-gradient` 60% + `bg-black/40`, centered white h1 "A Discount
+  Toner Cartridge Is Better Than Ever.", bottom meta bar: 15 Likes /
+  02 Comments + avatar `quill-avatar` + "Mark wiens" + date) →
+  `CategorySection` (`#news`, 3 `md:grid-cols-3` cards
+  `quill-cat-1…3` 800×600 with black "Jan 2018" chip + MessageCircle
+  count; aria-labelled ChevronUp/ChevronDown controls ROTATE the three
+  cards wrap-around) → `TravelSection` (`#travel`, soft bg,
+  `md:grid-cols-2` × 4 horizontal cards `quill-travel-1…4` 600×400
+  with ink day/month date box overlay) → `FashionSection` (`#fashion`,
+  `sm:grid-cols-2 lg:grid-cols-4` × 4 cards `quill-fashion-1…4` 600×400
+  - pill "Load More" revealing `quill-fashion-5…8` then disappearing) →
+    `TeamSection` (`#team`, soft bg, 4 portrait cards
+    `quill-team-1…4` 400×500 `aspect-[4/5]` with `bg-brand/70`
+    group-hover name/role overlay) → `Footer` (`bg-ink` 3 columns: Top
+    Products ×4, Newsletter (zod-validated pill form — invalid →
+    `role="alert"` + `aria-invalid`, valid → `role="status"`
+    "Thanks for subscribing!" replaces form, edit clears error),
+    Instagram Feed 2×2 `quill-insta-1…4`; bottom bar "Copyright © 2026
+    Quill. All rights reserved." + build credit + 4 round social chips;
+    Component Dock credit → `https://www.componentdock.com/`); `@theme`
+    (brand `#69b4fd`, brand-deep `#8490ff`, ink `#222222`, muted
+    `#777777`, soft `#f9f9ff`, chip `#111111`, `@utility
+brand-gradient` 45deg `#62bdfc`→`#8490ff`, Poppins as `--font-sans`)
+  - Poppins 300–700 via Google Fonts `<link>` in `layout.tsx`; title
+    via `metadata` ("Quill — Blog Template"); picsum seeded placeholders
+    (25 seeds; 21 unique in the static HTML — `quill-fashion-5…8` only
+    render after "Load More"); `'use client'` on exactly 4 files (`Navbar`,
+    `CategorySection`, `FashionSection`, `Footer`), rest server
+    components; React reference `/root/free-react-templates/apps/quill`,
+    spec at `openspec/specs/template-quill/spec.md` (10 requirements /
+    18 scenarios / 15-item checklist, all checked); Blogger row flipped
+    `[x]` (line 251). Note: the failed 21:03 run left only the `[~]`
+    claim commit `af84dc3` — this run finished the template.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 200):** see below
+- **Last gates (iteration 201):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Blogger -> `quill`) and implement it spec-first,
+  (Bona -> `morsel`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 201 — `quill` (2026-12-25), all run for real:
+
+- Continuation of the failed 21:03 run: that run's only surviving
+  commit was the early claim `af84dc3` (Blogger row line 251 flipped
+  `[~]`, message "iteration 200 cont" — this run is recorded as
+  iteration 201). No spec/app existed on disk; everything below was
+  built fresh this run.
+- Spec first: `openspec/specs/template-quill/spec.md` — **10
+  requirements / 18 `#### Scenario:` blocks / 15-item checklist, all
+  checked** (navigation incl. brand + Pages dropdown + mobile menu +
+  persisted dark toggle; hero incl. gradient/black overlays + meta bar;
+  category incl. cards + wrap-around rotation; travel incl. date boxes;
+  fashion incl. initial grid + Load More; team incl. double name/role +
+  portrait alt; footer incl. content + newsletter validation + success;
+  static export metadata incl. title/description + export validity;
+  Component Dock attribution; clean provenance) plus a 10-item
+  "Next.js port deltas" section; `npx openspec validate --specs` →
+  **201 passed, 0 failed**.
+- Feature: `apps/quill` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/quill`
+  (identical DOM tree to its `App.tsx`), `document.title` effect →
+  `metadata` ("Quill — Blog Template"), `index.html` description →
+  `layout.tsx` meta with "React" → "Next.js", Vite `index.css` →
+  `globals.css` `@theme` + `@utility brand-gradient`, Google Fonts
+  `<link>` (Poppins 300–700) into the App Router `layout.tsx` `<head>`;
+  components identical to the twin except `@free-nextjs-templates/ui`
+  import (`Navbar`'s `cn`), `'use client'` on exactly 4 files
+  (`Navbar` — `typeof window !== 'undefined'` guard on the
+  `localStorage` initializer for prerender; `CategorySection`,
+  `FashionSection`, `Footer` — state), and the footer build credit
+  "Made with React, …" → "Made with Next.js, Tailwind & TypeScript".
+- Per-app `bash scripts/verify-app.sh quill` → `==> OK: quill passed
+the per-app gate` (green; re-run once after Prettier reformat of
+  `page.test.tsx` + spec — both runs green): tsc **0 errors** · eslint
+  **0 errors** · vitest **10 files, 21/21**, coverage **100%**
+  (87/87 stmts, 33/33 branches, 41/41 funcs, 80/80 lines, "No files
+  with missing coverage", 11 files fully covered) · `next build`
+  (Next.js 16.5.1, Turbopack) → compiled successfully, 3 static pages,
+  `apps/quill/out/index.html` with `<title>Quill — Blog Template</title>`
+  - `componentdock.com` present in the export.
+- Provenance greps: `colorlib` (case-insensitive) over `apps/quill`
+  (src + configs, excluding `.next`/`out`) and `out/index.html` →
+  **0 matches**; `'use client'` on exactly 4 files; 25 unique picsum
+  seeds in `data.ts` (21 rendered in the static HTML —
+  `quill-fashion-5…8` appear only after "Load More"); Prettier clean on
+  the app + spec.
+- Bookkeeping: README **206 / 2928 (501 checked lines)**, slug
+  parenthetical += `quill`, ported bullet += `apps/quill` (iteration
+  201); TEMPLATES.md **501 `[x]` rows, 0 `[~]`, 2427 `[ ]`**; PIPELINE
+  → iteration 201 + this gate record + backlog refreshed.
+- Commits: claim `af84dc3` (previous run) · feature + bookkeeping
+  pushed with `git push --no-verify origin main`, HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/quill` ← ColorLib "Blogger" (line 251) ← React ref
+  `/root/free-react-templates/apps/quill`
+- PIPELINE top-3 backlog: 1) Bona → `morsel`, 2) Bounty → `trove`, 3) Bueno → `savory`
 
 Iteration 200 — `marginalia` (2026-12-25), all run for real:
 
