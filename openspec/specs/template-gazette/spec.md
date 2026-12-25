@@ -63,9 +63,9 @@ the primary reference — this port follows it section-for-section.
        (`max-width: 50%`, z-2) with `div.post-meta` (white, uppercase,
        `letter-spacing: .1em`, 13px): `span.category` chip
        (`background: #007bff`, 12px, uppercase, radius 4px, `padding: 2px 8px`)
-       + date "March 15, 2018" + comment count icon; `h3` white headline;
-       `p` white excerpt. Slider dots (`owl-dots` absolute bottom 100px): 10px
-       circles, `border: 2px solid rgba(255,255,255,.5)`, active white.
+       - date "March 15, 2018" + comment count icon; `h3` white headline;
+         `p` white excerpt. Slider dots (`owl-dots` absolute bottom 100px): 10px
+         circles, `border: 2px solid rgba(255,255,255,.5)`, active white.
      - Below the carousel, `div.row` of 3 `a.a-block.height-md` (400px) cards
        in `col-md-6.col-lg-4` (text = post-meta + h3 only, no excerpt).
   3. Blog section (`section.site-section.py-sm` — no vertical padding):
@@ -90,13 +90,13 @@ the primary reference — this port follows it section-for-section.
           `padding: 15px`, icon right) placeholder "Type a keyword and hit
           enter".
        2. `div.bio.text-center` (`background: #fff`, `border: 1px solid
-          #e6e6e6`, `padding: 15px`): circular avatar (100px, radius 50%,
+#e6e6e6`, `padding: 15px`): circular avatar (100px, radius 50%,
           `margin-top: -4em` overlapping the box top), `h2` name "Meagan
           Smith" (20px), blurb paragraph, `a.btn.btn-primary.btn-sm` "Read my
           bio" (blue, radius 0, `padding: 8px 20px`, 14px, hover `#3395ff`),
           social icon row (black icons).
        3. `h3.heading` "Popular Posts" (18px, `border-bottom: 1px solid
-          #e6e6e6`, `padding-bottom: 20px`) + `ul.post-entry-sidebar` — 3
+#e6e6e6`, `padding-bottom: 20px`) + `ul.post-entry-sidebar` — 3
           items: 90px thumb + text `h4` (18px) + meta (14px, `#b3b3b3`).
        4. `h3.heading` "Categories" + `ul.categories` — items with dotted
           bottom border (`1px dotted #dee2e6`), count span right (`#ccc`),
@@ -400,32 +400,32 @@ Documented differences from the React twin `/root/free-react-templates/apps/gaze
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh gazette` passes (typecheck + lint + vitest
+- [x] `bash scripts/verify-app.sh gazette` passes (typecheck + lint + vitest
       100% coverage + static-export build)
-- [ ] Section order matches the original 1:1 (top bar → logo → navbar → hero
+- [x] Section order matches the original 1:1 (top bar → logo → navbar → hero
       slider → photo card grid → blog card grid + pagination → More Blog Posts
       → sidebar → footer → copyright bar)
-- [ ] Tokens wired through `@theme`: brand blue `#007bff` (+ hover
+- [x] Tokens wired through `@theme`: brand blue `#007bff` (+ hover
       `#3395ff`), ink `#000`, body gray `#6c757d`, meta gray `#b3b3b3`,
       surfaces `#fff` / `#000` / `#f7f7f7` / `#f2f2f2`, borders `#e6e6e6` /
       `#efefef`
-- [ ] Josefin Sans (300/400/700) loaded via Google Fonts `<link>` in
+- [x] Josefin Sans (300/400/700) loaded via Google Fonts `<link>` in
       `layout.tsx`
-- [ ] Category chips blue uppercase 12px radius 4px; buttons sharp (radius 0)
+- [x] Category chips blue uppercase 12px radius 4px; buttons sharp (radius 0)
       with 2px border; pagination/dots circular
-- [ ] Placeholder images use `https://picsum.photos/seed/gazette-<n>/<w>/<h>`;
+- [x] Placeholder images use `https://picsum.photos/seed/gazette-<n>/<w>/<h>`;
       no assets copied from the original
-- [ ] Hero slides 500px tall with black overlay (30% → 40% hover), text
+- [x] Hero slides 500px tall with black overlay (30% → 40% hover), text
       confined to ~50% width; card grid 400px tall, 3-up
-- [ ] Nav dropdowns (Travel, Categories) with blue hover items; mobile burger
+- [x] Nav dropdowns (Travel, Categories) with blue hover items; mobile burger
       toggle with aria-expanded; dark-mode toggle flips `.dark` on `<html>`
-- [ ] Sidebar: search input, bio card (overlapping circular avatar), Popular
+- [x] Sidebar: search input, bio card (overlapping circular avatar), Popular
       Posts thumbs, Categories counts, Tags pills — all present
-- [ ] Footer black with 4 content columns + copyright bar; links fade to 50%
+- [x] Footer black with 4 content columns + copyright bar; links fade to 50%
       opacity on hover
-- [ ] `'use client'` on exactly 4 files (TopBar, Navbar, Hero, Sidebar)
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] README status counts regenerated after the run
+- [x] `'use client'` on exactly 4 files (TopBar, Navbar, Hero, Sidebar)
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] README status counts regenerated after the run
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
 - [x] No references to ColorLib (name, domain or URL) in any app file or

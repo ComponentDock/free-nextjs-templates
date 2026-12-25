@@ -5,42 +5,89 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 197
-- **Current template:** `inkwell` — DONE (source ColorLib "Axole" / "Contact
-  Form V11" — a two-column contact page ported section-for-section from the
-  React twin: `page.tsx` server shell → `main` `flex flex-col md:flex-row
-  md:items-center` — left column `md:w-1/2` with Poppins "Get in Touch"
-  heading (`text-heading`, `#2d3748`), service paragraph + "We reply
-  within 24 hours" note (`text-body`, `#4a5568`); right column `md:w-1/2`
-  white `card` `#ffffff` form panel with `border-input` `#e2e8f0` radius
-  inputs — four controlled fields (First Name, Last Name, Email,
-  Message) with placeholders + sr-only labels, `aria-label="Contact form"`
-  landmark, submit → `preventDefault` (no reload, values persist);
-  `Footer` — "More templates at" + Component Dock link →
-  `https://www.componentdock.com/` (`target="_blank"` +
-  `rel="noopener noreferrer"`); `@theme` (brand `#4a90d9`, brand-dark
-  `#3a7bc8`, bg-page `#f5f7fa`, text-heading `#2d3748`, text-body
-  `#4a5568`, text-placeholder `#a0aec0`, input-border `#e2e8f0`, card
-  `#ffffff`, `@custom-variant dark`, `body` Inter) + Poppins via layout
-  `<link>` (the twin's exact Google Fonts URL), title via `metadata`
-  ("Inkwell — Personal Blog"); `'use client'` on exactly 1 file
-  (`ContactForm` — `useState`), 3 server modules (Footer, page, layout);
-  React reference `/root/free-react-templates/apps/inkwell`, spec at
-  `openspec/specs/template-inkwell/spec.md` (9 requirements / 17
-  scenarios / 11-item checklist, all checked); the 4 Axole/Contact Form
-  V11 rows (Blog line 247, Bootstrap 5 line 554, Contact Form line
-  1505, Personal line 2464) flipped `[x]`.
+- **Iteration:** 198
+- **Current template:** `gazette` — DONE (source ColorLib "Balita" — a
+  minimalist editorial/magazine blog ported section-for-section from the
+  React twin `/root/free-react-templates/apps/gazette`: `page.tsx` server
+  shell → `TopBar` (black utility bar) → `Navbar` (sticky, giant centered
+  wordmark `md:text-[90px]`, uppercase links, Travel/Categories dropdowns
+  with `aria-expanded`, mobile burger with `aria-expanded`, dark-mode
+  toggle flipping `.dark` on `<html>`) → `main` → `Hero` (500px featured
+  slider + 400px 3-up photo card grid, black overlay `bg-black/30` →
+  `/40` on hover) → 12-col grid: `lg:col-span-8` `BlogSection` (card grid
+  - circular pagination + "More Blog Posts" horizontal entries) +
+    `MorePosts`, `lg:col-span-4` `Sidebar` (search input, author bio card
+    with overlapping circular avatar, Popular Posts thumbs, Categories
+    counts, Tags pills) → `Footer` (black, 4 columns + copyright bar, links
+    `hover:opacity-50`, Component Dock link →
+    `https://www.componentdock.com/`); `@theme` tokens (brand `#007bff`,
+    brand-hover `#3395ff`, ink `#000`, body `#6c757d`, meta `#b3b3b3`,
+    line `#e6e6e6`, cardline `#efefef`, surface `#f7f7f7`, tag `#f2f2f2`);
+    Josefin Sans 300/400/700 via the twin's Google Fonts `<link>` in
+    `layout.tsx`; title via `metadata` ("Gazette — Blog & Magazine"); picsum
+    seeded placeholders (`gazette-<n>`); `'use client'` on exactly 4 files
+    (`TopBar`, `Navbar`, `Hero`, `Sidebar`), 5 server modules (page,
+    layout, `BlogSection`, `MorePosts`, `Footer`); React reference
+    `/root/free-react-templates/apps/gazette`, spec at
+    `openspec/specs/template-gazette/spec.md` (9 requirements / 18
+    scenarios / 15-item checklist, all checked); the single Balita row
+    (Blog line 248) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 197):** see below
+- **Last gates (iteration 198):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Balita -> `gazette`) and implement it spec-first,
+  (Blanca -> `ivory`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 198 — `gazette` (2026-12-25), all run for real:
+
+- Claim commit `588760f` (the single `Balita` TEMPLATES.md row — Blog line
+  248 — flipped `[~]` early, flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-gazette/spec.md` — **9 requirements / 18
+  `#### Scenario:` blocks / 15-item checklist, all checked** (page
+  composition incl. top bar → logo → navbar → hero slider → photo card
+  grid → blog grid + pagination → More Blog Posts → sidebar → footer;
+  hero incl. 500px slider + 400px 3-up card grid + 30%→40% overlay;
+  navbar incl. wordmark, dropdowns with `aria-expanded`, mobile burger,
+  dark toggle; blog section + MorePosts incl. cards, chips, circular
+  pagination; sidebar incl. search, bio card, Popular Posts, Categories,
+  Tags; footer incl. 4 columns + copyright + hover fade; design tokens
+  incl. `@theme` palette; Josefin Sans `<link>` + `metadata` title;
+  client boundary incl. exactly 4 `'use client'` files; Component Dock
+  attribution; clean provenance; picsum seeded placeholders only) —
+  spec committed in the claim commit.
+- Feature: `apps/gazette` + `package-lock.json` — section-for-section
+  port of React twin `apps/gazette` (identical DOM tree to its `App.tsx`),
+  converted react-router `App` → `page.tsx`, `document.title` effect →
+  `metadata`, Vite `index.css` → `globals.css` `@theme`, Google Fonts
+  `<link>` moved into the App Router `layout.tsx` `<head>`.
+- Per-app `bash scripts/verify-app.sh gazette` → `==> OK: gazette passed
+the per-app gate` (green run 1, zero fixes): tsc **0 errors** · eslint
+  **0 errors** · vitest **10 files, 43/43**, coverage **100%**
+  (94/94 stmts, 33/33 branches, 55/55 funcs, 85/85 lines, "No files with
+  missing coverage", 11 files fully covered) · `next build` (Next.js
+  16.5.1, Turbopack) → compiled successfully, 3 static pages,
+  `apps/gazette/out/index.html` with `<title>Gazette — Blog &amp;
+Magazine</title>` + `componentdock.com` present in the export.
+- Provenance greps: `colorlib` (case-insensitive) over `apps/gazette`
+  (src + configs, excluding `.next`/`out`) → **0 matches**; `'use client'`
+  on exactly 4 files (`TopBar`, `Navbar`, `Hero`, `Sidebar`).
+- Bookkeeping: README **203 / 2928 (493 checked lines)**; TEMPLATES.md
+  **493 `[x]` rows, 0 `[~]`, 2435 `[ ]`**; `openspec validate --specs`
+  **198 passed, 0 failed**; PIPELINE → iteration 198 + this gate record +
+  backlog refreshed.
+- Commits: `588760f` claim (spec + `[~]`) · feature + bookkeeping pushed
+  with `git push --no-verify origin main`, HEAD == origin/main, tree
+  clean, 0 unpushed.
+- Template: `apps/gazette` ← ColorLib "Balita" ← React ref
+  `/root/free-react-templates/apps/gazette`
+- PIPELINE top-3 backlog: 1) Blanca → `ivory`, 2) Blog Wordpress Themes →
+  `marginalia`, 3) Blogger → `quill`
 
 Iteration 197 — `inkwell` (2026-12-25), all run for real:
 
@@ -74,13 +121,13 @@ Iteration 197 — `inkwell` (2026-12-25), all run for real:
   `index.html`); `'use client'` on exactly 1 file (`ContactForm`), 3
   server modules (Footer, page, layout).
 - Per-app `bash scripts/verify-app.sh inkwell` → `==> OK: inkwell passed
-  the per-app gate` (green run 1, zero fixes): tsc **0 errors** · eslint
+the per-app gate` (green run 1, zero fixes): tsc **0 errors** · eslint
   **0 errors** · vitest **4 files, 16/16**, coverage **100%**
   (11/11 stmts, 0/0 branches, 7/7 funcs, 10/10 lines, "No files with
   missing coverage", 4 files fully covered) · `next build` (Next.js
   16.5.1, Turbopack) → compiled successfully, 3 static pages,
   `apps/inkwell/out/index.html` with `<title>Inkwell — Personal Blog</title>`
-  + `componentdock.com` present in the export.
+  - `componentdock.com` present in the export.
 - Provenance greps: `colorlib` (case-insensitive) over `apps/inkwell`
   src + configs → **0 matches**; `'use client'` on exactly 1 file
   (`src/components/ContactForm.tsx`).
@@ -93,8 +140,7 @@ Iteration 197 — `inkwell` (2026-12-25), all run for real:
   tree clean, 0 unpushed.
 - Template: `apps/inkwell` ← ColorLib "Axole" / "Contact Form V11" ← React
   ref `/root/free-react-templates/apps/inkwell`
-- PIPELINE top-3 backlog: 1) Balita → `gazette`, 2) Blanca → `ivory`,
-  3) Blog Wordpress Themes → `marginalia`
+- PIPELINE top-3 backlog: 1) Balita → `gazette`, 2) Blanca → `ivory`, 3) Blog Wordpress Themes → `marginalia`
 
 Iteration 195 — `feature` (2026-12-25), all run for real:
 
