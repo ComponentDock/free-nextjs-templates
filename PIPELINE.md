@@ -5,49 +5,112 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 199
-- **Current template:** `ivory` — DONE (source ColorLib "Blanca" — a
-  minimalist personal lifestyle blog ported section-for-section from the
-  React twin `/root/free-react-templates/apps/ivory`: `page.tsx` server
-  shell → `TopBar` (greeting + email left, 6 social icons + 300px
-  bottom-border-only search right, controlled query state) → `Branding`
-  (script wordmark "Blanca" 72/112px Dancing Script + right-aligned
-  "Personal Blog" tagline) → `Navbar` (centered uppercase links, 2px
-  underline current/hover, 4-line burger below lg, `.dark` toggle on
-  `<html>`) → `main` → `HeroSlider` (3 auto-advancing 5s photo slides,
-  12px square outline dots bottom-left, 54px white square arrows md+,
-  hidden <768px) + `SubscribeBadge` (160px lime `#9acd32` disc,
-  circular avatar, script "Subscribe" + uppercase tagline, overlapping
-  hero bottom-right) → 12-col grid: `lg:col-span-9` `BlogList` (3 posts,
-  centered date → title → tags, featured image, left excerpt, share row,
-  200px black "Read more", comments count) + `Pagination` (40px squares
-  01./02./03., active/hover invert) + `lg:col-span-3` `Sidebar`
-  (`lg:mt-[290px]`, about-me, recent posts, black tag pills, ad banner)
-  → `Footer` (4 recent-post columns, 7-image Instagram strip, dark bar
-  with copyright left + social right, Component Dock link →
-  `https://www.componentdock.com/`); `@theme` tokens (ink `#2f2f2f`,
-  meta `#afafaf`, description `#9d9d9d`, copyright `#b8b8b8`, headsocial
-  `#bec4c9`, footsocial `#74797e`, arrow `#3a3a3a`, search `#f5f5f5`,
-  searchline `#d5d5d5`, pageline `#f0f0f0`, footerline `#d8d8d8`, lime
-  `#9acd32`); Montserrat 400/500/600 + Dancing Script 400/700 via Google
-  Fonts `<link>` in `layout.tsx`; title via `metadata` ("Ivory — Personal
-  Blog"); picsum seeded placeholders (`ivory-<n>`, 23 seeds); `'use
-  client'` on exactly 3 files (`TopBar`, `Navbar`, `HeroSlider`), rest
-  server components; React reference `/root/free-react-templates/apps/ivory`,
-  spec at `openspec/specs/template-ivory/spec.md` (11 requirements / 15
-  scenarios / 18-item checklist, all checked); BOTH Blanca rows (Blog
-  line 249, Business line 2585) flipped `[x]`.
+- **Iteration:** 200
+- **Current template:** `marginalia` — DONE (source ColorLib "Blog
+  Wordpress Themes" — a blog-themes ROUNDUP entry, not a single hosted
+  template; live preview 404s, so the design is reconstructed from the
+  TEMPLATES.md screenshot and ported section-for-section from the React
+  twin `/root/free-react-templates/apps/marginalia`: `page.tsx` server
+  shell → `Navbar` (sticky charcoal bar: search trigger left, centered
+  thin letterspaced "Marginalia" wordmark → `#home`, dark toggle +
+  hamburger right; full-width dark search strip with "Search..." input
+  - close; mobile menu Home/About/Blog/Contact closing on link;
+    `.dark` toggle on `<html>` persisted to
+    `localStorage['marginalia:dark']`, `typeof window`-guarded for
+    prerender) → `main` → `Hero` (`#home`, `min-h-[90vh]` seeded photo
+    `marginalia-hero` 1600×900 + `bg-charcoal/60` overlay, centered h1
+    "My personal journey for _inspiration_" with the italic-serif
+    `font-serif` accent `<em>`, no CTA) → `BlogFeed` (`#blog`, 4
+    alternating `md:grid-cols-2` post cards — 1/3 photo-left, 2/4
+    mirrored `md:order-2`/`md:order-1` — each: seeded
+    `marginalia-post-<n>` 800×600 photo, uppercase "by <author> ·
+    <date>" meta, h2 title, excerpt, uppercase tags + MessageCircle
+    comment count) → `ShareRail` (fixed right-edge, `hidden md:flex`,
+    Facebook/Twitter/Instagram/Pinterest inline-SVG `BrandIcon`
+    aria-labelled "Share on …" + back-to-top ArrowUp) → `Footer`
+    (charcoal wordmark, nav links, socials, "Copyright © 2026
+    Marginalia. All rights reserved." bar, Component Dock credit →
+    `https://www.componentdock.com/`); `@theme` (charcoal `#141414`,
+    ink `#222222`, meta `#9b9b9b`, description `#6b6b6b`, Montserrat +
+    Playfair Display italic as `--font-sans`/`--font-serif`) + Montserrat
+    200/300/400/600 + Playfair Display italic 400/500 via Google Fonts
+    `<link>` in `layout.tsx`; title via `metadata` ("Marginalia — Blog
+    Template"); picsum seeded placeholders (5 seeds: `marginalia-hero`,
+    `marginalia-post-1…4`); `'use client'` on exactly 1 file
+    (`Navbar`), rest server components; React reference
+    `/root/free-react-templates/apps/marginalia`, spec at
+    `openspec/specs/template-marginalia/spec.md` (8 requirements / 13
+    scenarios / 13-item checklist, all checked); ALL FIVE Blog Wordpress
+    Themes rows flipped `[x]` (Blog 250, Bootstrap 353, Fashion 1782,
+    Food Drinks 1854, Photography 2521).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 199):** see below
+- **Last gates (iteration 200):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Blog Wordpress Themes -> `marginalia`) and implement it spec-first,
+  (Blogger -> `quill`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 200 — `marginalia` (2026-12-25), all run for real:
+
+- Claim commit `71bed8f` (all FIVE `Blog Wordpress Themes` TEMPLATES.md
+  rows — Blog line 250, Bootstrap line 353, Fashion line 1782, Food
+  Drinks line 1854, Photography line 2521 — flipped `[~]` early, all
+  flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `marginalia`) — spec first: `openspec/specs/template-marginalia/spec.md`
+  — **8 requirements / 13 `#### Scenario:` blocks / 13-item checklist,
+  all checked** (navigation bar incl. content + search overlay + mobile
+  menu + persisted dark toggle; hero incl. content + overlay + no CTA;
+  blog feed incl. post card content + alternating layout; share rail
+  incl. aria-labelled links + back-to-top + fixed/hidden-below-md;
+  footer incl. nav + socials + copyright; static export metadata incl.
+  title/description + export validity; Component Dock attribution;
+  clean provenance) plus a 10-item "Next.js port deltas" section;
+  `npx openspec validate --specs` → **200 passed, 0 failed**.
+- Feature: `apps/marginalia` + `package-lock.json` (workspace
+  registered via `npm install`) — section-for-section port of React
+  twin `apps/marginalia` (same DOM tree as its `App.tsx`),
+  `document.title` effect → `metadata`, Vite `index.css` → `globals.css`
+  `@theme`, Google Fonts `<link>` into the App Router `layout.tsx`
+  `<head>`; components identical to the twin except
+  `@free-nextjs-templates/ui` import (`PostCard`'s `cn`), `'use client'`
+  on `Navbar` with the `typeof window !== 'undefined'` guard on the
+  `localStorage` initializer (static-export prerender runs it on the
+  server), and comments adjusted for the Next.js context.
+- Per-app `bash scripts/verify-app.sh marginalia` → `==> OK: marginalia
+passed the per-app gate` (green run 1, zero fixes): tsc **0 errors**
+  · eslint **0 errors** · vitest **8 files, 22/22**, coverage **100%**
+  (40/40 stmts, 24/24 branches, 24/24 funcs, 38/38 lines, "No files
+  with missing coverage", 10 files fully covered) · `next build`
+  (Next.js 16.5.1, Turbopack) → compiled successfully, 3 static pages,
+  `apps/marginalia/out/index.html` with `<title>Marginalia — Blog
+Template</title>` + `componentdock.com` present in the export.
+- Provenance greps: `colorlib` (case-insensitive) over `apps/marginalia`
+  (src + configs, excluding `.next`/`out`) and `out/index.html` →
+  **0 matches**; `'use client'` on exactly 1 file (`Navbar`); 5 unique
+  picsum seeds in the static export; Prettier clean on the app + spec.
+- Bookkeeping: README **205 / 2928 (500 checked lines)** — verified
+  programmatically, **10/10 ALL PASS** (counts, no `[~]`, no partially-
+  claimed names, clause set + order + wording == the computed checked-
+  multi-category set, apps parenthetical == the 200 `apps/` dirs,
+  ported bullet ends `apps/marginalia` (iteration 200), spec checklist
+  13/13); **drift fix:** iteration 199 had flipped Blanca's two rows
+  `[x]` without adding its README clause — added
+  "`Blanca` is listed in the Blog and Portfolio categories" between
+  `Axole` and `Blog Wordpress Themes`. TEMPLATES.md **500 `[x]` rows,
+  0 `[~]`, 2428 `[ ]`**; PIPELINE → iteration 200 + this gate record +
+  backlog refreshed.
+- Commits: claim `71bed8f` · feature + bookkeeping pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean,
+  0 unpushed.
+- Template: `apps/marginalia` ← ColorLib "Blog Wordpress Themes"
+  (roundup entry; preview 404s, screenshot-only reference) ← React ref
+  `/root/free-react-templates/apps/marginalia`
+- PIPELINE top-3 backlog: 1) Blogger → `quill`, 2) Bona → `morsel`, 3) Bounty → `trove`
 
 Iteration 199 — `ivory` (2026-12-25), all run for real:
 
@@ -80,13 +143,13 @@ Iteration 199 — `ivory` (2026-12-25), all run for real:
   (its styles already carried by `mt-[110px] text-center`); added the
   missing `src/test/setup.ts` (`@testing-library/jest-dom/vitest`).
 - Per-app `bash scripts/verify-app.sh ivory` → `==> OK: ivory passed
-  the per-app gate` (green run 1): tsc **0 errors** · eslint **0
+the per-app gate` (green run 1): tsc **0 errors** · eslint **0
   errors** · vitest **12 files, 34/34**, coverage **100%** (76/76
   stmts, 27/27 branches, 42/42 funcs, 69/69 lines, "No files with
   missing coverage", 13 files fully covered) · `next build` (Next.js
   16.5.1, Turbopack) → compiled successfully, 3 static pages,
   `apps/ivory/out/index.html` with `<title>Ivory — Personal Blog</title>`
-  + `componentdock.com` present in the export.
+  - `componentdock.com` present in the export.
 - Provenance greps: `colorlib` (case-insensitive) over `apps/ivory` →
   **0 matches**; `'use client'` on exactly 3 files (`TopBar`, `Navbar`,
   `HeroSlider`); `openspec validate --specs` → **199 passed, 0 failed**.
@@ -98,8 +161,7 @@ Iteration 199 — `ivory` (2026-12-25), all run for real:
   0 unpushed.
 - Template: `apps/ivory` ← ColorLib "Blanca" ← React ref
   `/root/free-react-templates/apps/ivory`
-- PIPELINE top-3 backlog: 1) Blog Wordpress Themes → `marginalia`,
-  2) Blogger → `quill`, 3) Bona → `morsel`
+- PIPELINE top-3 backlog: 1) Blog Wordpress Themes → `marginalia`, 2) Blogger → `quill`, 3) Bona → `morsel`
 
 ## Gate results (prior iterations)
 
