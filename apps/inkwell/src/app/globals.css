@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Brand tokens taken from the React twin's src/index.css verbatim. */
+  --color-brand: #4a90d9;
+  --color-brand-dark: #3a7bc8;
+  --color-bg-page: #f5f7fa;
+  --color-text-heading: #2d3748;
+  --color-text-body: #4a5568;
+  --color-text-placeholder: #a0aec0;
+  --color-input-border: #e2e8f0;
+  --color-card: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    /* Verbatim from the twin: Inter is set but never loaded, so the
+       browser falls back to the generic sans-serif stack. */
+    font-family: 'Inter', sans-serif;
+  }
+}

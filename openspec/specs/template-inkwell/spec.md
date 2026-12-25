@@ -202,30 +202,30 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh inkwell` passes (typecheck + lint + vitest
+- [x] `bash scripts/verify-app.sh inkwell` passes (typecheck + lint + vitest
       100% coverage + static-export build)
-- [ ] Two-column layout — side by side at ≥768px, stacked below (flex
+- [x] Two-column layout — side by side at ≥768px, stacked below (flex
       `md:flex-row md:items-center`, `w-full md:w-1/2` columns)
-- [ ] Intro text column — "Get in Touch" heading + service paragraph +
+- [x] Intro text column — "Get in Touch" heading + service paragraph +
       24-hour response note
-- [ ] Contact form with four controlled fields (First Name, Last Name,
+- [x] Contact form with four controlled fields (First Name, Last Name,
       Email, Message) with placeholders and sr-only labels
-- [ ] Form submission — preventDefault, no page reload; values persist
+- [x] Form submission — preventDefault, no page reload; values persist
       after submit
-- [ ] Accessible form — `aria-label="Contact form"` landmark + four
+- [x] Accessible form — `aria-label="Contact form"` landmark + four
       resolvable sr-only labels
-- [ ] Footer — "More templates at" + Component Dock link to
+- [x] Footer — "More templates at" + Component Dock link to
       https://www.componentdock.com/ (target `_blank`, `rel="noopener
       noreferrer"`)
-- [ ] Design tokens wired through `@theme`: brand `#4a90d9`, brand-dark
+- [x] Design tokens wired through `@theme`: brand `#4a90d9`, brand-dark
       `#3a7bc8`, bg-page `#f5f7fa`, text-heading `#2d3748`, text-body
       `#4a5568`, text-placeholder `#a0aec0`, input-border `#e2e8f0`,
       card `#ffffff`, `@custom-variant dark`, `body` font Inter
-- [ ] `metadata` title/description + twin's exact Poppins Google Fonts
+- [x] `metadata` title/description + twin's exact Poppins Google Fonts
       `<link>` in `layout.tsx`
-- [ ] `'use client'` on exactly 1 file (`ContactForm` — `useState`);
+- [x] `'use client'` on exactly 1 file (`ContactForm` — `useState`);
       `page`, `Footer`, `layout` are server components
-- [ ] No references to ColorLib (name, domain, URL, source template name) in
+- [x] No references to ColorLib (name, domain, URL, source template name) in
       any app file or filename — provenance stays in this spec,
       TEMPLATES.md and the commit text
 
