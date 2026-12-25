@@ -5,64 +5,126 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 201
-- **Current template:** `quill` — DONE (source ColorLib "Blogger",
-  TEMPLATES.md line 251 — single row, live preview
-  `preview.colorlib.com/theme/blogger/` reachable as secondary
-  reference; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/quill`: `page.tsx` server shell →
-  `Navbar` (sticky white bar: PenLine-icon brand "Quill" → `#home`,
-  desktop section links Home/News/Travel/Fashion/Team as `#` anchors,
-  "Pages" dropdown Single/Category/Search/Archive/Generic/Elements
-  with rotating chevron + `aria-expanded`, dark toggle + hamburger
-  right; mobile nav labelled "Mobile" closing on link; `.dark` toggle
-  on `<html>` persisted to `localStorage['quill:dark']`,
-  `typeof window`-guarded for prerender) → `main` → `Hero`
-  (`min-h-[85vh]` seeded photo `quill-hero` 1920×1080 under
-  `brand-gradient` 60% + `bg-black/40`, centered white h1 "A Discount
-  Toner Cartridge Is Better Than Ever.", bottom meta bar: 15 Likes /
-  02 Comments + avatar `quill-avatar` + "Mark wiens" + date) →
-  `CategorySection` (`#news`, 3 `md:grid-cols-3` cards
-  `quill-cat-1…3` 800×600 with black "Jan 2018" chip + MessageCircle
-  count; aria-labelled ChevronUp/ChevronDown controls ROTATE the three
-  cards wrap-around) → `TravelSection` (`#travel`, soft bg,
-  `md:grid-cols-2` × 4 horizontal cards `quill-travel-1…4` 600×400
-  with ink day/month date box overlay) → `FashionSection` (`#fashion`,
-  `sm:grid-cols-2 lg:grid-cols-4` × 4 cards `quill-fashion-1…4` 600×400
-  - pill "Load More" revealing `quill-fashion-5…8` then disappearing) →
-    `TeamSection` (`#team`, soft bg, 4 portrait cards
-    `quill-team-1…4` 400×500 `aspect-[4/5]` with `bg-brand/70`
-    group-hover name/role overlay) → `Footer` (`bg-ink` 3 columns: Top
-    Products ×4, Newsletter (zod-validated pill form — invalid →
-    `role="alert"` + `aria-invalid`, valid → `role="status"`
-    "Thanks for subscribing!" replaces form, edit clears error),
-    Instagram Feed 2×2 `quill-insta-1…4`; bottom bar "Copyright © 2026
-    Quill. All rights reserved." + build credit + 4 round social chips;
-    Component Dock credit → `https://www.componentdock.com/`); `@theme`
-    (brand `#69b4fd`, brand-deep `#8490ff`, ink `#222222`, muted
-    `#777777`, soft `#f9f9ff`, chip `#111111`, `@utility
-brand-gradient` 45deg `#62bdfc`→`#8490ff`, Poppins as `--font-sans`)
-  - Poppins 300–700 via Google Fonts `<link>` in `layout.tsx`; title
-    via `metadata` ("Quill — Blog Template"); picsum seeded placeholders
-    (25 seeds; 21 unique in the static HTML — `quill-fashion-5…8` only
-    render after "Load More"); `'use client'` on exactly 4 files (`Navbar`,
-    `CategorySection`, `FashionSection`, `Footer`), rest server
-    components; React reference `/root/free-react-templates/apps/quill`,
-    spec at `openspec/specs/template-quill/spec.md` (10 requirements /
-    18 scenarios / 15-item checklist, all checked); Blogger row flipped
-    `[x]` (line 251). Note: the failed 21:03 run left only the `[~]`
-    claim commit `af84dc3` — this run finished the template.
+- **Iteration:** 202
+- **Current template:** `morsel` — DONE (source ColorLib "Bona",
+  TEMPLATES.md line 252 (Blog) + line 1530 (Food Drinks) — BOTH rows
+  flipped `[x]`; live preview `preview.colorlib.com/theme/bona/`
+  secondary reference; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/morsel`: `page.tsx` server shell →
+  `Navbar` (sticky white bar `shadow-[0_2px_10px_rgba(0,0,0,0.3)]`:
+  text brand "Morsel" → `#home`, desktop nav `aria-label="Primary"`
+  Home/Categories/Features as uppercase `#` anchors `#home` /
+  `#categories` / `#features` with `border-r` dividers and
+  `hover:bg-gray-100 hover:text-brand`, rounded search input
+  (sr-only label "Search", placeholder "Type of search") + round
+  aria-labelled Search button; nav hidden below `md` — no hamburger,
+  as the twin) → `main` → `Slider` (`role="img"` "Decorative banner",
+  `h-[300px]` seeded `morsel-banner` 1920×300 CSS background, no
+  text) → `Blog` (`#blog` `bg-blog-bg`: four `lg:grid-cols-3` rows —
+  3 normal cards (640×400 image `max-h-[200px]`, `-mt-10` 70px
+  7px-white-border avatar, centered title → `#blog`, stats bar),
+  extra-big split card (`sm:grid-cols-2 lg:col-span-2`, image + info:
+  category tag, title, excerpt, author row, stats bar) beside the
+  extra-medium card, 2 more normal + extra-small card, extra-big +
+  extra-small; stats bar = divided 3-col `bg-blog-bg` strip Heart /
+  MessageCircle / Eye (57·6·138 etc.); centered "Load More" link
+  `bg-peri` → `#blog` with hover lift + big shadow) → `Footer`
+  (`bg-white` 3 columns: "Morsel" → `#home` + "Morsel @ 2026. All
+  rights reserved." + "Designed by Component Dock" →
+  `https://www.componentdock.com/` + 5 round `bg-brand` inline-SVG
+  aria-labelled socials (Facebook/Twitter/Instagram/Vimeo/Pinterest);
+  "Categories" nav 6 uppercase links Beauty/Health/Music/Sport/
+  Design/Travel; "Subscribe" zod form — invalid → `role="alert"`
+  "Please enter your email" / "Please enter a valid email", valid →
+  `role="status"` "Thanks! You are subscribed to the Morsel
+  newsletter." + input cleared, editing clears the error);
+  `@theme` (brand `#498bf9`, peri `#c3d8f5`, blog-bg `#edf3f3`,
+  input-bg `#f5f7f6`, ink `#444444`, `--font-sans` Roboto,
+  `--font-display` Maven Pro) + body base rule (bg `#edf3f3`, color
+  `#444444`, weight 300); Roboto 300–500 + Maven Pro 400–600 via
+  Google Fonts `<link>`; title via `metadata` ("Morsel"); picsum
+  seeds 16 in source and 16 in the static HTML (`morsel-banner`,
+  `morsel-normal-1…5`, `morsel-avatar-1…5`, `morsel-big-1/2`,
+  `morsel-medium-1`, `morsel-small-1/2`); `'use client'` on exactly
+  1 file (`Footer`), rest server; React reference
+  `/root/free-react-templates/apps/morsel`, spec at
+  `openspec/specs/template-morsel/spec.md` (7 requirements / 15
+  scenarios / 12-item checklist, all checked + 10 port deltas).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 201):** see below
+- **Last gates (iteration 202):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Bona -> `morsel`) and implement it spec-first,
+  (Bounty -> `trove`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 202 — `morsel` (2026-12-25), all run for real:
+
+- Claim commit `be85ee5` (both `Bona` TEMPLATES.md rows — Blog line 252,
+  Food Drinks line 1530 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `morsel`) — spec
+  first: `openspec/specs/template-morsel/spec.md` — **7 requirements /
+  15 `#### Scenario:` blocks / 12-item checklist, all checked**
+  (navigation incl. brand + Primary nav + search input + white-bar
+  styling; slider incl. 300px text-free banner; blog grid incl. normal
+  card + extra-big split + extra-medium/extra-small + Load More; footer
+  incl. brand column + categories + zod subscribe states (empty →
+  "Please enter your email", invalid → "Please enter a valid email",
+  valid → status + input cleared); page composition incl. landmarks +
+  title/description via `metadata` + static-export validity; Component
+  Dock attribution; clean provenance) plus a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **202 passed, 0
+  failed**.
+- Feature: `apps/morsel` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin
+  `apps/morsel` (identical DOM tree to its `App.tsx`): `document.title`
+  "Morsel" effect → `metadata` (title "Morsel", description from the
+  twin's `index.html` with "React" → "Next.js"), Vite `index.css` →
+  `globals.css` `@theme` (brand `#498bf9`, peri `#c3d8f5`, blog-bg
+  `#edf3f3`, input-bg `#f5f7f6`, ink `#444444`; Roboto `--font-sans`,
+  Maven Pro `--font-display`; body base rule) + Tailwind v4 `@source`
+  lines (no `@custom-variant dark` — the twin has no dark mode), Google
+  Fonts `<link>` (Roboto 300–500 + Maven Pro 400–600, the twin's exact
+  URL) into the App Router `layout.tsx` `<head>`; components byte-
+  identical to the twin except `'use client'` prepended to `Footer`
+  (subscribe form state) — `Navbar`, `Slider`, `Blog`, `BrandIcon`,
+  `page`, `layout` stay server components (the twin's Navbar/Slider
+  hold no state); no `packages/ui` import needed (the twin uses none);
+  `src/test/setup.ts` = jest-dom + the twin's in-memory `localStorage`
+  polyfill.
+- Per-app `bash scripts/verify-app.sh morsel` → `==> OK: morsel passed
+the per-app gate` (green run 1, zero fixes): tsc **0 errors** · eslint
+  **0 errors** · vitest **6 files, 15/15**, coverage **100%** (53/53
+  stmts, 9/9 branches, 22/22 funcs, 53/53 lines, "No files with missing
+  coverage", 8 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) → compiled successfully, 3 static pages,
+  `apps/morsel/out/index.html` has `<title>Morsel</title>` +
+  `componentdock.com` present in the export.
+- Provenance greps `colorlib|bona` (case-insensitive) over `apps/morsel`
+  (src + configs, excluding `.next`/`out`) → **0 matches**; `'use
+client'` on exactly 1 file (`Footer`); 16 unique picsum seeds in
+  source and all 16 in the static HTML; Prettier clean on the app +
+  spec (spec reflowed once after the first check).
+- Bookkeeping: README **207 / 2928 (503 checked lines)** — verified
+  programmatically, **9/9 ALL PASS** (header counts, 0 `[~]`, no
+  partially-claimed names, clause set + order == the computed
+  checked-multi-category set — new `Bona` clause "Blog and Food
+  Drinks" inserted between `Blog Wordpress Themes` and `Nova`,
+  parenthetical == the 202 `apps/` dirs, ends `morsel`, ported bullet
+  ends `apps/morsel` (iteration 202), both Bona rows `[x]`, spec
+  checklist 12/12); TEMPLATES.md **503 `[x]` rows, 0 `[~]`, 2425
+  `[ ]`**; PIPELINE → iteration 202 + this gate record + backlog
+  refreshed.
+- Commits: claim `be85ee5` · feature + bookkeeping pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean,
+  0 unpushed.
+- Template: `apps/morsel` ← ColorLib "Bona" (lines 252 + 1530) ← React
+  ref `/root/free-react-templates/apps/morsel`
+- PIPELINE top-3 backlog: 1) Bounty → `trove`, 2) Bueno → `savory`, 3) Callie → `marlowe`
 
 Iteration 201 — `quill` (2026-12-25), all run for real:
 
