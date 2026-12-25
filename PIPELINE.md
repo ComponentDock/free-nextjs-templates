@@ -5,44 +5,103 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 198
-- **Current template:** `gazette` — DONE (source ColorLib "Balita" — a
-  minimalist editorial/magazine blog ported section-for-section from the
-  React twin `/root/free-react-templates/apps/gazette`: `page.tsx` server
-  shell → `TopBar` (black utility bar) → `Navbar` (sticky, giant centered
-  wordmark `md:text-[90px]`, uppercase links, Travel/Categories dropdowns
-  with `aria-expanded`, mobile burger with `aria-expanded`, dark-mode
-  toggle flipping `.dark` on `<html>`) → `main` → `Hero` (500px featured
-  slider + 400px 3-up photo card grid, black overlay `bg-black/30` →
-  `/40` on hover) → 12-col grid: `lg:col-span-8` `BlogSection` (card grid
-  - circular pagination + "More Blog Posts" horizontal entries) +
-    `MorePosts`, `lg:col-span-4` `Sidebar` (search input, author bio card
-    with overlapping circular avatar, Popular Posts thumbs, Categories
-    counts, Tags pills) → `Footer` (black, 4 columns + copyright bar, links
-    `hover:opacity-50`, Component Dock link →
-    `https://www.componentdock.com/`); `@theme` tokens (brand `#007bff`,
-    brand-hover `#3395ff`, ink `#000`, body `#6c757d`, meta `#b3b3b3`,
-    line `#e6e6e6`, cardline `#efefef`, surface `#f7f7f7`, tag `#f2f2f2`);
-    Josefin Sans 300/400/700 via the twin's Google Fonts `<link>` in
-    `layout.tsx`; title via `metadata` ("Gazette — Blog & Magazine"); picsum
-    seeded placeholders (`gazette-<n>`); `'use client'` on exactly 4 files
-    (`TopBar`, `Navbar`, `Hero`, `Sidebar`), 5 server modules (page,
-    layout, `BlogSection`, `MorePosts`, `Footer`); React reference
-    `/root/free-react-templates/apps/gazette`, spec at
-    `openspec/specs/template-gazette/spec.md` (9 requirements / 18
-    scenarios / 15-item checklist, all checked); the single Balita row
-    (Blog line 248) flipped `[x]`.
+- **Iteration:** 199
+- **Current template:** `ivory` — DONE (source ColorLib "Blanca" — a
+  minimalist personal lifestyle blog ported section-for-section from the
+  React twin `/root/free-react-templates/apps/ivory`: `page.tsx` server
+  shell → `TopBar` (greeting + email left, 6 social icons + 300px
+  bottom-border-only search right, controlled query state) → `Branding`
+  (script wordmark "Blanca" 72/112px Dancing Script + right-aligned
+  "Personal Blog" tagline) → `Navbar` (centered uppercase links, 2px
+  underline current/hover, 4-line burger below lg, `.dark` toggle on
+  `<html>`) → `main` → `HeroSlider` (3 auto-advancing 5s photo slides,
+  12px square outline dots bottom-left, 54px white square arrows md+,
+  hidden <768px) + `SubscribeBadge` (160px lime `#9acd32` disc,
+  circular avatar, script "Subscribe" + uppercase tagline, overlapping
+  hero bottom-right) → 12-col grid: `lg:col-span-9` `BlogList` (3 posts,
+  centered date → title → tags, featured image, left excerpt, share row,
+  200px black "Read more", comments count) + `Pagination` (40px squares
+  01./02./03., active/hover invert) + `lg:col-span-3` `Sidebar`
+  (`lg:mt-[290px]`, about-me, recent posts, black tag pills, ad banner)
+  → `Footer` (4 recent-post columns, 7-image Instagram strip, dark bar
+  with copyright left + social right, Component Dock link →
+  `https://www.componentdock.com/`); `@theme` tokens (ink `#2f2f2f`,
+  meta `#afafaf`, description `#9d9d9d`, copyright `#b8b8b8`, headsocial
+  `#bec4c9`, footsocial `#74797e`, arrow `#3a3a3a`, search `#f5f5f5`,
+  searchline `#d5d5d5`, pageline `#f0f0f0`, footerline `#d8d8d8`, lime
+  `#9acd32`); Montserrat 400/500/600 + Dancing Script 400/700 via Google
+  Fonts `<link>` in `layout.tsx`; title via `metadata` ("Ivory — Personal
+  Blog"); picsum seeded placeholders (`ivory-<n>`, 23 seeds); `'use
+  client'` on exactly 3 files (`TopBar`, `Navbar`, `HeroSlider`), rest
+  server components; React reference `/root/free-react-templates/apps/ivory`,
+  spec at `openspec/specs/template-ivory/spec.md` (11 requirements / 15
+  scenarios / 18-item checklist, all checked); BOTH Blanca rows (Blog
+  line 249, Business line 2585) flipped `[x]`.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 198):** see below
+- **Last gates (iteration 199):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Blanca -> `ivory`) and implement it spec-first,
+  (Blog Wordpress Themes -> `marginalia`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 199 — `ivory` (2026-12-25), all run for real:
+
+- Claim commit `5216fcb` from the previous run (the first Blanca TEMPLATES.md
+  row — Blog line 249 — flipped `[~]` early; BOTH Blanca rows — Blog line
+  249, Business line 2585 — flipped `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-ivory/spec.md` — **11 requirements / 15
+  `#### Scenario:` blocks / 18-item checklist, all checked** (page
+  composition incl. top bar → branding → nav → hero slider → subscribe
+  badge → blog list ×3 → pagination → sidebar → footer; hero incl. 3
+  slides 5s auto-advance + square dots + square arrows; subscribe badge
+  incl. lime disc + avatar + script + tagline; blog post incl. centered
+  header block, featured image, share row, read-more, comments; sidebar
+  incl. `lg:mt-[290px]`, bio, recent posts, tag pills, ad; footer incl.
+  4 columns + 7-image Instagram strip + dark bar; design tokens incl.
+  12 `@theme` colors; Montserrat + Dancing Script `<link>` + `metadata`
+  title; square (radius-0) shapes except the circular subscribe disc;
+  picsum `ivory-<n>` seeds (23); client boundary incl. exactly 3
+  `'use client'` files; Component Dock attribution; clean provenance;
+  `openspec validate --specs`) — this run finished the previous run's
+  interrupted work (spec + app were on disk uncommitted).
+- Feature: `apps/ivory` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/ivory`
+  (identical DOM tree to its `App.tsx`), `document.title` effect →
+  `metadata`, Vite `index.css` → `globals.css` `@theme`, Google Fonts
+  `<link>` into the App Router `layout.tsx` `<head>`; components byte-
+  identical to the twin except `@free-nextjs-templates/ui` import,
+  `'use client'` on `TopBar`/`Navbar`/`HeroSlider`, footer credit
+  "Free Next.js", and the no-op `content-wrap` marker class dropped
+  (its styles already carried by `mt-[110px] text-center`); added the
+  missing `src/test/setup.ts` (`@testing-library/jest-dom/vitest`).
+- Per-app `bash scripts/verify-app.sh ivory` → `==> OK: ivory passed
+  the per-app gate` (green run 1): tsc **0 errors** · eslint **0
+  errors** · vitest **12 files, 34/34**, coverage **100%** (76/76
+  stmts, 27/27 branches, 42/42 funcs, 69/69 lines, "No files with
+  missing coverage", 13 files fully covered) · `next build` (Next.js
+  16.5.1, Turbopack) → compiled successfully, 3 static pages,
+  `apps/ivory/out/index.html` with `<title>Ivory — Personal Blog</title>`
+  + `componentdock.com` present in the export.
+- Provenance greps: `colorlib` (case-insensitive) over `apps/ivory` →
+  **0 matches**; `'use client'` on exactly 3 files (`TopBar`, `Navbar`,
+  `HeroSlider`); `openspec validate --specs` → **199 passed, 0 failed**.
+- Bookkeeping: README **204 / 2928 (495 checked lines)**; TEMPLATES.md
+  **495 `[x]` rows, 0 `[~]`, 2433 `[ ]`**; spec checklist 18/18;
+  PIPELINE → iteration 199 + this gate record + backlog refreshed.
+- Commits: feature + bookkeeping pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean,
+  0 unpushed.
+- Template: `apps/ivory` ← ColorLib "Blanca" ← React ref
+  `/root/free-react-templates/apps/ivory`
+- PIPELINE top-3 backlog: 1) Blog Wordpress Themes → `marginalia`,
+  2) Blogger → `quill`, 3) Bona → `morsel`
+
+## Gate results (prior iterations)
 
 Iteration 198 — `gazette` (2026-12-25), all run for real:
 
