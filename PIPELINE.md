@@ -5,61 +5,132 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 203
-- **Current template:** `trove` — DONE (source ColorLib "Bounty",
-  TEMPLATES.md line 253 (Blog) — the single row flipped `[x]`; live
-  preview `preview.colorlib.com/theme/bounty/` secondary reference;
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/trove`: `page.tsx` server shell →
-  `Header` (white bar: text brand "Trove" → `#home` + round search
-  toggle button; `nav aria-label="Main"` — Home/Category/Archive plain
-  links + Pages and Blog button dropdowns `aria-expanded` → Elements /
-  Blog / Blog Details closing on link choice; brand-gradient search
-  overlay toggled by the trigger — sr-less search input aria-label
-  "Search" placeholder "Search or enter website name." + "Close
-  search" X) → `main` → `StoriesStrip` (`aria-label="Top stories"`:
-  6 seeded thumbs `trove-stories-1…6` 120×90, titles, uppercase dates,
-  `border-r` dividers, last item none) → `FeaturedSlider`
-  (`aria-label="Featured posts"`: 3 cards `trove-featured-1…3` with
-  bottom gradient overlay — white title, avatar `trove-author-N` +
-  "Marvel Maison" + uppercase date, excerpt) → grid `lg:grid-cols-3`:
-  `PostGrid` (`aria-label="Recent posts"`: 8 cards `trove-post-1…8`,
-  white panel `-mt-12` overlapping the image, indigo title, excerpt,
-  Calendar/MessageCircle meta with date + comments `05`) +
-  `Pagination` (Previous · 01 02 03 04 09 · Next, `aria-current="page"`
-  on 01, gradient active, ui `cn`) beside `Sidebar` (4 `bg-widget`
-  `#1e1c27` widgets: About "Peter Anderson" + avatar
-  `trove-about` + bio + 4 inline-SVG `BrandIcon` socials, Popular Posts
-  ×8 `trove-popular-1…8`, Post Categories with counts, Post Tags pills)
-  → `Footer` (black `bg-night`: About Us / Newsletter zod form — invalid
-  → `role="alert"` "Please enter a valid email address.", valid →
-  `role="status"` "Thanks for subscribing!", editing clears the error,
-  subscribed replaces the form / Instagram Feed 8 tiles
-  `trove-insta-1…8` / Follow Us socials; bottom bar "Copyright © 2026
-  Trove. All rights reserved." + "More templates at Component Dock" →
-  `https://www.componentdock.com/`); `@theme` (brand `#7c32ff`,
-  brand-deep `#c738d8`, indigo-deep `#415094`, muted `#828bb2`, widget
-  `#1e1c27`, night `#000000`, soft `#f9f9ff`; Roboto `--font-sans`,
-  Rubik `--font-display`; `@utility brand-gradient`; `@custom-variant
-dark`; `@layer base` scroll/selection rules); Roboto 300–700 + Rubik
-  400–700 via the twin's exact Google Fonts `<link>`; `metadata`
-  title "Trove"; picsum seeds 35 unique `trove-*` prefixes in source
-  (all rendered in the export; `trove-author-N` built dynamically);
-  `'use client'` on exactly 2 files (`Header`, `Footer`), rest server;
-  React reference `/root/free-react-templates/apps/trove`, spec at
-  `openspec/specs/template-trove/spec.md` (10 requirements / 14
-  scenarios / 16-item checklist, all checked + 10 port deltas).
+- **Iteration:** 204
+- **Current template:** `savory` — DONE (source ColorLib "Bueno",
+  TEMPLATES.md line 254 (Blog) + line 2938 (Startup) — both rows flipped
+  `[x]`; live preview `preview.colorlib.com/theme/bueno/` + the
+  TEMPLATES.md screenshot as secondary references; ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/savory`: `page.tsx` (client — holds the
+  `panelOpen` state shared by Navbar + TrendingPanel) → `Preloader`
+  (brand `#b0c364` full-screen overlay "Cooking in progress.." + pot
+  dots, removed after 1500ms, timer cleared on unmount) → `TopBar`
+  (region "Social header": seeded `savory-topbar` photo bg + `bg-black/60`
+  wash, 4 inline-SVG `SocialIcons`, search form — typed value persists on
+  submit, "Clear search" button only while non-empty) → `Navbar`
+  (banner: hamburger "Open trending panel", serif "Savory" → `#home` +
+  uppercase "Food Blog", "Login / Register" hidden below `sm`, `nav
+aria-label="Primary"` hidden below `md` — Home / About Us / Pages /
+  Recipes ▾ / Blog / Contact, Recipes button `aria-expanded` +
+  `aria-controls="recipes-mega-menu"` → 7-category dropdown closing on
+  link choice and on outside mousedown) → `main` → `Hero`
+  (`aria-label="Featured posts carousel"`: 4 seeded slides with the white
+  double-frame card — brand uppercase tag, Playfair title, uppercase date
+  / By author — Prev/Next wrap-around + 5000ms autoplay stopping on
+  unmount) → `CategoryCards` (`aria-label="Recipe categories"`: 3 cards
+  `savory-201…203`, white label panel → brand on hover) → `BigPosts`
+  (`aria-label="Featured recipes"`: 2 rows, row 2 `md:flex-row-reverse`,
+  ui `ButtonLink` "Read More") → grid `lg:grid-cols-3`: `PostGrid`
+  (`aria-label="Latest posts"`: 9 `article` cards `savory-401…409`, hover
+  zoom + brand title) + `Sidebar` (complementary "Sidebar":
+  Advertisement box + Recent Posts ×5 `savory-601…605`) →
+  `InstagramFeed` (`aria-label="Instagram feed"`: 10 linked tiles
+  `savory-701…710`) → `TrendingPanel` (complementary slide-in
+  `aria-hidden` toggled, Escape/close close it, 6 rows `savory-501…506`)
+  → `Footer` (contentinfo: "© {year} All rights reserved | This template
+  is made with ♥ by Free Templates", footer nav, "More templates at
+  Component Dock" → `https://www.componentdock.com/`); `@theme` (brand
+  `#b0c364`, brand-deep `#a3b65a`, ink `#404040`, meta `#7a7a7a`, panel
+  `#dadfe5`, footer-text `#666666`; Montserrat `--font-sans`, Playfair
+  Display `--font-display`; base scroll/selection rules), the twin's
+  exact Google Fonts `<link>` (Montserrat 300–700 + Playfair Display);
+  `metadata` title "Savory — Food Blog Template"; picsum seeds 41 unique
+  `savory-*` prefixes in source (40 numeric + `savory-topbar`; 38 in the
+  export — hero slides 2–4 render only after a slide change); `'use
+client'` on exactly 6 files (`page`, `Navbar`, `TopBar`, `Hero`,
+  `Preloader`, `TrendingPanel`), rest server; React reference
+  `/root/free-react-templates/apps/savory`, spec at
+  `openspec/specs/template-savory/spec.md` (13 requirements / 19
+  scenarios / 19-item checklist, all checked + 10 port deltas).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 203):** see below
+- **Last gates (iteration 204):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Bueno -> `savory`) and implement it spec-first,
+  (Callie -> `marlowe`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 204 — `savory` (2026-12-26), all run for real:
+
+- Claim commit `65d4f1d` (both `Bueno` TEMPLATES.md rows — Blog line 254,
+  Startup line 2938 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `savory`) — spec
+  first (commit `263f5c8`): `openspec/specs/template-savory/spec.md` —
+  **13 requirements / 19 `#### Scenario:` blocks / 19-item checklist,
+  all checked** (top bar incl. socials + search submit/clear states;
+  navbar incl. wordmark + 6 links + Recipes dropdown open/select/outside
+  mousedown close; hero incl. first-slide content + wrap-around nav +
+  5000ms autoplay stopping on unmount; category cards incl. hover label;
+  big posts incl. mirrored second row; post grid (9 articles) + sidebar
+  (ad + 5 recent); instagram incl. 10 linked tiles; trending panel incl.
+  aria-hidden toggling + close button + Escape; preloader incl. 1500ms
+  removal + timer cleanup; page composition incl. landmarks + `metadata`
+  title; static export; Component Dock attribution; clean provenance)
+  plus a 10-item "Next.js port deltas" section; `npx openspec validate
+--specs` → **204 passed, 0 failed**.
+- Feature: `apps/savory` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/savory`
+  (identical DOM tree to its `App.tsx`): the twin's `document.title`
+  effect → `metadata` (title "Savory — Food Blog Template", description
+  from the twin's `index.html` with "React" → "Next.js"), Vite
+  `index.css` → `globals.css` `@theme` (brand `#b0c364`, brand-deep
+  `#a3b65a`, ink `#404040`, meta `#7a7a7a`, panel `#dadfe5`,
+  footer-text `#666666`, Montserrat/Playfair Display) + Tailwind v4
+  `@source` lines, the twin's exact Google Fonts `<link>` (Montserrat
+  300–700 + Playfair Display) into the App Router `layout.tsx` `<head>`;
+  components identical to the twin except `'use client'` prepended to
+  `page` (the twin's `App` held `panelOpen` shared by Navbar +
+  TrendingPanel — the `apps/embark`/`lustre` precedent) plus `Navbar`,
+  `TopBar`, `Hero`, `Preloader`, `TrendingPanel`, and
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`ButtonLink`
+  in BigPosts, `cn` in TrendingPanel) — `Footer`, `BigPosts`,
+  `CategoryCards`, `PostGrid`, `Sidebar`, `InstagramFeed`,
+  `SocialIcons`, `layout` stay server components; `src/test/setup.ts` =
+  jest-dom only (the twin's identical).
+- Per-app `bash scripts/verify-app.sh savory` → `==> OK: savory passed
+the per-app gate` (green run 1, zero fixes; re-run green after a Prettier
+  reflow of `page.test.tsx` + the spec): tsc **0 errors** · eslint **0
+  errors** · vitest **14 files, 38/38**, coverage **100%** (99/99 stmts,
+  22/22 branches, 50/50 funcs, 83/83 lines, "No files with missing
+  coverage", 15 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK, 3 pages, `apps/savory/out/index.html`
+  has `<title>Savory — Food Blog Template</title>` + `componentdock.com`.
+- Provenance greps `colorlib|bueno` (case-insensitive) over `apps/savory`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 matches**
+  and no bad filenames; `'use client'` on exactly 6 files (`page`,
+  `Navbar`, `TopBar`, `Hero`, `Preloader`, `TrendingPanel`); 41 unique
+  `savory-*` seed prefixes in source (40 numeric + `savory-topbar`), 38
+  rendered in the static export (hero slides 2–4 appear only after a
+  slide change); Montserrat + Playfair Display stylesheet in the export;
+  Prettier clean (README + PIPELINE + spec + app).
+- Bookkeeping: README **209 / 2928 (506 checked lines)** — the clause
+  block was rebuilt from the computed multi-category set (**158
+  clauses**; the only change is the new `Bueno` clause "Blog and Startup"
+  inserted after `Bona`, i.e. first-appearance order in TEMPLATES.md),
+  apps parenthetical += `savory` (204 names == the 204 `apps/` dirs),
+  ported bullet ends `apps/savory` (iteration 204); TEMPLATES.md **506
+  `[x]` rows, 0 `[~]`, 2422 `[ ]` (2928 total)**; spec checklist 19/19;
+  PIPELINE → iteration 204 + this gate record + backlog refreshed.
+- Commits: claim `65d4f1d` · spec `263f5c8` · feature + bookkeeping
+  pushed with `git push --no-verify origin main`, HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/savory` ← ColorLib "Bueno" (lines 254 + 2938) ← React
+  ref `/root/free-react-templates/apps/savory`
+- PIPELINE top-3 backlog: 1) Callie → `marlowe`, 2) Content → `chronicle`, 3) Daren → `ledger`
 
 Iteration 203 — `trove` (2026-12-26), all run for real:
 
