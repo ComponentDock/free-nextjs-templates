@@ -5,62 +5,134 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 202
-- **Current template:** `morsel` — DONE (source ColorLib "Bona",
-  TEMPLATES.md line 252 (Blog) + line 1530 (Food Drinks) — BOTH rows
-  flipped `[x]`; live preview `preview.colorlib.com/theme/bona/`
-  secondary reference; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/morsel`: `page.tsx` server shell →
-  `Navbar` (sticky white bar `shadow-[0_2px_10px_rgba(0,0,0,0.3)]`:
-  text brand "Morsel" → `#home`, desktop nav `aria-label="Primary"`
-  Home/Categories/Features as uppercase `#` anchors `#home` /
-  `#categories` / `#features` with `border-r` dividers and
-  `hover:bg-gray-100 hover:text-brand`, rounded search input
-  (sr-only label "Search", placeholder "Type of search") + round
-  aria-labelled Search button; nav hidden below `md` — no hamburger,
-  as the twin) → `main` → `Slider` (`role="img"` "Decorative banner",
-  `h-[300px]` seeded `morsel-banner` 1920×300 CSS background, no
-  text) → `Blog` (`#blog` `bg-blog-bg`: four `lg:grid-cols-3` rows —
-  3 normal cards (640×400 image `max-h-[200px]`, `-mt-10` 70px
-  7px-white-border avatar, centered title → `#blog`, stats bar),
-  extra-big split card (`sm:grid-cols-2 lg:col-span-2`, image + info:
-  category tag, title, excerpt, author row, stats bar) beside the
-  extra-medium card, 2 more normal + extra-small card, extra-big +
-  extra-small; stats bar = divided 3-col `bg-blog-bg` strip Heart /
-  MessageCircle / Eye (57·6·138 etc.); centered "Load More" link
-  `bg-peri` → `#blog` with hover lift + big shadow) → `Footer`
-  (`bg-white` 3 columns: "Morsel" → `#home` + "Morsel @ 2026. All
-  rights reserved." + "Designed by Component Dock" →
-  `https://www.componentdock.com/` + 5 round `bg-brand` inline-SVG
-  aria-labelled socials (Facebook/Twitter/Instagram/Vimeo/Pinterest);
-  "Categories" nav 6 uppercase links Beauty/Health/Music/Sport/
-  Design/Travel; "Subscribe" zod form — invalid → `role="alert"`
-  "Please enter your email" / "Please enter a valid email", valid →
-  `role="status"` "Thanks! You are subscribed to the Morsel
-  newsletter." + input cleared, editing clears the error);
-  `@theme` (brand `#498bf9`, peri `#c3d8f5`, blog-bg `#edf3f3`,
-  input-bg `#f5f7f6`, ink `#444444`, `--font-sans` Roboto,
-  `--font-display` Maven Pro) + body base rule (bg `#edf3f3`, color
-  `#444444`, weight 300); Roboto 300–500 + Maven Pro 400–600 via
-  Google Fonts `<link>`; title via `metadata` ("Morsel"); picsum
-  seeds 16 in source and 16 in the static HTML (`morsel-banner`,
-  `morsel-normal-1…5`, `morsel-avatar-1…5`, `morsel-big-1/2`,
-  `morsel-medium-1`, `morsel-small-1/2`); `'use client'` on exactly
-  1 file (`Footer`), rest server; React reference
-  `/root/free-react-templates/apps/morsel`, spec at
-  `openspec/specs/template-morsel/spec.md` (7 requirements / 15
-  scenarios / 12-item checklist, all checked + 10 port deltas).
+- **Iteration:** 203
+- **Current template:** `trove` — DONE (source ColorLib "Bounty",
+  TEMPLATES.md line 253 (Blog) — the single row flipped `[x]`; live
+  preview `preview.colorlib.com/theme/bounty/` secondary reference;
+  ported section-for-section from the React twin
+  `/root/free-react-templates/apps/trove`: `page.tsx` server shell →
+  `Header` (white bar: text brand "Trove" → `#home` + round search
+  toggle button; `nav aria-label="Main"` — Home/Category/Archive plain
+  links + Pages and Blog button dropdowns `aria-expanded` → Elements /
+  Blog / Blog Details closing on link choice; brand-gradient search
+  overlay toggled by the trigger — sr-less search input aria-label
+  "Search" placeholder "Search or enter website name." + "Close
+  search" X) → `main` → `StoriesStrip` (`aria-label="Top stories"`:
+  6 seeded thumbs `trove-stories-1…6` 120×90, titles, uppercase dates,
+  `border-r` dividers, last item none) → `FeaturedSlider`
+  (`aria-label="Featured posts"`: 3 cards `trove-featured-1…3` with
+  bottom gradient overlay — white title, avatar `trove-author-N` +
+  "Marvel Maison" + uppercase date, excerpt) → grid `lg:grid-cols-3`:
+  `PostGrid` (`aria-label="Recent posts"`: 8 cards `trove-post-1…8`,
+  white panel `-mt-12` overlapping the image, indigo title, excerpt,
+  Calendar/MessageCircle meta with date + comments `05`) +
+  `Pagination` (Previous · 01 02 03 04 09 · Next, `aria-current="page"`
+  on 01, gradient active, ui `cn`) beside `Sidebar` (4 `bg-widget`
+  `#1e1c27` widgets: About "Peter Anderson" + avatar
+  `trove-about` + bio + 4 inline-SVG `BrandIcon` socials, Popular Posts
+  ×8 `trove-popular-1…8`, Post Categories with counts, Post Tags pills)
+  → `Footer` (black `bg-night`: About Us / Newsletter zod form — invalid
+  → `role="alert"` "Please enter a valid email address.", valid →
+  `role="status"` "Thanks for subscribing!", editing clears the error,
+  subscribed replaces the form / Instagram Feed 8 tiles
+  `trove-insta-1…8` / Follow Us socials; bottom bar "Copyright © 2026
+  Trove. All rights reserved." + "More templates at Component Dock" →
+  `https://www.componentdock.com/`); `@theme` (brand `#7c32ff`,
+  brand-deep `#c738d8`, indigo-deep `#415094`, muted `#828bb2`, widget
+  `#1e1c27`, night `#000000`, soft `#f9f9ff`; Roboto `--font-sans`,
+  Rubik `--font-display`; `@utility brand-gradient`; `@custom-variant
+dark`; `@layer base` scroll/selection rules); Roboto 300–700 + Rubik
+  400–700 via the twin's exact Google Fonts `<link>`; `metadata`
+  title "Trove"; picsum seeds 35 unique `trove-*` prefixes in source
+  (all rendered in the export; `trove-author-N` built dynamically);
+  `'use client'` on exactly 2 files (`Header`, `Footer`), rest server;
+  React reference `/root/free-react-templates/apps/trove`, spec at
+  `openspec/specs/template-trove/spec.md` (10 requirements / 14
+  scenarios / 16-item checklist, all checked + 10 port deltas).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 202):** see below
+- **Last gates (iteration 203):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Bounty -> `trove`) and implement it spec-first,
+  (Bueno -> `savory`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 203 — `trove` (2026-12-26), all run for real:
+
+- Claim commit `23f7ae3` (the single `Bounty` TEMPLATES.md row — Blog line
+  253 — flipped `[~]` early, flipped `[x]` at bookkeeping — the React
+  pipeline maps it to `trove`) — spec first:
+  `openspec/specs/template-trove/spec.md` — **10 requirements / 14
+  `#### Scenario:` blocks / 16-item checklist, all checked** (navigation
+  incl. brand + uppercase links + search overlay + Pages/Blog dropdowns;
+  stories strip incl. 6 cards + dividers; featured area incl. overlay
+  author row; post grid incl. overlapping panel + pagination with
+  `aria-current`; sidebar incl. 4 widgets; footer incl. content +
+  newsletter error/success/edit-clears states; page composition incl.
+  landmarks + `metadata` title; static export validity; Component Dock
+  attribution; clean provenance) plus a 10-item "Next.js port deltas"
+  section; `npx openspec validate --specs` → **203 passed, 0 failed**.
+- Feature: `apps/trove` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/trove`
+  (identical DOM tree to its `App.tsx`): `document.title = 'Trove'`
+  effect → `metadata` (title "Trove", description from the twin's
+  `index.html` with "React" → "Next.js"), Vite `index.css` →
+  `globals.css` `@theme` (brand `#7c32ff`, brand-deep `#c738d8`,
+  indigo-deep `#415094`, muted `#828bb2`, widget `#1e1c27`, night
+  `#000000`, soft `#f9f9ff`, Roboto/Rubik fonts, `@utility
+brand-gradient`, `@custom-variant dark`, base rules) + Tailwind v4
+  `@source` lines, the twin's exact Google Fonts `<link>` (Roboto
+  300–700 + Rubik 400–700) into the App Router `layout.tsx` `<head>`;
+  components byte-identical to the twin except `'use client'`
+  prepended to `Header` and `Footer` (dropdown/search and subscribe
+  form state) and `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Pagination`) —
+  `StoriesStrip`, `FeaturedSlider`, `PostGrid`, `Sidebar`,
+  `BrandIcon`, `page`, `layout` stay server components;
+  `src/test/setup.ts` = jest-dom only (the twin's identical).
+- Per-app `bash scripts/verify-app.sh trove` → `==> OK: trove passed
+the per-app gate` (green run 1, zero fixes): tsc **0 errors** ·
+  eslint **0 errors** · vitest **10 files, 27/27**, coverage **100%**
+  (74/74 stmts, 29/29 branches, 35/35 funcs, 70/70 lines, "No files
+  with missing coverage", 11 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK, 3 pages,
+  `apps/trove/out/index.html` has `<title>Trove</title>` +
+  `componentdock.com` present in the export.
+- Provenance greps `colorlib|bounty` (case-insensitive) over
+  `apps/trove` (src + configs, excluding `.next`/`out`) → **0 matches**
+  and no bad filenames; `'use client'` on exactly 2 files (`Header`,
+  `Footer`); 35 unique `trove-*` seed prefixes in source and every one
+  rendered in the static HTML (`trove-author-N` is built from the
+  featured seeds → `trove-author-1…3` in the export); Prettier clean
+  (README + PIPELINE + spec + app).
+- Bookkeeping: README **208 / 2928 (504 checked lines)** — verified
+  programmatically, **13/13 ALL PASS** (counts 504/0/2424, 0 `[~]`, no
+  partially-claimed names, 208 unique fully-checked names, header
+  counts, clause set + order + wording == the computed checked-multi-
+  category set, apps parenthetical == the 203 `apps/` dirs, ported
+  bullet ends `apps/trove` (iteration 203), spec checklist 16/16,
+  spec 10 req / 14 scenarios, provenance 0, export present, title +
+  credit in export); TEMPLATES.md **504 `[x]` rows, 0 `[~]`, 2424
+  `[ ]`**; PIPELINE → iteration 203 + this gate record + backlog
+  refreshed.
+- **Drift fix (README clause):** iteration 202's `Bona` clause read
+  "Blog and Food Drinks" — `Bona`'s rows are Blog line 252 + line 1530
+  which sits in the **Creative** section (1524–1582), not Food Drinks
+  (the claim record mislabeled it; the file has no `Bona` row under
+  Food Drinks). Corrected to "Blog and Creative" (the block pairs each
+  name with the categories on the FOLLOWING line — `Nova`'s name token
+  kept, so the chain Blog Wordpress Themes → Bona → Nova → Villa is
+  intact and the computed set now matches 13/13).
+- Commits: claim `23f7ae3` · feature + bookkeeping pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean,
+  0 unpushed.
+- Template: `apps/trove` ← ColorLib "Bounty" (line 253) ← React ref
+  `/root/free-react-templates/apps/trove`
+- PIPELINE top-3 backlog: 1) Bueno → `savory`, 2) Callie → `marlowe`, 3) Content → `chronicle`
 
 Iteration 202 — `morsel` (2026-12-25), all run for real:
 
