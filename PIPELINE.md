@@ -5,75 +5,148 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 214
-- **Current template:** `flamingo` — DONE (source ColorLib "Fantom",
-  TEMPLATES.md Blog line 264 + Fashion line 1788 — both rows for this
-  template flipped `[x]`; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/flamingo`): server `page.tsx`
-  composes `Navbar` → `main` (`Hero`, `BlogSection`) → `Footer`;
-  `Navbar` (white top row with the centered Great Vibes script wordmark
-  `Flamingo` → `#`, then the magenta `#ff2f92` `nav` "Primary" 60px bar:
-  Home `aria-current="page"` on `bg-hover-pink`, Category, Pages button
-  `aria-haspopup="true"` with the hover dropdown (Blog Details,
-  Elements), Contact, search icon button `aria-label` "Search", mobile
-  hamburger `aria-expanded` `aria-controls="mobile-menu"` Menu/X whose
-  `#mobile-menu` closes on any link) → `Hero` (`section` aria-label
-  "Featured posts": 4 `flamingo-hero-*` cards — snap-x scroller, 85%
-  width `snap-center` below `md`, `md:`/`lg:` 4-up grid — each photo +
-  deep-purple `bg-[rgba(42,20,112,0.5)]` overlay hovering to 0.35,
-  category pill, white 24px Roboto headline, excerpt, Calendar +
-  MessageCircle meta on a `border-t border-white/20` divider) →
-  `BlogSection` (`section` aria-label "Blog posts": `lg:grid`
-  12-column — `lg:col-span-8` with six `PostCard`s in the twin's order
-  (2 full, `md:grid-cols-2` pair of `small`, 2 full), each = photo +
-  white card overlapping `-mt-[100px]` (`shadow-[0_10px_20px_0
-rgba(153,153,153,0.1)]`, `p-10`, `sm:mx-10`) with `#777777` pill,
-  24px headline (hover `#ff2f92`), excerpt, meta; then `nav`
-  "Pagination" prev/next chevrons + 01 02 03 04 09 with 01 `bg-primary
-text-white aria-current="page"`; `lg:col-span-4` = `Sidebar`) →
-  `Sidebar` (pill search `type="search"` sr-only "Search Posts" +
-  magnifier button, centered author widget (`flamingo-author` avatar,
-  "Charlie Barber", "Senior blog writer", facebook/twitter/github/
-  behance socials, bio), "Popular Posts" 4 `flamingo-popular-*` thumb
-  rows, ad banner `alt` "Advertisement banner", "Post Categories" 7
-  zero-padded dotted `#eeeeee` rows, "Tag Clouds" 12 hover-magenta
-  pills) → `Footer` (`bg-footer pt-[150px] pb-[100px]`: About Us
-  column, `Newsletter` — h3 "Stay updated with our latest trends",
-  labelled input placeholder "Email Address", arrow submit `aria-label`
-  "Subscribe", `noValidate` — invalid `role="alert"` "Please enter a
-  valid email address." / valid `role="status"` "Thanks for
-  subscribing!" with reset — Instagram Feed 8 `flamingo-instagram-*`
-  thumbs, "Let us be social" 4 labelled inline-SVG `BrandIcon` socials,
-  copyright "© 2026 Flamingo. All rights reserved." + "Crafted with
-  warmth and a little noise.", "More templates at Component Dock" →
-  `https://www.componentdock.com/`); `@theme` (primary `#ff2f92`,
-  hover-pink `#cc2675`, heading `#222222`, body `#777777`, meta
-  `#999999`, muted `#cccccc`, line `#eeeeee`, footer `#222222`;
-  Open Sans `--font-sans`, Roboto `--font-heading`, Great Vibes
-  `--font-script`) + `@layer base` body rule, Great Vibes + Open Sans
-  400/500 + Roboto 500 via the twin's exact Google Fonts `<link>` in
-  the App Router `layout.tsx` `<head>`; `metadata` title "Flamingo —
-  Blog Template" + description verbatim ("React" → "Next.js");
-  `'use client'` on exactly 2 files (`Navbar` — menu state,
-  `Newsletter` — form state); `cn` from `@free-nextjs-templates/ui`
-  (`Navbar`, `BlogSection`, `Sidebar`); 24 `flamingo-*` seeds (hero 4,
-  posts 6, popular 4, instagram 8, ad 1, author 1). Bookkeeping:
-  TEMPLATES.md two rows `[x]` (528/0/2400 of 2928), README **219 /
-  2928 (528 checked lines)** — new `Fantom` clause "Blog and Fashion"
-  right after `Fantasy` (167-clause block, verified order+wording) +
-  `flamingo` in the apps parenthetical (214 == 214 dirs) + ported
-  bullet iteration 214, PIPELINE → iteration 214 + gate record +
-  backlog.
+- **Iteration:** 215
+- **Current template:** `feast` — DONE (source ColorLib "Flatter" —
+  TEMPLATES.md Business line 1085 + Food Drinks line 1864 — plus the
+  `Foodblog` Blog line 265 row, which the React checklist also maps to
+  `feast`; all three rows flipped `[x]`; ported section-for-section
+  from the React twin `/root/free-react-templates/apps/feast`): server
+  `page.tsx` composes `Navbar` → `main` (`Hero`, `Services`,
+  `VideoBanner`, `PopularOrders`, `Testimonials`, `Brands`) → `Footer`;
+  `Navbar` (sticky white `shadow-sm`: `Feast` wordmark link
+  `aria-label` "Feast home", desktop `nav` "Main navigation" with
+  About/Services/Menu/Gallery uppercase links, "Blog" button
+  `aria-expanded` → dropdown Blog + Single Post, "Pages" button →
+  dropdown Elements, Contact, navy outline `Button` "Custom Order",
+  below `lg` hamburger `aria-label` "Open menu"/"Close menu" with
+  `aria-expanded` → `nav` "Mobile navigation" whose links close it +
+  a full-width Custom Order button) → `Hero` (`section id="home"`:
+  `feast-hero-1` photo at 50% opacity over `bg-navy`, white `whitespace-
+pre-line` h1 "Food Catering Service.", description paragraph, white
+  zigzag SVG along the bottom edge) → `Services` (`id="services"`:
+  "Our Services" heading + intro, 6-card grid (`sm:grid-cols-2
+lg:grid-cols-3`) with circular `bg-primary-100` badges + lucide
+  Gift/Cake/PartyPopper/Calendar/Briefcase/Truck icons — Birthday
+  Catering, Wedding Service, Party Catering, Event Catering, Corporate
+  Service, Catering On Demand) → `VideoBanner` (`bg-navy`, rotated
+  zigzag top border, "Watch Video" + "You will love our execution",
+  80px circular outlined play button `aria-label` "Play video",
+  zigzag bottom border) → `PopularOrders` (`id="menu"`: 6
+  `feast-meal-*` cards — Western/Eastern Set Meals 01–03, price badge
+  `bg-primary-500` $10.00–$15.00, 5-item ingredient list, full-width
+  `bg-primary-500` "Order Now!" `Button`) → `Testimonials`
+  (`bg-navy`: 3 `bg-navy-light` cards with `feast-avatar-*` photos,
+  names/roles/quotes) → `Brands` (`id="gallery"`: 8 `feast-brand-*`
+  grayscale `Brand 1`…`Brand 8` placeholders in a 3/4/6-col grid) →
+  `Footer` (`bg-navy`: 5 columns — Top Products · Quick Links ·
+  Features · Resources · `Newsletter` (labelled input placeholder "Your
+  email address", `Send` icon submit `Button` `aria-label` "Subscribe",
+  non-empty submit → `role="status"` "Thanks for subscribing!" replacing
+  the form) — then the `border-t` bar "© {year} Feast. All rights
+  reserved. More templates at Component Dock" →
+  `https://www.componentdock.com/` + 4 labelled inline-SVG socials
+  Facebook · Twitter · Dribbble · Behance); `@theme` primary-50…900
+  (`500 #e8511b`, `600 #d13e12`, `100 #fde2d8`), navy `#020c26`,
+  navy-light `#0a1a3a`, `--font-sans` Josefin Sans; Josefin Sans
+  300/400/600/700 via the twin's exact Google Fonts `<link>` in the
+  App Router `layout.tsx` `<head>`; `metadata` title "Feast —
+  Catering Service Template" + description (twin's `index.html` meta +
+  "Built with Next.js, Tailwind CSS, and TypeScript."); `'use client'`
+  on exactly 2 files (`Navbar` — dropdown/mobile state, `Footer` —
+  newsletter state); `Button` from `@free-nextjs-templates/ui`
+  (`Navbar`, `PopularOrders`, `Footer`); 20 `feast-*` seeds (hero 3
+  defined / slide 1 rendered, meals 6, avatars 3, brands 8).
+  Bookkeeping: TEMPLATES.md three rows `[x]` (531/0/2397 of 2928),
+  README **221 / 2928 (531 checked lines)** — new `Flatter` clause
+  "Business and Food Drinks" (168-clause block, verified
+  order+wording) + `feast` in the apps parenthetical (215 == 215
+  dirs) + ported bullet iteration 215, PIPELINE → iteration 215 +
+  gate record + backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 214):** see below
+- **Last gates (iteration 215):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Foodblog -> `feast`) and implement it spec-first,
+  (Foode -> `crumb`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 215 — `feast` (2026-12-26), all run for real:
+
+- Claim commit `c43af62` (the `Foodblog` TEMPLATES.md Blog line 265
+  flipped `[~]` early; all three rows — Foodblog Blog 265, Flatter
+  Business 1085, Flatter Food Drinks 1864 — flipped `[x]` at
+  bookkeeping — the React pipeline maps every one of those rows to
+  `feast`, and the React twin rebuilt `apps/feast` in place from the
+  Foodblog design to the Flatter design, so one app stands for all
+  three rows here too) — spec first (commit `06cc5e0`):
+  `openspec/specs/template-feast/spec.md` — **10 requirements (9
+  features + 1 requirement) / 16 `#### Scenario:` blocks / 15-item
+  checklist, all checked** (navbar incl. wordmark + 5 desktop links +
+  Blog/Pages dropdowns with `aria-expanded` + mobile menu
+  close-on-link; hero incl. heading/description/background + zigzag
+  edge; services incl. 6 cards; video banner incl. heading + play
+  button + both zigzag borders; popular orders incl. 6 meal cards with
+  price badges + 6 Order Now! buttons; testimonials incl. 3 avatar
+  cards; brands incl. 8 placeholders; footer incl. newsletter
+  status-on-submit + Component Dock link; page composition incl.
+  landmarks + `metadata` title; static export validity incl.
+  title/fonts/credit/seeds; clean provenance) plus a 9-item "Next.js
+  port deltas" section; `npx openspec validate --specs` → **215
+  passed, 0 failed**.
+- Feature: `apps/feast` (no `package-lock.json` change — all deps
+  already hoisted) — section-for-section port of React twin
+  `apps/feast` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Feast — Catering
+  Service Template", description from the twin's `index.html` + stack
+  line with "React" → "Next.js"), Vite `src/index.css` → `globals.css`
+  `@theme` (primary-50…900 with `#e8511b`/`#d13e12`, navy `#020c26`,
+  navy-light `#0a1a3a`, `--font-sans` Josefin Sans) + Tailwind v4
+  `@source` lines (app root + `packages/ui/src`), the twin's exact
+  Google Fonts `<link>` (Josefin Sans 300/400/600/700) into the App
+  Router `layout.tsx` `<head>`; components byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`Button` in `Navbar`, `PopularOrders`, `Footer`) and `'use client'`
+  prepended to exactly 2 files (`Navbar` — dropdown/mobile state,
+  `Footer` — newsletter state); `page`, `layout`, `Hero`, `Services`,
+  `VideoBanner`, `PopularOrders`, `Testimonials`, `Brands` stay server
+  components; `src/test/setup.ts` = the twin's (jest-dom + in-memory
+  Storage polyfill).
+- Per-app `bash scripts/verify-app.sh feast` → `==> OK: feast passed
+the per-app gate` (green run 1 — one assertion fix in
+  `page.test.tsx`: `getByRole('heading', {name: /our services/i})`
+  matched both "Our Services" and "Brands love to take Our Services",
+  changed to the exact name `{ name: 'Our Services' }`; no test
+  skipped or deleted — then re-run green after the Prettier formatting
+  fix): tsc **0 errors** · eslint **0 errors** · vitest **10 files,
+  42/42 passed**, coverage **100%** (56/56 stmts, 14/14 branches, 31/31
+  funcs, 56/56 lines, "No files with missing coverage", 10 files fully
+  covered) · `npm run build` Next.js 16.5.1 (Turbopack) static export
+  OK, 3 pages, `apps/feast/out/index.html` has
+  `<title>Feast — Catering Service Template</title>` + componentdock.com
+  - the Josefin Sans stylesheet; **all 18 rendered `feast-*` picsum
+    seeds present in the export HTML** (hero-1, meals 1–6, avatars
+    1–3, brands 1–8).
+- Provenance greps `colorlib|flatter|foodblog` (case-insensitive) over
+  `apps/feast` src + configs + export (excluding `.next`/
+  `node_modules`) → **0 matches** and 0 bad filenames; `'use client'`
+  on exactly 2 files (`Navbar`, `Footer`); Prettier clean (spec + app).
+- Bookkeeping verified programmatically — **10/10 ALL PASS** (total
+  rows 2928, 531 `[x]`, 0 `[~]`, 221 unique fully-checked names, no
+  partially-claimed names, README header 221 / 2928 (531 checked
+  lines), clause set + order + wording == the computed 168-clause set
+  incl. the new `Flatter` clause "Business and Food Drinks", apps
+  parenthetical == the 215 `apps/` dirs exactly, ported bullet ends
+  `apps/feast` (iteration 215), spec checklist 15/15).
+- Commits: claim `c43af62` · spec `06cc5e0` · feature `9f2dde1` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify
+origin main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/feast` ← ColorLib "Flatter" (lines 1085 + 1864) +
+  "Foodblog" (line 265) ← React ref `/root/free-react-templates/apps/feast`
+- PIPELINE top-3 backlog: 1) Foode → `crumb`, 2) Foodeiblog →
+  `savor`, 3) Hikers → `trailhead`
 
 Iteration 214 — `flamingo` (2026-12-26), all run for real:
 
@@ -14582,9 +14655,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Foodblog → `feast`
-2. Foode → `crumb`
-3. Foodeiblog → `savor`
+1. Foode → `crumb`
+2. Foodeiblog → `savor`
+3. Hikers → `trailhead`
 
 ## Open decisions
 
