@@ -99,8 +99,8 @@ Trailhead lives in `apps/trailhead` and uses shared components from
 
 <!-- brand-claim:2026-10-23 -->
 
-| Token                       | Value     | Evidence in the reference                                                                                           |
-| --------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------- |
+| Token                       | Value     | Evidence in the reference                                                                                               |
+| --------------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Brand (stated in this prep) | `#2f89fc` | live sheet paints it ×13 — `background` on `.tags li a:hover`; style.css · <https://preview.colorlib.com/theme/hikers/> |
 
 Recorded so the palette is machine-readable: the prep already states this
@@ -325,7 +325,7 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 7. `new Date().getFullYear()` in `Footer` runs at build time under static
    export — acceptable for a static demo.
 8. Testing setup: vitest + Testing Library with `oxc.jsx.runtime:
-   automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
+automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
 9. `scripts/verify-app.sh trailhead` runs tsc, eslint, 100%-coverage vitest
    and the static-export build as the single gate.
 10. Package name `@free-nextjs-templates/trailhead`; `cn` imported from
@@ -351,8 +351,7 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 - [x] Radii: 4px on chips/cards; 50% circles only for social icons, author
       avatars, and slider arrows
 - [x] Hero slider implemented with slide switching and accessible
-      wrap-around controls (aria-labels); dark overlay + chip + white title
-      + avatar byline
+      wrap-around controls (aria-labels); dark overlay + chip + white title + avatar byline
 - [x] Footer `#333333` with white headings, two quick-menu columns,
       subscribe form (prevented default + `role="status"` confirmation), 5
       social icons, copyright bar
