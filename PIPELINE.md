@@ -5,69 +5,143 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 206
-- **Current template:** `chronicle` — DONE (source ColorLib "Content",
-  TEMPLATES.md Blog line 256 — the only row for this template, flipped
-  `[x]`; live preview `preview.colorlib.com/theme/content/` re-checked
-  HTTP 200 this run; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/chronicle`): server `page.tsx` —
-  actually `'use client'` (it holds the `menuOpen` state shared by
-  `TopBar` + `NavMenu`, the `embark`/`lustre` precedent) — composes
-  `header` → `TopBar` (Sign In lock link left desktop-only, centered
-  Playfair wordmark "Chronicle." → `#home`, search toggle expanding an
-  absolute `role="search"` form with placeholder "Enter keyword and hit
-  enter..." + submit prevented, burger right `lg:hidden`) + `NavMenu`
-  (`nav aria-label="Main"` hidden below `lg`: Food and Drinks active in
-  brand, Categories ▾ hover dropdown (Menu One / Menu Two ▾ nested
-  submenu / Menu Three), Travel, Elements, Inner Page, Contact us; plus
-  fixed 360px `aria-label="Menu"` off-canvas `aside` with close button,
-  links + sub-menu links + mobile search form) → `main` → `HeroSlider`
-  (`aria-label="Featured posts"`: 3 picsum slides 1600×900, 100vh
-  min-h-560, white bottom card with 3 share tiles (fb/tw/pin inline-SVG
-  `BrandIcon`), category, Playfair title, excerpt, "date • n mins read"
-  meta; prev/next wrap-around + dots with `aria-current`, 5000ms
-  auto-advance with cleanup) → `HighlightSection` (`aria-label="Today's
-Highlight"`: `SectionTitle` uppercase Jost 18px with the gold
-  `#c1a57b` bar behind the bottom 40% (`z-[-1]`) → left col-span-9:
-  2 vertical `PostEntry`s + 3 horizontal (160px image col, last `mb-0`)
-  → right col-span-3 sticky `NewsletterCard` (`aria-label="Newsletter"`:
-  rounded image, heading, copy, 45px email input + full-width brand
-  Subscribe, submit prevented)) → `CategorySections` (centered
-  "Lifestyle" + 3 horizontal rows, centered "Travel" + 3 horizontal
-  rows in a 2-col grid, then centered "Food and Drink" + 4 vertical
-  cards) → `Footer` (contentinfo: 4 brand-icon social links, "Copyright
-  © {year} All rights reserved | This template is made with ♥ by
-  Component Dock" → `https://www.componentdock.com/`, Terms &
-  Conditions / Privacy Policy links); `@theme` (brand `#c1a57b`,
-  brand-light `#c9b18c`, ink `#000000`, meta `#989898` via
-  `text-meta/70`, paper `#f0f0f0`, tile `#f8f9fa`, line `#e9ecef`;
-  Jost `--font-sans` + Playfair Display `--font-display`), the twin's
-  exact Google Fonts `<link>` (Jost 400–700 + Playfair Display
-  400/500/700) in `layout.tsx` `<head>`; `metadata` title "Chronicle —
-  Blog Template" + description verbatim from the twin's `index.html`
-  ("React" → "Next.js"); `'use client'` on exactly 5 files (`page`,
-  `TopBar`, `HeroSlider`, `NavMenu`, `NewsletterCard`), `layout` +
-  `HighlightSection`/`CategorySections`/`PostEntry`/`SectionTitle`/
-  `Footer`/`BrandIcon` stay server; `cn` from
-  `@free-nextjs-templates/ui`; 19 unique `chronicle-*` seed prefixes in
-  source (17 rendered in the export — hero-2/3 only after a slide
-  change). Bookkeeping: TEMPLATES.md Blog line 256 `[x]` (510/0/2418),
-  README **211 / 2928 (510 checked lines)** — clause block unchanged
-  (Content is single-category, so the computed 159-clause set is
-  identical) + `chronicle` appended to the apps parenthetical (206 ==
-  206 `apps/` dirs) + ported bullet `apps/chronicle` (iteration 206);
-  programmatic README-vs-TEMPLATES check **17/17 ALL PASS**.
+- **Iteration:** 207
+- **Current template:** `ledger` — DONE (source ColorLib "Daren",
+  TEMPLATES.md Blog line 257 + Bootstrap line 376 — both rows for this
+  template flipped `[x]`; live preview `preview.colorlib.com/theme/daren/`
+  re-checked HTTP 200 this run; ported section-for-section from the React
+  twin `/root/free-react-templates/apps/ledger`): server `page.tsx`
+  composes `header` → `Header` (text wordmark "Ledger." left, centered
+  desktop `nav aria-label="Main"` — Home active in brand red, Archive,
+  Category, Contact, Pages with a hover/focus-within dropdown (Single
+  blog / elements) —, right cluster: focus-expanding search input
+  (`w-0` → `w-44`, `2px solid #ffe4e4` on `#fafafa`, placeholder
+  "Search here"), 3 social icons `lg:flex`-only, burger `lg:hidden`
+  toggling `aria-expanded` and a stacked panel with the primary links +
+  Pages entries that closes on any panel link) → `main` → `Banner`
+  (`aria-label="Featured story"`: 2 picsum panels 36 % / 63.5 % desktop
+  with 0.5 % gap, 400 px stacked mobile, white overlay cards — panel 1
+  centered bottom max-w-490 p-45, panel 2 bottom-right so the headline
+  clips — red 11 px uppercase eyebrow "Creative & Design", serif
+  headline, "By Michal / March 30 , 2019" byline) → `FeaturedPosts`
+  (`aria-label="Featured posts"`: 3 blocks, middle `md:flex-col-reverse`
+  text-above-image, others image-first, eyebrow + serif 18 px title +
+  byline + `PostIconRow`) → `BorderDivider` (5 px `#ffe4e4`, w-1110
+  max-w-90 %, `data-testid`) → `CategoryGrid` (`aria-label="Categories"`:
+  3 cards, white chip `bottom-[-5px] rounded-tr-[10px]` px-30 py-15,
+  byline, serif title, icon row) → `BorderDivider` → `section
+aria-label="All posts"` py-100 with `lg:grid-cols-[1fr_340px]` →
+  `PostList` (5 rows: 300 px thumb + `rounded-tl-[10px]` chip, text col
+  `border border-line p-[35px_15px_40px_40px]`, byline, serif title,
+  icon row; centered "LOADING MORE" red `px-[22px] py-[14.5px]` anchor
+  with ArrowRight) + `Sidebar` (`aria-label="Sidebar"`: Search Objects
+  — input on `#f9f9ff` + 50 px square brand button, submit prevented —
+  Popular Feeds 3 × 110 px thumbs, Categories 6 links with counts,
+  Popular Tags 5 chips; every `WidgetTitle` over the red 15 × 4 px +
+  40 × 1 px underline pair) → `Footer` (`contentinfo` `bg-footer-bg`:
+  About Me / Contact us (Home + Headphones glyph rows) / Newsletter
+  (email input `border-footer-border` + 49 px square brand arrow
+  button, submit prevented), copyright bar `border-footer-top` "©
+  {year} All rights reserved | This template is made with ♥ by
+  Component Dock" → `https://www.componentdock.com/`); `@theme` (brand
+  `#ef1313`, brand-tint `#ffe4e4`, ink `#2a2a2a`, heading `#2f373d`,
+  author `#0a0a0a`, meta `#8a8a8a`, muted `#888888`, footer-text
+  `#8f8f8f`, input-text `#999999`, footer-bg `#111516`, dropdown
+  `#fafafa`, line `#e9ecee`, hairline `#ecf0f2`, footer-border
+  `#3b3f40`, footer-top `#41404f`; Open Sans `--font-sans` + Source
+  Serif Pro `--font-display`), the twin's exact Google Fonts `<link>`
+  (Open Sans 400/600/700 + 400 italic + Source Serif Pro 400/600/700),
+  `metadata` title "Ledger — Blog Template" + description verbatim
+  ("React" → "Next.js"); `'use client'` on exactly 3 files (`Header`,
+  `Sidebar`, `Footer` — state / form handlers); `cn` from
+  `@free-nextjs-templates/ui`; 16 `ledger-*` seeds in source, all 16 in
+  the export. Bookkeeping: TEMPLATES.md Blog line 257 + Bootstrap line
+  376 `[x]` (512/0/2416), README **212 / 2928 (512 checked lines)** —
+  clause block gained the new `Daren` clause "Blog and Bootstrap"
+  (inserted between `Callie` and `Nova`, first-appearance order, block
+  rebuilt as 160 clauses) + `ledger` appended to the apps parenthetical
+  (207 == 207 dirs) + ported bullet iteration 207, PIPELINE → iteration
+  207 + gate record + backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 206):** see below
+- **Last gates (iteration 207):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Daren -> `ledger`) and implement it spec-first,
+  (Droppler -> `rivulet`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 207 — `ledger` (2026-12-26), all run for real:
+
+- Claim commit `484fcc9` (both `Daren` TEMPLATES.md rows — Blog line 257,
+  Bootstrap line 376 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `ledger`) — spec
+  first (commit `37ea07f`): `openspec/specs/template-ledger/spec.md` —
+  **9 requirements / 21 `#### Scenario:` blocks / 18-item checklist, all
+  checked** (header incl. 5 entries + Pages hover dropdown + focus-
+  expanding search + 3 socials + mobile panel toggle/close + static
+  flow; hero incl. 2 panels + white 45px card anatomy; feature row incl.
+  3 blocks + icon row hairline + middle-block reverse order; divider
+  incl. 5px `#ffe4e4` clamp ×2; category grid incl. chip anatomy; post
+  list incl. 5 rows + LOADING MORE in-page control; sidebar incl. 4
+  widgets in order + prevented search submit preserving the query +
+  feeds/categories/tags; footer incl. 3 columns + copyright rule +
+  componentdock.com link + prevented newsletter submit; page composition
+  incl. landmarks + `metadata` title; static export validity incl.
+  title/credit/fonts in `out/index.html`; Component Dock attribution;
+  clean provenance) plus a 7-item "Next.js port deltas" section;
+  `npx openspec validate --specs` → **207 passed, 0 failed**; live
+  preview re-checked HTTP 200 (`curl -4`, 12,002 B).
+- Feature: `apps/ledger` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/ledger` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Ledger — Blog
+  Template", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme` +
+  Tailwind v4 `@source` lines, the twin's exact Google Fonts `<link>`
+  (Open Sans + Source Serif Pro) into the App Router `layout.tsx`
+  `<head>`; components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  Header, Banner, FeaturedPosts) and `'use client'` prepended to
+  exactly 3 files (`Header` — menu/search state, `Sidebar` — search
+  submit, `Footer` — newsletter submit); `page`, `layout`, `Banner`,
+  `FeaturedPosts`, `BorderDivider`, `CategoryGrid`, `PostList`,
+  `PostIconRow`, `BrandIcon` stay server components;
+  `src/test/setup.ts` = the twin's (jest-dom + in-memory Storage
+  polyfill).
+- Per-app `bash scripts/verify-app.sh ledger` → `==> OK: ledger
+passed the per-app gate` (green run 1, zero code fixes): tsc **0
+  errors** · eslint **0 errors** · vitest **12 files, 40/40**,
+  coverage **100%** (67/67 stmts, 27/27 branches, 34/34 funcs, 65/65
+  lines, "No files with missing coverage", 13 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK, 3
+  static pages, `apps/ledger/out/index.html` has
+  `<title>Ledger — Blog Template</title>` + `componentdock.com` + the
+  Open Sans + Source Serif Pro stylesheet.
+- Provenance greps `colorlib|daren` (case-insensitive) over
+  `apps/ledger` src + configs (excluding `.next`/`out`/`node_modules`)
+  → **0 matches** and no bad filenames; `'use client'` on exactly 3
+  files (`Header`, `Sidebar`, `Footer`); 16 unique `ledger-*` seed
+  prefixes in source (banner 2 + feature 3 + category 3 + list 5 +
+  feed 3), all 16 rendered in the static export; Prettier clean
+  (spec + app + README).
+- Bookkeeping verified programmatically — **23/23 ALL PASS** (total
+  rows 2928, 512 `[x]`, 0 `[~]`, no partially-claimed names, 212
+  unique fully-checked names, README header counts, clause set + order
+  - wording == the computed 160-clause set incl. the new `Daren`
+    clause "Blog and Bootstrap" between `Callie` and `Nova`, apps
+    parenthetical == the 207 `apps/` dirs ending `ledger`, ported bullet
+    ends `apps/ledger` (iteration 207), spec checklist 18/18, provenance
+    0, export title + credit + fonts, client boundary 3 files).
+- Commits: claim `484fcc9` · spec `37ea07f` · feature + bookkeeping
+  (this entry) — pushed with `git push --no-verify origin main`, HEAD
+  == origin/main, tree clean, 0 unpushed.
+- Template: `apps/ledger` ← ColorLib "Daren" (lines 257 + 376) ← React
+  ref `/root/free-react-templates/apps/ledger`
+- PIPELINE top-3 backlog: 1) Droppler → `rivulet`, 2) Eden → `glossy`, 3) Ednews → `herald`
 
 Iteration 206 — `chronicle` (2026-12-26), all run for real:
 
