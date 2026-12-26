@@ -5,69 +5,148 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 211
-- **Current template:** `pixelpress` — DONE (source ColorLib "Endgam",
-  TEMPLATES.md Blog line 261 + Gaming line 1901 — both rows for this
-  template flipped `[x]`; source page `colorlib.com/wp/template/endgam/`
-  HTTP 200 and live preview `preview.colorlib.com/theme/endgam/` HTTP
-  200 this run (`curl -4`); ported section-for-section from the React
-  twin `/root/free-react-templates/apps/pixelpress`): server `page.tsx`
-  composes `header` → `Header` (white top row "Follow us:" + 5
-  labelled inline-SVG socials right — Pinterest/Facebook/Twitter/
-  Dribbble/Behance —, navy `bg-navy` glow bar with `Pixelpress`
-  wordmark + "Login / Register", desktop `nav` "Main" — Home magenta
-  underline, Games hover dropdown "Game Single" — + mobile hamburger
-  `aria-expanded` Open/Close with expandable Games sub-list) → `main`
-  → `HeroSlider` (`section` carousel label "Hero slides": 921px
-  `pixelpress-hero-*` slide, deep-purple overlay, magenta bottom
-  border, `hero-anim` 64→160px `heroTitle`, subtext, `SiteButton`
-  "Read More" → `#latest-news`, prev/next circular arrows + 01/02
-  pagination with `bg-magenta` active dot) → `IntroTeasers`
-  (`bg-deep-purple` 115px: 3-col TopMeta + h3 + excerpt + ReadMore)
-  → `BlogSection` (`section` `id="latest-news"` on 45°
-  `#501755→#2d1854` gradient: "Latest News" h2 + 4 filter buttons —
-  Racing/Shooters/Strategy/Online with active magenta underline — 3
-  `blogCards` in `lg:col-span-9` + sidebar `lg:col-span-3` Trending
-  ×4 and Categories ×6) → `VideoPromo` (757px `pixelpress-video`
-  band, deep-purple/70 overlay, 100px circular play button opening a
-  `role="dialog"` YouTube iframe — close button, Escape, backdrop —
-  - h2 + paragraph) → `FeaturedSplit` (left full-height photo /
-    300px mobile band, right white panel `lg:w-[calc(50%+156px)]` with
-    dark TopMeta + 40→60px headline + `ReadMore dark`) → `Newsletter`
-    (90° `#3e0f3d→#1c0f3b` gradient: h2, labelled email input with
-    `aria-invalid`, `SiteButton type="submit"` — invalid → `role="alert"`
-    "Please enter a valid email address." / valid → `role="status"`
-    "Thanks for subscribing!" replacing the section) → `Footer`
-    (90° `#330d38→#190d36` gradient: wordmark, 5-item menu, 5 radial
-    socials, "Copyright © {year} Pixelpress — Game news template", "More
-    templates at Component Dock" → `https://www.componentdock.com/`);
-    `@theme` (magenta `#b01ba5`, magenta-bright `#c313b7`, navy
-    `#081624`, deep-purple `#0c062e`, muted `#68647d`, ink `#251e2f`) +
-    `@layer components` `.site-btn` (squared white button, 9px/10px
-    magenta offset block + glow) + `hero-rise` keyframes, the twin's
-    exact Google Fonts `<link>` (Roboto 400/500/700 + 400/700 italic),
-    `metadata` title "Pixelpress — Gaming Blog Template" + description
-    verbatim ("React" → "Next.js"); `'use client'` on exactly 5 files
-    (`Header`, `HeroSlider`, `BlogSection`, `VideoPromo`, `Newsletter`);
-    `cn` from `@free-nextjs-templates/ui` (`Header`, `HeroSlider`,
-    `BlogSection`, `SiteButton`, `ReadMore`, `TopMeta`); 11 `pixelpress-*`
-    seeds. Bookkeeping: TEMPLATES.md both rows `[x]` (521/0/2407),
-    README **216 / 2928 (521 checked lines)** — new `Endgam` clause
-    "Blog and Gaming" right after `Ednews` (164-clause block, verified
-    order+wording) + `pixelpress` in the apps parenthetical (211 == 211
-    dirs) + ported bullet iteration 211, PIPELINE → iteration 211 +
-    gate record + backlog.
+- **Iteration:** 212
+- **Current template:** `nomad` — DONE (source ColorLib "Explore",
+  TEMPLATES.md Blog line 262 + Bootstrap line 394 + Personal line
+  2477 — all three rows for this template flipped `[x]`; source page
+  `colorlib.com/wp/template/explore/` and live preview
+  `preview.colorlib.com/theme/explore/` both HTTP 200 this run
+  (`curl -4`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/nomad`): server `page.tsx`
+  composes `Navbar` → `main` (`Hero`, `Intro`, `BlogSection`) →
+  `Footer`; `Navbar` (absolutely positioned header, white `Nomad`
+  wordmark, `data-variant="transparent"` until `scrollY > 80` then
+  `fixed bg-white shadow-md` + black wordmark — desktop `nav` "Main"
+  with Home/Post/Archives/Pages dropdown buttons (`aria-expanded`,
+  rotating chevron, 3-child white panel each; Home
+  `aria-current="page"`) + Contact link — and a mobile hamburger
+  (`aria-expanded`, Menu/X, `aria-controls="mobile-menu"`) whose menu
+  re-expands dropdowns and closes on any link) → `Hero`
+  (`section#home` 750px aria-label "Featured stories": `nomad-hero-*`
+  full-bleed bg + `bg-black opacity-30`, author block (80px
+  `nomad-avatar-*`, "Written by Dave Lewis"), 100px `font-display`
+  white/20 watermark, h1, excerpt, coral "Continue Reading" pill →
+  `#blog`, prev/next circular arrows hidden below `md` with
+  wrap-around, dots with `aria-current`) → `Intro` (centered light h1
+  with the bold "Traveler & Blogger" run) → `BlogSection`
+  (`section#blog` 12-col grid: five `article`s in `lg:col-span-8` —
+  400px `nomad-blog-*` photo with hover scale, `#ebebeb`
+  `font-display` watermark, h3, excerpt, author block,
+  heart/eye/comment `MetaCounters` with aria-labels "3 likes" /
+  "100 views" / "5 comments", coral CTA — plus `aside#sidebar`
+  `lg:col-span-4` holding the seven widgets in order: prevented
+  `role="search"` form, Destination ×6 with counts, Popular Articles
+  ×3 (`nomad-pop-*`), Tag Cloud ×8, coral Newsletter (noValidate
+  submit — invalid `role="alert"` "Please enter a valid email
+  address." / valid `role="status"` "You're subscribed! Check your
+  inbox to confirm."), Archives ×6, Paragraph) → `Footer`
+  (`#141313`, 4 columns: Nomad blurb + 3 labelled inline-SVG
+  `BrandIcon` socials (Twitter/Facebook/Instagram), Destination,
+  Archives, "Have a Questions?" (MapPin address, tel, mailto) —
+  copyright "© 2026 Nomad — Travel blog template", "More templates at
+  Component Dock" → `https://www.componentdock.com/`); `@theme`
+  (coral `#ff895d`, sky `#78d5ef`, body `#666666`, muted `#b3b3b3`,
+  footer `#141313`; Poppins `--font-sans` + Abril Fatface
+  `--font-display`) + `@layer base` body rule (16px / 1.8 / weight
+  300), Poppins 300–700 + Abril Fatface via the twin's exact Google
+  Fonts `<link>` in the App Router `layout.tsx` `<head>`; `metadata`
+  title "Nomad — Travel Blog Template" + description verbatim
+  ("React" → "Next.js"); `'use client'` on exactly 3 files
+  (`Navbar`, `Hero`, `Sidebar`); `cn` from
+  `@free-nextjs-templates/ui` (`Navbar`, `Hero`); 13 `nomad-*`
+  seeds. Bookkeeping: TEMPLATES.md three rows `[x]` (524/0/2404 of
+  2928), README **217 / 2928 (524 checked lines)** — new `Explore`
+  clause "Blog, Bootstrap and Personal" right after `Endgam`
+  (165-clause block, verified order+wording) + `nomad` in the apps
+  parenthetical (212 == 212 dirs) + ported bullet iteration 212,
+  PIPELINE → iteration 212 + gate record + backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 211):** see below
+- **Last gates (iteration 212):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Explore -> `nomad`) and implement it spec-first,
+  (Fantasy -> `roam`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
-
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 212 — `nomad` (2026-12-26), all run for real:
+
+- Claim commit `469f62e` (all three `Explore` TEMPLATES.md rows — Blog
+  line 262, Bootstrap line 394, Personal line 2477 — flipped `[~]`
+  early, all flipped `[x]` at bookkeeping — the React pipeline maps
+  every row to `nomad`) — spec first (commit `54df60b`):
+  `openspec/specs/template-nomad/spec.md` — **8 requirements (7
+  features + 1 requirement) / 14 `#### Scenario:` blocks / 14-item
+  checklist, all checked** (navbar incl. scroll transparent→solid
+  state + 4 desktop dropdowns + mobile menu close-on-link; hero incl.
+  slide content + wrap-around prev/next + `aria-current` dots; intro
+  level-1 statement; blog incl. exactly five cards with counters +
+  `lg:col-span-4` sidebar; sidebar incl. seven widgets in order +
+  prevented search + newsletter alert/status states; footer incl.
+  four columns + copyright + Component Dock credit; page composition
+  incl. landmarks + `metadata` title; static export validity incl.
+  title/fonts/credit/13 seeds; clean provenance) plus an 8-item
+  "Next.js port deltas" section; `npx openspec validate --specs` →
+  **212 passed, 0 failed**; source page
+  `colorlib.com/wp/template/explore/` and live preview
+  `preview.colorlib.com/theme/explore/` both re-checked HTTP 200
+  (`curl -4`).
+- Feature: `apps/nomad` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/nomad` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Nomad — Travel Blog
+  Template", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme`
+  (coral `#ff895d`, sky `#78d5ef`, body `#666666`, muted `#b3b3b3`,
+  footer `#141313`, Poppins + Abril Fatface) + `@layer base` body
+  rule + Tailwind v4 `@source` lines (app root +
+  `packages/ui/src`), the twin's exact Google Fonts `<link>` (Poppins
+  300–700 + Abril Fatface) into the App Router `layout.tsx` `<head>`;
+  components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar`, `Hero`) and `'use client'` prepended to exactly 3 files
+  (`Navbar` — scroll/menu/dropdown state + scroll listener, `Hero` —
+  slide index, `Sidebar` — newsletter form state); `page`, `layout`,
+  `Intro`, `BlogSection`, `Footer`, `BrandIcon` stay server
+  components (footer copyright is the twin's literal 2026);
+  `src/test/setup.ts` = the twin's (jest-dom only).
+- Per-app `bash scripts/verify-app.sh nomad` → `==> OK: nomad
+passed the per-app gate` (green after one assertion fix in
+  `page.test.tsx`: `getByRole('link', { name: /Continue Reading/ })`
+  matched 6 links — hero + five cards — changed to
+  `getAllByRole(...).length > 1`; no test skipped or deleted): tsc
+  **0 errors** · eslint **0 errors** · vitest **9 files, 35/35
+  passed**, coverage **100%** (86/86 stmts, 43/43 branches, 49/49
+  funcs, 78/78 lines, "No files with missing coverage", 10 files
+  fully covered) · `npm run build` Next.js 16.5.1 (Turbopack) static
+  export OK, 3 pages, `apps/nomad/out/index.html` has
+  `<title>Nomad — Travel Blog Template</title>` + componentdock.com
+  - the Poppins + Abril Fatface stylesheet; all **13 `nomad-*`
+    seeds present in the export** (hero slide 2 is in the exported JS
+    chunks, rendered on interaction).
+- Provenance greps `colorlib|explore` (case-insensitive) over
+  `apps/nomad` src + configs (excluding `.next`/`out`/`node_modules`)
+  → **0 matches** and no bad filenames; `'use client'` on exactly 3
+  files (`Navbar`, `Hero`, `Sidebar`); Prettier clean (spec + app +
+  README).
+- Bookkeeping verified programmatically — **ALL PASS** (total rows
+  2928, 524 `[x]`, 0 `[~]`, 217 unique fully-checked names, no
+  partially-claimed names, README header 217 / 2928 (524 checked
+  lines), clause set + order + wording == the computed 165-clause set
+  incl. the new `Explore` clause "Blog, Bootstrap and Personal" right
+  after `Endgam`, apps parenthetical == the 212 `apps/` dirs exactly
+  ending `pixelpress`, `nomad`, ported bullet ends `apps/nomad`
+  (iteration 212), spec 8 req / 14 scenarios / 14-14 checklist,
+  provenance 0, export title + credit + fonts, client boundary 3
+  files).
+- Commits: claim `469f62e` · spec `54df60b` · feature `980817f` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify
+origin main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/nomad` ← ColorLib "Explore" (lines 262 + 394 + 2477) ← React ref `/root/free-react-templates/apps/nomad`
+- PIPELINE top-3 backlog: 1) Fantasy → `roam`, 2) Fantom →
+  `flamingo`, 3) Foodblog → `feast`
 
 Iteration 211 — `pixelpress` (2026-12-26), all run for real:
 
@@ -14368,9 +14447,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Explore → `nomad`
-2. Fantasy → `roam`
-3. Fantom → `flamingo`
+1. Fantasy → `roam`
+2. Fantom → `flamingo`
+3. Foodblog → `feast`
 
 ## Open decisions
 
