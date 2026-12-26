@@ -356,13 +356,13 @@ instead.
 
 ## Verification checklist
 
-- [ ] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] Sidebar — fixed left, 25% wide on desktop, photo + `#0028ff` 60% overlay, Abril Fatface logo, 5-link nav with active underline, newsletter form with paper-plane submit and success message, credit line
-- [ ] Mobile navigation — off-canvas 320px drawer, hamburger toggle with aria-expanded/aria-label swap, slides in and out
-- [ ] Blog grid layout — featured carousel card (3 images, autoplay 5s, labelled prev/next, wrap-around, blue bg), wide pairs (second reversed), three-up vertical rows (one reversed)
-- [ ] Blog card content — h3 title, 13px meta row (date/category/comments), excerpt, Read More with arrow; hover flips card to `#0028ff` with white text and 70% image overlay
-- [ ] Page composition — sidebar + mobile nav + main grid + contentinfo footer, `id="top"` anchor, Component Dock link in the footer
-- [ ] Metadata and static export — title "Volt — Travel & Lifestyle Blog" in `out/index.html`, Poppins + Abril Fatface stylesheet present, no server-only APIs
-- [ ] Verification gate — `scripts/verify-app.sh volt` green: tsc 0 errors, eslint 0 errors, vitest 100% coverage, `next build` static export
-- [ ] `@free-nextjs-templates/ui` used for Button/ButtonLink/cn; `'use client'` on exactly `SidebarContent`, `MobileNav`, `FeaturedCard`
-- [ ] Bookkeeping — both Ionize rows `[x]`, README status regenerated (225 / 2928, 537 checked lines), PIPELINE.md at iteration 219
+- [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
+- [x] Sidebar — fixed left, 25% wide on desktop, photo + `#0028ff` 60% overlay, Abril Fatface logo, 5-link nav with active underline, newsletter form with paper-plane submit and success message, credit line
+- [x] Mobile navigation — off-canvas 320px drawer, hamburger toggle with aria-expanded/aria-label swap, slides in and out
+- [x] Blog grid layout — featured carousel card (3 images, autoplay 5s, labelled prev/next, wrap-around, blue bg), wide pairs (second reversed), three-up vertical rows (one reversed)
+- [x] Blog card content — h3 title, 13px meta row (date/category/comments), excerpt, Read More with arrow; hover flips card to `#0028ff` with white text and 70% image overlay
+- [x] Page composition — sidebar + mobile nav + main grid + contentinfo footer, `id="top"` anchor, Component Dock link in the footer
+- [x] Metadata and static export — title "Volt — Travel & Lifestyle Blog" in `out/index.html`, Poppins + Abril Fatface stylesheet present, no server-only APIs
+- [x] Verification gate — `scripts/verify-app.sh volt` green: tsc 0 errors, eslint 0 errors, vitest 100% coverage, `next build` static export
+- [x] `@free-nextjs-templates/ui` used for Button/ButtonLink/cn; `'use client'` on exactly `SidebarContent`, `MobileNav`, `FeaturedCard`
+- [x] Bookkeeping — both Ionize rows `[x]`, README status regenerated (225 / 2928, 537 checked lines), PIPELINE.md at iteration 219

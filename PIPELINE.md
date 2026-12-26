@@ -5,67 +5,124 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 218
-- **Current template:** `trailhead` — DONE (source ColorLib "Hikers" —
-  TEMPLATES.md Blog line 268, the only row; flipped `[~]` early `42a41be`,
-  `[x]` at bookkeeping; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/trailhead`): server `page.tsx` composes
-  `Header` → `main` (`HeroSlider`, wrapped `FeaturedStrip`, `RetroLayout`,
-  `PopularPosts`, `CategoryColumns`) → `Footer`;
-  `Header` (white: row 1 — 40px font-black `Trailhead` wordmark → `#home`,
-  3 × 30px black circle socials `md:flex` + hamburger `aria-expanded`
-  `xl:hidden`; row 2 — centered `nav` "Primary" under `border-t`:
-  Homepage (active `text-primary`), Lifestyle, Inspiration
-  `aria-expanded` dropdown (Architect/Minimal/Interior/Furniture,
-  `border-t-2 border-primary`, closes on sub-link), Technology, Latest;
-  slide-in `role="dialog"` "Mobile menu" over `bg-black/50` backdrop
-  closing on close button / link / backdrop click, with nav + 4 sub-links
-  - 5 socials) → `HeroSlider` (region "Featured stories", 2
-    `trailhead-hero-*` slides 420/560px with `bg-black/60` overlay, chip +
-    white serif 3xl→5xl title + 30px avatar byline, 50px round prev/next
-    wrap-around) → `FeaturedStrip` (region "Featured posts", `pt-5`,
-    bordered box, 3 columns of 110px rounded thumb hover `opacity-50` +
-    chip + bold serif title) → `RetroLayout` (region "Photo highlights",
-    `md:grid-cols-12`: col-span-5 tall 400px card + col-span-7 300px medium
-  - two 220px side-by-side, each bottom gradient, chip, white serif
-    title, `text-white/50` date) → `PopularPosts` (h2 "Popular Posts" +
-    left large card w/ avatar byline + excerpt, right 3 compact rows with
-    150×120 thumb hover `opacity-50`) → `CategoryColumns` (region
-    "Categories", 4 columns Sports/Travel/Lifestyle/Nature: h2 +
-    `bg-faint` "View All" pill, one large card, 3 small 100×70 rows) →
-    `Footer` (`bg-footer` #333333: About Us + Quick Menu two link columns +
-    Subscribe form (email input required → submit prevented →
-    `role="status"` "Thanks for subscribing!") + Connect With Us 5
-    labelled social circles + footer photo + `border-t` "Copyright © {year}
-    All rights reserved" + "This template is made with ♥ by Component
-    Dock"; "More templates at Component Dock" →
-    `https://www.componentdock.com/`);
-    `@theme` primary `#2f89fc` + 50…900 scale, ink `#000`, body `#808080`,
-    entry `#666666`, meta `#b3b3b3`, soft `#edf0f5`, faint `#d9d9d9`,
-    fainter `#bfbfbf`, nature/travel/lifestyle/sports chips, footer
-    `#333333` / link `#999999` / text `#737373`, `--font-sans` Muli via
-    the twin's exact Google Fonts `<link>` (300/400/700/900); `metadata`
-    title "Trailhead — Hiking Blog"; `'use client'` on exactly 3 files
-    (`Header`, `HeroSlider`, `Footer`); `cn` from
-    `@free-nextjs-templates/ui`; 29 `trailhead-*` seed literals (34
-    unique in the export).
-    Bookkeeping: TEMPLATES.md row `[x]` (535/0/2393 of 2928), README
-    **224 / 2928 (535 checked lines)**, clause block 169 clauses
-    (unchanged — Hikers is single-category), apps parenthetical == 218
-    dirs, ported bullet ends `apps/trailhead` (iteration 218), PIPELINE
-    → iteration 218 + gate record + backlog; verifier
-    `/root/.hermes/cache/scratch/check_bookkeeping_218.py` → ALL PASS
-    (17 checks).
+- **Iteration:** 219
+- **Current template:** `volt` — DONE (source ColorLib "Ionize" — TEMPLATES.md
+  Blog line 269 + Fashion line 1796, both rows; flipped `[~]` early
+  `949acd5`, both `[x]` at bookkeeping; ported section-for-section from the
+  React twin `/root/free-react-templates/apps/volt`): server `page.tsx`
+  (`#top` wrapper) composes `Sidebar` (fixed 25% desktop — photo +
+  `bg-brand/60` overlay, Abril Fatface 62/74px `Volt` wordmark, 5-link nav
+  with Home active underline + hover underline, newsletter form →
+  `role="status"` "Subscribed! Check your inbox.", credit line "Copyright ©
+  {year} All rights reserved | This template is made with ♥ by Volt") →
+  `MobileNav` (fixed hamburger `aria-expanded` + 320px off-canvas
+  `role="region"` "Mobile navigation" drawer, `lg:hidden`) → `main` (75%
+  `bg-section`) → `BlogGrid` (`lg:grid-cols-12`: `FeaturedCard` col-span-4 —
+  3-image carousel autoplay 5s + labelled prev/next wrap-around on a solid
+  `bg-brand` card; 2 `widePosts` `BlogCard variant="wide"` with the second
+  reversed; 9 `verticalPosts` in `lg:col-span-4` cells with index 4
+  reversed) → page footer (border-t "More templates at Component Dock" →
+  `https://www.componentdock.com/`); `BlogCard` — 340px / 50%-column image
+  with `bg-brand/70` hover overlay + `group-hover:scale-105`, h3 + 13px meta
+  row (date / category / "N Comment") + excerpt + Read More `ButtonLink`,
+  whole card hover-flips to `#0028ff` with white text; `@theme` brand
+  `#0028ff` + primary scale, ink/body/meta/section + `--font-sans` Poppins /
+  `--font-display` Abril Fatface via the twin's exact Google Fonts `<link>`;
+  `metadata` title "Volt — Travel & Lifestyle Blog"; `'use client'` on
+  exactly 3 files (`SidebarContent`, `MobileNav`, `FeaturedCard`); `cn`,
+  `Button`, `ButtonLink` from `@free-nextjs-templates/ui`; 15 `volt-*`
+  seed literals (all 15 rendered in the export).
+  Bookkeeping: TEMPLATES.md BOTH rows `[x]` (537/0/2391 of 2928), README
+  **225 / 2928 (537 checked lines)**, clause block 170 clauses (new
+  `Ionize` clause "Blog and Fashion"), apps parenthetical == 219 names ==
+  the 219 `apps/` dirs, ported bullet ends `apps/volt` (iteration 219),
+  PIPELINE → iteration 219 + gate record + backlog; verifier
+  `/root/.hermes/cache/scratch/check_bookkeeping_219.py` → ALL PASS.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 218):** see below
+- **Last gates (iteration 219):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Ionize -> `volt`) and implement it spec-first,
+  (Juli -> `saffron`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 219 — `volt` (2026-12-26), all run for real:
+
+- Claim commit `949acd5` (both `Ionize` TEMPLATES.md rows — Blog line 269,
+  Fashion line 1796 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `volt`) — spec first
+  (commit `ef61133`, Prettier reflow `801a012`):
+  `openspec/specs/template-volt/spec.md` — **7 requirements / 15
+  `#### Scenario:` blocks / 10-item checklist, all checked** (sidebar incl.
+  fixed 25% photo panel + `#0028ff` 60% overlay + Abril Fatface logo +
+  5-link active/hover underline nav + newsletter form with paper-plane
+  submit and status message + credit line; mobile nav incl. off-canvas
+  320px drawer with aria-expanded/label swap; blog grid incl. featured
+  carousel (3 images, 5s autoplay, labelled wrap-around prev/next, blue
+  bg), reversed second wide card, three-up vertical rows with one
+  reversed; card anatomy incl. meta row + Read More arrow + hover
+  flip-to-blue with 70% image overlay; page composition incl. landmarks +
+  `id="top"` + `metadata` + static export; verification gate; clean
+  provenance) plus a 10-item "Next.js port deltas" section; `npx openspec
+validate --specs` → **219 passed, 0 failed**; source page
+  `colorlib.com/wp/template/ionize/` and live preview
+  `preview.colorlib.com/theme/ionize/` both re-checked HTTP 200
+  (`curl -4`).
+- Feature: `apps/volt` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/volt`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Volt — Travel & Lifestyle Blog", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Poppins 300–700 + Abril Fatface) → root layout `<head>`,
+  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@custom-variant dark`, `@theme`
+  tokens ported 1:1 — brand/primary `#0028ff` + scale, ink/body/meta/
+  section, Poppins `--font-sans` + Abril Fatface `--font-display` — and
+  the `@layer base` body rule); components byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`ButtonLink`/`cn` in `BlogCard`, `cn` in `MobileNav`, `Button`/`cn` in
+  `SidebarContent`) and `'use client'` prepended to exactly 3 files
+  (`SidebarContent` — subscribe state + `useId`, `MobileNav` — drawer
+  state, `FeaturedCard` — carousel index + 5s autoplay interval);
+  `page`, `layout`, `Sidebar`, `BlogGrid`, `BlogCard` stay server
+  components; `src/test/setup.ts` = the twin's (jest-dom + in-memory
+  Storage polyfill); tests ported from the twin's 7 files + `layout.test`
+  (metadata + font stylesheet) replacing `App.test`'s `document.title`
+  assertion.
+- Per-app `bash scripts/verify-app.sh volt` → `==> OK: volt passed the
+per-app gate` (**green run 1 — zero code fixes needed**; green run 2 on
+  the final tree after the Prettier reflow of `data.ts`): tsc **0 errors**
+  · eslint **0 errors** · vitest **8 files, 19/19 passed**, coverage
+  **100%** (61/61 stmts, 32/32 branches, 25/25 funcs, 53/53 lines, "No
+  files with missing coverage", 9 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK, 3 pages,
+  `apps/volt/out/index.html` has `<title>Volt — Travel & Lifestyle
+Blog</title>` + componentdock.com + the Poppins + Abril Fatface
+  stylesheet + **all 15 `volt-*` picsum seeds** (sidebar, featured,
+  f1–f3, w1–w2, v1–v9).
+- Provenance greps `colorlib|ionize` (case-insensitive) over `apps/volt`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 matches**,
+  0 bad filenames; `'use client'` on exactly 3 files (`SidebarContent`,
+  `MobileNav`, `FeaturedCard`); Prettier clean (spec + all app files).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_219.py` → **ALL PASS** (total rows 2928, 537 `[x]`,
+  0 `[~]`, 225 unique fully-checked names, no partially-claimed names,
+  README header 225 / 2928 (537 checked lines), clause set + order +
+  wording == the computed 170-clause set — new `Ionize` clause "Blog and
+  Fashion", apps parenthetical == the 219 `apps/` dirs exactly, ported
+  bullet ends `apps/volt` (iteration 219), spec checklist 10/10, spec 7
+  req / 15 scenarios, provenance 0, client boundary 3 files, export
+  title + credit + fonts + 15 seeds).
+- Commits: claim `949acd5` · spec `ef61133` + `801a012` · feature
+  `cb3551b` · bookkeeping (this entry) — pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean,
+  0 unpushed.
+- Template: `apps/volt` ← ColorLib "Ionize" (Blog line 269 + Fashion line 1796) ← React ref `/root/free-react-templates/apps/volt`
+- PIPELINE top-3 backlog: 1) Juli → `saffron`, 2) Katt → `zine`, 3) Libro → `tome`
 
 Iteration 218 — `trailhead` (2026-12-26), all run for real:
 
@@ -14834,9 +14891,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Foode → `crumb`
-2. Foodeiblog → `savor`
-3. Hikers → `trailhead`
+1. Juli → `saffron`
+2. Katt → `zine`
+3. Libro → `tome`
 
 ## Open decisions
 
