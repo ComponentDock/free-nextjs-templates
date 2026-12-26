@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Feast brand palette — warm red-orange primary scale, deep navy dark
+     background, ported from the React twin's tokens:
+     - primary-500 #e8511b (price badges, Order Now! buttons, hover text)
+     - primary-600 #d13e12 (button hover), primary-100 #fde2d8 (icon
+       badge circles), primary-400 #ef6d42 (newsletter status text)
+     - navy #020c26 (hero, video banner, testimonials, footer)
+     - navy-light #0a1a3a (testimonial cards) */
+  --color-primary-50: #fef3f0;
+  --color-primary-100: #fde2d8;
+  --color-primary-200: #fac3b0;
+  --color-primary-300: #f5987a;
+  --color-primary-400: #ef6d42;
+  --color-primary-500: #e8511b;
+  --color-primary-600: #d13e12;
+  --color-primary-700: #ae3010;
+  --color-primary-800: #8c2814;
+  --color-primary-900: #722414;
+
+  --color-navy: #020c26;
+  --color-navy-light: #0a1a3a;
+
+  /* Josefin Sans (body + headings) — Google Fonts via the root layout;
+     original font files are NOT copied. */
+  --font-sans: 'Josefin Sans', ui-sans-serif, system-ui, sans-serif;
+}

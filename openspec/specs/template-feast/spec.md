@@ -16,7 +16,7 @@ preview: "Flatter"): a sticky white navbar (Feast wordmark, About ·
 Services · Menu · Gallery links, a "Blog" dropdown with Blog + Single
 Post, a "Pages" dropdown with Elements, a Contact link and a navy
 "Custom Order" outline CTA, collapsing to a hamburger menu below `lg`);
- a full-bleed hero with a dark navy background photo, the white headline
+a full-bleed hero with a dark navy background photo, the white headline
 "Food Catering Service.", a description paragraph and a white zigzag
 bottom edge; a six-card services grid with circular pastel icon badges;
 a navy video banner ("Watch Video") with a white play button between two
@@ -70,7 +70,7 @@ React twin. Font: Josefin Sans (`--font-sans`) — one Google Fonts
      zigzag SVG along the bottom edge.
   3. `Services` (`section` `id="services"`): "Our Services" heading +
      intro paragraph, then a 3-column grid (`sm:grid-cols-2
-     lg:grid-cols-3`) of six centered cards — circular `bg-primary-100`
+lg:grid-cols-3`) of six centered cards — circular `bg-primary-100`
      badge with a `text-primary-500` lucide icon (Gift, Cake,
      PartyPopper, Calendar, Briefcase, Truck), title and lorem
      description: Birthday Catering, Wedding Service, Party Catering,
@@ -80,10 +80,10 @@ React twin. Font: Josefin Sans (`--font-sans`) — one Google Fonts
      subtitle, a 80px circular outlined play button (`aria-label` "Play
      video", lucide `Play`), zigzag SVG on the bottom.
   5. `PopularOrders` (`section` `id="menu"`): "Popular Orders" heading
-     + intro, then a 3-column grid of six cards — `feast-meal-*` photo
-     with a `bg-primary-500` price badge (Western Set Meal 01–03 ·
-     Eastern Set Meal 01–03, $10.00–$15.00), meal name, five-item
-     ingredient list, full-width `bg-primary-500` "Order Now!" `Button`.
+     - intro, then a 3-column grid of six cards — `feast-meal-*` photo
+       with a `bg-primary-500` price badge (Western Set Meal 01–03 ·
+       Eastern Set Meal 01–03, $10.00–$15.00), meal name, five-item
+       ingredient list, full-width `bg-primary-500` "Order Now!" `Button`.
   6. `Testimonials` (`section`, `bg-navy`): "Feedback from Customers"
      heading + intro, three `bg-navy-light` cards each with a
      `feast-avatar-*` round photo, name (Adame Nesane · Adam Nahan ·
@@ -111,8 +111,8 @@ React twin. Font: Josefin Sans (`--font-sans`) — one Google Fonts
   Fonts `css2` URL, loaded from the root layout `<head>`; original font
   files are NOT copied.
 - **Placeholder imagery:** seeded `picsum.photos` only (`feast-*`
-  seeds: hero 1, meals 6, avatars 3, brands 8 = 18); the footer brand
-  icons are inline SVGs, not copied images.
+  seeds: 3 hero slides defined (slide 1 rendered), meals 6, avatars 3,
+  brands 8); the footer brand icons are inline SVGs, not copied images.
 
 ## Requirements
 
@@ -224,7 +224,7 @@ logos.
 
 - **GIVEN** the page loads
 - **THEN** 8 `feast-brand-*` grayscale placeholder logo images (`Brand
-  1`…`Brand 8`) SHALL render in the responsive grid
+1`…`Brand 8`) SHALL render in the responsive grid
 
 ### Feature: Footer with newsletter
 
