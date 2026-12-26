@@ -69,7 +69,7 @@ Iteration 204 — `savory` (2026-12-26), all run for real:
 - Claim commit `65d4f1d` (both `Bueno` TEMPLATES.md rows — Blog line 254,
   Startup line 2938 — flipped `[~]` early, both flipped `[x]` at
   bookkeeping — the React pipeline maps both rows to `savory`) — spec
-  first (commit `263f5c8`): `openspec/specs/template-savory/spec.md` —
+  first (commit `c682d94`): `openspec/specs/template-savory/spec.md` —
   **13 requirements / 19 `#### Scenario:` blocks / 19-item checklist,
   all checked** (top bar incl. socials + search submit/clear states;
   navbar incl. wordmark + 6 links + Recipes dropdown open/select/outside
@@ -125,8 +125,9 @@ the per-app gate` (green run 1, zero fixes; re-run green after a Prettier
   ported bullet ends `apps/savory` (iteration 204); TEMPLATES.md **506
   `[x]` rows, 0 `[~]`, 2422 `[ ]` (2928 total)**; spec checklist 19/19;
   PIPELINE → iteration 204 + this gate record + backlog refreshed.
-- Commits: claim `65d4f1d` · spec `263f5c8` · feature + bookkeeping
-  pushed with `git push --no-verify origin main`, HEAD == origin/main,
+- Commits: claim `65d4f1d` · spec `c682d94` · feature `b718f3d` (app +
+  TEMPLATES/README bookkeeping) — pushed with
+  `git push --no-verify origin main`, HEAD == origin/main,
   tree clean, 0 unpushed.
 - Template: `apps/savory` ← ColorLib "Bueno" (lines 254 + 2938) ← React
   ref `/root/free-react-templates/apps/savory`
