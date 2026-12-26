@@ -22,11 +22,12 @@ Travel Experience Within the Universe." with a horizontal card carousel
 date/comments meta, Read More); a "Let Us Find Your Places Within a Sec."
 staggered masonry grid of 6 place cards with hover overlay titles; a
 "Popular Posts to Remember" 3-column grid of 7 thumbnail post rows (thumb
-+ title + meta); and a light-blue footer with a newsletter subscribe form
-("Stay updated with our latest trends", email input + yellow arrow
-button), social icons and a copyright bar. The whole design is a light,
-white editorial layout: black Playfair Display serif headings, grey Roboto
-body text, and a yellow `#f8b600` accent for buttons/links/hover states.
+
+- title + meta); and a light-blue footer with a newsletter subscribe form
+  ("Stay updated with our latest trends", email input + yellow arrow
+  button), social icons and a copyright bar. The whole design is a light,
+  white editorial layout: black Playfair Display serif headings, grey Roboto
+  body text, and a yellow `#f8b600` accent for buttons/links/hover states.
 
 Brand colors: primary yellow `#f8b600` (buttons, "Read More" hovers, the
 newsletter subscribe button, link hovers); headings black `#000`/dark ink
@@ -57,7 +58,7 @@ typography and content (no ColorLib assets copied).
      (Home, Category, Archive, Pages, Elements, Post Details, Contact),
      a search icon button (`aria-label` "Search") and a mobile hamburger
      (`aria-label` "Toggle menu", `aria-expanded`, `aria-controls=
-     "mobile-menu"`, Menu/X icon swap) opening `#mobile-menu` where
+"mobile-menu"`, Menu/X icon swap) opening `#mobile-menu` where
      selecting any link closes the menu.
   2. `Hero` (`section` `aria-label="Featured posts"`, 618px → 752px
      `sm:`): full-bleed `roam-hero-*` background, a left-to-right white
@@ -279,7 +280,7 @@ threshold.
 - **WHEN** `window.scrollY` crosses above 400
 - **THEN** the button `aria-label` "Back to top" SHALL appear
 - **AND** pressing it SHALL call `window.scrollTo({ top: 0, behavior:
-  'smooth' })`
+'smooth' })`
 - **AND** scrolling back below the threshold SHALL hide it again
 
 ### Feature: Page composition
@@ -330,48 +331,48 @@ credit line, the recreation SHALL credit Component Dock
 
 ## Verification checklist
 
-- [ ] The page composes Navbar → main (Hero, CategoryCarousel,
+- [x] The page composes Navbar → main (Hero, CategoryCarousel,
       LatestPosts, PlacesGrid, PopularPosts) → footer → BackToTop in
       that DOM order, in banner/main/contentinfo landmarks.
-- [ ] Navbar renders the `Roam` wordmark + `TRAVEL BLOG` tagline, the
+- [x] Navbar renders the `Roam` wordmark + `TRAVEL BLOG` tagline, the
       seven Primary nav links, the Search button and the mobile
       hamburger/menu with `aria-expanded` + close-on-link.
-- [ ] Hero renders the slide background, white wash, meta row,
+- [x] Hero renders the slide background, white wash, meta row,
       headline, Read More, cutout image, prev/next wrap-around controls,
       dots with `aria-current` and the 5000ms auto-advance that clears
       on unmount.
-- [ ] CategoryCarousel renders the h2 and six cards in a horizontal
+- [x] CategoryCarousel renders the h2 and six cards in a horizontal
       scroller with meta and Read More.
-- [ ] LatestPosts renders the h2, four cards and the Load More Posts
+- [x] LatestPosts renders the h2, four cards and the Load More Posts
       link.
-- [ ] PlacesGrid renders the h2, six staggered cards with hover overlay
+- [x] PlacesGrid renders the h2, six staggered cards with hover overlay
       titles, excerpts and Read More.
-- [ ] PopularPosts renders the h2 and seven thumbnail rows.
-- [ ] Newsletter renders the heading, labelled input and Subscribe
+- [x] PopularPosts renders the h2 and seven thumbnail rows.
+- [x] Newsletter renders the heading, labelled input and Subscribe
       button, with alert (invalid) and status (valid) states.
-- [ ] Footer renders the newsletter, four labelled social icons, the
+- [x] Footer renders the newsletter, four labelled social icons, the
       copyright bar and the Component Dock credit.
-- [ ] BackToTop appears past 400px, scrolls smoothly to the top and
+- [x] BackToTop appears past 400px, scrolls smoothly to the top and
       hides again above the threshold.
-- [ ] Design tokens live in `@theme` (primary `#f8b600`, ink `#081113`,
+- [x] Design tokens live in `@theme` (primary `#f8b600`, ink `#081113`,
       body `#777777`, section `#f9f9ff`, footer `#f1f9ff`, aqua
       `#4cd3e3`, azure `#38a4ff`, sky `#52c5fd`, muted `#cccccc`, line
       `#dddddd`) plus the `@layer base` body rule; Playfair Display +
       Roboto load via Google Fonts `<link>` in the root layout.
-- [ ] All images are seeded picsum placeholders (`roam-*`); brand icons
+- [x] All images are seeded picsum placeholders (`roam-*`); brand icons
       are inline SVGs; no assets copied from the original.
-- [ ] Static export configured: `next.config.mjs` has
+- [x] Static export configured: `next.config.mjs` has
       `output: 'export'`, `postcss.config.mjs` uses
       `@tailwindcss/postcss`, `globals.css` has explicit `@source`
       lines for the app root and `packages/ui/src`.
-- [ ] 100% Vitest coverage on `apps/roam`
+- [x] 100% Vitest coverage on `apps/roam`
       (lines/functions/branches/statements).
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) or the source
+- [x] No references to ColorLib (name, domain or URL) or the source
       template name in any app file or filename — provenance stays in
       this spec, TEMPLATES.md and the commit text
-- [ ] `npx openspec validate --specs` passes and
+- [x] `npx openspec validate --specs` passes and
       `scripts/verify-app.sh roam` is green (typecheck + lint +
       100 % coverage + static-export build)
 

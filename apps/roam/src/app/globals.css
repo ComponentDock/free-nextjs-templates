@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@theme {
+  /* Roam brand palette — measured from the reference travel-blog design;
+     tokens extracted from the reference stylesheet:
+     - primary #f8b600 (buttons, "Read More" hovers, link hovers)
+     - ink #081113 (headings, dark text)
+     - body #777777 (paragraph text)
+     - section #f9f9ff (light accent surfaces, search field)
+     - footer #f1f9ff (footer background + popular-post row tiles)
+     - aqua/azure/sky #4cd3e3 / #38a4ff / #52c5fd (decorative meta accents)
+     - muted/line #cccccc / #dddddd (borders, meta text) */
+  --color-primary: #f8b600;
+  --color-ink: #081113;
+  --color-body: #777777;
+  --color-section: #f9f9ff;
+  --color-footer: #f1f9ff;
+  --color-aqua: #4cd3e3;
+  --color-azure: #38a4ff;
+  --color-sky: #52c5fd;
+  --color-muted: #cccccc;
+  --color-line: #dddddd;
+
+  /* Playfair Display (headings) + Roboto (body) — Google Fonts via the
+     root layout (original font files are NOT copied). */
+  --font-sans: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Playfair Display', ui-serif, Georgia, serif;
+}
+
+@layer base {
+  body {
+    background: #ffffff;
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    font-weight: 400;
+  }
+}
