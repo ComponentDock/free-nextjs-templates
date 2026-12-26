@@ -292,26 +292,26 @@ automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes
-- [ ] `apps/crumb` created from a blog/landing app pattern, package renamed to
+- [x] `npx openspec validate --specs` passes
+- [x] `apps/crumb` created from a blog/landing app pattern, package renamed to
       `@free-nextjs-templates/crumb`
-- [ ] TDD: tests written first (red), then implementation (green)
-- [ ] 100% coverage lines/functions/branches/statements
+- [x] TDD: tests written first (red), then implementation (green)
+- [x] 100% coverage lines/functions/branches/statements
       (`bash scripts/verify-app.sh crumb`)
-- [ ] Brand terracotta `#e59f80` + ink `#191919` + muted `#a6a6a6` in
+- [x] Brand terracotta `#e59f80` + ink `#191919` + muted `#a6a6a6` in
       `@theme`; Merriweather (headings) + Poppins (body) + Dancing Script
       (wordmark/signature) via one Google Fonts link in the root layout
-- [ ] Section order matches the original 1:1 (see Design reference)
-- [ ] Wavy divider between blog posts; circular About photo; square buttons
+- [x] Section order matches the original 1:1 (see Design reference)
+- [x] Wavy divider between blog posts; circular About photo; square buttons
       and chips (radius 0) — only the About photo is rounded
-- [ ] Hero + featured carousels implemented with slide switching and
+- [x] Hero + featured carousels implemented with slide switching and
       accessible controls (aria-labels / aria-pressed)
-- [ ] Placeholder images via `picsum.photos/seed/crumb-<n>/<w>/<h>`; no assets
+- [x] Placeholder images via `picsum.photos/seed/crumb-<n>/<w>/<h>`; no assets
       copied; social brand icons as inline SVG
-- [ ] Footer links `https://www.componentdock.com/` branded "Component Dock"
-- [ ] Static export: `npm run build` produces `out/index.html` with the title
+- [x] Footer links `https://www.componentdock.com/` branded "Component Dock"
+- [x] Static export: `npm run build` produces `out/index.html` with the title
       and rendered `crumb-*` seeds
-- [ ] PR/commit description: source template, preview URL, design tokens,
+- [x] PR/commit description: source template, preview URL, design tokens,
       what differs
-- [ ] After merge: TEMPLATES.md `[~]` → `[x]`
+- [x] After merge: TEMPLATES.md `[~]` → `[x]`
 - [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the PR

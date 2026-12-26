@@ -5,73 +5,117 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 215
-- **Current template:** `feast` — DONE (source ColorLib "Flatter" —
-  TEMPLATES.md Business line 1085 + Food Drinks line 1864 — plus the
-  `Foodblog` Blog line 265 row, which the React checklist also maps to
-  `feast`; all three rows flipped `[x]`; ported section-for-section
-  from the React twin `/root/free-react-templates/apps/feast`): server
-  `page.tsx` composes `Navbar` → `main` (`Hero`, `Services`,
-  `VideoBanner`, `PopularOrders`, `Testimonials`, `Brands`) → `Footer`;
-  `Navbar` (sticky white `shadow-sm`: `Feast` wordmark link
-  `aria-label` "Feast home", desktop `nav` "Main navigation" with
-  About/Services/Menu/Gallery uppercase links, "Blog" button
-  `aria-expanded` → dropdown Blog + Single Post, "Pages" button →
-  dropdown Elements, Contact, navy outline `Button` "Custom Order",
-  below `lg` hamburger `aria-label` "Open menu"/"Close menu" with
-  `aria-expanded` → `nav` "Mobile navigation" whose links close it +
-  a full-width Custom Order button) → `Hero` (`section id="home"`:
-  `feast-hero-1` photo at 50% opacity over `bg-navy`, white `whitespace-
-pre-line` h1 "Food Catering Service.", description paragraph, white
-  zigzag SVG along the bottom edge) → `Services` (`id="services"`:
-  "Our Services" heading + intro, 6-card grid (`sm:grid-cols-2
-lg:grid-cols-3`) with circular `bg-primary-100` badges + lucide
-  Gift/Cake/PartyPopper/Calendar/Briefcase/Truck icons — Birthday
-  Catering, Wedding Service, Party Catering, Event Catering, Corporate
-  Service, Catering On Demand) → `VideoBanner` (`bg-navy`, rotated
-  zigzag top border, "Watch Video" + "You will love our execution",
-  80px circular outlined play button `aria-label` "Play video",
-  zigzag bottom border) → `PopularOrders` (`id="menu"`: 6
-  `feast-meal-*` cards — Western/Eastern Set Meals 01–03, price badge
-  `bg-primary-500` $10.00–$15.00, 5-item ingredient list, full-width
-  `bg-primary-500` "Order Now!" `Button`) → `Testimonials`
-  (`bg-navy`: 3 `bg-navy-light` cards with `feast-avatar-*` photos,
-  names/roles/quotes) → `Brands` (`id="gallery"`: 8 `feast-brand-*`
-  grayscale `Brand 1`…`Brand 8` placeholders in a 3/4/6-col grid) →
-  `Footer` (`bg-navy`: 5 columns — Top Products · Quick Links ·
-  Features · Resources · `Newsletter` (labelled input placeholder "Your
-  email address", `Send` icon submit `Button` `aria-label` "Subscribe",
-  non-empty submit → `role="status"` "Thanks for subscribing!" replacing
-  the form) — then the `border-t` bar "© {year} Feast. All rights
-  reserved. More templates at Component Dock" →
-  `https://www.componentdock.com/` + 4 labelled inline-SVG socials
-  Facebook · Twitter · Dribbble · Behance); `@theme` primary-50…900
-  (`500 #e8511b`, `600 #d13e12`, `100 #fde2d8`), navy `#020c26`,
-  navy-light `#0a1a3a`, `--font-sans` Josefin Sans; Josefin Sans
-  300/400/600/700 via the twin's exact Google Fonts `<link>` in the
-  App Router `layout.tsx` `<head>`; `metadata` title "Feast —
-  Catering Service Template" + description (twin's `index.html` meta +
-  "Built with Next.js, Tailwind CSS, and TypeScript."); `'use client'`
-  on exactly 2 files (`Navbar` — dropdown/mobile state, `Footer` —
-  newsletter state); `Button` from `@free-nextjs-templates/ui`
-  (`Navbar`, `PopularOrders`, `Footer`); 20 `feast-*` seeds (hero 3
-  defined / slide 1 rendered, meals 6, avatars 3, brands 8).
-  Bookkeeping: TEMPLATES.md three rows `[x]` (531/0/2397 of 2928),
-  README **221 / 2928 (531 checked lines)** — new `Flatter` clause
-  "Business and Food Drinks" (168-clause block, verified
-  order+wording) + `feast` in the apps parenthetical (215 == 215
-  dirs) + ported bullet iteration 215, PIPELINE → iteration 215 +
-  gate record + backlog.
+- **Iteration:** 216
+- **Current template:** `crumb` — DONE (source ColorLib "Foode" —
+  TEMPLATES.md Blog line 266, single row; flipped `[~]` early
+  `93d8535`, `[x]` at bookkeeping; ported section-for-section from the
+  React twin `/root/free-react-templates/apps/crumb`): server
+  `page.tsx` composes `Header` → `main` (`HeroSlider`,
+  `FeaturedCarousel`, blog grid (`BlogList` + `Sidebar`),
+  `InstagramStrip`) → `Footer`;
+  `Header` (white `shadow-[0_3px_10px_2px_rgba(0,0,0,0.15)]`: top bar
+  `role="search"` form (placeholder "Search and hit enter..." +
+  `Search` icon submit, submit prevented) left, 7 labelled inline-SVG
+  socials right; centered `font-script` `Crumb` h1 wordmark; desktop
+  `nav` "Primary" Home/Pages/Categories/Travel/About/Contact uppercase
+  links; below `lg` `aria-expanded` hamburger toggle → `nav` "Mobile"
+  whose links close it) → `HeroSlider` (`section` "Featured story",
+  h-[400px] md:h-[480px], 4 `crumb-hero-*` photos with opacity
+  crossfade, bottom dark gradient, uppercase `date / category` + white
+  serif h2, prev/next `aria-label` buttons that wrap around) →
+  `FeaturedCarousel` (`section` "Featured posts", `shadow-[0_0_10px_3px…]`
+  split `lg:grid-cols-[1fr_320px]`: 5 `crumb-featured-*` photos with
+  overlay title + `bg-panel` numbered 01–05 indicator buttons
+  `aria-pressed` switching the post) → `BlogList` (`section` "Blog
+  posts": 5 `crumb-post-*` articles — thumbnail 50% + content 44%,
+  uppercase terracotta meta, serif h3, italic byline + views/comments,
+  excerpt, "Continue Reading" — `WavyDivider` (220×12 inline-SVG wave)
+  between posts, `nav` "Pagination" Newer/Older `bg-ink` buttons) →
+  `Sidebar` (`aside`: About Me — 200px `rounded-full` `crumb-about`
+  photo + `font-script` "Sarah" signature + bio; Subscribe & Follow —
+  7 socials; Latest Posts — 5 `crumb-latest-*` 77px thumbs; Newsletter
+  — `bg-soft` email input + 50×50 `bg-primary` `Send` submit, submit →
+  `role="status"` "Thanks for subscribing!" replacing the form;
+  Popular Tags — 8 `bg-chip` uppercase chips; each widget titled by
+  h2 + `WavyDivider`) → `InstagramStrip` ("Follow Us On Instagram" +
+  `@crumbblog` + 6 `crumb-ig-*` square tiles) → `Footer`
+  (7 labelled social text links, `Copyright © {year} All rights
+reserved | Made with ♥ by Crumb`, "More templates at Component
+  Dock" → `https://www.componentdock.com/`); `@theme` primary
+  `#e59f80` + 50…900 scale, ink `#191919`, body `#595959`, meta
+  `#a6a6a6`, mist `#bbbbbb`, soft `#f2f4f5`, chip `#ebebeb`, panel
+  `#f8f2ef`, `--font-serif` Merriweather, `--font-sans` Poppins,
+  `--font-script` Dancing Script; Merriweather 300/400 + italics,
+  Poppins 300–600, Dancing Script 500/700 via the twin's exact Google
+  Fonts `<link>` in `layout.tsx` `<head>`; `metadata` title "Crumb —
+  Food Blog" + description (twin's `index.html` meta, "React" →
+  "Next.js"); `'use client'` on exactly 4 files (`Header`,
+  `HeroSlider`, `FeaturedCarousel`, `Sidebar`); `cn` from
+  `@free-nextjs-templates/ui`; 26 `crumb-*` seeds (hero 4, featured 5,
+  posts 5, latest 5, ig 6, about 1).
+  Bookkeeping: TEMPLATES.md row `[x]` (532/0/2396 of 2928), README
+  **222 / 2928 (532 checked lines)** — `crumb` in the apps
+  parenthetical (216 == 216 dirs) + ported bullet iteration 216,
+  PIPELINE → iteration 216 + gate record + backlog; verifier script
+  `/root/.hermes/cache/scratch/readme_check.py` → 10/10 PASS.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 215):** see below
+- **Last gates (iteration 216):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Foode -> `crumb`) and implement it spec-first,
+  (Foodeiblog -> `savor`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 216 — `crumb` (2026-12-26), all run for real:
+
+- Claim commit `93d8535` (the `Foode` TEMPLATES.md Blog line 266
+  flipped `[~]` early; flipped `[x]` at bookkeeping) — spec first
+  (commit `1876691`): `openspec/specs/template-crumb/spec.md` —
+  **9 requirements (8 features + 1 requirement) / 16 `#### Scenario:`
+  blocks / 14-item checklist, all checked** (top bar incl. search +
+  7 socials + shadow; logo+nav incl. wordmark + 6 links + mobile
+  menu close-on-link; hero incl. 480/400px slides + wrap-around
+  controls; featured incl. overlay + 01–05 indicators with
+  `aria-pressed`; blog incl. 5 posts + wavy dividers + Newer/Older;
+  sidebar incl. About/Subscribe/Latest/Newsletter+status/Tags;
+  instagram incl. heading + handle + 6 tiles; footer incl. 7 labels +
+  copyright + Component Dock link; page composition incl. landmarks +
+  `metadata` + Google Fonts + static export; clean provenance) plus a
+  9-item "Next.js port deltas" section; `npx openspec validate
+--specs` → **216 passed, 0 failed**.
+- Feature: `apps/crumb` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/crumb` (identical DOM tree to its `App.tsx`; no react-router
+  in this app, single hash-linked page): Vite `document.title` effect
+  → `metadata`, `index.html` fonts → root layout `<head>`, Vite
+  `src/index.css` → `globals.css` (`@import 'tailwindcss'` + `@source`
+  for `packages/ui`, tokens ported 1:1 incl. `border-chips` →
+  `border-chip`/`bg-chip` matching `--color-chip`, added `--color-meta`
+  for `text-meta` used across components), wordmark + signature on
+  `font-script` (Dancing Script, per the design's brush-script logo).
+- Gates, `bash scripts/verify-app.sh crumb` green twice (run 1 needed
+  one assertion fix in `page.test.tsx`: `Blog posts` is a labelled
+  `<section>` → role `region`, not `navigation`): tsc **0 errors** ·
+  eslint **0 errors** · vitest **11 files, 23/23**, coverage
+  **100%** (100/100 stmts, 16/16 branches, 39/39 funcs, 92/92 lines,
+  no files missing coverage, 12 files fully covered) · `npm run build`
+  Next.js 16.5.1 static export OK (`out/index.html` has "Crumb — Food
+  Blog", componentdock.com, Dancing+Script stylesheet, 26 unique
+  `crumb-*` picsum seeds). Provenance grep `colorlib|foode` over
+  `apps/crumb` (excluding tests) → 0 matches, 0 bad filenames;
+  Prettier clean (after `--write` on `page.test.tsx` + the spec).
+- Bookkeeping verified programmatically — 10/10 PASS (README counts,
+  0 partial marks, no drift, clause order+wording, apps parenthetical
+  == 216 dirs, ported bullet ends `apps/crumb` iteration 216, spec
+  checklist all `[x]`).
+- Commits pushed: `93d8535` claim · `1876691` spec · `0b5e9bd`
+  feature · bookkeeping commit (this entry).
+- Template: `apps/crumb` ← ColorLib "Foode" (Blog line 266) ← React ref `/root/free-react-templates/apps/crumb`
+- PIPELINE top-3 backlog: 1) Foodeiblog → `savor`, 2) Hikers →
+  `trailhead`, 3) Ionize → `volt`
 
 Iteration 215 — `feast` (2026-12-26), all run for real:
 
