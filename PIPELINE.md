@@ -127,7 +127,7 @@ the per-app gate` (green run 1, zero fixes): tsc **0 errors** ·
   name with the categories on the FOLLOWING line — `Nova`'s name token
   kept, so the chain Blog Wordpress Themes → Bona → Nova → Villa is
   intact and the computed set now matches 13/13).
-- Commits: claim `23f7ae3` · feature + bookkeeping pushed with
+- Commits: claim `23f7ae3` · feature + bookkeeping `3d8adf5` pushed with
   `git push --no-verify origin main`, HEAD == origin/main, tree clean,
   0 unpushed.
 - Template: `apps/trove` ← ColorLib "Bounty" (line 253) ← React ref
