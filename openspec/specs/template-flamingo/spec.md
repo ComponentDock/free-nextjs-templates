@@ -57,12 +57,12 @@ Vibes (the script wordmark) — all three via one Google Fonts `<link>`.
      cursive-script `Flamingo` wordmark (Great Vibes 44px, recreated as
      styled text — never a copied asset), then the magenta `#ff2f92`
      `nav` "Primary" (60px bar): desktop links Home (active, `aria-
-     current="page"`, `bg-hover-pink`) · Category · Archive · Pages
+current="page"`, `bg-hover-pink`) · Category · Archive · Pages
      (button with `aria-haspopup="true"` + hover dropdown listing Blog
      Details and Elements) · Contact in uppercase white 12px Roboto, a
      search icon button (`aria-label` "Search") and a mobile hamburger
      (`aria-label` "Toggle menu", `aria-expanded`, `aria-controls=
-     "mobile-menu"`, Menu/X icon swap); `#mobile-menu` lists the same
+"mobile-menu"`, Menu/X icon swap); `#mobile-menu` lists the same
      links and closes when any is chosen.
   2. `Hero` (`section` `aria-label="Featured posts"`): a
      snap-scrolling row of 4 `flamingo-hero-*` cards (4-up on `md:`/`lg`,
@@ -94,7 +94,7 @@ Vibes (the script wordmark) — all three via one Google Fonts `<link>`.
      `#ff2f92`), "Tag Clouds" (12 pill links, hover fills magenta).
   5. `Footer` (`footer` `bg-footer`, `pt-[150px] pb-[100px]`): four
      columns — About Us (h3 + `aboutText`), `Newsletter` (`lg:col-span-
-     4`), Instagram Feed (8 `flamingo-instagram-*` 64px thumbs) and
+4`), Instagram Feed (8 `flamingo-instagram-*` 64px thumbs) and
      "Let us be social" (four labelled inline-SVG `BrandIcon` socials
      facebook · twitter · dribbble · behance) — then the centered
      copyright bar ("© 2026 Flamingo. All rights reserved." +
@@ -112,8 +112,8 @@ Vibes (the script wordmark) — all three via one Google Fonts `<link>`.
   twin's exact Google Fonts `css2` URL, loaded from the root layout
   `<head>`; original font files are NOT copied.
 - **Placeholder imagery:** seeded `picsum.photos` only (`flamingo-*
-  seeds: hero 4, posts 6, popular 4, instagram 8, ad 1, author 1); the
-  brand icons are inline SVGs in `BrandIcon`, not copied images.
+seeds: hero 4, posts 6, popular 4, instagram 8, ad 1, author 1); the
+brand icons are inline SVGs in `BrandIcon`, not copied images.
 
 ## Requirements
 
@@ -175,7 +175,7 @@ white cards.
   full-width
 - **AND** each post SHALL show the photo with a white card overlapping
   its bottom edge by ~100px (shadow `0 10px 20px 0
-  rgba(153,153,153,0.1)`, padding 40px, side margins below `sm`)
+rgba(153,153,153,0.1)`, padding 40px, side margins below `sm`)
 - **AND** each card SHALL contain the category pill, the 24px headline
   (hover `#ff2f92`), the excerpt and the 12px date/comments meta row
 
@@ -274,8 +274,8 @@ landmarks, a coherent heading order and the document title via
   blog sections in main and the footer in contentinfo
 - **AND** the h4/h3 heading order SHALL start with the first featured
   headline and include Popular Posts, Post Categories, Tag Clouds,
-  About Us, Instagram Feed, "Let us be social" and the newsletter
-  heading in that order
+  About Us, the newsletter heading, Instagram Feed and "Let us be
+  social" in that order
 - **AND** `metadata.title` SHALL be "Flamingo — Blog Template" and
   `metadata.description` SHALL describe the template and name Next.js
 
@@ -374,7 +374,7 @@ credit line, the recreation SHALL credit Component Dock
   `@source` lines (app root + `packages/ui/src`), the `@theme` tokens
   and the `@layer base` body rule ported unchanged.
 - `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
-  `Navbar` and `BlogSection`).
+  `Navbar`, `BlogSection` and `Sidebar`).
 - `App.test.tsx` → `page.test.tsx` (landmark composition + heading
   order + Component Dock credit; the document-title assertion moves to
   `layout.test.tsx` against `metadata`) + `layout.test.tsx` (title,
