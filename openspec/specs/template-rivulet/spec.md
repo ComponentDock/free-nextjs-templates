@@ -291,8 +291,7 @@ credit line, the recreation SHALL credit Component Dock
       the fixed Back-to-top link.
 - [x] Design tokens live in `@theme` (navy `#2b3344`, overlay
       `#343451`, footer `#191919`, quote `#3b455b`, muted `#757b88`,
-      accent `#e76f7d`) plus the three animation utilities; Montserrat
-      + PT Serif load via Google Fonts `<link>` in the root layout.
+      accent `#e76f7d`) plus the three animation utilities; Montserrat + PT Serif load via Google Fonts `<link>` in the root layout.
 - [x] All images are seeded picsum placeholders
       (`rivulet-post-1…5`); the logo is inline SVG; no assets copied
       from the original.

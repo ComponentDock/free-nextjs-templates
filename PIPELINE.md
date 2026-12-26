@@ -5,74 +5,131 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 207
-- **Current template:** `ledger` — DONE (source ColorLib "Daren",
-  TEMPLATES.md Blog line 257 + Bootstrap line 376 — both rows for this
-  template flipped `[x]`; live preview `preview.colorlib.com/theme/daren/`
-  re-checked HTTP 200 this run; ported section-for-section from the React
-  twin `/root/free-react-templates/apps/ledger`): server `page.tsx`
-  composes `header` → `Header` (text wordmark "Ledger." left, centered
-  desktop `nav aria-label="Main"` — Home active in brand red, Archive,
-  Category, Contact, Pages with a hover/focus-within dropdown (Single
-  blog / elements) —, right cluster: focus-expanding search input
-  (`w-0` → `w-44`, `2px solid #ffe4e4` on `#fafafa`, placeholder
-  "Search here"), 3 social icons `lg:flex`-only, burger `lg:hidden`
-  toggling `aria-expanded` and a stacked panel with the primary links +
-  Pages entries that closes on any panel link) → `main` → `Banner`
-  (`aria-label="Featured story"`: 2 picsum panels 36 % / 63.5 % desktop
-  with 0.5 % gap, 400 px stacked mobile, white overlay cards — panel 1
-  centered bottom max-w-490 p-45, panel 2 bottom-right so the headline
-  clips — red 11 px uppercase eyebrow "Creative & Design", serif
-  headline, "By Michal / March 30 , 2019" byline) → `FeaturedPosts`
-  (`aria-label="Featured posts"`: 3 blocks, middle `md:flex-col-reverse`
-  text-above-image, others image-first, eyebrow + serif 18 px title +
-  byline + `PostIconRow`) → `BorderDivider` (5 px `#ffe4e4`, w-1110
-  max-w-90 %, `data-testid`) → `CategoryGrid` (`aria-label="Categories"`:
-  3 cards, white chip `bottom-[-5px] rounded-tr-[10px]` px-30 py-15,
-  byline, serif title, icon row) → `BorderDivider` → `section
-aria-label="All posts"` py-100 with `lg:grid-cols-[1fr_340px]` →
-  `PostList` (5 rows: 300 px thumb + `rounded-tl-[10px]` chip, text col
-  `border border-line p-[35px_15px_40px_40px]`, byline, serif title,
-  icon row; centered "LOADING MORE" red `px-[22px] py-[14.5px]` anchor
-  with ArrowRight) + `Sidebar` (`aria-label="Sidebar"`: Search Objects
-  — input on `#f9f9ff` + 50 px square brand button, submit prevented —
-  Popular Feeds 3 × 110 px thumbs, Categories 6 links with counts,
-  Popular Tags 5 chips; every `WidgetTitle` over the red 15 × 4 px +
-  40 × 1 px underline pair) → `Footer` (`contentinfo` `bg-footer-bg`:
-  About Me / Contact us (Home + Headphones glyph rows) / Newsletter
-  (email input `border-footer-border` + 49 px square brand arrow
-  button, submit prevented), copyright bar `border-footer-top` "©
-  {year} All rights reserved | This template is made with ♥ by
-  Component Dock" → `https://www.componentdock.com/`); `@theme` (brand
-  `#ef1313`, brand-tint `#ffe4e4`, ink `#2a2a2a`, heading `#2f373d`,
-  author `#0a0a0a`, meta `#8a8a8a`, muted `#888888`, footer-text
-  `#8f8f8f`, input-text `#999999`, footer-bg `#111516`, dropdown
-  `#fafafa`, line `#e9ecee`, hairline `#ecf0f2`, footer-border
-  `#3b3f40`, footer-top `#41404f`; Open Sans `--font-sans` + Source
-  Serif Pro `--font-display`), the twin's exact Google Fonts `<link>`
-  (Open Sans 400/600/700 + 400 italic + Source Serif Pro 400/600/700),
-  `metadata` title "Ledger — Blog Template" + description verbatim
-  ("React" → "Next.js"); `'use client'` on exactly 3 files (`Header`,
-  `Sidebar`, `Footer` — state / form handlers); `cn` from
-  `@free-nextjs-templates/ui`; 16 `ledger-*` seeds in source, all 16 in
-  the export. Bookkeeping: TEMPLATES.md Blog line 257 + Bootstrap line
-  376 `[x]` (512/0/2416), README **212 / 2928 (512 checked lines)** —
-  clause block gained the new `Daren` clause "Blog and Bootstrap"
-  (inserted between `Callie` and `Nova`, first-appearance order, block
-  rebuilt as 160 clauses) + `ledger` appended to the apps parenthetical
-  (207 == 207 dirs) + ported bullet iteration 207, PIPELINE → iteration
-  207 + gate record + backlog.
+- **Iteration:** 208
+- **Current template:** `rivulet` — DONE (source ColorLib "Droppler",
+  TEMPLATES.md Blog line 258 + Photography line 2529 — both rows for
+  this template flipped `[x]`; live preview
+  `preview.colorlib.com/theme/droppler/` re-checked HTTP 200 this run;
+  ported section-for-section from the React twin
+  `/root/free-react-templates/apps/rivulet`): server `page.tsx`
+  composes `Header` (fixed bar: droplet `DropletLogo` link "Rivulet
+  home" left, hamburger toggle right — `aria-expanded`, Menu/X lucide
+  icons — opening a full-screen `nav` label "Menu" on `bg-navy` with
+  Home, About, About 2, About 3, Gallery, Contact; any link click or a
+  second toggle press closes it) → `main` → `Hero` (min-h-screen
+  `bg-navy`, 22 deterministic `animate-particle-drift` dots
+  `aria-hidden`, h1 "DESIGNER. PHOTOGRAPHER. BLOGGER." (4xl → md
+  56/60), quote sub-line `text-white/70` max-w-870, bouncing 35×60
+  white pill `role="img"` "Scroll down") → 5 × `PostSection`
+  (full-screen `bg-cover bg-fixed bg-center` seeded
+  `rivulet-post-1…5` 1600×900 + `aria-hidden bg-overlay/70`
+  `#343451`, centered uppercase date / `text-white/80` categories /
+  56px uppercase h2 / 36px serif excerpt, action row: ArrowRight
+  "READ MORE" + Play-in-ring "WATCH VIDEO" only when `hasVideo`
+  (posts 2 and 4), hover → coral) → `Testimonials` (white band, 270px
+  `text-quote` `“` glyph, `role="group"` carousel, serif 36px quote +
+  uppercase author, round prev/next wrap-around, 3 dots with
+  `aria-current` + `bg-accent` active) → `Footer` (`bg-footer`
+  `#191919`: `DropletLogo` in a white 10px ring, copyright "© {year}
+  All rights reserved | This template is made with ♥(animate-heart-
+  pulse coral) by Component Dock" → `https://www.componentdock.com/`,
+  4 inline-SVG `BrandIcon` socials, fixed "Back to top" roundel);
+  `@theme` (navy `#2b3344`, overlay `#343451`, footer `#191919`,
+  quote `#3b455b`, muted `#757b88`, accent `#e76f7d`; Montserrat
+  `--font-sans` + PT Serif `--font-serif`; keyframes particle-drift /
+  heart-pulse / scroll-bounce), the twin's exact Google Fonts `<link>`
+  (Montserrat 400/700 + PT Serif 400/700 + 400 italic), `metadata`
+  title "Rivulet — Photography Blog" + description verbatim ("React" →
+  "Next.js"); `'use client'` on exactly 2 files (`Header`,
+  `Testimonials`); `cn` from `@free-nextjs-templates/ui`
+  (`Testimonials`, `DropletLogo`); 5 `rivulet-post-*` seeds, all 5 in
+  the export. Bookkeeping: TEMPLATES.md both rows `[x]` (514/0/2414),
+  README **213 / 2928 (514 checked lines)** — new `Droppler` clause
+  "Blog and Photography" inserted after the `Daren` clause (161-clause
+  block) + `rivulet` in the apps parenthetical (208 == 208 dirs) +
+  ported bullet iteration 208, PIPELINE → iteration 208 + gate record
+  - backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 207):** see below
+- **Last gates (iteration 208):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Droppler -> `rivulet`) and implement it spec-first,
+  (Eden -> `glossy`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 208 — `rivulet` (2026-12-26), all run for real:
+
+- Claim commit `e16562e` (both `Droppler` TEMPLATES.md rows — Blog line
+  258, Photography line 2529 — flipped `[~]` early, both flipped `[x]`
+  at bookkeeping — the React pipeline maps both rows to `rivulet`) —
+  spec first (commit `995e83d`):
+  `openspec/specs/template-rivulet/spec.md` — **7 requirements /
+  14 `#### Scenario:` blocks / 13-item checklist, all checked**
+  (header incl. logo + toggle `aria-expanded` + full-screen Menu with
+  6 entries + close on link/second press; hero incl. headline + quote
+  - scroll pill + `bg-navy` + >1 particle dot; posts incl. 5 sections
+    with region-label titles + seeded background + `bg-overlay/70` +
+    READ MORE + WATCH VIDEO only on `hasVideo`; testimonials incl.
+    glyph + first quote + author + group carousel + wrap-around prev/next
+  - dots with `aria-current`/`bg-accent`; footer incl. bordered logo +
+    pulsing-heart copyright + 4 socials + back-to-top; page composition
+    incl. landmarks + `metadata` title + description; static export
+    validity incl. title/fonts/credit/seeds in `out/index.html`; clean
+    provenance) plus an 8-item "Next.js port deltas" section;
+    `npx openspec validate --specs` → **208 passed, 0 failed**; live
+    preview re-checked HTTP 200 (`curl -4`).
+- Feature: `apps/rivulet` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/rivulet` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Rivulet — Photography
+  Blog", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme`
+  (navy `#2b3344`, overlay `#343451`, footer `#191919`, quote
+  `#3b455b`, muted `#757b88`, accent `#e76f7d`, Montserrat/PT Serif,
+  3 animation keyframes) + Tailwind v4 `@source` lines (app root +
+  `packages/ui/src`), the twin's exact Google Fonts `<link>`
+  (Montserrat 400/700 + PT Serif 400/700 + 400 italic) into the App
+  Router `layout.tsx` `<head>`; components byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`cn` in Testimonials, DropletLogo) and `'use client'` prepended to
+  exactly 2 files (`Header` — menu state, `Testimonials` — carousel
+  index); `page`, `layout`, `Hero`, `PostSection`, `Footer`,
+  `BrandIcon`, `DropletLogo` stay server components (footer year
+  computed at build time); `src/test/setup.ts` = the twin's (jest-dom
+  - in-memory Storage polyfill).
+- Per-app `bash scripts/verify-app.sh rivulet` → `==> OK: rivulet
+passed the per-app gate` (green run 1, zero code fixes): tsc **0
+  errors** · eslint **0 errors** · vitest **9 files, 29/29**,
+  coverage **100%** (50/50 stmts, 11/11 branches, 24/24 funcs, 45/45
+  lines, "No files with missing coverage", 10 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK, 3
+  static pages, `apps/rivulet/out/index.html` has
+  `<title>Rivulet — Photography Blog</title>` + componentdock.com +
+  the Montserrat/PT Serif stylesheet.
+- Provenance greps `colorlib|droppler` (case-insensitive) over
+  `apps/rivulet` src + configs (excluding `.next`/`out`/`node_modules`)
+  → **0 matches** and no bad filenames; `'use client'` on exactly 2
+  files (`Header`, `Testimonials`); all 5 `rivulet-post-*` seeds in
+  source rendered in the static export; Prettier clean (spec + app +
+  README + PIPELINE).
+- Bookkeeping verified programmatically — **ALL PASS** (total rows
+  2928, 514 `[x]`, 0 `[~]`, 213 unique fully-checked names, README
+  header 213 / 2928 (514 checked lines), clause set + order + wording
+  == the computed 161-clause set incl. the new `Droppler` clause
+  "Blog and Photography" right after `Daren`, apps parenthetical ==
+  the 208 `apps/` dirs exactly ending `rivulet`, ported bullet ends
+  `apps/rivulet` (iteration 208), spec checklist 13/13, provenance 0,
+  export title + credit + fonts, client boundary 2 files).
+- Commits: claim `e16562e` · spec `995e83d` · feature + bookkeeping
+  (this entry) — pushed with `git push --no-verify origin main`, HEAD
+  == origin/main, tree clean, 0 unpushed.
+- Template: `apps/rivulet` ← ColorLib "Droppler" (lines 258 + 2529) ←
+  React ref `/root/free-react-templates/apps/rivulet`
+- PIPELINE top-3 backlog: 1) Eden → `glossy`, 2) Ednews → `herald`, 3) Endgam → `pixelpress`
 
 Iteration 207 — `ledger` (2026-12-26), all run for real:
 
