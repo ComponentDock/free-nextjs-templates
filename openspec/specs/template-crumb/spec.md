@@ -17,8 +17,8 @@ CSS 4 + TypeScript.
   stylesheet `style.css` extracted (Google Fonts import:
   Merriweather 300/300i/400/400i + Poppins 300–600; `@import css/bootstrap.min.css`
   - `css/classy-nav.css`). Cross-checked against the TEMPLATES.md screenshot
-  (`foode-free-template.jpg`, viewed) — designs match. The demo brands itself
-  "foode"; our recreation uses the NEW name **Crumb**.
+    (`foode-free-template.jpg`, viewed) — designs match. The demo brands itself
+    "foode"; our recreation uses the NEW name **Crumb**.
 - **Primary reference:** the React twin `/root/free-react-templates/apps/crumb`
   — this Next.js app is a section-for-section port of its `App.tsx` DOM tree
   (react-router/Vite specifics: none in this app — it is a single route; the
@@ -32,10 +32,10 @@ CSS 4 + TypeScript.
   overlay content, numbered 01–05 indicator list on warm off-white panel)
   → Blog content area: main column (5 posts: thumbnail + content, wavy
   divider between, pagination Newer/Older) + sidebar (About Me circle photo
-  + signature + bio; Subscribe & Follow 7 icons; Latest Posts 5 items;
-  Newsletter email form; Popular Tags chips) → Instagram strip ("Follow Us
-  On Instagram", 6 square tiles, @crumbblog handle) → Footer (7 labeled
-  social links row + centered copyright bar).
+  - signature + bio; Subscribe & Follow 7 icons; Latest Posts 5 items;
+    Newsletter email form; Popular Tags chips) → Instagram strip ("Follow Us
+    On Instagram", 6 square tiles, @crumbblog handle) → Footer (7 labeled
+    social links row + centered copyright bar).
 - **Design tokens extracted from the live preview CSS:**
   - Brand **terracotta/salmon `#e59f80`** — post dates/categories,
     link hovers, "Continue Reading" hover, search icon, newsletter submit
@@ -57,7 +57,7 @@ CSS 4 + TypeScript.
   - Shadows: top bar `0 3px 10px 2px rgba(0,0,0,0.15)`; featured carousel
     `0 0 10px 3px rgba(0,0,0,0.15)`.
   - Hero gradient overlay: `linear-gradient(to top, rgba(0,0,0,0.7) 0%,
-    rgba(0,0,0,0.01) 90%, transparent)` on the bottom half.
+rgba(0,0,0,0.01) 90%, transparent)` on the bottom half.
 - **Visual design (from screenshot + live view):** clean white food-blog
   aesthetic; big food photography with dark-gradient overlay + white serif
   titles in the hero/featured sliders; terracotta `#e59f80` accents for dates,
@@ -78,8 +78,9 @@ Crumb lives in `apps/crumb` and uses shared components from `packages/ui`
 ## Design tokens
 
 <!-- brand-claim:2026-10-23 -->
-| Token | Value | Evidence in the reference |
-| --- | --- | --- |
+
+| Token                       | Value     | Evidence in the reference                                                                                                                                                                      |
+| --------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Brand (stated in this prep) | `#e59f80` | live sheet paints it ×38 — `background-color` on `.preloader .circle-preloader .foode-preloader span`; style.css (50,706 B, sha256 d4ed99ba9865) · <https://preview.colorlib.com/theme/foode/> |
 
 Recorded so the palette is machine-readable: the prep already states this colour in its design notes, and this row carries the same value with the live-sheet evidence.
@@ -283,7 +284,7 @@ Dock (`https://www.componentdock.com/`) instead.
    export — acceptable for a static demo (same value the twin renders at
    runtime in the test year).
 7. Testing setup: vitest + Testing Library with `oxc.jsx.runtime:
-   automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
+automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
 8. `scripts/verify-app.sh crumb` runs tsc, eslint, 100%-coverage vitest and
    the static-export build as the single gate.
 9. Package name `@free-nextjs-templates/crumb`; `cn` imported from
