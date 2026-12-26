@@ -5,63 +5,140 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 205
-- **Current template:** `marlowe` — DONE (source ColorLib "Callie",
-  TEMPLATES.md line 255 (Blog) + line 358 (Bootstrap) + line 1783
-  (Fashion) — all three rows flipped `[x]`; live preview
-  `preview.colorlib.com/theme/callie/` + the TEMPLATES.md screenshot as
-  secondary references; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/marlowe`: `page.tsx` (server) composes
-  `Navbar` (banner: 4 inline-SVG `BrandIcon` social links left, centered
-  wordmark "Marlowe" → `#home`, search + aside toggle buttons right;
-  `nav aria-label="Main"` hidden below `lg` — HOME / LIFESTYLE ▾ /
-  FASHION ▾ / TECHNOLOGY / HEALTH / TRAVEL, Lifestyle/Fashion dropdowns
-  on hover → fixed full-screen search overlay (`role="search"`, bg
-  `night #1b1c1e`, close button, autofocus input) and fixed right aside
-  panel (`aria-label="Menu"`, 360px, nav links + socials, close button))
-  → `main` → `HotPosts` (`aria-label="Hot posts"`: 2/3-width featured
-  `article` with `night/80→transparent` bottom gradient, pink uppercase
-  tag + white title + meta overlaid + 2 stacked 40% posts, hover zoom
-  1600ms) → flex row: `PostSections` (4 titled sections — Recent Posts
-  ×5, Lifestyle ×3, Fashion & Travel ×3, Technology & Health ×3 — each
-  title uppercase on a 2px `line` rule, post rows = 40% image + pink
-  category / title / `Author • date` meta / excerpt, then centered
-  "Load More" `primary-button` with the inset-shadow hover) + `Sidebar`
-  (`aria-label="Sidebar"`: dashed pink "Sample Ad 728x90" box, Social
-  Media tiles fb/tw/gp with follower counts, Categories ×5 with counts,
-  Newsletter (dashed side borders + rotated `Mail` watermark, preventDefault
-  submit), Popular Posts ×4 with 100×100 thumbs) → `InstagramFeed`
-  (`aria-label="Instagram"`: title + 6 linked 300×300 tiles, hover zoom)
-  → `Footer` (contentinfo, bg `night`: wordmark + blurb + socials,
-  Categories, Tags ×11, Newsletter with `white/10` watermark, bottom bar
-  with footer nav + "Copyright © {year} All rights reserved | This
-  template is made with ♥ by Component Dock" →
-  `https://www.componentdock.com/`); `@theme` (brand `#ee4266`, ink
-  `#323335`, meta `#97989b`, line `#e8eaed`, secondary `#353535`,
-  night `#1b1c1e`, social tiles fb `#225b99` / tw `#00adf2` / gp
-  `#dc4d2d` / ig `#d341b2` / pin `#cc2127`; Montserrat `--font-display`,
-  Muli `--font-sans`), the twin's exact Google Fonts `<link>` (Montserrat
-  400/700 + Muli 400/700, `display=swap`); `metadata` title "Marlowe —
-  Blog Template"; picsum seeds 22 unique `marlowe-*` prefixes in source
-  (21 numeric + the `marlowe-insta-` template literal), 27 rendered in
-  the static export; `'use client'` on exactly 3 files (`Navbar`,
-  `Sidebar`, `Footer` — state or `onSubmit` handlers), `page`/`layout`
-  - `HotPosts`/`PostSections`/`InstagramFeed`/`BrandIcon` stay server;
-    `cn` from `@free-nextjs-templates/ui` used for the sidebar tile color
-    classes; React reference `/root/free-react-templates/apps/marlowe`,
-    spec at `openspec/specs/template-marlowe/spec.md` (9 requirements / 18
-    scenarios / 11-item checklist, all checked + 6 port deltas).
+- **Iteration:** 206
+- **Current template:** `chronicle` — DONE (source ColorLib "Content",
+  TEMPLATES.md Blog line 256 — the only row for this template, flipped
+  `[x]`; live preview `preview.colorlib.com/theme/content/` re-checked
+  HTTP 200 this run; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/chronicle`): server `page.tsx` —
+  actually `'use client'` (it holds the `menuOpen` state shared by
+  `TopBar` + `NavMenu`, the `embark`/`lustre` precedent) — composes
+  `header` → `TopBar` (Sign In lock link left desktop-only, centered
+  Playfair wordmark "Chronicle." → `#home`, search toggle expanding an
+  absolute `role="search"` form with placeholder "Enter keyword and hit
+  enter..." + submit prevented, burger right `lg:hidden`) + `NavMenu`
+  (`nav aria-label="Main"` hidden below `lg`: Food and Drinks active in
+  brand, Categories ▾ hover dropdown (Menu One / Menu Two ▾ nested
+  submenu / Menu Three), Travel, Elements, Inner Page, Contact us; plus
+  fixed 360px `aria-label="Menu"` off-canvas `aside` with close button,
+  links + sub-menu links + mobile search form) → `main` → `HeroSlider`
+  (`aria-label="Featured posts"`: 3 picsum slides 1600×900, 100vh
+  min-h-560, white bottom card with 3 share tiles (fb/tw/pin inline-SVG
+  `BrandIcon`), category, Playfair title, excerpt, "date • n mins read"
+  meta; prev/next wrap-around + dots with `aria-current`, 5000ms
+  auto-advance with cleanup) → `HighlightSection` (`aria-label="Today's
+Highlight"`: `SectionTitle` uppercase Jost 18px with the gold
+  `#c1a57b` bar behind the bottom 40% (`z-[-1]`) → left col-span-9:
+  2 vertical `PostEntry`s + 3 horizontal (160px image col, last `mb-0`)
+  → right col-span-3 sticky `NewsletterCard` (`aria-label="Newsletter"`:
+  rounded image, heading, copy, 45px email input + full-width brand
+  Subscribe, submit prevented)) → `CategorySections` (centered
+  "Lifestyle" + 3 horizontal rows, centered "Travel" + 3 horizontal
+  rows in a 2-col grid, then centered "Food and Drink" + 4 vertical
+  cards) → `Footer` (contentinfo: 4 brand-icon social links, "Copyright
+  © {year} All rights reserved | This template is made with ♥ by
+  Component Dock" → `https://www.componentdock.com/`, Terms &
+  Conditions / Privacy Policy links); `@theme` (brand `#c1a57b`,
+  brand-light `#c9b18c`, ink `#000000`, meta `#989898` via
+  `text-meta/70`, paper `#f0f0f0`, tile `#f8f9fa`, line `#e9ecef`;
+  Jost `--font-sans` + Playfair Display `--font-display`), the twin's
+  exact Google Fonts `<link>` (Jost 400–700 + Playfair Display
+  400/500/700) in `layout.tsx` `<head>`; `metadata` title "Chronicle —
+  Blog Template" + description verbatim from the twin's `index.html`
+  ("React" → "Next.js"); `'use client'` on exactly 5 files (`page`,
+  `TopBar`, `HeroSlider`, `NavMenu`, `NewsletterCard`), `layout` +
+  `HighlightSection`/`CategorySections`/`PostEntry`/`SectionTitle`/
+  `Footer`/`BrandIcon` stay server; `cn` from
+  `@free-nextjs-templates/ui`; 19 unique `chronicle-*` seed prefixes in
+  source (17 rendered in the export — hero-2/3 only after a slide
+  change). Bookkeeping: TEMPLATES.md Blog line 256 `[x]` (510/0/2418),
+  README **211 / 2928 (510 checked lines)** — clause block unchanged
+  (Content is single-category, so the computed 159-clause set is
+  identical) + `chronicle` appended to the apps parenthetical (206 ==
+  206 `apps/` dirs) + ported bullet `apps/chronicle` (iteration 206);
+  programmatic README-vs-TEMPLATES check **17/17 ALL PASS**.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 205):** see below
+- **Last gates (iteration 206):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Content -> `chronicle`) and implement it spec-first,
+  (Daren -> `ledger`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 206 — `chronicle` (2026-12-26), all run for real:
+
+- Claim commit `3dfdf89` (`Content` TEMPLATES.md Blog line 256 flipped
+  `[~]` early, flipped `[x]` at bookkeeping — the only row for this
+  template) — spec first (commit `6cc4bf5`):
+  `openspec/specs/template-chronicle/spec.md` — **10 requirements / 19
+  `#### Scenario:` blocks / 14-item checklist, all checked** (top bar
+  incl. Sign In + wordmark + search expansion with query preserved;
+  nav menu incl. 6 links + Categories dropdown with nested Menu Two
+  submenu + mobile off-canvas open/close; hero slider incl. slide card
+  content + arrow/dot cycling with `aria-current` + 5000ms
+  auto-advance with cleanup; Today's Highlight incl. gold-bar title +
+  2 vertical + 3 horizontal entries + sticky newsletter card with
+  prevented submit; category sections incl. Lifestyle/Travel halves +
+  4 Food and Drink cards; footer incl. 4 socials + copyright +
+  legal links; page composition incl. landmarks + `metadata` title;
+  static export validity incl. title/credit/fonts in `out/index.html`;
+  Component Dock attribution; clean provenance) plus an 8-item
+  "Next.js port deltas" section; `npx openspec validate --specs` →
+  **206 passed, 0 failed**.
+- Feature: `apps/chronicle` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/chronicle` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Chronicle — Blog
+  Template", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme`
+  (brand `#c1a57b`, brand-light `#c9b18c`, ink `#000000`, meta
+  `#989898` via `text-meta/70`, paper `#f0f0f0`, tile `#f8f9fa`, line
+  `#e9ecef`; Jost + Playfair Display) + Tailwind v4 `@source` lines
+  (app root + `packages/ui/src`), the twin's exact Google Fonts
+  `<link>` (Jost 400–700 + Playfair Display 400/500/700) into the App
+  Router `layout.tsx` `<head>`; components byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`cn` in NavMenu, HeroSlider, PostEntry, SectionTitle) and
+  `'use client'` prepended to exactly 5 files (`page` — `menuOpen`
+  shared by TopBar + NavMenu (the `embark`/`lustre` precedent),
+  `TopBar`, `HeroSlider`, `NavMenu`, `NewsletterCard` — state or form
+  handlers); `layout`, `HighlightSection`, `CategorySections`,
+  `PostEntry`, `SectionTitle`, `Footer`, `BrandIcon` stay server
+  components; `src/test/setup.ts` = the twin's (jest-dom + in-memory
+  Storage polyfill).
+- Per-app `bash scripts/verify-app.sh chronicle` → `==> OK: chronicle
+passed the per-app gate` (green run 1, then green run 2 after a
+  Prettier reflow of `layout.tsx` — zero code fixes): tsc **0 errors**
+  · eslint **0 errors** · vitest **12 files, 34/34**, coverage
+  **100%** (84/84 stmts, 42/42 branches, 44/44 funcs, 80/80 lines,
+  "No files with missing coverage", 13 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK, 3
+  static pages, `apps/chronicle/out/index.html` has
+  `<title>Chronicle — Blog Template</title>` + `componentdock.com` +
+  the Jost + Playfair Display stylesheet.
+- Provenance greps `colorlib` (case-insensitive) over `apps/chronicle`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0
+  matches** and no bad filenames; `'use client'` on exactly 5 files
+  (`page`, `TopBar`, `HeroSlider`, `NavMenu`, `NewsletterCard`); 19
+  unique `chronicle-*` seed prefixes in source, 17 rendered in the
+  static export (hero-2/3 appear only after a slide change); Prettier
+  clean (spec + app); bookkeeping verified programmatically — README
+  vs TEMPLATES.md **17/17 ALL PASS** (counts 510/0/2418 of 2928, 211
+  unique fully-checked names, 0 `[~]`, clause set + order + wording ==
+  the computed 159-clause set — unchanged, Content is single-category,
+  apps parenthetical == the 206 `apps/` dirs ending `chronicle`,
+  ported bullet ends `apps/chronicle` (iteration 206), spec checklist
+  14/14, spec 10 req / 19 scenarios).
+- Commits: claim `3dfdf89` · spec `6cc4bf5` · feature + bookkeeping
+  (this entry) — pushed with `git push --no-verify origin main`, HEAD
+  == origin/main, tree clean, 0 unpushed.
+- Template: `apps/chronicle` ← ColorLib "Content" (line 256) ← React
+  ref `/root/free-react-templates/apps/chronicle`
+- PIPELINE top-3 backlog: 1) Daren → `ledger`, 2) Droppler → `rivulet`, 3) Eden → `glossy`
 
 Iteration 205 — `marlowe` (2026-12-26), all run for real:
 

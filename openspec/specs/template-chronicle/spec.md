@@ -62,8 +62,8 @@ types (no ColorLib assets copied).
      newsletter card (rounded image, "Subscribe to Newsletter", copy,
      email input 45px + full-width Subscribe button).
   5. More posts 1: two half-width columns — centered "LIFESTYLE" title
-     + THREE horizontal post rows; centered "TRAVEL" title + THREE
-     horizontal post rows.
+     - THREE horizontal post rows; centered "TRAVEL" title + THREE
+       horizontal post rows.
   6. More posts 2: centered "FOOD AND DRINK" title + FOUR vertical post
      cards in a 4-column grid.
   7. Footer (`site-footer`, padding-top 70px / bottom 30px, centered):
