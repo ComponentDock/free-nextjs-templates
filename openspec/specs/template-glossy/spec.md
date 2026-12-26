@@ -4,7 +4,7 @@
 
 Glossy is a single-page magazine template in the free-nextjs-templates
 monorepo. It is a Next.js recreation of the ColorLib "Eden" entry in
-TEMPLATES.md (Blog + Bootstrap + Photography categories), built under a
+TEMPLATES.md (Blog + Bootstrap + Magazine categories), built under a
 different name with the monorepo stack: Next.js App Router + static
 export, React 19, Tailwind CSS 4 + TypeScript.
 
@@ -27,10 +27,10 @@ copied).
 
 ## Design reference (replication findings)
 
-- **Original:** ColorLib "Eden" — Free Magazine Website Template
+- **Original:** ColorLib "Eden" — Creative Magazine Website Template
   (source: https://colorlib.com/wp/template/eden/). Listed in
   TEMPLATES.md under **Blog (60)** (row 259), **Bootstrap** (row 384)
-  and **Photography** (row 2278) — one design listed three times
+  and **Magazine** (row 2278) — one design listed three times
   (`ROW-MULTI`), one app standing for all three rows.
 - **Live preview REACHABLE:** `https://preview.colorlib.com/theme/eden/`
   (HTTP 200, checked this run, `curl -4`). The design tokens and section

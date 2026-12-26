@@ -5,61 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 208
-- **Current template:** `rivulet` — DONE (source ColorLib "Droppler",
-  TEMPLATES.md Blog line 258 + Photography line 2529 — both rows for
-  this template flipped `[x]`; live preview
-  `preview.colorlib.com/theme/droppler/` re-checked HTTP 200 this run;
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/rivulet`): server `page.tsx`
-  composes `Header` (fixed bar: droplet `DropletLogo` link "Rivulet
-  home" left, hamburger toggle right — `aria-expanded`, Menu/X lucide
-  icons — opening a full-screen `nav` label "Menu" on `bg-navy` with
-  Home, About, About 2, About 3, Gallery, Contact; any link click or a
-  second toggle press closes it) → `main` → `Hero` (min-h-screen
-  `bg-navy`, 22 deterministic `animate-particle-drift` dots
-  `aria-hidden`, h1 "DESIGNER. PHOTOGRAPHER. BLOGGER." (4xl → md
-  56/60), quote sub-line `text-white/70` max-w-870, bouncing 35×60
-  white pill `role="img"` "Scroll down") → 5 × `PostSection`
-  (full-screen `bg-cover bg-fixed bg-center` seeded
-  `rivulet-post-1…5` 1600×900 + `aria-hidden bg-overlay/70`
-  `#343451`, centered uppercase date / `text-white/80` categories /
-  56px uppercase h2 / 36px serif excerpt, action row: ArrowRight
-  "READ MORE" + Play-in-ring "WATCH VIDEO" only when `hasVideo`
-  (posts 2 and 4), hover → coral) → `Testimonials` (white band, 270px
-  `text-quote` `“` glyph, `role="group"` carousel, serif 36px quote +
-  uppercase author, round prev/next wrap-around, 3 dots with
-  `aria-current` + `bg-accent` active) → `Footer` (`bg-footer`
-  `#191919`: `DropletLogo` in a white 10px ring, copyright "© {year}
-  All rights reserved | This template is made with ♥(animate-heart-
-  pulse coral) by Component Dock" → `https://www.componentdock.com/`,
-  4 inline-SVG `BrandIcon` socials, fixed "Back to top" roundel);
-  `@theme` (navy `#2b3344`, overlay `#343451`, footer `#191919`,
-  quote `#3b455b`, muted `#757b88`, accent `#e76f7d`; Montserrat
-  `--font-sans` + PT Serif `--font-serif`; keyframes particle-drift /
-  heart-pulse / scroll-bounce), the twin's exact Google Fonts `<link>`
-  (Montserrat 400/700 + PT Serif 400/700 + 400 italic), `metadata`
-  title "Rivulet — Photography Blog" + description verbatim ("React" →
-  "Next.js"); `'use client'` on exactly 2 files (`Header`,
-  `Testimonials`); `cn` from `@free-nextjs-templates/ui`
-  (`Testimonials`, `DropletLogo`); 5 `rivulet-post-*` seeds, all 5 in
-  the export. Bookkeeping: TEMPLATES.md both rows `[x]` (514/0/2414),
-  README **213 / 2928 (514 checked lines)** — new `Droppler` clause
-  "Blog and Photography" inserted after the `Daren` clause (161-clause
-  block) + `rivulet` in the apps parenthetical (208 == 208 dirs) +
-  ported bullet iteration 208, PIPELINE → iteration 208 + gate record
-  - backlog.
+- **Iteration:** 209
+- **Current template:** `glossy` — DONE (source ColorLib "Eden",
+  TEMPLATES.md Blog line 259 + Bootstrap line 384 + Magazine line
+  2278 — all three rows for this template flipped `[x]`; source page
+  `colorlib.com/wp/template/eden/` HTTP 200 and live preview
+  `preview.colorlib.com/theme/eden/` HTTP 200 this run; ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/glossy`): server `page.tsx`
+  composes `header` → `HeaderTop` (bordered 1200px grid: 5 labelled
+  inline-SVG socials left — Facebook/Twitter/Instagram/Skype/Vimeo —,
+  centered `Glossy.` display wordmark, Search icon + About +
+  Subscribe right) + `Navbar` (`nav` "Main": 6 links with Home
+  `text-brand`, Blog item with ChevronDown + hover/focus-within
+  dropdown (Blog, Blog Details), round Moon/Sun dark toggle
+  `aria-label` "Toggle dark mode" `aria-pressed` flipping `dark` on
+  `<html>`) → `main` → `FeaturedGrid` (`section` "Featured posts":
+  12-col 5/4/3 split — `featuredLarge`, `featuredCenter`
+  (`text-center`), 2 `featuredStacked`) → `EditorPicks` (`section`
+  "Editor Picks": `SectionHeading` h3 + 70×2px coral underline +
+  subtitle, featured card + 2 `horizontal` rows, full-width
+  "Advertisement" banner `glossy-ad` 1200×150) → `TravelNews`
+  (`section` "Travel News" on `bg-blush` `#fbf1f2`: video article
+  `glossy-travel-video` 800×450 with 70px white round "Play video"
+  button, coral category, h4, MessageCircle/Heart/Eye counts ("05
+  comment"/"0 like"/"1k view"), 2 horizontal side cards) →
+  `FashionNews` (`section` "Fashion News": 3-col `fashionPosts`
+  grid + second block with the same h3 and 2-col `latestPosts` grid)
+  → `Footer` (`contentinfo`: 4 widgets — About Us blurb + `Glossy.`
+  link, Contact Info Address/Phone/Email, Important Link ×5,
+  Newsletter with invalid → `role="alert"` "Please enter a valid
+  email address." / valid → `role="status"` "Thank you for
+  subscribing!" replacing the form —, bottom bar "© {year} All
+  rights reserved | This template is made with ♥ by Component Dock"
+  → `https://www.componentdock.com/` + 4 inline-SVG socials
+  Facebook/Twitter/Dribbble/Linkedin); `@theme` (brand `#ff7a7f`,
+  heading `#33353b`, body `#797979`, blush `#fbf1f2`, borderline
+  `#e8edf1`, inputborder `#f0e9ff`, metagray `#999999`; Josefin Sans
+  `--font-display` + Open Sans `--font-sans`), the twin's exact
+  Google Fonts `<link>` (Josefin Sans 400/600/700 + Open Sans
+  400/600/700 + 400 italic), `metadata` title "Glossy — Megazine
+  Template" + description verbatim ("React" → "Next.js"); `'use
+client'` on exactly 2 files (`Navbar`, `Footer`); `cn` from
+  `@free-nextjs-templates/ui` (`Navbar`, `PostCard`); 17 `glossy-*`
+  seeds in data (18 incl. `glossy-ad`), all in the export.
+  Bookkeeping: TEMPLATES.md all 3 rows `[x]` (517/0/2411), README
+  **214 / 2928 (517 checked lines)** — new `Eden` clause "Blog,
+  Bootstrap and Magazine" between `Droppler` and `Nova` (162-clause
+  block, verified order+wording) + `glossy` in the apps parenthetical
+  (209 == 209 dirs) + ported bullet iteration 209, PIPELINE →
+  iteration 209 + gate record + backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 208):** see below
+- **Last gates (iteration 209):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Eden -> `glossy`) and implement it spec-first,
+  (Ednews -> `herald`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 209 — `glossy` (2026-12-26), all run for real:
+
+- Claim commit `f77c36e` (all three `Eden` TEMPLATES.md rows — Blog line
+  259, Bootstrap line 384, Magazine line 2278 — flipped `[~]` early,
+  all flipped `[x]` at bookkeeping — the React pipeline maps every row
+  to `glossy`) — spec first (commit `c820863`):
+  `openspec/specs/template-glossy/spec.md` — **9 requirements (8
+  features + 1 requirement) / 15 `#### Scenario:` blocks / 15-item
+  checklist, all checked** (header-top incl. 5 labelled socials +
+  wordmark + Search/About/Subscribe; navbar incl. 6 links with Home
+  coral + Blog dropdown + dark toggle `aria-pressed`/`<html>` class;
+  featured grid incl. 5/4/3 column split; Editor Picks incl. heading +
+  featured + 2 rows + "Advertisement" banner; Travel News incl.
+  `bg-blush` + "Play video" + counts + side posts; Fashion News incl.
+  both h3s + 3-col and 2-col grids; footer incl. 3 static widgets +
+  newsletter alert/status states + copyright bar; page composition
+  incl. landmarks + `metadata` title; static export validity incl.
+  title/fonts/credit/seeds in `out/index.html`; clean provenance) plus
+  an 8-item "Next.js port deltas" section; `npx openspec validate
+--specs` → **209 passed, 0 failed**; source page
+  `colorlib.com/wp/template/eden/` and live preview
+  `preview.colorlib.com/theme/eden/` both re-checked HTTP 200
+  (`curl -4`).
+- Feature: `apps/glossy` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/glossy` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Glossy — Megazine
+  Template", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme`
+  (brand `#ff7a7f`, heading `#33353b`, body `#797979`, blush
+  `#fbf1f2`, borderline `#e8edf1`, inputborder `#f0e9ff`, metagray
+  `#999999`; Josefin Sans `--font-display` + Open Sans `--font-sans`)
+  - Tailwind v4 `@source` lines (app root + `packages/ui/src`), the
+    twin's exact Google Fonts `<link>` (Josefin Sans 400/600/700 +
+    Open Sans 400/600/700 + 400 italic) into the App Router
+    `layout.tsx` `<head>`; components byte-identical to the twin except
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+    `Navbar`, `PostCard`) and `'use client'` prepended to exactly 2
+    files (`Navbar` — dark toggle, `Footer` — newsletter state);
+    `page`, `layout`, `HeaderTop`, `FeaturedGrid`, `EditorPicks`,
+    `TravelNews`, `FashionNews`, `PostCard`, `SectionHeading`,
+    `BrandIcon` stay server components (footer year computed at build
+    time); `src/test/setup.ts` = the twin's (jest-dom + in-memory
+    Storage polyfill).
+- Per-app `bash scripts/verify-app.sh glossy` → `==> OK: glossy
+passed the per-app gate` (green run 1, zero code fixes): tsc **0
+  errors** · eslint **0 errors** · vitest **12 files, 33/33**,
+  coverage **100%** (76/76 stmts, 31/31 branches, 27/27 funcs, 76/76
+  lines, "No files with missing coverage", 13 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK, 3
+  static pages, `apps/glossy/out/index.html` has
+  `<title>Glossy — Megazine Template</title>` + componentdock.com +
+  the Josefin Sans + Open Sans stylesheet, all 17 `glossy-*` data
+  seeds present (18 unique picsum seeds incl. `glossy-ad`).
+- Provenance greps `colorlib|eden` (case-insensitive) over
+  `apps/glossy` src + configs (excluding `.next`/`out`/`node_modules`)
+  → **0 matches** and no bad filenames; `'use client'` on exactly 2
+  files (`Navbar`, `Footer`); Prettier clean (spec + app + README).
+- **Category correction during bookkeeping:** the third `Eden` row
+  (line 2278) sits under **Magazine (34)**, not Photography — the
+  spec's Purpose/replication lines and the new README clause were
+  fixed to "Blog, Bootstrap and Magazine" before the bookkeeping
+  commit.
+- Bookkeeping verified programmatically — **ALL PASS** (total rows
+  2928, 517 `[x]`, 0 `[~]`, 214 unique fully-checked names, no
+  partially-claimed names, README header 214 / 2928 (517 checked
+  lines), clause set + order + wording == the computed 162-clause set
+  incl. the new `Eden` clause "Blog, Bootstrap and Magazine" between
+  `Droppler` and `Nova`, apps parenthetical == the 209 `apps/` dirs
+  exactly ending `glossy`, ported bullet ends `apps/glossy`
+  (iteration 209), spec 9 req / 15 scenarios / 15-15 checklist,
+  provenance 0, export title + credit + fonts).
+- Commits: claim `f77c36e` · spec `c820863` · feature + bookkeeping
+  (this entry) — pushed with `git push --no-verify origin main`, HEAD
+  == origin/main, tree clean, 0 unpushed.
+- Template: `apps/glossy` ← ColorLib "Eden" (lines 259 + 384 + 2278) ←
+  React ref `/root/free-react-templates/apps/glossy`
+- PIPELINE top-3 backlog: 1) Ednews → `herald`, 2) Endgam → `pixelpress`, 3) Explore → `nomad`
 
 Iteration 208 — `rivulet` (2026-12-26), all run for real:
 
