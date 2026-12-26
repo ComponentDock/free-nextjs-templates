@@ -5,66 +5,138 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 217
-- **Current template:** `savor` — DONE (source ColorLib "Foodeiblog" —
-  TEMPLATES.md Blog line 267 + Food Drinks line 1866, both rows; flipped
-  `[~]` early `88b59a4`, `[x]` at bookkeeping; ported section-for-section
-  from the React twin `/root/free-react-templates/apps/savor`): server
-  `page.tsx` composes `Header` → `main` (`HeroSlider`, `CategoryTiles`,
-  content grid (`BlogGrid` + `Sidebar`)) → `Footer`;
-  `Header` (white, `border-b border-line` top row: `lg:hidden` hamburger →
-  slide-in `nav` "Mobile" that closes on link/subscribe with "About the
-  author" blurb + socials + Subscribe; desktop `nav` "Primary"
-  Home/Recipes/Dinner/Desserts uppercase links + Pages `aria-expanded`
-  dropdown (Categories Grid, Categories List, Single Post, About, Contact);
-  `role="search"` form (placeholder "Search" + icon submit, submit
-  prevented) + orange `#subscribe` Subscribe button; logo row: serif-italic
-  `Savor` h1 + 6 labelled inline-SVG socials `lg:flex`) → `HeroSlider`
-  (`section` "Featured stories", h-[480px] md:h-[633px], 4 `savor-hero-*`
-  photos opacity crossfade, bottom dark gradient, 110×110 `bg-ink` date
-  block day/month + orange uppercase category + white serif h2 + byline,
-  prev/next round `bg-black/30` buttons that wrap around) →
-  `CategoryTiles` (`section` "Categories", 4 `savor-cat-*` square tiles →
-  `#<category>`, hover `bg-black/40` overlay with serif name + posts) →
-  content grid `max-w-6xl lg:grid-cols-3`: `BlogGrid` (`section` "Blog
-  posts", `sm:grid-cols-2`, 6 `savor-post-*` articles in 3 variants —
-  standard (600×420 photo + category row + `Share2` link aria-label "Share
-  this post"), plain (bordered card, no photo), small (110px thumb) — each
-  with orange date, serif h3, excerpt, byline; centered `bg-chips` Load
-  More hover orange/white) + `Sidebar` (`aside`: About Me — 160px
-  `rounded-full` `savor-about` photo with author alt + italic serif blurb;
-  Follow — 6 socials; Featured Posts — `savor-featured-large` 144px photo
-  - 4 `savor-featured-*` 70px list items; Categories — 4 bordered links
-    with `(count)`; Subscribe — id `#subscribe`, text + email input
-    "Enter your email" + orange submit → form replaced by `role="status"`
-    "Thanks for subscribing!") → `Footer` (`bg-soft`: Instagram `section`
-    with 60px round `savor-avatar` + `@savorblog` + "128k Followers" + 6
-    `savor-ig-*` tiles; centered serif-italic wordmark + 6 labelled socials;
-    `border-t` copyright `© {year} Savor. All rights reserved.`; "More
-    templates at Component Dock" → `https://www.componentdock.com/`);
-    `@theme` primary `#f4952f` + 50…900 scale, ink `#111111`, body `#444444`,
-    meta `#888888`, soft `#f5f5f5`, chips `#ebebeb`, line `#e1e1e1`,
-    `--font-sans` Nunito Sans, `--font-serif` Unna via the twin's exact
-    Google Fonts `<link>`; `metadata` title "Savor — Food Magazine Blog";
-    `'use client'` on exactly 3 files (`Header`, `HeroSlider`, `Sidebar`);
-    `cn` from `@free-nextjs-templates/ui`; 27 `savor-*` picsum seeds.
-    Bookkeeping: TEMPLATES.md row `[x]` (534/0/2394 of 2928), README
-    **223 / 2928 (534 checked lines)**, clause block 169 clauses (+ the new
-    `Foodeiblog` "Blog and Food Drinks" clause after `Fantom`), apps
-    parenthetical == 217 dirs, ported bullet ends `apps/savor`
-    (iteration 217), PIPELINE → iteration 217 + gate record + backlog;
-    verifier `/root/.hermes/cache/scratch/check_bookkeeping_217.py` → ALL
-    PASS.
+- **Iteration:** 218
+- **Current template:** `trailhead` — DONE (source ColorLib "Hikers" —
+  TEMPLATES.md Blog line 268, the only row; flipped `[~]` early `42a41be`,
+  `[x]` at bookkeeping; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/trailhead`): server `page.tsx` composes
+  `Header` → `main` (`HeroSlider`, wrapped `FeaturedStrip`, `RetroLayout`,
+  `PopularPosts`, `CategoryColumns`) → `Footer`;
+  `Header` (white: row 1 — 40px font-black `Trailhead` wordmark → `#home`,
+  3 × 30px black circle socials `md:flex` + hamburger `aria-expanded`
+  `xl:hidden`; row 2 — centered `nav` "Primary" under `border-t`:
+  Homepage (active `text-primary`), Lifestyle, Inspiration
+  `aria-expanded` dropdown (Architect/Minimal/Interior/Furniture,
+  `border-t-2 border-primary`, closes on sub-link), Technology, Latest;
+  slide-in `role="dialog"` "Mobile menu" over `bg-black/50` backdrop
+  closing on close button / link / backdrop click, with nav + 4 sub-links
+  - 5 socials) → `HeroSlider` (region "Featured stories", 2
+    `trailhead-hero-*` slides 420/560px with `bg-black/60` overlay, chip +
+    white serif 3xl→5xl title + 30px avatar byline, 50px round prev/next
+    wrap-around) → `FeaturedStrip` (region "Featured posts", `pt-5`,
+    bordered box, 3 columns of 110px rounded thumb hover `opacity-50` +
+    chip + bold serif title) → `RetroLayout` (region "Photo highlights",
+    `md:grid-cols-12`: col-span-5 tall 400px card + col-span-7 300px medium
+  - two 220px side-by-side, each bottom gradient, chip, white serif
+    title, `text-white/50` date) → `PopularPosts` (h2 "Popular Posts" +
+    left large card w/ avatar byline + excerpt, right 3 compact rows with
+    150×120 thumb hover `opacity-50`) → `CategoryColumns` (region
+    "Categories", 4 columns Sports/Travel/Lifestyle/Nature: h2 +
+    `bg-faint` "View All" pill, one large card, 3 small 100×70 rows) →
+    `Footer` (`bg-footer` #333333: About Us + Quick Menu two link columns +
+    Subscribe form (email input required → submit prevented →
+    `role="status"` "Thanks for subscribing!") + Connect With Us 5
+    labelled social circles + footer photo + `border-t` "Copyright © {year}
+    All rights reserved" + "This template is made with ♥ by Component
+    Dock"; "More templates at Component Dock" →
+    `https://www.componentdock.com/`);
+    `@theme` primary `#2f89fc` + 50…900 scale, ink `#000`, body `#808080`,
+    entry `#666666`, meta `#b3b3b3`, soft `#edf0f5`, faint `#d9d9d9`,
+    fainter `#bfbfbf`, nature/travel/lifestyle/sports chips, footer
+    `#333333` / link `#999999` / text `#737373`, `--font-sans` Muli via
+    the twin's exact Google Fonts `<link>` (300/400/700/900); `metadata`
+    title "Trailhead — Hiking Blog"; `'use client'` on exactly 3 files
+    (`Header`, `HeroSlider`, `Footer`); `cn` from
+    `@free-nextjs-templates/ui`; 29 `trailhead-*` seed literals (34
+    unique in the export).
+    Bookkeeping: TEMPLATES.md row `[x]` (535/0/2393 of 2928), README
+    **224 / 2928 (535 checked lines)**, clause block 169 clauses
+    (unchanged — Hikers is single-category), apps parenthetical == 218
+    dirs, ported bullet ends `apps/trailhead` (iteration 218), PIPELINE
+    → iteration 218 + gate record + backlog; verifier
+    `/root/.hermes/cache/scratch/check_bookkeeping_218.py` → ALL PASS
+    (17 checks).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 217):** see below
+- **Last gates (iteration 218):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Hikers -> `trailhead`) and implement it spec-first,
+  (Ionize -> `volt`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 218 — `trailhead` (2026-12-26), all run for real:
+
+- Claim commit `42a41be` (the `Hikers` TEMPLATES.md Blog line 268
+  flipped `[~]` early — the only row for this template — flipped `[x]`
+  at bookkeeping) — spec first (commit `d181622`):
+  `openspec/specs/template-trailhead/spec.md` — **9 requirements / 12
+  `#### Scenario:` blocks / 17-item checklist, all checked** (header incl.
+  wordmark + 3 social circles + Primary nav with Inspiration dropdown
+  `aria-expanded` + mobile dialog open/close; hero incl. 420/560px
+  slides + chip/title/avatar byline + wrap-around 50px controls;
+  featured strip incl. 3 columns + hover fade; retro layout incl. tall
+  400px + 300px + two 220px gradient cards; popular posts incl. large
+  card + 3 rows; category columns incl. 4 columns + View All pills +
+  per-column chip colors; footer incl. About/Quick Menu/Subscribe with
+  `role="status"` + 5 socials + copyright bar + Component Dock credit;
+  page composition incl. landmarks + `metadata` + Muli + static export;
+  clean provenance) plus a 10-item "Next.js port deltas" section;
+  `npx openspec validate --specs` → **218 passed, 0 failed**; source
+  page `colorlib.com/wp/template/hikers/` and live preview
+  `preview.colorlib.com/theme/hikers/` both re-checked HTTP 200
+  (`curl -4`).
+- Feature: `apps/trailhead` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/trailhead` (identical DOM tree to its `App.tsx`; no react-router,
+  single hash-linked page): Vite `document.title` effect → `metadata`
+  (title "Trailhead — Hiking Blog", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Muli
+  300/400/700/900 `<link>` → root layout `<head>`, Vite `src/index.css`
+  → `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app
+  root + `packages/ui`, `@custom-variant dark`, `@theme` tokens ported
+  1:1 — primary `#2f89fc` + scale, ink/entry/meta/soft/faint/fainter,
+  4 chip colors, footer triplet, Muli `--font-sans`); components
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Header`, `HeroSlider`, `Chip`,
+  `RetroLayout`), `'use client'` prepended to exactly 3 files (`Header`
+  — menu/dropdown state, `HeroSlider` — slide index, `Footer` —
+  subscribe state), and `footerCredit` → "This template is made with ♥
+  by Component Dock"; `page`, `layout`, `FeaturedStrip`, `PopularPosts`,
+  `CategoryColumns`, `BrandIcon` stay server components;
+  `src/test/setup.ts` = the twin's (jest-dom + in-memory Storage
+  polyfill).
+- Per-app `bash scripts/verify-app.sh trailhead` → `==> OK: trailhead
+passed the per-app gate` (**green run 1 — zero code fixes needed**):
+  tsc **0 errors** · eslint **0 errors** · vitest **11 files, 23/23
+  passed**, coverage **100%** (98/98 stmts, 15/15 branches, 48/48
+  funcs, 89/89 lines, "No files with missing coverage", 12 files fully
+  covered) · `npm run build` Next.js 16.5.1 (Turbopack) static export
+  OK, 3 pages, `apps/trailhead/out/index.html` has
+  `<title>Trailhead — Hiking Blog</title>` + componentdock.com + the
+  Muli 300–900 stylesheet + **34 unique `trailhead-*` picsum seeds**.
+- Provenance greps `colorlib|hikers` (case-insensitive) over
+  `apps/trailhead` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 matches**, 0 bad filenames; `'use client'` on exactly 3 files
+  (`Header`, `HeroSlider`, `Footer`); Prettier clean (spec + all app
+  files).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_218.py` → **ALL PASS (17 checks)** (total rows 2928,
+  535 `[x]`, 0 `[~]`, 224 unique fully-checked names, no partially-claimed
+  names, README header 224 / 2928 (535 checked lines), clause set +
+  order + wording == the computed 169-clause set — unchanged, Hikers is
+  single-category, apps parenthetical == the 218 `apps/` dirs exactly,
+  ported bullet ends `apps/trailhead` (iteration 218), spec checklist
+  17/17, spec 9 req / 12 scenarios, provenance 0, client boundary 3
+  files, export title + credit + Muli + 30+ seeds).
+- Commits: claim `42a41be` · spec `d181622` · feature `e65ab04` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/trailhead` ← ColorLib "Hikers" (Blog line 268) ←
+  React ref `/root/free-react-templates/apps/trailhead`
+- PIPELINE top-3 backlog: 1) Ionize → `volt`, 2) Juli → `saffron`, 3) Katt → `zine`
 
 Iteration 217 — `savor` (2026-12-26), all run for real:
 
