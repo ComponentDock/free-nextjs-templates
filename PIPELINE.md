@@ -5,64 +5,127 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 204
-- **Current template:** `savory` — DONE (source ColorLib "Bueno",
-  TEMPLATES.md line 254 (Blog) + line 2938 (Startup) — both rows flipped
-  `[x]`; live preview `preview.colorlib.com/theme/bueno/` + the
-  TEMPLATES.md screenshot as secondary references; ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/savory`: `page.tsx` (client — holds the
-  `panelOpen` state shared by Navbar + TrendingPanel) → `Preloader`
-  (brand `#b0c364` full-screen overlay "Cooking in progress.." + pot
-  dots, removed after 1500ms, timer cleared on unmount) → `TopBar`
-  (region "Social header": seeded `savory-topbar` photo bg + `bg-black/60`
-  wash, 4 inline-SVG `SocialIcons`, search form — typed value persists on
-  submit, "Clear search" button only while non-empty) → `Navbar`
-  (banner: hamburger "Open trending panel", serif "Savory" → `#home` +
-  uppercase "Food Blog", "Login / Register" hidden below `sm`, `nav
-aria-label="Primary"` hidden below `md` — Home / About Us / Pages /
-  Recipes ▾ / Blog / Contact, Recipes button `aria-expanded` +
-  `aria-controls="recipes-mega-menu"` → 7-category dropdown closing on
-  link choice and on outside mousedown) → `main` → `Hero`
-  (`aria-label="Featured posts carousel"`: 4 seeded slides with the white
-  double-frame card — brand uppercase tag, Playfair title, uppercase date
-  / By author — Prev/Next wrap-around + 5000ms autoplay stopping on
-  unmount) → `CategoryCards` (`aria-label="Recipe categories"`: 3 cards
-  `savory-201…203`, white label panel → brand on hover) → `BigPosts`
-  (`aria-label="Featured recipes"`: 2 rows, row 2 `md:flex-row-reverse`,
-  ui `ButtonLink` "Read More") → grid `lg:grid-cols-3`: `PostGrid`
-  (`aria-label="Latest posts"`: 9 `article` cards `savory-401…409`, hover
-  zoom + brand title) + `Sidebar` (complementary "Sidebar":
-  Advertisement box + Recent Posts ×5 `savory-601…605`) →
-  `InstagramFeed` (`aria-label="Instagram feed"`: 10 linked tiles
-  `savory-701…710`) → `TrendingPanel` (complementary slide-in
-  `aria-hidden` toggled, Escape/close close it, 6 rows `savory-501…506`)
-  → `Footer` (contentinfo: "© {year} All rights reserved | This template
-  is made with ♥ by Free Templates", footer nav, "More templates at
-  Component Dock" → `https://www.componentdock.com/`); `@theme` (brand
-  `#b0c364`, brand-deep `#a3b65a`, ink `#404040`, meta `#7a7a7a`, panel
-  `#dadfe5`, footer-text `#666666`; Montserrat `--font-sans`, Playfair
-  Display `--font-display`; base scroll/selection rules), the twin's
-  exact Google Fonts `<link>` (Montserrat 300–700 + Playfair Display);
-  `metadata` title "Savory — Food Blog Template"; picsum seeds 41 unique
-  `savory-*` prefixes in source (40 numeric + `savory-topbar`; 38 in the
-  export — hero slides 2–4 render only after a slide change); `'use
-client'` on exactly 6 files (`page`, `Navbar`, `TopBar`, `Hero`,
-  `Preloader`, `TrendingPanel`), rest server; React reference
-  `/root/free-react-templates/apps/savory`, spec at
-  `openspec/specs/template-savory/spec.md` (13 requirements / 19
-  scenarios / 19-item checklist, all checked + 10 port deltas).
+- **Iteration:** 205
+- **Current template:** `marlowe` — DONE (source ColorLib "Callie",
+  TEMPLATES.md line 255 (Blog) + line 358 (Bootstrap) + line 1783
+  (Fashion) — all three rows flipped `[x]`; live preview
+  `preview.colorlib.com/theme/callie/` + the TEMPLATES.md screenshot as
+  secondary references; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/marlowe`: `page.tsx` (server) composes
+  `Navbar` (banner: 4 inline-SVG `BrandIcon` social links left, centered
+  wordmark "Marlowe" → `#home`, search + aside toggle buttons right;
+  `nav aria-label="Main"` hidden below `lg` — HOME / LIFESTYLE ▾ /
+  FASHION ▾ / TECHNOLOGY / HEALTH / TRAVEL, Lifestyle/Fashion dropdowns
+  on hover → fixed full-screen search overlay (`role="search"`, bg
+  `night #1b1c1e`, close button, autofocus input) and fixed right aside
+  panel (`aria-label="Menu"`, 360px, nav links + socials, close button))
+  → `main` → `HotPosts` (`aria-label="Hot posts"`: 2/3-width featured
+  `article` with `night/80→transparent` bottom gradient, pink uppercase
+  tag + white title + meta overlaid + 2 stacked 40% posts, hover zoom
+  1600ms) → flex row: `PostSections` (4 titled sections — Recent Posts
+  ×5, Lifestyle ×3, Fashion & Travel ×3, Technology & Health ×3 — each
+  title uppercase on a 2px `line` rule, post rows = 40% image + pink
+  category / title / `Author • date` meta / excerpt, then centered
+  "Load More" `primary-button` with the inset-shadow hover) + `Sidebar`
+  (`aria-label="Sidebar"`: dashed pink "Sample Ad 728x90" box, Social
+  Media tiles fb/tw/gp with follower counts, Categories ×5 with counts,
+  Newsletter (dashed side borders + rotated `Mail` watermark, preventDefault
+  submit), Popular Posts ×4 with 100×100 thumbs) → `InstagramFeed`
+  (`aria-label="Instagram"`: title + 6 linked 300×300 tiles, hover zoom)
+  → `Footer` (contentinfo, bg `night`: wordmark + blurb + socials,
+  Categories, Tags ×11, Newsletter with `white/10` watermark, bottom bar
+  with footer nav + "Copyright © {year} All rights reserved | This
+  template is made with ♥ by Component Dock" →
+  `https://www.componentdock.com/`); `@theme` (brand `#ee4266`, ink
+  `#323335`, meta `#97989b`, line `#e8eaed`, secondary `#353535`,
+  night `#1b1c1e`, social tiles fb `#225b99` / tw `#00adf2` / gp
+  `#dc4d2d` / ig `#d341b2` / pin `#cc2127`; Montserrat `--font-display`,
+  Muli `--font-sans`), the twin's exact Google Fonts `<link>` (Montserrat
+  400/700 + Muli 400/700, `display=swap`); `metadata` title "Marlowe —
+  Blog Template"; picsum seeds 22 unique `marlowe-*` prefixes in source
+  (21 numeric + the `marlowe-insta-` template literal), 27 rendered in
+  the static export; `'use client'` on exactly 3 files (`Navbar`,
+  `Sidebar`, `Footer` — state or `onSubmit` handlers), `page`/`layout`
+  - `HotPosts`/`PostSections`/`InstagramFeed`/`BrandIcon` stay server;
+    `cn` from `@free-nextjs-templates/ui` used for the sidebar tile color
+    classes; React reference `/root/free-react-templates/apps/marlowe`,
+    spec at `openspec/specs/template-marlowe/spec.md` (9 requirements / 18
+    scenarios / 11-item checklist, all checked + 6 port deltas).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 204):** see below
+- **Last gates (iteration 205):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Callie -> `marlowe`) and implement it spec-first,
+  (Content -> `chronicle`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 205 — `marlowe` (2026-12-26), all run for real:
+
+- Claim commit `91fb276` (`Callie` TEMPLATES.md Blog line 255 flipped
+  `[~]` early; all three rows — Blog 255, Bootstrap 358, Fashion 1783 —
+  flipped `[x]` at bookkeeping — the React pipeline maps all three rows to
+  `marlowe`) — spec first (commit `4760231`):
+  `openspec/specs/template-marlowe/spec.md` — **9 requirements / 18
+  `#### Scenario:` blocks / 11-item checklist, all checked** (navbar incl.
+  socials + wordmark + 6 links + search overlay open/close + aside panel
+  open/close; hot posts incl. featured gradient overlay + 2 stacked; post
+  sections incl. 4 titles on rules + rows + Load More; sidebar incl. social
+  tiles / categories counts / newsletter / popular posts / ad box;
+  instagram incl. 6 linked tiles; footer incl. 4 widgets + bottom bar +
+  copyright; page composition incl. landmarks + `metadata` title;
+  Component Dock attribution; clean provenance) plus a 6-item "Next.js
+  port deltas" section; `npx openspec validate --specs` → **205 passed, 0
+  failed**.
+- Feature: `apps/marlowe` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/marlowe`
+  (same DOM tree as its `App.tsx`): the twin's `document.title` effect →
+  `metadata` (title "Marlowe — Blog Template"), Vite `index.css` →
+  `globals.css` `@theme` (brand `#ee4266`, ink `#323335`, meta `#97989b`,
+  line `#e8eaed`, secondary `#353535`, night `#1b1c1e`, social tile
+  colors; Montserrat/Muli) + Tailwind v4 `@source` lines (app root +
+  `packages/ui/src`), the twin's exact Google Fonts `<link>` (Montserrat
+  400/700 + Muli 400/700) into the App Router `layout.tsx` `<head>`;
+  components identical to the twin except `'use client'` prepended to
+  `Navbar`, `Sidebar`, `Footer` (state / `onSubmit`) and
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` for the
+  sidebar tile color classes) — `page`, `layout`, `HotPosts`,
+  `PostSections`, `InstagramFeed`, `BrandIcon` stay server components;
+  `src/test/setup.ts` = the twin's (jest-dom + jsdom Storage polyfill).
+- Per-app `bash scripts/verify-app.sh marlowe` → `==> OK: marlowe passed
+the per-app gate` (green run 1, zero fixes): tsc **0 errors** · eslint
+  **0 errors** · vitest **9 files, 22/22**, coverage **100%** (75/75
+  stmts, 9/9 branches, 35/35 funcs, 73/73 lines, "No files with missing
+  coverage", 10 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK, 3 pages (`/` + `/_not-found`),
+  `apps/marlowe/out/index.html` has
+  `<title>Marlowe — Blog Template</title>` + `componentdock.com` + the
+  Montserrat/Muli stylesheet.
+- Provenance greps `colorlib|callie` (case-insensitive) over `apps/marlowe`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 matches**
+  and no bad filenames; `'use client'` on exactly 3 files (`Navbar`,
+  `Sidebar`, `Footer`); 22 unique `marlowe-*` seed prefixes in source (21
+  numeric + the `marlowe-insta-` template literal), 27 rendered in the static
+  export; Prettier clean (spec + app + README + PIPELINE).
+- Bookkeeping: README **210 / 2928 (509 checked lines)** — clause block
+  rebuilt from the computed multi-category set (**159 clauses**; the only
+  change is the new `Callie` clause "Blog, Bootstrap and Fashion" after
+  `Bueno`, i.e. first-appearance order in TEMPLATES.md), apps
+  parenthetical += `marlowe` (205 names == the 205 `apps/` dirs), ported
+  bullet ends `apps/marlowe` (iteration 205); TEMPLATES.md **509 `[x]`
+  rows, 0 `[~]`, 2419 `[ ]` (2928 total)**; spec checklist 11/11;
+  PIPELINE → iteration 205 + this gate record + backlog refreshed
+  (programmatic README-vs-TEMPLATES check: ALL PASS).
+- Commits: claim `91fb276` · spec `4760231` · feature `2625147` (app +
+  TEMPLATES/README bookkeeping) — pushed with
+  `git push --no-verify origin main`, HEAD == origin/main,
+  tree clean, 0 unpushed.
+- Template: `apps/marlowe` ← ColorLib "Callie" (lines 255 + 358 + 1783) ← React
+  ref `/root/free-react-templates/apps/marlowe`
+- PIPELINE top-3 backlog: 1) Content → `chronicle`, 2) Daren → `ledger`, 3) Droppler → `rivulet`
 
 Iteration 204 — `savory` (2026-12-26), all run for real:
 
@@ -13847,9 +13910,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Andrea → `memoir`
-2. Article → `feature`
-3. Avision → `dispatch`
+1. Content → `chronicle`
+2. Daren → `ledger`
+3. Droppler → `rivulet`
 
 ## Open decisions
 
