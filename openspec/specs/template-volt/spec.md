@@ -6,7 +6,8 @@ Volt is a single-page blog template in the free-nextjs-templates monorepo. It
 is an original Next.js recreation of the ColorLib free "Ionize" website
 template design (see TEMPLATES.md), built under a different name with the
 monorepo stack: Next.js App Router (static export) + React 19 + Tailwind CSS 4
-+ TypeScript.
+
+- TypeScript.
 
 ## Design reference (replication findings)
 
@@ -149,8 +150,9 @@ Volt lives in `apps/volt` and uses shared components from `packages/ui`
 ## Design tokens
 
 <!-- brand-claim:2026-12-26 -->
-| Token | Value | Evidence in the reference |
-| --- | --- | --- |
+
+| Token                       | Value     | Evidence in the reference                                                                                                                                 |
+| --------------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Brand (stated in this prep) | `#0028ff` | live sheet paints it ×16 — `background` on the sidebar `:after`; style.css (58,917 B, sha256 a708d397351b) · <https://preview.colorlib.com/theme/ionize/> |
 
 Recorded so the palette is machine-readable: the prep already states this
