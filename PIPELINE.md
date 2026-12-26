@@ -5,69 +5,132 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 216
-- **Current template:** `crumb` — DONE (source ColorLib "Foode" —
-  TEMPLATES.md Blog line 266, single row; flipped `[~]` early
-  `93d8535`, `[x]` at bookkeeping; ported section-for-section from the
-  React twin `/root/free-react-templates/apps/crumb`): server
-  `page.tsx` composes `Header` → `main` (`HeroSlider`,
-  `FeaturedCarousel`, blog grid (`BlogList` + `Sidebar`),
-  `InstagramStrip`) → `Footer`;
-  `Header` (white `shadow-[0_3px_10px_2px_rgba(0,0,0,0.15)]`: top bar
-  `role="search"` form (placeholder "Search and hit enter..." +
-  `Search` icon submit, submit prevented) left, 7 labelled inline-SVG
-  socials right; centered `font-script` `Crumb` h1 wordmark; desktop
-  `nav` "Primary" Home/Pages/Categories/Travel/About/Contact uppercase
-  links; below `lg` `aria-expanded` hamburger toggle → `nav` "Mobile"
-  whose links close it) → `HeroSlider` (`section` "Featured story",
-  h-[400px] md:h-[480px], 4 `crumb-hero-*` photos with opacity
-  crossfade, bottom dark gradient, uppercase `date / category` + white
-  serif h2, prev/next `aria-label` buttons that wrap around) →
-  `FeaturedCarousel` (`section` "Featured posts", `shadow-[0_0_10px_3px…]`
-  split `lg:grid-cols-[1fr_320px]`: 5 `crumb-featured-*` photos with
-  overlay title + `bg-panel` numbered 01–05 indicator buttons
-  `aria-pressed` switching the post) → `BlogList` (`section` "Blog
-  posts": 5 `crumb-post-*` articles — thumbnail 50% + content 44%,
-  uppercase terracotta meta, serif h3, italic byline + views/comments,
-  excerpt, "Continue Reading" — `WavyDivider` (220×12 inline-SVG wave)
-  between posts, `nav` "Pagination" Newer/Older `bg-ink` buttons) →
-  `Sidebar` (`aside`: About Me — 200px `rounded-full` `crumb-about`
-  photo + `font-script` "Sarah" signature + bio; Subscribe & Follow —
-  7 socials; Latest Posts — 5 `crumb-latest-*` 77px thumbs; Newsletter
-  — `bg-soft` email input + 50×50 `bg-primary` `Send` submit, submit →
-  `role="status"` "Thanks for subscribing!" replacing the form;
-  Popular Tags — 8 `bg-chip` uppercase chips; each widget titled by
-  h2 + `WavyDivider`) → `InstagramStrip` ("Follow Us On Instagram" +
-  `@crumbblog` + 6 `crumb-ig-*` square tiles) → `Footer`
-  (7 labelled social text links, `Copyright © {year} All rights
-reserved | Made with ♥ by Crumb`, "More templates at Component
-  Dock" → `https://www.componentdock.com/`); `@theme` primary
-  `#e59f80` + 50…900 scale, ink `#191919`, body `#595959`, meta
-  `#a6a6a6`, mist `#bbbbbb`, soft `#f2f4f5`, chip `#ebebeb`, panel
-  `#f8f2ef`, `--font-serif` Merriweather, `--font-sans` Poppins,
-  `--font-script` Dancing Script; Merriweather 300/400 + italics,
-  Poppins 300–600, Dancing Script 500/700 via the twin's exact Google
-  Fonts `<link>` in `layout.tsx` `<head>`; `metadata` title "Crumb —
-  Food Blog" + description (twin's `index.html` meta, "React" →
-  "Next.js"); `'use client'` on exactly 4 files (`Header`,
-  `HeroSlider`, `FeaturedCarousel`, `Sidebar`); `cn` from
-  `@free-nextjs-templates/ui`; 26 `crumb-*` seeds (hero 4, featured 5,
-  posts 5, latest 5, ig 6, about 1).
-  Bookkeeping: TEMPLATES.md row `[x]` (532/0/2396 of 2928), README
-  **222 / 2928 (532 checked lines)** — `crumb` in the apps
-  parenthetical (216 == 216 dirs) + ported bullet iteration 216,
-  PIPELINE → iteration 216 + gate record + backlog; verifier script
-  `/root/.hermes/cache/scratch/readme_check.py` → 10/10 PASS.
+- **Iteration:** 217
+- **Current template:** `savor` — DONE (source ColorLib "Foodeiblog" —
+  TEMPLATES.md Blog line 267 + Food Drinks line 1866, both rows; flipped
+  `[~]` early `88b59a4`, `[x]` at bookkeeping; ported section-for-section
+  from the React twin `/root/free-react-templates/apps/savor`): server
+  `page.tsx` composes `Header` → `main` (`HeroSlider`, `CategoryTiles`,
+  content grid (`BlogGrid` + `Sidebar`)) → `Footer`;
+  `Header` (white, `border-b border-line` top row: `lg:hidden` hamburger →
+  slide-in `nav` "Mobile" that closes on link/subscribe with "About the
+  author" blurb + socials + Subscribe; desktop `nav` "Primary"
+  Home/Recipes/Dinner/Desserts uppercase links + Pages `aria-expanded`
+  dropdown (Categories Grid, Categories List, Single Post, About, Contact);
+  `role="search"` form (placeholder "Search" + icon submit, submit
+  prevented) + orange `#subscribe` Subscribe button; logo row: serif-italic
+  `Savor` h1 + 6 labelled inline-SVG socials `lg:flex`) → `HeroSlider`
+  (`section` "Featured stories", h-[480px] md:h-[633px], 4 `savor-hero-*`
+  photos opacity crossfade, bottom dark gradient, 110×110 `bg-ink` date
+  block day/month + orange uppercase category + white serif h2 + byline,
+  prev/next round `bg-black/30` buttons that wrap around) →
+  `CategoryTiles` (`section` "Categories", 4 `savor-cat-*` square tiles →
+  `#<category>`, hover `bg-black/40` overlay with serif name + posts) →
+  content grid `max-w-6xl lg:grid-cols-3`: `BlogGrid` (`section` "Blog
+  posts", `sm:grid-cols-2`, 6 `savor-post-*` articles in 3 variants —
+  standard (600×420 photo + category row + `Share2` link aria-label "Share
+  this post"), plain (bordered card, no photo), small (110px thumb) — each
+  with orange date, serif h3, excerpt, byline; centered `bg-chips` Load
+  More hover orange/white) + `Sidebar` (`aside`: About Me — 160px
+  `rounded-full` `savor-about` photo with author alt + italic serif blurb;
+  Follow — 6 socials; Featured Posts — `savor-featured-large` 144px photo
+  - 4 `savor-featured-*` 70px list items; Categories — 4 bordered links
+    with `(count)`; Subscribe — id `#subscribe`, text + email input
+    "Enter your email" + orange submit → form replaced by `role="status"`
+    "Thanks for subscribing!") → `Footer` (`bg-soft`: Instagram `section`
+    with 60px round `savor-avatar` + `@savorblog` + "128k Followers" + 6
+    `savor-ig-*` tiles; centered serif-italic wordmark + 6 labelled socials;
+    `border-t` copyright `© {year} Savor. All rights reserved.`; "More
+    templates at Component Dock" → `https://www.componentdock.com/`);
+    `@theme` primary `#f4952f` + 50…900 scale, ink `#111111`, body `#444444`,
+    meta `#888888`, soft `#f5f5f5`, chips `#ebebeb`, line `#e1e1e1`,
+    `--font-sans` Nunito Sans, `--font-serif` Unna via the twin's exact
+    Google Fonts `<link>`; `metadata` title "Savor — Food Magazine Blog";
+    `'use client'` on exactly 3 files (`Header`, `HeroSlider`, `Sidebar`);
+    `cn` from `@free-nextjs-templates/ui`; 27 `savor-*` picsum seeds.
+    Bookkeeping: TEMPLATES.md row `[x]` (534/0/2394 of 2928), README
+    **223 / 2928 (534 checked lines)**, clause block 169 clauses (+ the new
+    `Foodeiblog` "Blog and Food Drinks" clause after `Fantom`), apps
+    parenthetical == 217 dirs, ported bullet ends `apps/savor`
+    (iteration 217), PIPELINE → iteration 217 + gate record + backlog;
+    verifier `/root/.hermes/cache/scratch/check_bookkeeping_217.py` → ALL
+    PASS.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 216):** see below
+- **Last gates (iteration 217):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Foodeiblog -> `savor`) and implement it spec-first,
+  (Hikers -> `trailhead`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 217 — `savor` (2026-12-26), all run for real:
+
+- Claim commit `88b59a4` (both `Foodeiblog` TEMPLATES.md rows — Blog line
+  267, Food Drinks line 1866 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `savor`) — spec first
+  (commit `b66617b`): `openspec/specs/template-savor/spec.md` — **11
+  requirements (10 features + 1 requirement) / 16 `#### Scenario:` blocks
+  / 16-item checklist, all checked** (header incl. hamburger + 5 nav links
+  - Pages dropdown aria-expanded + prevented search + Subscribe + logo row
+    wordmark/6 socials; mobile menu incl. open/close + close-on-link;
+    hero incl. 633/480px slides + date block + wrap-around controls; category
+    tiles incl. 4 tiles + hover overlay; blog grid incl. 3 variants + share
+    links + Load More; sidebar incl. About/Follow/Featured/Categories/
+    Subscribe with status-on-submit; footer incl. Instagram strip + wordmark
+  - socials + copyright + Component Dock credit; page composition incl.
+    landmarks + `metadata` + Google Fonts + static export; clean
+    provenance) plus a 9-item "Next.js port deltas" section; `npx openspec
+validate --specs` → **217 passed, 0 failed**.
+- Feature: `apps/savor` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/savor`
+  (identical DOM tree to its `App.tsx`; no react-router in this app,
+  single hash-linked page): Vite `document.title` effect → `metadata`,
+  `index.html` fonts → root layout `<head>` (Nunito Sans 300–800 + Unna
+  400/700), Vite `src/index.css` → `globals.css` (`@import 'tailwindcss'`
+  - `@source` for app root and `packages/ui`, `@theme` tokens ported 1:1
+    incl. the primary scale, ink/body/meta/soft/chips/line and the
+    Nunito Sans/Unna font vars); components byte-identical to the twin
+    except `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn`
+    in `Header`, `HeroSlider`) and `'use client'` prepended to exactly 3
+    files (`Header` — dropdown/menu state, `HeroSlider` — slide index,
+    `Sidebar` — subscribe state); `page`, `layout`, `CategoryTiles`,
+    `BlogGrid`, `Footer`, `BrandIcon` stay server components; `src/test/
+setup.ts` = the twin's (jest-dom + in-memory Storage polyfill).
+- Per-app `bash scripts/verify-app.sh savor` → `==> OK: savor passed the
+per-app gate` (green run 1 needed one assertion fix in `page.test.tsx`:
+  `Instagram` is the footer strip's region label, not a heading — changed
+  to `getByRole('region', …)`; no test skipped or deleted; green run 2
+  after the Prettier reflow of `page.test.tsx` + the spec): tsc **0
+  errors** · eslint **0 errors** · vitest **9 files, 21/21 passed**,
+  coverage **100%** (101/101 stmts, 15/15 branches, 40/40 funcs, 94/94
+  lines, "No files with missing coverage", 10 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK, 3 pages,
+  `apps/savor/out/index.html` has `<title>Savor — Food Magazine
+Blog</title>` + componentdock.com + the Nunito Sans + Unna stylesheet;
+  **all 27 `savor-*` picsum seeds present in the export HTML** (hero 4,
+  categories 4, posts 6, featured 5, avatar, about, ig 6).
+- Provenance greps `colorlib|foodeiblog` (case-insensitive) over
+  `apps/savor` (src + configs, excluding `.next`/`out`/`node_modules`) →
+  **0 matches** and no bad filenames; `'use client'` on exactly 3 files
+  (`Header`, `HeroSlider`, `Sidebar`); Prettier clean (spec + app + README
+  - TEMPLATES-adjacent files).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_217.py` → **ALL PASS** (total rows 2928, 534 `[x]`,
+  0 `[~]`, 223 unique fully-checked names, no partially-claimed names,
+  README header 223 / 2928 (534 checked lines), clause set + order +
+  wording == the computed 169-clause set incl. the new `Foodeiblog`
+  clause "Blog and Food Drinks" after `Fantom`, apps parenthetical == the
+  217 `apps/` dirs exactly, ported bullet ends `apps/savor` (iteration
+  217), spec checklist 16/16, provenance 0, client boundary 3 files).
+- Commits: claim `88b59a4` · spec `b66617b` · feature `9f19e7f` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/savor` ← ColorLib "Foodeiblog" (Blog line 267 + Food
+  Drinks line 1866) ← React ref `/root/free-react-templates/apps/savor`
+- PIPELINE top-3 backlog: 1) Hikers → `trailhead`, 2) Ionize → `volt`, 3) Juli → `saffron`
 
 Iteration 216 — `crumb` (2026-12-26), all run for real:
 
