@@ -5,72 +5,136 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 213
-- **Current template:** `roam` — DONE (source ColorLib "Fantasy",
-  TEMPLATES.md Blog line 263 + Travel line 3068 — both rows for this
-  template flipped `[x]`; live preview
-  `preview.colorlib.com/theme/fantasy/` reachable this run (`curl -4`);
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/roam`): server `page.tsx`
-  composes `Navbar` → `main` (`Hero`, `CategoryCarousel`,
-  `LatestPosts`, `PlacesGrid`, `PopularPosts`) → `Footer` →
-  `BackToTop`; `Navbar` (sticky white bar, serif `Roam` wordmark +
-  `TRAVEL BLOG` tagline → `#home`, desktop `nav` "Primary" with the
-  seven links Home/Category/Archive/Pages/Elements/Post Details/
-  Contact, Search icon button, mobile hamburger `aria-expanded`
-  `aria-controls="mobile-menu"` Menu/X whose menu closes on any link)
-  → `Hero` (618px → 752px `sm:` aria-label "Featured posts":
-  `roam-hero-*` full-bleed bg + white wash gradient, Calendar +
-  MessageCircle meta row, `font-display` h1 link, "Read More",
-  bottom-right `roam-hero-*-cutout` (`hidden lg:block`,
-  `mix-blend-multiply`), prev/next arrows hidden below `md` with
-  wrap-around, dots with `aria-current`, 5000ms auto-advance cleared
-  on unmount) → `CategoryCarousel` (serif h2 "Best Travel Experience
-  Within the Universe." + horizontal scroller of six `roam-cat-*`
-  overlay cards) → `LatestPosts` (h2 "Latest Blog Posts." + four
-  `roam-latest-*` cards + right-aligned "Load More Posts") →
-  `PlacesGrid` (h2 "Let Us Find Your Places Within a Sec." + six
-  staggered `roam-place-*` cards — `md:mt-[480px]/[240px]/0/0/0/
-[240px]` — each with hover overlay title + visible h3/excerpt/
-  Read More) → `PopularPosts` (h2 "Popular Posts to Remember" + seven
-  `roam-popular-*` thumb rows `bg-footer` hover `bg-section`) →
-  `Footer` (`bg-footer`: `Newsletter` — h2 "Stay updated with our
-  latest trends", labelled input placeholder "Enter Email", arrow
-  submit `aria-label` "Subscribe", noValidate — invalid
-  `role="alert"` "Please enter a valid email address." / valid
-  `role="status"` "Thanks for subscribing!" with reset — then four
-  labelled inline-SVG `BrandIcon` socials Facebook/Twitter/Dribbble/
-  Behance, white copyright bar "© 2026 Roam. All rights reserved." +
-  "Crafted for wanderers, near and far.", "More templates at
-  Component Dock" → `https://www.componentdock.com/`) → `BackToTop`
-  (round button appears past `scrollY > 400`, smooth scroll to top,
-  hides again above threshold); `@theme` (primary `#f8b600`, ink
-  `#081113`, body `#777777`, section `#f9f9ff`, footer `#f1f9ff`,
-  aqua `#4cd3e3`, azure `#38a4ff`, sky `#52c5fd`, muted `#cccccc`,
-  line `#dddddd`; Roboto `--font-sans` + Playfair Display
-  `--font-display`) + `@layer base` body rule, Playfair Display 700 +
-  Roboto 400/500 via the twin's exact Google Fonts `<link>` in the
-  App Router `layout.tsx` `<head>`; `metadata` title "Roam — Travel
+- **Iteration:** 214
+- **Current template:** `flamingo` — DONE (source ColorLib "Fantom",
+  TEMPLATES.md Blog line 264 + Fashion line 1788 — both rows for this
+  template flipped `[x]`; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/flamingo`): server `page.tsx`
+  composes `Navbar` → `main` (`Hero`, `BlogSection`) → `Footer`;
+  `Navbar` (white top row with the centered Great Vibes script wordmark
+  `Flamingo` → `#`, then the magenta `#ff2f92` `nav` "Primary" 60px bar:
+  Home `aria-current="page"` on `bg-hover-pink`, Category, Pages button
+  `aria-haspopup="true"` with the hover dropdown (Blog Details,
+  Elements), Contact, search icon button `aria-label` "Search", mobile
+  hamburger `aria-expanded` `aria-controls="mobile-menu"` Menu/X whose
+  `#mobile-menu` closes on any link) → `Hero` (`section` aria-label
+  "Featured posts": 4 `flamingo-hero-*` cards — snap-x scroller, 85%
+  width `snap-center` below `md`, `md:`/`lg:` 4-up grid — each photo +
+  deep-purple `bg-[rgba(42,20,112,0.5)]` overlay hovering to 0.35,
+  category pill, white 24px Roboto headline, excerpt, Calendar +
+  MessageCircle meta on a `border-t border-white/20` divider) →
+  `BlogSection` (`section` aria-label "Blog posts": `lg:grid`
+  12-column — `lg:col-span-8` with six `PostCard`s in the twin's order
+  (2 full, `md:grid-cols-2` pair of `small`, 2 full), each = photo +
+  white card overlapping `-mt-[100px]` (`shadow-[0_10px_20px_0
+rgba(153,153,153,0.1)]`, `p-10`, `sm:mx-10`) with `#777777` pill,
+  24px headline (hover `#ff2f92`), excerpt, meta; then `nav`
+  "Pagination" prev/next chevrons + 01 02 03 04 09 with 01 `bg-primary
+text-white aria-current="page"`; `lg:col-span-4` = `Sidebar`) →
+  `Sidebar` (pill search `type="search"` sr-only "Search Posts" +
+  magnifier button, centered author widget (`flamingo-author` avatar,
+  "Charlie Barber", "Senior blog writer", facebook/twitter/github/
+  behance socials, bio), "Popular Posts" 4 `flamingo-popular-*` thumb
+  rows, ad banner `alt` "Advertisement banner", "Post Categories" 7
+  zero-padded dotted `#eeeeee` rows, "Tag Clouds" 12 hover-magenta
+  pills) → `Footer` (`bg-footer pt-[150px] pb-[100px]`: About Us
+  column, `Newsletter` — h3 "Stay updated with our latest trends",
+  labelled input placeholder "Email Address", arrow submit `aria-label`
+  "Subscribe", `noValidate` — invalid `role="alert"` "Please enter a
+  valid email address." / valid `role="status"` "Thanks for
+  subscribing!" with reset — Instagram Feed 8 `flamingo-instagram-*`
+  thumbs, "Let us be social" 4 labelled inline-SVG `BrandIcon` socials,
+  copyright "© 2026 Flamingo. All rights reserved." + "Crafted with
+  warmth and a little noise.", "More templates at Component Dock" →
+  `https://www.componentdock.com/`); `@theme` (primary `#ff2f92`,
+  hover-pink `#cc2675`, heading `#222222`, body `#777777`, meta
+  `#999999`, muted `#cccccc`, line `#eeeeee`, footer `#222222`;
+  Open Sans `--font-sans`, Roboto `--font-heading`, Great Vibes
+  `--font-script`) + `@layer base` body rule, Great Vibes + Open Sans
+  400/500 + Roboto 500 via the twin's exact Google Fonts `<link>` in
+  the App Router `layout.tsx` `<head>`; `metadata` title "Flamingo —
   Blog Template" + description verbatim ("React" → "Next.js");
-  `'use client'` on exactly 4 files (`Navbar`, `Hero`, `Newsletter`,
-  `BackToTop`); `cn` from `@free-nextjs-templates/ui` (`Navbar`,
-  `Hero`, `PlacesGrid`); 29 `roam-*` seeds (hero 3 + 3 cutouts,
-  cat 6, latest 4, place 6, popular 7). Bookkeeping: TEMPLATES.md
-  two rows `[x]` (526/0/2402 of 2928), README **218 / 2928 (526
-  checked lines)** — new `Fantasy` clause "Blog and Travel" right
-  after `Explore` (166-clause block, verified order+wording) + `roam`
-  in the apps parenthetical (213 == 213 dirs) + ported bullet
-  iteration 213, PIPELINE → iteration 213 + gate record + backlog.
+  `'use client'` on exactly 2 files (`Navbar` — menu state,
+  `Newsletter` — form state); `cn` from `@free-nextjs-templates/ui`
+  (`Navbar`, `BlogSection`, `Sidebar`); 24 `flamingo-*` seeds (hero 4,
+  posts 6, popular 4, instagram 8, ad 1, author 1). Bookkeeping:
+  TEMPLATES.md two rows `[x]` (528/0/2400 of 2928), README **219 /
+  2928 (528 checked lines)** — new `Fantom` clause "Blog and Fashion"
+  right after `Fantasy` (167-clause block, verified order+wording) +
+  `flamingo` in the apps parenthetical (214 == 214 dirs) + ported
+  bullet iteration 214, PIPELINE → iteration 214 + gate record +
+  backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 213):** see below
+- **Last gates (iteration 214):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Fantom -> `flamingo`) and implement it spec-first,
+  (Foodblog -> `feast`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 214 — `flamingo` (2026-12-26), all run for real:
+
+- Claim commit `7e66b8f` (both `Fantom` TEMPLATES.md rows — Blog line
+  264, Fashion line 1788 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `flamingo`) —
+  spec first (commit `cdab10a`): `openspec/specs/template-flamingo/spec.md`
+  — **8 requirements (7 features + 1 requirement) / 14
+  `#### Scenario:` blocks / 14-item checklist** (navbar incl. brand +
+  five Primary links + Pages dropdown + mobile menu close-on-link;
+  hero incl. 4 overlay cards + snap-scroll below `md` and 4-up grid;
+  blog listing incl. 6 posts in the twin's order + pagination with 01
+  active; sidebar incl. search/author/popular/ad + categories and tag
+  cloud; newsletter incl. form fields + invalid alert + valid status;
+  footer incl. four columns + copyright + Component Dock credit; page
+  composition incl. landmarks + heading order + `metadata` + static
+  export validity; clean provenance) plus a 9-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **214 passed, 0
+  failed**.
+- Feature: `apps/flamingo` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/flamingo` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Flamingo — Blog
+  Template", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme`
+  (primary `#ff2f92`, hover-pink `#cc2675`, heading `#222222`, body
+  `#777777`, meta `#999999`, muted `#cccccc`, line `#eeeeee`, footer
+  `#222222`, Open Sans/Roboto/Great Vibes) + `@layer base` body rule +
+  Tailwind v4 `@source` lines (app root + `packages/ui/src`), the
+  twin's exact Google Fonts `<link>` (Great Vibes + Open Sans 400/500 +
+  Roboto 500) into the App Router `layout.tsx` `<head>`; components
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Navbar`, `BlogSection`,
+  `Sidebar`) and `'use client'` prepended to exactly 2 files
+  (`Navbar` — menu state, `Newsletter` — form state); `page`,
+  `layout`, `Hero`, `BlogSection`, `Sidebar`, `Footer`, `BrandIcon`
+  stay server components (Footer imports the client `Newsletter`);
+  `src/test/setup.ts` = the twin's (jest-dom only).
+- Per-app `bash scripts/verify-app.sh flamingo` → `==> OK: flamingo
+passed the per-app gate` (first pass green — no assertion fixes
+  needed): tsc **0 errors** · eslint **0 errors** · vitest **8 files,
+  22/22 passed**, coverage **100%** (81/81 stmts, 29/29 branches, 30/30
+  funcs, 77/77 lines, "No files with missing coverage", 10 files
+  fully covered) · `npm run build` Next.js 16.5.1 (Turbopack) static
+  export OK, 3 pages, `apps/flamingo/out/index.html` has the title
+  `Flamingo — Blog Template` + componentdock.com + the Great Vibes +
+  Open Sans + Roboto stylesheet; **all 24 `flamingo-*` picsum seeds
+  present in the export HTML**. Re-run after the Prettier formatting
+  fix on `page.test.tsx` — same numbers, green again.
+- Provenance greps `colorlib|fantom` (case-insensitive) over
+  `apps/flamingo` src + configs (excluding `.next`/`out`/`node_modules`)
+  → **0 matches** and 0 bad filenames; `'use client'` on exactly 2
+  files (`Navbar`, `Newsletter`); Prettier clean (spec + app + README +
+  PIPELINE + TEMPLATES).
+- Bookkeeping verified programmatically — **ALL PASS** (total rows
+  2928, 528 `[x]`, 0 `[~]`, 219 unique fully-checked names, no
+  partially-claimed names, README header 219 / 2928 (528 checked
+  lines), clause set + order + wording == the computed 167-clause set
+  incl. the new `Fantom` clause "Blog and Fashion" right after
+  `Fantasy`, apps parenthetical == the 214 `apps/` dirs exactly,
+  ported bullet ends `apps/flamingo` (iteration 214).
 
 Iteration 213 — `roam` (2026-12-26), all run for real:
 
@@ -14518,9 +14582,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Fantom → `flamingo`
-2. Foodblog → `feast`
-3. Foode → `crumb`
+1. Foodblog → `feast`
+2. Foode → `crumb`
+3. Foodeiblog → `savor`
 
 ## Open decisions
 

@@ -309,45 +309,45 @@ credit line, the recreation SHALL credit Component Dock
 
 ## Verification checklist
 
-- [ ] The page composes Navbar → main (Hero, BlogSection) → Footer in
+- [x] The page composes Navbar → main (Hero, BlogSection) → Footer in
       that DOM order, in banner/main/contentinfo landmarks.
-- [ ] Navbar renders the script `Flamingo` wordmark, the five Primary
+- [x] Navbar renders the script `Flamingo` wordmark, the five Primary
       nav links with Home active, the Pages dropdown (Blog Details +
       Elements), the Search button and the mobile menu with
       `aria-expanded` + close-on-link.
-- [ ] Hero renders the 4 `flamingo-hero-*` cards with the purple
+- [x] Hero renders the 4 `flamingo-hero-*` cards with the purple
       overlay, pill, headline, excerpt and meta row, scroll-snap below
       `md` and 4-up on `md`/`lg`.
-- [ ] BlogSection renders the six posts in the twin's order (2 full, 2
+- [x] BlogSection renders the six posts in the twin's order (2 full, 2
       small side-by-side, 2 full) with overlapping white cards, plus
       pagination with page 01 active.
-- [ ] Sidebar renders the search pill, author widget with four socials,
+- [x] Sidebar renders the search pill, author widget with four socials,
       4 popular-post rows, ad banner, 7 categories with padded counts
       and the 12-link tag cloud.
-- [ ] Newsletter renders the heading, labelled input and Subscribe
+- [x] Newsletter renders the heading, labelled input and Subscribe
       button, with alert (invalid) and status (valid) states.
-- [ ] Footer renders the four columns, 8 Instagram thumbs, four
+- [x] Footer renders the four columns, 8 Instagram thumbs, four
       labelled social icons, the copyright bar and the Component Dock
       credit.
-- [ ] Design tokens live in `@theme` (primary `#ff2f92`, hover-pink
+- [x] Design tokens live in `@theme` (primary `#ff2f92`, hover-pink
       `#cc2675`, heading `#222222`, body `#777777`, meta `#999999`,
       muted `#cccccc`, line `#eeeeee`, footer `#222222`) plus the
       `@layer base` body rule; Great Vibes + Open Sans + Roboto load via
       Google Fonts `<link>` in the root layout.
-- [ ] All images are seeded picsum placeholders (`flamingo-*`); brand
+- [x] All images are seeded picsum placeholders (`flamingo-*`); brand
       icons are inline SVGs; no assets copied from the original.
-- [ ] Static export configured: `next.config.mjs` has
+- [x] Static export configured: `next.config.mjs` has
       `output: 'export'`, `postcss.config.mjs` uses
       `@tailwindcss/postcss`, `globals.css` has explicit `@source`
       lines for the app root and `packages/ui/src`.
-- [ ] 100% Vitest coverage on `apps/flamingo`
+- [x] 100% Vitest coverage on `apps/flamingo`
       (lines/functions/branches/statements).
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) or the source
+- [x] No references to ColorLib (name, domain or URL) or the source
       template name in any app file or filename — provenance stays in
       this spec, TEMPLATES.md and the commit text
-- [ ] `npx openspec validate --specs` passes and
+- [x] `npx openspec validate --specs` passes and
       `scripts/verify-app.sh flamingo` is green (typecheck + lint +
       100 % coverage + static-export build)
 
