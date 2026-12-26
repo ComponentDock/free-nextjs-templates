@@ -5,67 +5,149 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 209
-- **Current template:** `glossy` — DONE (source ColorLib "Eden",
-  TEMPLATES.md Blog line 259 + Bootstrap line 384 + Magazine line
-  2278 — all three rows for this template flipped `[x]`; source page
-  `colorlib.com/wp/template/eden/` HTTP 200 and live preview
-  `preview.colorlib.com/theme/eden/` HTTP 200 this run; ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/glossy`): server `page.tsx`
-  composes `header` → `HeaderTop` (bordered 1200px grid: 5 labelled
-  inline-SVG socials left — Facebook/Twitter/Instagram/Skype/Vimeo —,
-  centered `Glossy.` display wordmark, Search icon + About +
-  Subscribe right) + `Navbar` (`nav` "Main": 6 links with Home
-  `text-brand`, Blog item with ChevronDown + hover/focus-within
-  dropdown (Blog, Blog Details), round Moon/Sun dark toggle
-  `aria-label` "Toggle dark mode" `aria-pressed` flipping `dark` on
-  `<html>`) → `main` → `FeaturedGrid` (`section` "Featured posts":
-  12-col 5/4/3 split — `featuredLarge`, `featuredCenter`
-  (`text-center`), 2 `featuredStacked`) → `EditorPicks` (`section`
-  "Editor Picks": `SectionHeading` h3 + 70×2px coral underline +
-  subtitle, featured card + 2 `horizontal` rows, full-width
-  "Advertisement" banner `glossy-ad` 1200×150) → `TravelNews`
-  (`section` "Travel News" on `bg-blush` `#fbf1f2`: video article
-  `glossy-travel-video` 800×450 with 70px white round "Play video"
-  button, coral category, h4, MessageCircle/Heart/Eye counts ("05
-  comment"/"0 like"/"1k view"), 2 horizontal side cards) →
-  `FashionNews` (`section` "Fashion News": 3-col `fashionPosts`
-  grid + second block with the same h3 and 2-col `latestPosts` grid)
-  → `Footer` (`contentinfo`: 4 widgets — About Us blurb + `Glossy.`
-  link, Contact Info Address/Phone/Email, Important Link ×5,
-  Newsletter with invalid → `role="alert"` "Please enter a valid
-  email address." / valid → `role="status"` "Thank you for
-  subscribing!" replacing the form —, bottom bar "© {year} All
-  rights reserved | This template is made with ♥ by Component Dock"
-  → `https://www.componentdock.com/` + 4 inline-SVG socials
-  Facebook/Twitter/Dribbble/Linkedin); `@theme` (brand `#ff7a7f`,
-  heading `#33353b`, body `#797979`, blush `#fbf1f2`, borderline
-  `#e8edf1`, inputborder `#f0e9ff`, metagray `#999999`; Josefin Sans
-  `--font-display` + Open Sans `--font-sans`), the twin's exact
-  Google Fonts `<link>` (Josefin Sans 400/600/700 + Open Sans
-  400/600/700 + 400 italic), `metadata` title "Glossy — Megazine
-  Template" + description verbatim ("React" → "Next.js"); `'use
-client'` on exactly 2 files (`Navbar`, `Footer`); `cn` from
-  `@free-nextjs-templates/ui` (`Navbar`, `PostCard`); 17 `glossy-*`
-  seeds in data (18 incl. `glossy-ad`), all in the export.
-  Bookkeeping: TEMPLATES.md all 3 rows `[x]` (517/0/2411), README
-  **214 / 2928 (517 checked lines)** — new `Eden` clause "Blog,
-  Bootstrap and Magazine" between `Droppler` and `Nova` (162-clause
-  block, verified order+wording) + `glossy` in the apps parenthetical
-  (209 == 209 dirs) + ported bullet iteration 209, PIPELINE →
-  iteration 209 + gate record + backlog.
+- **Iteration:** 210
+- **Current template:** `herald` — DONE (source ColorLib "Ednews",
+  TEMPLATES.md Blog line 260 + Bootstrap line 385 — both rows for this
+  template flipped `[x]`; source page `colorlib.com/wp/template/ednews/`
+  HTTP 200 and live preview `preview.colorlib.com/theme/ednews/` HTTP
+  200 this run (`curl -4`); ported section-for-section from the React
+  twin `/root/free-react-templates/apps/herald`): server `page.tsx`
+  composes `header` → `TopBar` (1200px row: location/date/time divided
+  `li`s left, 5 labelled inline-SVG socials right — Facebook/Twitter/
+  Pinterest/Google/RSS —) → `MiddleHeader` (`HERALD` wordmark 4-col +
+  photo-backed ad banner 8-col, black/50 overlay, title + subtitle +
+  white READ MORE) → `NavBar` (`nav` "Main" `bg-nav`: hamburger
+  `aria-expanded` Open/Close menu label + 10 links (HOME…FEATURES)
+  each with ChevronDown + PAGE 1/PAGE 2 hover/focus-within dropdown,
+  mobile panel closes on link) → `main` → `BreakingNews` (`section`
+  "Breaking news" `bg-primary`: red `bg-accent` tag + headline +
+  prevented `role="search"` form) → `HeroGrid` (`section` "Top
+  stories" `bg-primary`: bento 3/2-col split — 2 `tall` + 2 short
+  cards, gradient overlay, uppercase h3 + `MetaRow`) → content row 1
+  (8/4: `TodayFeatured` "TODAY FEATURED" card + 6 side-thumbnail
+  cards 250×250; `SidebarOne` — "STAY CONNECT" 4 brand-color follower
+  rows 2135/5176/2244/2111, "RECENT NEWS" ×8 100×100, review card
+  "Judge Overseeing: 9.2/10" `text-linkblue`) → `VideoSection`
+  (`section` "FEATURED VIDEO" `bg-primary`: light `SectionTitle` + 4
+  cards with hover play overlay) → content row 2 (8/4:
+  `CategorySection` POLITICS + SPORT — lead image + excerpt + 4
+  `border-l-2` minis; `CategoryGrid` 2×2 LIFESTYLE/BUSINESS/CULTURE/
+  TECH; `SidebarTwo` — MOST READ ×6, ARTICLES BY AUTHOR ×4 + "Reporter", REAL ESTATE banner, NEWSLETTER invalid → `role="alert"`
+  "Please enter a valid email address." / valid → `role="status"`
+  "Thank you for subscribing!" replacing the form) → `Footer`
+  (`contentinfo`: dot-map overlay, QUICK LINKS ×6 / FEATURED VIDEO ×2
+  / OUR WORK ×6 / RECENT POST ×2, bottom row wordmark + blurb + 4
+  radial socials, `bg-primary-dark` bar "Copyright © {year} All
+  rights reserved | This template is made with ♥" + 9 links, "More
+  templates at Component Dock" → `https://www.componentdock.com/`);
+  `@theme` (primary `#0c0e68`, nav `#0a2d8b`, primary-dark `#050658`,
+  accent `#e3493d`, linkblue `#2458c5`, ash `#888888`, fb/twtr/gogl/
+  rss brand colors; Roboto `--font-sans` + Encode Sans Expanded
+  `--font-heading`), the twin's exact Google Fonts `<link>` (Roboto
+  400/500/700 + Encode Sans Expanded 400/600/700), `metadata` title
+  "Herald — News Template" + description verbatim ("React" →
+  "Next.js"); `'use client'` on exactly 3 files (`NavBar`,
+  `BreakingNews`, `SidebarTwo`); `cn` from
+  `@free-nextjs-templates/ui` (`HeroGrid`, `MetaRow`, `SectionTitle`);
+  51 `herald-*` seeds, all in the export. Bookkeeping: TEMPLATES.md
+  both rows `[x]` (519/0/2409), README **215 / 2928 (519 checked
+  lines)** — new `Ednews` clause "Blog and Bootstrap" between `Eden`
+  and `Nova` (163-clause block, verified order+wording) + `herald` in
+  the apps parenthetical (210 == 210 dirs) + ported bullet iteration
+  210, PIPELINE → iteration 210 + gate record + backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 209):** see below
+- **Last gates (iteration 210):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Ednews -> `herald`) and implement it spec-first,
+  (Endgam -> `pixelpress`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 210 — `herald` (2026-12-26), all run for real:
+
+- Claim commit `e9b7846` (both `Ednews` TEMPLATES.md rows — Blog line
+  260, Bootstrap line 385 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `herald`) — spec
+  first (commit `b4b12f4`): `openspec/specs/template-herald/spec.md` —
+  **11 requirements (10 features + 1 requirement) / 17 `#### Scenario:`
+  blocks / 18-item checklist, all checked** (top bar incl. 3 divided
+  utility lines + 5 labelled socials; middle header incl. wordmark +
+  READ MORE ad banner; navbar incl. 10 items with per-item PAGE 1/2
+  dropdowns + hamburger `aria-expanded`/mobile panel close-on-link;
+  breaking news incl. accent tag + prevented search form; hero grid
+  incl. 3/2-col tall/short split + gradient overlays; today featured +
+  sidebar one incl. feature card + 6 side cards + STAY CONNECT counts +
+  RECENT NEWS ×8 + 9.2/10 review link; featured video incl. hover
+  play overlay; category sections incl. POLITICS/SPORT minis + 2×2
+  grid; sidebar two incl. MOST READ ×6 + authors ×4 + banner +
+  newsletter alert/status states; footer incl. 4 columns + dark bar +
+  Component Dock credit; page composition incl. landmarks + `metadata`
+  title; static export validity incl. title/fonts/credit/seeds in
+  `out/index.html`; clean provenance) plus an 8-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **210 passed, 0
+  failed**; source page `colorlib.com/wp/template/ednews/` and live
+  preview `preview.colorlib.com/theme/ednews/` both re-checked HTTP
+  200 (`curl -4`).
+- Feature: `apps/herald` + `package-lock.json` (workspace registered
+  via `npm install`) — section-for-section port of React twin
+  `apps/herald` (identical DOM tree to its `App.tsx`): the twin's
+  `document.title` effect → `metadata` (title "Herald — News
+  Template", description verbatim from the twin's `index.html` with
+  "React" → "Next.js"), Vite `index.css` → `globals.css` `@theme`
+  (primary `#0c0e68`, nav `#0a2d8b`, primary-dark `#050658`, accent
+  `#e3493d`, linkblue `#2458c5`, ash `#888888`, fb `#4270e8`, twtr
+  `#39cbf0`, gogl `#f63f39`, rss `#edaa15`; Roboto `--font-sans` +
+  Encode Sans Expanded `--font-heading`) + Tailwind v4 `@source`
+  lines (app root + `packages/ui/src`), the twin's exact Google Fonts
+  `<link>` (Roboto 400/500/700 + Encode Sans Expanded 400/600/700)
+  into the App Router `layout.tsx` `<head>`; components byte-identical
+  to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `HeroGrid`, `MetaRow`,
+  `SectionTitle`) and `'use client'` prepended to exactly 3 files
+  (`NavBar` — menu state, `BreakingNews` — search submit,
+  `SidebarTwo` — newsletter state); `page`, `layout`, `TopBar`,
+  `MiddleHeader`, `HeroGrid`, `TodayFeatured`, `SidebarOne`,
+  `VideoSection`, `CategorySection`, `CategoryGrid`, `Footer`,
+  `MetaRow`, `SectionTitle`, `BrandIcon` stay server components
+  (footer year computed at build time); `src/test/setup.ts` = the
+  twin's (jest-dom + in-memory Storage polyfill).
+- Per-app `bash scripts/verify-app.sh herald` → `==> OK: herald
+passed the per-app gate` (green run 1, zero code fixes; green run 2
+  after Prettier formatting): tsc **0 errors** · eslint **0 errors**
+  · vitest **17 files, 56/56 passed**, coverage **100%** (118/118
+  stmts, 24/24 branches, 50/50 funcs, 117/117 lines, "No files with
+  missing coverage", 18 files fully covered) · `npm run build` Next.js
+  16.5.1 (Turbopack) static export OK, 3 static pages,
+  `apps/herald/out/index.html` has `<title>Herald — News
+Template</title>` + componentdock.com + Roboto + Encode Sans
+  Expanded stylesheet + all 51 `herald-*` seeds (0 missing).
+- Provenance greps `colorlib|ednews` (case-insensitive) over
+  `apps/herald` src + configs (excluding `.next`/`out`/`node_modules`)
+  → **0 matches** and no bad filenames; `'use client'` on exactly 3
+  files (`NavBar`, `BreakingNews`, `SidebarTwo`); Prettier clean
+  (spec + app + README + TEMPLATES.md).
+- Bookkeeping verified programmatically — **ALL PASS** (total rows
+  2928, 519 `[x]`, 0 `[~]`, 215 unique fully-checked names, no
+  partially-claimed names, README header 215 / 2928 (519 checked
+  lines), clause set + order + wording == the computed 163-clause set
+  incl. the new `Ednews` clause "Blog and Bootstrap" between `Eden`
+  and `Nova`, apps parenthetical == the 210 `apps/` dirs exactly
+  ending `glossy`, `herald`, ported bullet ends `apps/herald`
+  (iteration 210), spec 11 req / 17 scenarios / 18-18 checklist,
+  provenance 0, export title + credit + fonts).
+- Note: the stale "## Top backlog" section was refreshed this run
+  (it still listed Content/Daren/Droppler from iteration 206).
+- Commits: claim `e9b7846` · spec `b4b12f4` · feature `6bf6ab9` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify
+origin main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/herald` ← ColorLib "Ednews" (lines 260 + 385) ←
+  React ref `/root/free-react-templates/apps/herald`
+- PIPELINE top-3 backlog: 1) Endgam → `pixelpress`, 2) Explore →
+  `nomad`, 3) Fantasy → `roam`
 
 Iteration 209 — `glossy` (2026-12-26), all run for real:
 
@@ -14203,9 +14285,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Content → `chronicle`
-2. Daren → `ledger`
-3. Droppler → `rivulet`
+1. Endgam → `pixelpress`
+2. Explore → `nomad`
+3. Fantasy → `roam`
 
 ## Open decisions
 

@@ -57,171 +57,334 @@ verification gates, self-review). Supporting docs:
 
 ## Status
 
-- **Checklist:** 214 / 2928 marked in `TEMPLATES.md` (517 checked lines — `Dogger`
-  is listed in the Animal and One Page categories, `Doglife`
-  is listed in the Animal, Business and One Page categories, `Farmie`
-  is listed in the Animal and Business categories, `Horse Club`
-  is listed in the Animal and Business categories, `Leopet`
-  is listed in the Animal and Bootstrap categories, `Pawpal`
-  is listed in the Animal, Astro and Tailwind Css categories, `Petsitting`
-  is listed in the Animal and Bootstrap 5 categories, `Petvet`
-  is listed in the Animal and Business categories, `Appli`
-  is listed in the App Landing Page, Bootstrap and Landing Page categories, `Appru`
-  is listed in the App Landing Page, Bootstrap and Startup categories, `Apps`
-  is listed in the App Landing Page and Landing Page categories, `Appson`
-  is listed in the App Landing Page and One Page categories, `Appy`
-  is listed in the App Landing Page, Bootstrap and Business categories, `Bold`
-  is listed in the App Landing Page and Landing Page categories, `Bulkapp`
-  is listed in the App Landing Page, Bootstrap and Landing Page categories, `Chimper`
-  is listed in the App Landing Page, Business and Landing Page categories, `Colid`
-  is listed in the App Landing Page, Business, Creative and Landing Page categories, `Crafted`
-  is listed in the App Landing Page, Business and Landing Page categories, `Ecobit`
-  is listed in the App Landing Page and Business categories, `Favison`
-  is listed in the App Landing Page, Bootstrap and Business categories, `Gaas`
-  is listed in the App Landing Page, Bootstrap, Business and Landing Page categories, `Itkol`
-  is listed in the App Landing Page, Business and Landing Page categories, `Landing Page Wordpress Themes`
-  is listed in the App Landing Page, Bootstrap, Business, Landing Page and One Page categories, `Massive`
-  is listed in the App Landing Page and One Page categories, `Mosh`
-  is listed in the App Landing Page, Bootstrap, Business, Landing Page and Startup categories, `Nexus`
-  is listed in the App Landing Page, Bootstrap and Landing Page categories, `One Page Wordpress Themes`
-  is listed in the App Landing Page, Landing Page, One Page and Startup categories, `Prantokon`
-  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories, `Racks`
-  is listed in the App Landing Page, Bootstrap, Business and Startup categories, `Raptor`
-  is listed in the App Landing Page, Bootstrap, Landing Page and Web Hosting categories, `Sasu`
-  is listed in the App Landing Page and Business categories, `Sierra`
-  is listed in the App Landing Page, Bootstrap, Business, Landing Page and Startup categories, `Standout`
-  is listed in the App Landing Page and Business categories, `Susan`
-  is listed in the App Landing Page and Landing Page categories, `Transcend`
-  is listed in the App Landing Page, Business, Landing Page, One Page and Portfolio categories, `Unapp`
-  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories, `Webapp`
-  is listed in the App Landing Page and One Page categories, `Wordpress App Themes`
-  is listed in the App Landing Page, Bootstrap, Landing Page, One Page, Seo and Startup categories, `Zeedapp`
-  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories, `Ararat`
-  is listed in the Architects and Business categories, `Arcade`
-  is listed in the Architects, Business and Construction categories, `Archi`
-  is listed in the Architects and Interior Design categories, `Architect`
-  is listed in the Architects and Construction categories, `Archlab`
-  is listed in the Architects and Construction categories, `Arclabs`
-  is listed in the Architects, Bootstrap and Business categories, `Belara`
-  is listed in the Architects, Bootstrap 5 and Interior Design categories, `Constructed`
-  is listed in the Architects and Bootstrap 5 categories, `Construction`
-  is listed in the Architects and Construction categories, `Dreamrs`
-  is listed in the Architects, Interior Design and Real Estate categories, `Heaven`
-  is listed in the Architects, Bootstrap, Business and Interior Design categories, `Interior`
-  is listed in the Architects and Interior Design categories, `Interior Design`
-  is listed in the Architects, Business and Interior Design categories, `Kd`
-  is listed in the Architects, Business and Interior Design categories, `Layal`
-  is listed in the Architects and Creative categories, `Loaft`
-  is listed in the Architects and Interior Design categories, `Marga`
-  is listed in the Architects, Bootstrap and Business categories, `Maxitechture`
-  is listed in the Architects, Business and Landing Page categories, `Mosaic`
-  is listed in the Architects, Business and Interior Design categories, `Reshape`
-  is listed in the Architects and Interior Design categories, `Sparsh`
-  is listed in the Architects and Interior Design categories, `Square`
-  is listed in the Architects, Business, Interior Design and One Page categories, `Tough`
-  is listed in the Architects, Interior Design and Portfolio categories, `Woodrox`
-  is listed in the Architects and Interior Design categories, `Academix`
-  is listed in the Astro, Education and Tailwind Css categories, `Agentforge`
-  is listed in the Astro, Startup and Tailwind Css categories, `Ai Summit`
-  is listed in the Astro, Event and Tailwind Css categories, `Alex Rivera`
-  is listed in the Astro, Portfolio and Tailwind Css categories, `Apiforge`
-  is listed in the Astro, Startup and Tailwind Css categories, `Atelier`
-  is listed in the Astro, Portfolio and Tailwind Css categories, `Barberkraft`
-  is listed in the Astro, Beauty and Tailwind Css categories, `Brewhouse`
-  is listed in the Astro, Food Drinks and Tailwind Css categories, `Brightsmile`
-  is listed in the Astro, Dentist and Tailwind Css categories, `Buildcraft`
-  is listed in the Astro, Construction and Tailwind Css categories, `Cloudnest`
-  is listed in the Astro, Tailwind Css and Web Hosting categories, `Creativex 3`
-  is listed in the Astro, Creative and Tailwind Css categories, `Elena Voss`
-  is listed in the Astro, Photography and Tailwind Css categories, `Estatehub`
-  is listed in the Astro, Real Estate and Tailwind Css categories, `Eventor`
-  is listed in the Astro, Event and Tailwind Css categories, `Faithcommunity`
-  is listed in the Astro, Church and Tailwind Css categories, `Financeflow`
-  is listed in the Astro, Finance and Tailwind Css categories, `Flavor 6`
-  is listed in the Astro, Food Drinks and Tailwind Css categories, `Forever Always`
-  is listed in the Astro, Tailwind Css and Wedding categories, `Hirehub`
-  is listed in the Astro, Business and Tailwind Css categories, `Hopefoundation`
-  is listed in the Astro, Charity and Tailwind Css categories, `Hopehand`
-  is listed in the Astro, Charity and Tailwind Css categories, `Investpro`
-  is listed in the Astro, Finance and Tailwind Css categories, `Ironforge`
-  is listed in the Astro, Health Fitness and Tailwind Css categories, `Launchpad`
-  is listed in the Astro, Startup and Tailwind Css categories, `Learnhub`
-  is listed in the Astro, Education and Tailwind Css categories, `Legaledge 2`
-  is listed in the Astro, Business and Tailwind Css categories, `Logitrans`
-  is listed in the Astro, Business and Tailwind Css categories, `Neuralflow`
-  is listed in the Astro, Startup and Tailwind Css categories, `Pipelineiq`
-  is listed in the Astro, Startup and Tailwind Css categories, `Saasify`
-  is listed in the Astro and Tailwind Css categories, `Serenite`
-  is listed in the Astro, Beauty and Tailwind Css categories, `Serenity`
-  is listed in the Astro, Tailwind Css and Travel categories, `Shieldguard`
-  is listed in the Astro, Finance and Tailwind Css categories, `Shieldnet`
-  is listed in the Astro, Business and Tailwind Css categories, `Shopper`
-  is listed in the Astro, Ecommerce and Tailwind Css categories, `Solarshift`
-  is listed in the Astro, Business and Tailwind Css categories, `Solestyle`
-  is listed in the Astro, Ecommerce and Tailwind Css categories, `Sparkleclean`
-  is listed in the Astro, Business and Tailwind Css categories, `Swiftmove`
-  is listed in the Astro, Tailwind Css and Transportation categories, `The Grand Azure`
-  is listed in the Astro, Hotel and Tailwind Css categories, `The Hustle Hour`
-  is listed in the Astro, Magazine and Tailwind Css categories, `Vitality`
-  is listed in the Astro, Health Fitness and Tailwind Css categories, `Wanderlust`
-  is listed in the Astro, Tailwind Css and Travel categories, `Wealthwise`
-  is listed in the Astro, Finance and Tailwind Css categories, `Workhub`
-  is listed in the Astro, Business and Tailwind Css categories, `Youthconnect`
-  is listed in the Astro, Business and Tailwind Css categories, `Automotive`
-  is listed in the Automotive and Business categories, `Autorepair`
-  is listed in the Automotive, Business and Transportation categories, `Autoroad`
-  is listed in the Automotive, Business and Transportation categories, `Carbook`
-  is listed in the Automotive and Transportation categories, `Carepair`
-  is listed in the Automotive and Bootstrap 5 categories, `Carrent`
-  is listed in the Automotive, Business and Transportation categories, `Dreams`
-  is listed in the Automotive, Bootstrap and Business categories, `Hvac`
-  is listed in the Automotive and Business categories, `Barber`
-  is listed in the Barber and Landing Page categories, `Barberz`
-  is listed in the Barber and Business categories, `Barcut`
-  is listed in the Barber and Beauty categories, `Diva`
-  is listed in the Barber, Beauty, Business and Health Fitness categories, `Haircare`
-  is listed in the Barber, Beauty and Business categories, `Hairsal`
-  is listed in the Barber, Beauty and Business categories, `Hipstyle`
-  is listed in the Barber, Bootstrap, Business and Portfolio categories, `Narosundar`
-  is listed in the Barber and Bootstrap 5 categories, `Pretty`
-  is listed in the Barber, Beauty and Business categories, `Remake`
-  is listed in the Barber, Beauty and Bootstrap categories, `The Barber`
-  is listed in the Barber, Bootstrap and Business categories, `Aesthetic`
-  is listed in the Beauty and Medical categories, `Akame`
-  is listed in the Beauty, Creative and Fashion categories, `Camille`
-  is listed in the Beauty and Business categories, `Divisima`
-  is listed in the Beauty, Ecommerce and Fashion categories, `Energen`
-  is listed in the Beauty, Bootstrap and Business categories, `Erase`
-  is listed in the Beauty, Fashion and Magazine categories, `Instylr`
-  is listed in the Beauty and Fashion categories, `Kayelux`
-  is listed in the Beauty, Bootstrap 5 and Business categories, `Makeupartist`
-  is listed in the Beauty and Ecommerce categories, `Medical Wordpress Themes`
-  is listed in the Beauty, Health Fitness and Medical categories, `Modelo`
-  is listed in the Beauty, Business and Fashion categories, `Modist`
-  is listed in the Beauty, Ecommerce and Fashion categories, `Muscle`
-  is listed in the Beauty, Bootstrap and Health Fitness categories, `Shopmax`
-  is listed in the Beauty, Ecommerce and Fashion categories, `Stylistic`
-  is listed in the Beauty, Business and Fashion categories, `Topmodel`
-  is listed in the Beauty, Bootstrap, Business and Fashion categories, `Wellspa`
-  is listed in the Beauty, Bootstrap, Business and Health Fitness categories, `Wordpress Wedding Themes`
-  is listed in the Beauty and Wedding categories, `Yogalax`
-  is listed in the Beauty, Fashion and Health Fitness categories, `Andrea`
-  is listed in the Blog, Bootstrap and Fashion categories, `Avision`
-  is listed in the Blog, Bootstrap and Magazine categories, `Axole`
-  is listed in the Blog, Bootstrap 5 and Personal categories, `Blanca`
-  is listed in the Blog and Portfolio categories, `Blog Wordpress Themes`
-  is listed in the Blog, Bootstrap, Fashion, Food Drinks and Photography categories, `Bona`
-  is listed in the Blog and Creative categories, `Bueno`
-  is listed in the Blog and Startup categories, `Callie`
-  is listed in the Blog, Bootstrap and Fashion categories, `Daren`
-  is listed in the Blog and Bootstrap categories, `Droppler`
-  is listed in the Blog and Photography categories, `Eden`
-  is listed in the Blog, Bootstrap and Magazine categories, `Nova`
-  is listed in the Bootstrap 5 and Health Fitness categories, `Villa`
-  is listed in the Hotel and Travel categories, `Orbit`
+- **Checklist:** 215 / 2928 marked in `TEMPLATES.md` (519 checked lines — `Dogger`
+  is listed in the Animal and One Page categories
+  `Doglife`
+  is listed in the Animal, Business and One Page categories
+  `Farmie`
+  is listed in the Animal and Business categories
+  `Horse Club`
+  is listed in the Animal and Business categories
+  `Leopet`
+  is listed in the Animal and Bootstrap categories
+  `Pawpal`
+  is listed in the Animal, Astro and Tailwind Css categories
+  `Petsitting`
+  is listed in the Animal and Bootstrap 5 categories
+  `Petvet`
+  is listed in the Animal and Business categories
+  `Appli`
+  is listed in the App Landing Page, Bootstrap and Landing Page categories
+  `Appru`
+  is listed in the App Landing Page, Bootstrap and Startup categories
+  `Apps`
+  is listed in the App Landing Page and Landing Page categories
+  `Appson`
+  is listed in the App Landing Page and One Page categories
+  `Appy`
+  is listed in the App Landing Page, Bootstrap and Business categories
+  `Bold`
+  is listed in the App Landing Page and Landing Page categories
+  `Bulkapp`
+  is listed in the App Landing Page, Bootstrap and Landing Page categories
+  `Chimper`
+  is listed in the App Landing Page, Business and Landing Page categories
+  `Colid`
+  is listed in the App Landing Page, Business, Creative and Landing Page categories
+  `Crafted`
+  is listed in the App Landing Page, Business and Landing Page categories
+  `Ecobit`
+  is listed in the App Landing Page and Business categories
+  `Favison`
+  is listed in the App Landing Page, Bootstrap and Business categories
+  `Gaas`
+  is listed in the App Landing Page, Bootstrap, Business and Landing Page categories
+  `Itkol`
+  is listed in the App Landing Page, Business and Landing Page categories
+  `Landing Page Wordpress Themes`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page and One Page categories
+  `Massive`
+  is listed in the App Landing Page and One Page categories
+  `Mosh`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page and Startup categories
+  `Nexus`
+  is listed in the App Landing Page, Bootstrap and Landing Page categories
+  `One Page Wordpress Themes`
+  is listed in the App Landing Page, Landing Page, One Page and Startup categories
+  `Prantokon`
+  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories
+  `Racks`
+  is listed in the App Landing Page, Bootstrap, Business and Startup categories
+  `Raptor`
+  is listed in the App Landing Page, Bootstrap, Landing Page and Web Hosting categories
+  `Sasu`
+  is listed in the App Landing Page and Business categories
+  `Sierra`
+  is listed in the App Landing Page, Bootstrap, Business, Landing Page and Startup categories
+  `Standout`
+  is listed in the App Landing Page and Business categories
+  `Susan`
+  is listed in the App Landing Page and Landing Page categories
+  `Transcend`
+  is listed in the App Landing Page, Business, Landing Page, One Page and Portfolio categories
+  `Unapp`
+  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories
+  `Webapp`
+  is listed in the App Landing Page and One Page categories
+  `Wordpress App Themes`
+  is listed in the App Landing Page, Bootstrap, Landing Page, One Page, Seo and Startup categories
+  `Zeedapp`
+  is listed in the App Landing Page, Bootstrap, Landing Page and One Page categories
+  `Ararat`
+  is listed in the Architects and Business categories
+  `Arcade`
+  is listed in the Architects, Business and Construction categories
+  `Archi`
+  is listed in the Architects and Interior Design categories
+  `Architect`
+  is listed in the Architects and Construction categories
+  `Archlab`
+  is listed in the Architects and Construction categories
+  `Arclabs`
+  is listed in the Architects, Bootstrap and Business categories
+  `Belara`
+  is listed in the Architects, Bootstrap 5 and Interior Design categories
+  `Constructed`
+  is listed in the Architects and Bootstrap 5 categories
+  `Construction`
+  is listed in the Architects and Construction categories
+  `Dreamrs`
+  is listed in the Architects, Interior Design and Real Estate categories
+  `Heaven`
+  is listed in the Architects, Bootstrap, Business and Interior Design categories
+  `Interior`
+  is listed in the Architects and Interior Design categories
+  `Interior Design`
+  is listed in the Architects, Business and Interior Design categories
+  `Kd`
+  is listed in the Architects, Business and Interior Design categories
+  `Layal`
+  is listed in the Architects and Creative categories
+  `Loaft`
+  is listed in the Architects and Interior Design categories
+  `Marga`
+  is listed in the Architects, Bootstrap and Business categories
+  `Maxitechture`
+  is listed in the Architects, Business and Landing Page categories
+  `Mosaic`
+  is listed in the Architects, Business and Interior Design categories
+  `Reshape`
+  is listed in the Architects and Interior Design categories
+  `Sparsh`
+  is listed in the Architects and Interior Design categories
+  `Square`
+  is listed in the Architects, Business, Interior Design and One Page categories
+  `Tough`
+  is listed in the Architects, Interior Design and Portfolio categories
+  `Woodrox`
+  is listed in the Architects and Interior Design categories
+  `Academix`
+  is listed in the Astro, Education and Tailwind Css categories
+  `Agentforge`
+  is listed in the Astro, Startup and Tailwind Css categories
+  `Ai Summit`
+  is listed in the Astro, Event and Tailwind Css categories
+  `Alex Rivera`
+  is listed in the Astro, Portfolio and Tailwind Css categories
+  `Apiforge`
+  is listed in the Astro, Startup and Tailwind Css categories
+  `Atelier`
+  is listed in the Astro, Portfolio and Tailwind Css categories
+  `Barberkraft`
+  is listed in the Astro, Beauty and Tailwind Css categories
+  `Brewhouse`
+  is listed in the Astro, Food Drinks and Tailwind Css categories
+  `Brightsmile`
+  is listed in the Astro, Dentist and Tailwind Css categories
+  `Buildcraft`
+  is listed in the Astro, Construction and Tailwind Css categories
+  `Cloudnest`
+  is listed in the Astro, Tailwind Css and Web Hosting categories
+  `Creativex 3`
+  is listed in the Astro, Creative and Tailwind Css categories
+  `Elena Voss`
+  is listed in the Astro, Photography and Tailwind Css categories
+  `Estatehub`
+  is listed in the Astro, Real Estate and Tailwind Css categories
+  `Eventor`
+  is listed in the Astro, Event and Tailwind Css categories
+  `Faithcommunity`
+  is listed in the Astro, Church and Tailwind Css categories
+  `Financeflow`
+  is listed in the Astro, Finance and Tailwind Css categories
+  `Flavor 6`
+  is listed in the Astro, Food Drinks and Tailwind Css categories
+  `Forever Always`
+  is listed in the Astro, Tailwind Css and Wedding categories
+  `Hirehub`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Hopefoundation`
+  is listed in the Astro, Charity and Tailwind Css categories
+  `Hopehand`
+  is listed in the Astro, Charity and Tailwind Css categories
+  `Investpro`
+  is listed in the Astro, Finance and Tailwind Css categories
+  `Ironforge`
+  is listed in the Astro, Health Fitness and Tailwind Css categories
+  `Launchpad`
+  is listed in the Astro, Startup and Tailwind Css categories
+  `Learnhub`
+  is listed in the Astro, Education and Tailwind Css categories
+  `Legaledge 2`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Logitrans`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Neuralflow`
+  is listed in the Astro, Startup and Tailwind Css categories
+  `Pipelineiq`
+  is listed in the Astro, Startup and Tailwind Css categories
+  `Saasify`
+  is listed in the Astro and Tailwind Css categories
+  `Serenite`
+  is listed in the Astro, Beauty and Tailwind Css categories
+  `Serenity`
+  is listed in the Astro, Tailwind Css and Travel categories
+  `Shieldguard`
+  is listed in the Astro, Finance and Tailwind Css categories
+  `Shieldnet`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Shopper`
+  is listed in the Astro, Ecommerce and Tailwind Css categories
+  `Solarshift`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Solestyle`
+  is listed in the Astro, Ecommerce and Tailwind Css categories
+  `Sparkleclean`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Swiftmove`
+  is listed in the Astro, Tailwind Css and Transportation categories
+  `The Grand Azure`
+  is listed in the Astro, Hotel and Tailwind Css categories
+  `The Hustle Hour`
+  is listed in the Astro, Magazine and Tailwind Css categories
+  `Vitality`
+  is listed in the Astro, Health Fitness and Tailwind Css categories
+  `Wanderlust`
+  is listed in the Astro, Tailwind Css and Travel categories
+  `Wealthwise`
+  is listed in the Astro, Finance and Tailwind Css categories
+  `Workhub`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Youthconnect`
+  is listed in the Astro, Business and Tailwind Css categories
+  `Automotive`
+  is listed in the Automotive and Business categories
+  `Autorepair`
+  is listed in the Automotive, Business and Transportation categories
+  `Autoroad`
+  is listed in the Automotive, Business and Transportation categories
+  `Carbook`
+  is listed in the Automotive and Transportation categories
+  `Carepair`
+  is listed in the Automotive and Bootstrap 5 categories
+  `Carrent`
+  is listed in the Automotive, Business and Transportation categories
+  `Dreams`
+  is listed in the Automotive, Bootstrap and Business categories
+  `Hvac`
+  is listed in the Automotive and Business categories
+  `Barber`
+  is listed in the Barber and Landing Page categories
+  `Barberz`
+  is listed in the Barber and Business categories
+  `Barcut`
+  is listed in the Barber and Beauty categories
+  `Diva`
+  is listed in the Barber, Beauty, Business and Health Fitness categories
+  `Haircare`
+  is listed in the Barber, Beauty and Business categories
+  `Hairsal`
+  is listed in the Barber, Beauty and Business categories
+  `Hipstyle`
+  is listed in the Barber, Bootstrap, Business and Portfolio categories
+  `Narosundar`
+  is listed in the Barber and Bootstrap 5 categories
+  `Pretty`
+  is listed in the Barber, Beauty and Business categories
+  `Remake`
+  is listed in the Barber, Beauty and Bootstrap categories
+  `The Barber`
+  is listed in the Barber, Bootstrap and Business categories
+  `Aesthetic`
+  is listed in the Beauty and Medical categories
+  `Akame`
+  is listed in the Beauty, Creative and Fashion categories
+  `Camille`
+  is listed in the Beauty and Business categories
+  `Divisima`
+  is listed in the Beauty, Ecommerce and Fashion categories
+  `Energen`
+  is listed in the Beauty, Bootstrap and Business categories
+  `Erase`
+  is listed in the Beauty, Fashion and Magazine categories
+  `Instylr`
+  is listed in the Beauty and Fashion categories
+  `Kayelux`
+  is listed in the Beauty, Bootstrap 5 and Business categories
+  `Makeupartist`
+  is listed in the Beauty and Ecommerce categories
+  `Medical Wordpress Themes`
+  is listed in the Beauty, Health Fitness and Medical categories
+  `Modelo`
+  is listed in the Beauty, Business and Fashion categories
+  `Modist`
+  is listed in the Beauty, Ecommerce and Fashion categories
+  `Muscle`
+  is listed in the Beauty, Bootstrap and Health Fitness categories
+  `Shopmax`
+  is listed in the Beauty, Ecommerce and Fashion categories
+  `Stylistic`
+  is listed in the Beauty, Business and Fashion categories
+  `Topmodel`
+  is listed in the Beauty, Bootstrap, Business and Fashion categories
+  `Wellspa`
+  is listed in the Beauty, Bootstrap, Business and Health Fitness categories
+  `Wordpress Wedding Themes`
+  is listed in the Beauty and Wedding categories
+  `Yogalax`
+  is listed in the Beauty, Fashion and Health Fitness categories
+  `Andrea`
+  is listed in the Blog, Bootstrap and Fashion categories
+  `Avision`
+  is listed in the Blog, Bootstrap and Magazine categories
+  `Axole`
+  is listed in the Blog, Bootstrap 5 and Personal categories
+  `Blanca`
+  is listed in the Blog and Portfolio categories
+  `Blog Wordpress Themes`
+  is listed in the Blog, Bootstrap, Fashion, Food Drinks and Photography categories
+  `Bona`
+  is listed in the Blog and Creative categories
+  `Bueno`
+  is listed in the Blog and Startup categories
+  `Callie`
+  is listed in the Blog, Bootstrap and Fashion categories
+  `Daren`
+  is listed in the Blog and Bootstrap categories
+  `Droppler`
+  is listed in the Blog and Photography categories
+  `Eden`
+  is listed in the Blog, Bootstrap and Magazine categories
+  `Ednews`
+  is listed in the Blog and Bootstrap categories
+  `Nova`
+  is listed in the Bootstrap 5 and Health Fitness categories
+  `Villa`
+  is listed in the Hotel and Travel categories
+  `Orbit`
   is listed in the One Page, Portfolio and Resume categories)
 
-  (`drift`, `orbit`, `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`, `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`, `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`, `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`, `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`, `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`, `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`, `trestle`, `keystone`, `foundry`, `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`, `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`, `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`, `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`, `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`, `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`, `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`, `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`, `verdict`, `freightly`, `sentient`, `dealflow`, `zenith`, `sooth`, `hush`, `coverly`, `aegis`, `moda`, `helios`, `treadly`, `gleam`, `movere`, `seacliff`, `airwave`, `cura`, `roamly`, `vaultly`, `deskly`, `ignite`, `motorly`, `torquely`, `roadly`, `rently`, `fixly`, `drively`, `gearly`, `clutch`, `clipper`, `crewcut`, `razor`, `shear`, `dapper`, `buzz`, `taper`, `rouge`, `mane`, `tressly`, `snip`, `stylely`, `slick`, `bloom`, `sienna`, `amber`, `locks`, `vitalis`, `gilded`, `peony`, `modish`, `serenity`, `pulp`, `haute`, `terra`, `gloss`, `medora`, `allure`, `couture`, `pump`, `drapely`, `pose`, `catwalk`, `lustre`, `halcyon`, `wedlock`, `shanti`, `memoir`, `feature`, `dispatch`, `inkwell`, `gazette`, `ivory`, `marginalia`, `quill`, `morsel`, `trove`, `savory`, `marlowe`, `chronicle`, `ledger`, `rivulet`, `glossy`).
+  (`drift`, `orbit`, `expando`, `tears`, `vista`, `blaze`, `cloud`, `flick`, `scarlet`, `lagoon`, `cove`, `nova`, `sky`, `azure`, `slice`, `punch`, `query`, `glitch`, `pop`, `glow`, `diamond`, `furhaven`, `pawcare`, `wagly`, `barkly`, `houndly`, `harvest`, `canter`, `snoutly`, `groomly`, `pawly`, `pawstay`, `vetora`, `vetly`, `flowly`, `velocity`, `knotly`, `rocket`, `hatch`, `closeknit`, `takeoff`, `tandem`, `strive`, `bundle`, `craftora`, `pitchly`, `veranda`, `makerly`, `nodely`, `upswing`, `upleap`, `vantix`, `landing`, `embark`, `appmint`, `motif`, `synapse`, `onepage`, `appdeck`, `verve`, `soar`, `driven`, `blush`, `violet`, `postie`, `showkit`, `chroma`, `blueprint`, `boost`, `wordpressapp`, `zest`, `archon`, `atrium`, `trestle`, `keystone`, `foundry`, `beamline`, `facade`, `masonry`, `abode`, `elevation`, `girder`, `edifice`, `manorly`, `terracotta`, `anvil`, `foyer`, `mint`, `gable`, `truss`, `villa`, `maison`, `lintel`, `cantilever`, `trellis`, `tessera`, `chisel`, `pinnacle`, `facet`, `bastion`, `rafter`, `schola`, `cortex`, `keynote`, `arlo`, `endpoint`, `forma`, `fade`, `mocha`, `dentora`, `parapet`, `stratos`, `kreativ`, `shutter`, `keyhaven`, `podium`, `sanctuary`, `ticker`, `sapor`, `vows`, `jobfield`, `congregate`, `uplift`, `tradewell`, `forgefit`, `blastoff`, `coursely`, `verdict`, `freightly`, `sentient`, `dealflow`, `zenith`, `sooth`, `hush`, `coverly`, `aegis`, `moda`, `helios`, `treadly`, `gleam`, `movere`, `seacliff`, `airwave`, `cura`, `roamly`, `vaultly`, `deskly`, `ignite`, `motorly`, `torquely`, `roadly`, `rently`, `fixly`, `drively`, `gearly`, `clutch`, `clipper`, `crewcut`, `razor`, `shear`, `dapper`, `buzz`, `taper`, `rouge`, `mane`, `tressly`, `snip`, `stylely`, `slick`, `bloom`, `sienna`, `amber`, `locks`, `vitalis`, `gilded`, `peony`, `modish`, `serenity`, `pulp`, `haute`, `terra`, `gloss`, `medora`, `allure`, `couture`, `pump`, `drapely`, `pose`, `catwalk`, `lustre`, `halcyon`, `wedlock`, `shanti`, `memoir`, `feature`, `dispatch`, `inkwell`, `gazette`, `ivory`, `marginalia`, `quill`, `morsel`, `trove`, `savory`, `marlowe`, `chronicle`, `ledger`, `rivulet`, `glossy`, `herald`).
 
 - **Reference app ported:** `apps/expando` — the working example to copy for
   every later template (see `PIPELINE.md`).
@@ -349,5 +512,6 @@ verification gates, self-review). Supporting docs:
   (iteration 206), `apps/ledger`
   (iteration 207), `apps/rivulet`
   (iteration 208), `apps/glossy`
-  (iteration 209).
+  (iteration 209), `apps/herald`
+  (iteration 210).
 - No demo deployment target decided yet — see `PIPELINE.md` (open decision).
