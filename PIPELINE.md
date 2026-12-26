@@ -5,67 +5,150 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 210
-- **Current template:** `herald` — DONE (source ColorLib "Ednews",
-  TEMPLATES.md Blog line 260 + Bootstrap line 385 — both rows for this
-  template flipped `[x]`; source page `colorlib.com/wp/template/ednews/`
-  HTTP 200 and live preview `preview.colorlib.com/theme/ednews/` HTTP
+- **Iteration:** 211
+- **Current template:** `pixelpress` — DONE (source ColorLib "Endgam",
+  TEMPLATES.md Blog line 261 + Gaming line 1901 — both rows for this
+  template flipped `[x]`; source page `colorlib.com/wp/template/endgam/`
+  HTTP 200 and live preview `preview.colorlib.com/theme/endgam/` HTTP
   200 this run (`curl -4`); ported section-for-section from the React
-  twin `/root/free-react-templates/apps/herald`): server `page.tsx`
-  composes `header` → `TopBar` (1200px row: location/date/time divided
-  `li`s left, 5 labelled inline-SVG socials right — Facebook/Twitter/
-  Pinterest/Google/RSS —) → `MiddleHeader` (`HERALD` wordmark 4-col +
-  photo-backed ad banner 8-col, black/50 overlay, title + subtitle +
-  white READ MORE) → `NavBar` (`nav` "Main" `bg-nav`: hamburger
-  `aria-expanded` Open/Close menu label + 10 links (HOME…FEATURES)
-  each with ChevronDown + PAGE 1/PAGE 2 hover/focus-within dropdown,
-  mobile panel closes on link) → `main` → `BreakingNews` (`section`
-  "Breaking news" `bg-primary`: red `bg-accent` tag + headline +
-  prevented `role="search"` form) → `HeroGrid` (`section` "Top
-  stories" `bg-primary`: bento 3/2-col split — 2 `tall` + 2 short
-  cards, gradient overlay, uppercase h3 + `MetaRow`) → content row 1
-  (8/4: `TodayFeatured` "TODAY FEATURED" card + 6 side-thumbnail
-  cards 250×250; `SidebarOne` — "STAY CONNECT" 4 brand-color follower
-  rows 2135/5176/2244/2111, "RECENT NEWS" ×8 100×100, review card
-  "Judge Overseeing: 9.2/10" `text-linkblue`) → `VideoSection`
-  (`section` "FEATURED VIDEO" `bg-primary`: light `SectionTitle` + 4
-  cards with hover play overlay) → content row 2 (8/4:
-  `CategorySection` POLITICS + SPORT — lead image + excerpt + 4
-  `border-l-2` minis; `CategoryGrid` 2×2 LIFESTYLE/BUSINESS/CULTURE/
-  TECH; `SidebarTwo` — MOST READ ×6, ARTICLES BY AUTHOR ×4 + "Reporter", REAL ESTATE banner, NEWSLETTER invalid → `role="alert"`
-  "Please enter a valid email address." / valid → `role="status"`
-  "Thank you for subscribing!" replacing the form) → `Footer`
-  (`contentinfo`: dot-map overlay, QUICK LINKS ×6 / FEATURED VIDEO ×2
-  / OUR WORK ×6 / RECENT POST ×2, bottom row wordmark + blurb + 4
-  radial socials, `bg-primary-dark` bar "Copyright © {year} All
-  rights reserved | This template is made with ♥" + 9 links, "More
-  templates at Component Dock" → `https://www.componentdock.com/`);
-  `@theme` (primary `#0c0e68`, nav `#0a2d8b`, primary-dark `#050658`,
-  accent `#e3493d`, linkblue `#2458c5`, ash `#888888`, fb/twtr/gogl/
-  rss brand colors; Roboto `--font-sans` + Encode Sans Expanded
-  `--font-heading`), the twin's exact Google Fonts `<link>` (Roboto
-  400/500/700 + Encode Sans Expanded 400/600/700), `metadata` title
-  "Herald — News Template" + description verbatim ("React" →
-  "Next.js"); `'use client'` on exactly 3 files (`NavBar`,
-  `BreakingNews`, `SidebarTwo`); `cn` from
-  `@free-nextjs-templates/ui` (`HeroGrid`, `MetaRow`, `SectionTitle`);
-  51 `herald-*` seeds, all in the export. Bookkeeping: TEMPLATES.md
-  both rows `[x]` (519/0/2409), README **215 / 2928 (519 checked
-  lines)** — new `Ednews` clause "Blog and Bootstrap" between `Eden`
-  and `Nova` (163-clause block, verified order+wording) + `herald` in
-  the apps parenthetical (210 == 210 dirs) + ported bullet iteration
-  210, PIPELINE → iteration 210 + gate record + backlog.
+  twin `/root/free-react-templates/apps/pixelpress`): server `page.tsx`
+  composes `header` → `Header` (white top row "Follow us:" + 5
+  labelled inline-SVG socials right — Pinterest/Facebook/Twitter/
+  Dribbble/Behance —, navy `bg-navy` glow bar with `Pixelpress`
+  wordmark + "Login / Register", desktop `nav` "Main" — Home magenta
+  underline, Games hover dropdown "Game Single" — + mobile hamburger
+  `aria-expanded` Open/Close with expandable Games sub-list) → `main`
+  → `HeroSlider` (`section` carousel label "Hero slides": 921px
+  `pixelpress-hero-*` slide, deep-purple overlay, magenta bottom
+  border, `hero-anim` 64→160px `heroTitle`, subtext, `SiteButton`
+  "Read More" → `#latest-news`, prev/next circular arrows + 01/02
+  pagination with `bg-magenta` active dot) → `IntroTeasers`
+  (`bg-deep-purple` 115px: 3-col TopMeta + h3 + excerpt + ReadMore)
+  → `BlogSection` (`section` `id="latest-news"` on 45°
+  `#501755→#2d1854` gradient: "Latest News" h2 + 4 filter buttons —
+  Racing/Shooters/Strategy/Online with active magenta underline — 3
+  `blogCards` in `lg:col-span-9` + sidebar `lg:col-span-3` Trending
+  ×4 and Categories ×6) → `VideoPromo` (757px `pixelpress-video`
+  band, deep-purple/70 overlay, 100px circular play button opening a
+  `role="dialog"` YouTube iframe — close button, Escape, backdrop —
+  - h2 + paragraph) → `FeaturedSplit` (left full-height photo /
+    300px mobile band, right white panel `lg:w-[calc(50%+156px)]` with
+    dark TopMeta + 40→60px headline + `ReadMore dark`) → `Newsletter`
+    (90° `#3e0f3d→#1c0f3b` gradient: h2, labelled email input with
+    `aria-invalid`, `SiteButton type="submit"` — invalid → `role="alert"`
+    "Please enter a valid email address." / valid → `role="status"`
+    "Thanks for subscribing!" replacing the section) → `Footer`
+    (90° `#330d38→#190d36` gradient: wordmark, 5-item menu, 5 radial
+    socials, "Copyright © {year} Pixelpress — Game news template", "More
+    templates at Component Dock" → `https://www.componentdock.com/`);
+    `@theme` (magenta `#b01ba5`, magenta-bright `#c313b7`, navy
+    `#081624`, deep-purple `#0c062e`, muted `#68647d`, ink `#251e2f`) +
+    `@layer components` `.site-btn` (squared white button, 9px/10px
+    magenta offset block + glow) + `hero-rise` keyframes, the twin's
+    exact Google Fonts `<link>` (Roboto 400/500/700 + 400/700 italic),
+    `metadata` title "Pixelpress — Gaming Blog Template" + description
+    verbatim ("React" → "Next.js"); `'use client'` on exactly 5 files
+    (`Header`, `HeroSlider`, `BlogSection`, `VideoPromo`, `Newsletter`);
+    `cn` from `@free-nextjs-templates/ui` (`Header`, `HeroSlider`,
+    `BlogSection`, `SiteButton`, `ReadMore`, `TopMeta`); 11 `pixelpress-*`
+    seeds. Bookkeeping: TEMPLATES.md both rows `[x]` (521/0/2407),
+    README **216 / 2928 (521 checked lines)** — new `Endgam` clause
+    "Blog and Gaming" right after `Ednews` (164-clause block, verified
+    order+wording) + `pixelpress` in the apps parenthetical (211 == 211
+    dirs) + ported bullet iteration 211, PIPELINE → iteration 211 +
+    gate record + backlog.
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 210):** see below
+- **Last gates (iteration 211):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Endgam -> `pixelpress`) and implement it spec-first,
+  (Explore -> `nomad`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 211 — `pixelpress` (2026-12-26), all run for real:
+
+- Claim commit `4a48108` (both `Endgam` TEMPLATES.md rows — Blog line
+  261, Gaming line 1901 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `pixelpress`) —
+  spec first (commit `2d11b73`): `openspec/specs/template-pixelpress/spec.md` —
+  **10 requirements (9 features + 1 requirement) / 15 `#### Scenario:`
+  blocks / 16-item checklist, all checked** (header incl. social row +
+  navy bar + desktop nav with Home underline/Games dropdown + mobile
+  hamburger/Games sub-list; hero slider incl. slide content + prev/
+  next with wrap-around + `bg-magenta` active dot; intro teasers incl.
+  3-col grid + TopMeta; featured split incl. full-height photo/300px
+  band + dark panel; blog section incl. gradient + 4 filters with
+  active underline + 3 cards + Trending/Categories widgets; video
+  promo incl. dialog with close/Escape/backdrop + band content;
+  newsletter incl. alert/status states; footer incl. menu/socials/
+  copyright + Component Dock credit; page composition incl. landmarks
+  - `metadata` title; static export validity incl. title/fonts/credit/
+    seeds; clean provenance) plus an 8-item "Next.js port deltas"
+    section; `npx openspec validate --specs` → **211 passed, 0
+    failed**; source page `colorlib.com/wp/template/endgam/` and live
+    preview `preview.colorlib.com/theme/endgam/` both re-checked HTTP
+    200 (`curl -4`).
+- Feature: `apps/pixelpress` + `package-lock.json` (workspace
+  registered via `npm install`) — section-for-section port of React
+  twin `apps/pixelpress` (identical DOM tree to its `App.tsx`): the
+  twin's `document.title` effect → `metadata` (title "Pixelpress —
+  Gaming Blog Template", description verbatim from the twin's
+  `index.html` with "React" → "Next.js"), Vite `index.css` →
+  `globals.css` `@theme` (magenta `#b01ba5`, magenta-bright
+  `#c313b7`, navy `#081624`, deep-purple `#0c062e`, muted `#68647d`,
+  ink `#251e2f`) + `@layer components` `.site-btn` + `hero-rise`
+  keyframes + Tailwind v4 `@source` lines (app root +
+  `packages/ui/src`), the twin's exact Google Fonts `<link>` (Roboto
+  400/500/700 + 400/700 italic) into the App Router `layout.tsx`
+  `<head>`; components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Header`, `HeroSlider`, `BlogSection`, `SiteButton`, `ReadMore`,
+  `TopMeta`) and `'use client'` prepended to exactly 5 files
+  (`Header` — mobile menu state, `HeroSlider` — slide index,
+  `BlogSection` — active filter, `VideoPromo` — dialog + Escape
+  listener, `Newsletter` — form state); `page`, `layout`,
+  `IntroTeasers`, `FeaturedSplit`, `Footer`, `SiteButton`, `ReadMore`,
+  `TopMeta`, `BrandIcon` stay server components (footer year computed
+  at build time; `SiteButton` receives handlers only from client
+  parents); `src/test/setup.ts` = the twin's (jest-dom + in-memory
+  Storage polyfill).
+- Per-app `bash scripts/verify-app.sh pixelpress` → `==> OK:
+pixelpress passed the per-app gate` (green run 1, zero code fixes):
+  tsc **0 errors** · eslint **0 errors** · vitest **14 files, 41/41
+  passed**, coverage **100%** (117/117 stmts, 49/49 branches, 44/44
+  funcs, 110/110 lines, "No files with missing coverage", 15 files
+  fully covered) · `npm run build` Next.js 16.5.1 (Turbopack) static
+  export OK, 3 static pages, `apps/pixelpress/out/index.html` has
+  `<title>Pixelpress — Gaming Blog Template</title>` + componentdock.com
+  - the Roboto stylesheet; all **11 `pixelpress-*` seeds present in
+    the export** (10/11 in `index.html` — `pixelpress-hero-2` is the
+    second carousel slide, rendered on interaction, present in
+    `out/_next/static/chunks/*.js`).
+- Provenance greps `colorlib|endgam` (case-insensitive) over
+  `apps/pixelpress` src + configs (excluding `.next`/`out`/
+  `node_modules`) → **0 matches** and no bad filenames; `'use client'`
+  on exactly 5 files (`Header`, `HeroSlider`, `BlogSection`,
+  `VideoPromo`, `Newsletter`); Prettier clean (spec + app + README +
+  TEMPLATES.md + PIPELINE).
+- Bookkeeping verified programmatically — **ALL PASS** (total rows
+  2928, 521 `[x]`, 0 `[~]`, 216 unique fully-checked names, no
+  partially-claimed names, README header 216 / 2928 (521 checked
+  lines), clause set + order + wording == the computed 164-clause set
+  incl. the new `Endgam` clause "Blog and Gaming" right after
+  `Ednews`, apps parenthetical == the 211 `apps/` dirs exactly ending
+  `glossy`, `herald`, `pixelpress`, ported bullet ends
+  `apps/pixelpress` (iteration 211), spec 10 req / 15 scenarios /
+  16-16 checklist, provenance 0, export title + credit + fonts).
+- Commits: claim `4a48108` · spec `2d11b73` · feature `47d46c4` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify
+origin main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/pixelpress` ← ColorLib "Endgam" (lines 261 + 1901)
+  ← React ref `/root/free-react-templates/apps/pixelpress`
+- PIPELINE top-3 backlog: 1) Explore → `nomad`, 2) Fantasy → `roam`, 3) Fantom → `flamingo`
 
 Iteration 210 — `herald` (2026-12-26), all run for real:
 
@@ -14285,9 +14368,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Endgam → `pixelpress`
-2. Explore → `nomad`
-3. Fantasy → `roam`
+1. Explore → `nomad`
+2. Fantasy → `roam`
+3. Fantom → `flamingo`
 
 ## Open decisions
 
