@@ -83,8 +83,9 @@ Savor lives in `apps/savor` and uses shared components from `packages/ui`
 ## Design tokens
 
 <!-- brand-claim:2026-10-23 -->
-| Token | Value | Evidence in the reference |
-| --- | --- | --- |
+
+| Token                       | Value     | Evidence in the reference                                                                                           |
+| --------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------- |
 | Brand (stated in this prep) | `#f4952f` | live sheet paints it ×34 — `border` on `.primary-btn`; style.css · <https://preview.colorlib.com/theme/foodeiblog/> |
 
 Recorded so the palette is machine-readable: the prep already states this
@@ -205,7 +206,7 @@ Categories, and Subscribe widgets.
 - **WHEN** the sidebar is displayed
 - **THEN** the Featured Posts widget SHALL show one large post (photo +
   serif title + orange date) and a list of 4 small posts (70px thumb + title
-  + date)
+  - date)
 
 #### Scenario: Categories widget
 
@@ -293,7 +294,7 @@ Dock (`https://www.componentdock.com/`) instead.
    export — acceptable for a static demo (same value the twin renders at
    runtime in the test year).
 7. Testing setup: vitest + Testing Library with `oxc.jsx.runtime:
-   automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
+automatic` (the app tsconfig keeps `"jsx": "preserve"` for Next).
 8. `scripts/verify-app.sh savor` runs tsc, eslint, 100%-coverage vitest and
    the static-export build as the single gate.
 9. Package name `@free-nextjs-templates/savor`; `cn` imported from
@@ -311,8 +312,7 @@ Dock (`https://www.componentdock.com/`) instead.
       in `@theme`; Nunito Sans (body/nav) + Unna (headings/wordmark) via one
       Google Fonts link in the root layout
 - [x] Section order matches the original 1:1 (see Design reference)
-- [x] Circular About/avatar photos; square buttons, cards and tiles (radius
-      0) — only the photos are rounded
+- [x] Circular About/avatar photos; square buttons, cards and tiles (radius 0) — only the photos are rounded
 - [x] Hero slider implemented with slide switching and accessible wrap-around
       controls (aria-labels)
 - [x] Blog grid renders all three post variants with the share links on
