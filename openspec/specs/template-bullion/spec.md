@@ -404,37 +404,37 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/bullion`,
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the app
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/bullion`,
       static export produces `out/index.html`)
-- [ ] Section order matches the React twin 1:1 (TopBar → Header →
+- [x] Section order matches the React twin 1:1 (TopBar → Header →
       HeroMosaic → RecentNews → CryptoMining → Sidebar → Footer)
-- [ ] Design tokens from the twin used in `@theme` (accent #f9b500, dark
+- [x] Design tokens from the twin used in `@theme` (accent #f9b500, dark
       #191919, ink #111111, greys #888/#aaa/#ccc/#ddd/#eee, primary scale,
       Encode Sans Expanded)
-- [ ] Hero mosaic: `lg:h-[600px]` 3-col/3-row grid — big story 2×2 at
+- [x] Hero mosaic: `lg:h-[600px]` 3-col/3-row grid — big story 2×2 at
       1200×800, two stacked tiles right, three tiles bottom row, black
       bottom-up gradient overlays, white captions with accent byline +
       view/comment counts
-- [ ] Section titles: uppercase bold with 1px `border-subline` underline
+- [x] Section titles: uppercase bold with 1px `border-subline` underline
       (`pb-5 mb-10`); cards 600×450; mini posts 100×100 thumbs
-- [ ] View-more button: `h-[45px] rounded-[2px] border-accent text-accent` + `hover:bg-accent hover:text-black`
-- [ ] Price ticker: solid `bg-accent`, six rows, white row borders,
+- [x] View-more button: `h-[45px] rounded-[2px] border-accent text-accent` + `hover:bg-accent hover:text-black`
+- [x] Price ticker: solid `bg-accent`, six rows, white row borders,
       centered bold ink text
-- [ ] Newsletter form: 45px input with 1px accent border, 45×45 accent
+- [x] Newsletter form: 45px input with 1px accent border, 45×45 accent
       button with send icon (hover ink bg), alert/status/error-recovery
       states
-- [ ] Footer: `bg-dark`, white wordmark + blurb + copyright with Component
+- [x] Footer: `bg-dark`, white wordmark + blurb + copyright with Component
       Dock credit, two Most Popular columns with accent headings, bottom
       bar with legal links + five social icons
-- [ ] Placeholder images seeded (`picsum.photos/seed/bullion-<n>/<w>/<h>`);
+- [x] Placeholder images seeded (`picsum.photos/seed/bullion-<n>/<w>/<h>`);
       no copied assets; Encode Sans Expanded via Google Fonts `<link>`
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] `TEMPLATES.md` Newsbit rows (line 279 AND line 2291) marked `[x]` after
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] `TEMPLATES.md` Newsbit rows (line 279 AND line 2291) marked `[x]` after
       bookkeeping
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text

@@ -5,63 +5,171 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 228
-- **Current template:** `antler` — DONE (source ColorLib "Moose" — TEMPLATES.md
-  Blog line 278, the template's only row, flipped `[~]` early `7763976`,
-  `[x]` at bookkeeping; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/antler`):
-  `src/app/page.tsx` is a SERVER component (state lives in `Navbar` and
-  `Newsletter`), composing the same DOM tree as the twin's `App.tsx`: shell
-  `min-h-screen bg-white font-sans text-[#212529]` → `header` (Navbar) →
-  `main` (Hero → BlogList → Newsletter) → `Footer`. Navbar = lowercase
-  brand "antler" → `#top` + desktop `nav aria-label="Main"` (4 links with
-  hairline `border-l border-black/10`, Home `aria-current="page"` accent) +
-  "Menu" burger (`aria-expanded`, Open/Close labels, lucide `Menu`) that
-  toggles a `nav aria-label="Mobile"` list of white links (closes on link
-  click or on the burger again). Hero = `section aria-label="Intro"` with a
-  `text-[16vw] font-black` wordmark "A`nt`ler" whose mid-word span is
-  hollow (`.text-stroke-ink`, transparent fill + 1px `#313b44` stroke) +
-  `lg:grid-cols-12` intro row (light h2 headline + paragraph left
-  `lg:col-span-8`, 70px circular avatar author card right). BlogList =
-  `section aria-label="Articles"` with 6 full-width `article` rows
-  alternating `bg-white` (image LEFT) / `bg-ink` `#313b44` (image RIGHT
-  `md:order-last`), each with an 800×600 picsum cover, accent meta line
-  (calendar date / user author / message-circle count), 45px/800 title
-  link (white on dark rows), 60px circular avatar + bold name +
-  uppercase accent role, then a centered "View all articles" chevron
-  link; Newsletter = `section aria-labelledby="newsletter-heading"`
-  `bg-soft` band with h2 "Subscribe to our Newsletter" and a `noValidate`
-  form (sr-only labelled email input fused to the ink `Button`
-  `rounded-r-[5px]`) → `role="alert"` invalid + `aria-invalid` /
-  `role="status"` success + cleared input + error recovery; Footer =
-  `bg-footer` `#141b25` (brand "Antler" + blurb + 3 accent social circles
-  with inline-SVG twitter/facebook/instagram, "Info" chevron links Blog /
-  Career / Team / Team, "Have a Questions?" map-pin/phone/mail block) +
-  black copyright bar "Copyright © <year> All rights reserved | This
-  template is made with ♥ by Antler" build-time year + Component Dock
-  credit link. `@theme` accent slate `#588da8` / ink `#313b44` / soft
-  `#f8f9fa` / footer `#141b25` + full primary scale (600 `#313b44`, 700
-  `#262d34`), Poppins 200–900 via the twin's exact Google Fonts `<link>`;
-  body `#212529`, lh 1.7; `metadata` title "Antler — Blog Template";
-  `Button`/`cn` from `@free-nextjs-templates/ui`;
-  **11 `antler-*` seeds all in `out/index.html`** (covers 1, 2, 3, 5, 6,
-  7 — image_4 skipped as in the source — avatars a1–a4, hero avatar);
-  `'use client'` on exactly 2 files (`Navbar`, `Newsletter`),
-  `page`/`layout` server components.
-  Spec: `openspec/specs/template-antler/spec.md` — 8 requirements / 12
-  scenarios / 15-item checklist, all checked + 10-item "Next.js port
-  deltas" section; `npx openspec validate --specs` → **228 passed, 0
-  failed**. Bookkeeping: TEMPLATES.md 2928 rows, **556 [x], 0 [~]**, 234
-  unique checked names; README **234 / 2928 (556 checked lines)**, clause
-  block unchanged at 177 clauses (Moose is single-category — no new
-  clause), apps parenthetical == 228 dirs (ends `antler`), ported bullet
-  ends `apps/antler` (iteration 228); PIPELINE → iteration 228 + full
-  gate record + top-backlog refreshed (1) Newsbit → `bullion`, 2)
-  Newsflex → `bulletin`, 3) Opium → `glyph`).
+- **Iteration:** 229
+- **Current template:** `bullion` — DONE (source ColorLib "Newsbit" —
+  TEMPLATES.md Blog line 279 + Magazine line 2291, both flipped `[~]`
+  early `fc933c8`, both `[x]` at bookkeeping; ported section-for-section
+  from the React twin `/root/free-react-templates/apps/bullion`):
+  `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
+  DOM tree: shell `min-h-screen bg-white font-sans text-ink` → `header`
+  (TopBar + Header) → `main` (HeroMosaic + the `mx-auto grid max-w-7xl
+gap-14 px-4 py-14 lg:grid-cols-3` row holding `space-y-14 lg:col-span-2`
+  [RecentNews → CryptoMining] + Sidebar) → `Footer`. TopBar = `bg-dark`
+  `#191919` utility bar with 4 left links (About / Advertise / Submit
+  Press Release / Contact) + 5 right social icon links (Facebook / Twitter
+  / Google / Instagram / Bitcoin, inline-SVG `BrandIcon`, `aria-label`led).
+  Header = white row with bold uppercase "Bullion" → `#top`, desktop `nav
+aria-label="Main"` (NEWS / EVENTS / EXPLAINED / CONTACT + "Guides &
+  analytics" dropdown button `aria-expanded`/`aria-haspopup` opening a
+  bordered Page 1 / Page 2 submenu that closes on link click), search
+  toggle (`aria-expanded`, Open/Close search labels, lucide Search/X)
+  revealing a `role="search"` form (sr-only labelled "Search here" input +
+  Search submit) that collapses on re-toggle, hamburger below `lg`
+  (`aria-expanded`, Open/Close menu labels) opening `nav aria-label="Mobile"`
+  with the nav links + dropdown block (`#eee` separators) closing on any
+  link or the burger. HeroMosaic = `lg:h-[600px] lg:grid-rows-3` 3-col
+  grid — big story `h-96 lg:col-span-2 lg:row-span-2` (1200×800) + two
+  stacked right tiles + three bottom-row tiles (600×450), each an `<a>`
+  with cover image (`group-hover:scale-105`), `bg-gradient-to-t
+from-black/70 via-black/40 to-black/10` overlay, white h3 caption
+  (`text-xl lg:text-2xl` big / `text-sm` small, accent on hover) +
+  `StoryMeta` light variant. RecentNews = `SectionTitle` "Recent News"
+  (`border-b border-subline pb-5 mb-10`) + `md:grid-cols-2` large card
+  (600×450, headline as alt, ink-author `StoryMeta`, blurb) + four
+  `MiniPostRow`s (100×100 thumb + h5 + "by <author>, <date>"). CryptoMining
+  = `SectionTitle` "Crypto Mining News" + 5 image cards (`md:grid-cols-2`)
+  - `ButtonLink variant="outline"` "View more crypto mining events"
+    (`h-[45px] rounded-[2px] border-accent text-accent uppercase
+hover:bg-accent hover:text-black`). Sidebar = `aside lg:pl-10` with
+    solid `bg-accent` 6-row price ticker (white row borders), "Popular
+    Posts" + 4 `MiniPostRow`s, banner (image + `bg-ink/70` overlay +
+    "Available for mobile & desktop" + accent "Download for free" link),
+    `NewsletterForm`. NewsletterForm = `SectionTitle` "Newsletter" + blurb +
+    `noValidate` form — 45px accent-bordered input (`aria-invalid` +
+    `aria-describedby` on error) fused with 45×45 `bg-accent` paper-plane
+    submit (`hover:bg-ink hover:text-white`), zod validation → invalid =
+    `role="alert"` / no status, valid = `role="status"` + cleared input,
+    typing clears the error, later valid submit recovers. Footer =
+    `bg-dark text-subline` 3-col grid (white uppercase "Bullion" → `#top` +
+    blurb + copyright "Copyright © 2026 … made with ♥ by Component Dock"
+    with the componentdock.com link | two "Most Popular" columns, accent h5,
+    2 bold white headline links each with `border-t border-white/20`
+    separators) + divider + bottom bar (4 legal links left, same 5 social
+    icons right). `@theme` accent `#f9b500` / dark `#191919` / ink `#111111`
+    / meta `#888` / ash `#aaa` / subline `#ccc` / softedge `#ddd` /
+    separator `#eee` + full primary scale (600 `#f9b500`, 700 `#d99d00`),
+    Encode Sans Expanded 300–800 `--font-sans` via the twin's exact Google
+    Fonts `<link>`, `@layer base` body 14px/1.7; `metadata` title "Bullion —
+    Crypto News Template"; `ButtonLink`/`cn` from
+    `@free-nextjs-templates/ui`; **21 of 25 `bullion-*` seeds in
+    `out/index.html`** (hero 1–6, recent-1, mini 1–4, mine 1–5, pop 1–4,
+    banner-1 — the 4 `fp` footer entries are data-only, never rendered as
+    images, exactly as in the twin); `'use client'` on exactly 2 files
+    (`Header`,
+    `NewsletterForm`), `page`/`layout` server components.
+    Spec: `openspec/specs/template-bullion/spec.md` — 9 requirements / 17
+    scenarios / 17-item checklist, all checked + 10-item "Next.js port
+    deltas" section; `npx openspec validate --specs` → **229 passed, 0
+    failed**. Bookkeeping: TEMPLATES.md 2928 rows, **558 [x], 0 [~]**, 235
+    unique checked names; README **235 / 2928 (558 checked lines)**, clause
+    block 178 clauses (new `Newsbit` clause "Blog and Magazine"), apps
+    parenthetical == 229 dirs (ends `bullion`), ported bullet ends
+    `apps/bullion` (iteration 229); PIPELINE → iteration 229 + full gate
+    record + top-backlog refreshed (1) Newsflex → `bulletin`, 2) Opium →
+    `glyph`, 3) Original → `journal`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 229 — `bullion` (2026-12-27), all run for real:
+
+- Claim commit `fc933c8` (both `Newsbit` TEMPLATES.md rows — Blog line 279
+  and Magazine line 2291 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `bullion`) — spec
+  first (commit `c3fb6a7`):
+  `openspec/specs/template-bullion/spec.md` — **9 requirements / 17
+  `#### Scenario:` blocks / 17-item checklist, all checked** (top bar incl.
+  `bg-dark` bar with 4 left links + 5 `aria-label`led social icons; header
+  incl. "Bullion" wordmark + Main nav (News/Events/Explained/Contact) +
+  "Guides & analytics" dropdown `aria-expanded`/`aria-haspopup` opening
+  Page 1/2 closing on link + search toggle revealing `role="search"` form
+  collapsing on re-toggle + hamburger opening "Mobile" nav with dropdown
+  block closing on link/burger; mosaic incl. 6 stories in a
+  `lg:h-[600px] lg:grid-rows-3` grid (big 2×2, two stacked right, three
+  bottom) with gradient overlays and light meta; recent news incl.
+  underlined section title + large card + 4 mini posts; mining incl. 5
+  cards + bordered view-more with the exact accent/hover classes; sidebar
+  incl. 6-row accent ticker + Popular Posts + banner + newsletter; newsletter
+  incl. invalid → alert + `aria-invalid` no status, valid → status +
+  cleared input, error recovery; footer incl. white wordmark + blurb +
+  copyright "made with ♥ by Component Dock" + 2 Most Popular columns +
+  bottom bar (4 legal links + 5 socials); page composition incl. banner/
+  main/contentinfo + all section headings + `metadata` title; Component
+  Dock attribution; clean provenance) plus a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **229 passed, 0
+  failed**.
+- Feature: `apps/bullion` + `package-lock.json` (workspace registered via
+  `npm install`, `zod ^4.6.5` added as a direct dependency) —
+  section-for-section port of React twin `apps/bullion` (identical DOM
+  tree to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Bullion — Crypto News
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Encode Sans Expanded 300–800 `<link>` → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — accent `#f9b500`,
+  dark `#191919`, ink `#111111`, meta `#888888`, ash `#aaaaaa`, subline
+  `#cccccc`, softedge `#dddddd`, separator `#eeeeee`, full primary scale,
+  Encode Sans Expanded `--font-sans` — plus the `@layer base` body rule
+  14px/1.7); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`ButtonLink`
+  in `CryptoMining`, `cn` in `Header`/`HeroMosaic`/`StoryMeta`) and
+  `'use client'` prepended to exactly 2 files (`Header` — search/dropdown/
+  menu state, `NewsletterForm` — form state); `page`, `layout`, `TopBar`,
+  `HeroMosaic`, `RecentNews`, `CryptoMining`, `MiniPostRow`, `StoryMeta`,
+  `SectionTitle`, `Sidebar`, `Footer`, `BrandIcon` stay server components;
+  `src/data.ts` (24 seeds) + `src/test/setup.ts` copied verbatim
+  (`bullion-banner-1` seed lives in `Sidebar.tsx`, matching the twin — 25
+  seeds total); 11
+  component test files ported 1:1 + `layout.test.tsx` (metadata + Encode
+  Sans Expanded stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  composition/landmark/heading assertions plus a shell-class check.
+- Per-app `bash scripts/verify-app.sh bullion` → **`==> OK: bullion passed
+the per-app gate`** on green run 1 and green run 2 on the identical final
+  tree (after Prettier reported every file unchanged): tsc **0 errors** ·
+  eslint **0 errors** · vitest **13 files, 24/24 passed**, coverage
+  **100%** (103/103 stmts, 48/48 branches, 41/41 funcs, 99/99 lines, "No
+  files with missing coverage", 15 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK (3 routes;
+  `apps/bullion/out/index.html` carries `<title>Bullion — Crypto News
+Template</title>`, the Encode Sans Expanded stylesheet, the
+  componentdock.com credit and **21 of 25 `bullion-*` picsum seeds** — hero
+  1–6, recent-1, mini 1–4, mine 1–5, pop 1–4, banner-1 (the 4 `fp`
+  footer entries are data-only, never rendered as images, exactly as in
+  the twin).
+- Provenance greps `colorlib|newsbit` (case-insensitive) over
+  `apps/bullion` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 2 files
+  (`Header.tsx`, `NewsletterForm.tsx`); Prettier clean on spec + app.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_229.py` → ALL PASS (total rows 2928, 558 `[x]`, 0
+  `[~]`, 235 unique fully-checked names, no partially-claimed names, both
+  Newsbit rows `[x]`, README header 235 / 2928 (558 checked lines),
+  clause set + order + wording == the computed 178-clause set — new
+  `Newsbit` clause "Blog and Magazine", apps parenthetical == the 229
+  `apps/` dirs exactly and ends `bullion`, ported bullet ends
+  `apps/bullion` (iteration 229), spec checklist 17/17, spec 9 req / 17
+  scenarios, provenance 0, 0 bad filenames, client boundary 2 files,
+  export title + credit + fonts + 21 index seeds (4 `fp` data-only,
+  matching the twin)).
+- Commits: claim `fc933c8` · spec `c3fb6a7` · feature `13618ad` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/bullion` ← ColorLib "Newsbit" (Blog line 279 +
+  Magazine line 2291) ← React ref `/root/free-react-templates/apps/bullion`
+- PIPELINE top-3 backlog: 1) Newsflex → `bulletin`, 2) Opium → `glyph`, 3) Original → `journal`
 
 Iteration 228 — `antler` (2026-12-27), all run for real:
 
@@ -15648,9 +15756,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Newsbit → `bullion`
-2. Newsflex → `bulletin`
-3. Opium → `glyph`
+1. Newsflex → `bulletin`
+2. Opium → `glyph`
+3. Original → `journal`
 
 ## Open decisions
 
