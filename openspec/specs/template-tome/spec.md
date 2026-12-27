@@ -246,8 +246,11 @@ text-body` with the Work Sans stack
 - **WHEN** `npm run build --workspace @free-nextjs-templates/tome`
   completes
 - **THEN** `apps/tome/out/index.html` SHALL contain the title "Tome —
-  Blog Template", the componentdock.com credit and the Google Fonts
-  stylesheet for Playfair Display and Work Sans
+  Blog Template" and the Google Fonts stylesheet for Playfair Display
+  and Work Sans
+- **AND** the export SHALL contain the componentdock.com credit in the
+  exported client bundle (the slide-out nav renders only while open, so
+  its copyright line is client-rendered — parity with the React twin)
 - **AND** the export SHALL contain no server-only APIs or dynamic routes
 
 ### Requirement: Verification checklist
@@ -296,7 +299,7 @@ instead.
 - [ ] Blog grid — region "Blog entries", 8 articles in twin order (600×400 photo alt==heading, uppercase `date · author` meta, Playfair h3, excerpt), `sm:grid-cols-2`, hover zoom
 - [ ] Pagination — nav "Pagination", labelled prev/next chevrons + 5 page buttons, page 1 `aria-current="page"` with brand fill, exactly one current
 - [ ] Page composition — `banner` + `main` (hero region, blog region, pagination) + root `min-h-screen bg-white font-sans text-body`
-- [ ] Metadata and static export — title "Tome — Blog Template" in `out/index.html`, Playfair Display + Work Sans stylesheet, componentdock.com credit, no server-only APIs
+- [ ] Metadata and static export — title "Tome — Blog Template" and the Playfair Display + Work Sans stylesheet in `out/index.html`, componentdock.com credit in the exported client bundle (slide-out nav renders only while open), no server-only APIs
 - [ ] Verification gate — `scripts/verify-app.sh tome` green: tsc 0 errors, eslint 0 errors, vitest 100% coverage, `next build` static export
 - [ ] `@free-nextjs-templates/ui` used for cn; `'use client'` on exactly `page`, `SlideOutNav`, `HeroSlider`
 - [ ] Bookkeeping — Libro row (Blog line 272) `[x]`, README status regenerated (228 / 2928, 543 checked lines), PIPELINE.md at iteration 222
