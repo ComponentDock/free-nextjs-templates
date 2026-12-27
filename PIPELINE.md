@@ -5,58 +5,141 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 223
-- **Current template:** `ochre` — DONE (source ColorLib "Lifeleck" — TEMPLATES.md
-  Blog line 273 + Bootstrap line 443, both flipped `[~]` early `dae2bd4`,
+- **Iteration:** 224
+- **Current template:** `lede` — DONE (source ColorLib "Magazine" — TEMPLATES.md
+  Blog line 274 + Magazine line 2282, both flipped `[~]` early `f51720f`,
   both `[x]` at bookkeeping; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/ochre`): `src/app/page.tsx` is a SERVER
-  component (no state crosses sections — `Navbar` owns menu + dark state,
-  the `aegis`/`coverly` precedent), composing `Navbar` → `main` (Banner →
-  `max-w-6xl` grid: left `lg:col-span-2` BlogGrid + LoadMore + Pagination,
-  right Sidebar) → SocialConnect → `Footer`, byte-identical tree to the
-  twin's `App.tsx`. Navbar = sticky white header (serif "Ochre" wordmark
-  link to `#top`, centered Home/Archive/Category/Contact with Home
-  `aria-current="page"` + `hover:bg-soft`, labelled Search button,
-  `aria-label="Toggle dark mode"` Moon/Sun toggle persisting to
-  `localStorage['ochre-theme']` with `typeof window` guard for static
-  prerender + unmount cleanup, 4 BrandIcon socials, mobile hamburger
-  `aria-expanded` "Open menu"/"Close menu" opening the "Mobile" nav panel
-  that closes on link click). Banner = region "Featured posts", 3
-  700×520 seeded photos each with an overlapping centered white card
-  (`-mt-16 max-w-[320px]`: orange category "Fashion / Life style", Lora
-  h2 → `#top`, "Posted on" date). BlogGrid = region "Blog posts",
-  `sm:grid-cols-2`, 8 posts in twin order (640×420 photo alt==title,
-  card `-mt-10 max-w-[300px]`, orange category, Lora h3, date). Sidebar =
-  region "Sidebar": `bg-soft` search widget (input + brand submit),
-  Categories with the 3px×2rem brand underline bar + 6 links, Popular
-  Feeds (3 × 90×90 thumb + h4 + date), `bg-soft` Subscribe (email +
-  ArrowRight). LoadMore = `ButtonLink` `bg-brand` hover `bg-ink`.
-  Pagination = nav "Pagination", Previous `aria-disabled="true"`
-  `tabIndex={-1}`, pages 1–3 with 1 `aria-current="page"` in brand, Next.
-  SocialConnect = region "Instagram", 6 300×300 tiles (hover zoom +
-  `bg-black/40` overlay with the Instagram glyph, labels "Instagram tile
-  N"). Footer = `bg-soft` 4 widget columns (About/Contact/Important Link/
-  Newsletter form) with 2px underline headings + copyright bar "Copyright
-  © <year> Ochre. All rights reserved | This template is made with ♥ by
-  Component Dock" (filled brand Heart + componentdock.com link) + 4
-  socials; year at build time. `@theme` brand/primary `#fc4600` + full
-  scale, ink `#2a2a2a`, body `#888888`, muted `#999999`, line `#eeeeee`,
-  soft `#f7f7f7`, Lora `--font-sans`/`--font-display` + Cardo
-  `--font-serif` via the twin's exact Google Fonts `<link>`; `metadata`
-  title "Ochre — Blog Template"; `cn`/`ButtonLink` from
-  `@free-nextjs-templates/ui`; 20 `ochre-*` image seeds (all 20 in the
-  export). Bookkeeping: TEMPLATES.md both Lifeleck rows `[x]` (545/0/
-  2383 of 2928), README **229 / 2928 (545 checked lines)**, clause block
-  173 clauses (new `Lifeleck` clause "Blog and Bootstrap" after `Katt`),
-  apps parenthetical == 223 dirs, ported bullet ends `apps/ochre`
-  (iteration 223), PIPELINE → iteration 223 + gate record + bottom
+  `/root/free-react-templates/apps/lede`): `src/app/page.tsx` is a SERVER
+  component (no state crosses sections — `Navbar` owns the menu + Post Types
+  dropdown, `Newsletter` owns the form), composing `header` (TopBar →
+  LogoStrip → Navbar) → `main` (TopPosts → ticker container →
+  `max-w-6xl lg:grid-cols-12`: left `lg:col-span-8` LatestNews + AdWidget +
+  PopularPosts + RelevantStories, right `lg:col-span-4` Sidebar) →
+  `Footer`, byte-identical tree to the twin's `App.tsx`. TopBar = navy strip
+  (`#04091e`, `py-[15px]`) with 4 inline-SVG socials (Facebook/Twitter/
+  Dribbble/Behance, `h-3 w-3`, hover accent) left + phone
+  `+440 012 3654 896` and `mailto:` support@lede.example right. LogoStrip =
+  white strip: circle "L" badge + `text-2xl` "Lede" wordmark → `#top`, right
+  728×90 ad placeholder (`lede-ad-1`, `md:flex`). Navbar = navy bar,
+  desktop links Home (accent) / Archive / Category / Post Types (button
+  `aria-expanded` + `aria-haspopup` dropdown: Standard/Image/Gallery/Video/
+  Audio Post, white panel `shadow-[0_0_30px_rgba(127,137,161,0.25)]`) /
+  About / Contact, labelled search form (`role="search"`, "Search Keyword"),
+  hamburger `aria-expanded` "Open menu"/"Close menu" opening the
+  "Mobile menu" region (nav links + nested Post Types dropdown, closes on
+  link click). TopPosts = region "Top posts": `lg:grid-cols-3`, left
+  `lg:col-span-2` 900×600 feature (`lede-hero-1`) + right column 2 ×
+  500×400 stacked (`lede-hero-2/3`), each `bg-black/40` overlay with
+  details `bottom-[30px] left-[40px]`: TagPill "Food Habit", h3/h4 white
+  title, PostMeta (User 13px Mark wiens / CalendarDays 03 April, 2018 /
+  MessageCircle 6 Comments). NewsTicker = white strip, `text-primary-600`
+  "Breaking News:" + headline link. LatestNews/RelevantStories = SectionTitle
+  navy pill ("Latest News" ×4 rows, "Relavent Stories" ×3 rows) over
+  PostRow (`md:grid-cols-12`: `md:col-span-5` 400×300 photo with hover
+  zoom / `md:col-span-7` TagPill + h4 `max-w-[300px]` hover accent +
+  PostMeta + excerpt). PopularPosts = navy pill + full-width 800×420
+  feature (`lede-pop-1`, overlay + white h3) + `md:grid-cols-2` of two
+  400×260 posts. AdWidget = 728×90 placeholder between sections. Sidebar =
+  `complementary` "Sidebar": EditorsPick (navy pill + 400×260 feature +
+  3 mini 80×60 rows), 300×250 ad, Newsletter (navy pill, intro, labelled
+  email input + `bg-primary-600` square "Subcribe" → success message, no
+  subscribe on empty), MostPopular (4 thumb rows), SocialNetworks (4 full
+  rows: fb `#4c63a2` Like our page / tw `#69c9ff` Follow Us / yt `#c41713`
+  Subscribe / rss `#f17300` Subscribe, icon + "983 …" + `border-l` cta).
+  Footer = navy, 4 link widgets (Top Products/Quick Links/Features/
+  Resources) + "Instragram Feed" ×8 90×90 tiles + copyright bar "Copyright
+  © <year> All rights reserved | This template is made with ♥ by Lede"
+  (accent Heart) + 4 socials + the Component Dock credit line; year at
+  build time. `@theme` navy `#04091e`, primary scale `#f6214b`, heading
+  `#222222`, body `#777777`, page `#ecf0f1`, fb/tw/yt/rss tokens, Poppins
+  `--font-sans` (300/400/500/600) via the twin's exact Google Fonts
+  `<link>`; `metadata` title "Lede — News Magazine Template"; `cn` from
+  `@free-nextjs-templates/ui`; 32 `lede-*` image seeds (all 32 in the
+  export). `'use client'` on exactly 2 files (`Navbar`, `Newsletter`).
+  Spec: `openspec/specs/template-lede/spec.md` — 13 requirements / 18
+  scenarios / 14-item checklist all checked + 10-item "Next.js port deltas"
+  section. Bookkeeping: TEMPLATES.md both Magazine rows `[x]` (547/0/2381
+  of 2928), README **230 / 2928 (547 checked lines)**, clause block 174
+  clauses (new `Magazine` clause "Blog and Magazine" after `Lifeleck`),
+  apps parenthetical == 224 dirs, ported bullet ends `apps/lede`
+  (iteration 224), PIPELINE → iteration 224 + gate record + bottom
   Top-backlog refreshed; verifier
-  `/root/.hermes/cache/scratch/check_bookkeeping_223.py` → ALL PASS
-  (20 checks).
+  `/root/.hermes/cache/scratch/check_bookkeeping_224.py` → ALL PASS.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 224 — `lede` (2026-12-27), all run for real:
+
+- Claim commit `f51720f` (both `Magazine` TEMPLATES.md rows — Blog line
+  274, Magazine line 2282 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `lede`) — spec
+  first (commit `96eaa1d`): `openspec/specs/template-lede/spec.md` —
+  **13 requirements / 18 `#### Scenario:` blocks / 14-item checklist, all
+  checked** (header incl. 4 socials + phone/email + brand strip with
+  728×90 ad + nav links with the Post Types dropdown of 5 entries +
+  labelled search + hamburger "Mobile menu" region; hero incl. region
+  "Top posts" with 1 large feature + 2 stacked posts, tags, h3/h4 titles
+  and user/date/comments meta; ticker "Breaking News:" + headline; latest
+  news incl. 4 image-left rows; in-column ad; popular posts incl. full-
+  width feature + 2-column grid; relevant stories incl. "Relavent
+  Stories" ×3 rows; sidebar incl. `complementary` "Sidebar" with Editor's
+  Pick feature + 3 mini rows, ad, Newsletter (submit → success, empty →
+  no subscribe), Most Popular ×4, Social Networks ×4 colored rows; footer
+  incl. 4 link widgets + "Instragram Feed" ×8 tiles + copyright + socials;
+  page composition incl. landmarks, `metadata.title` and static export;
+  Component Dock attribution; verification gate; clean provenance) plus a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **224 passed, 0 failed**; source page
+  `colorlib.com/wp/template/magazine/` and live preview
+  `preview.colorlib.com/theme/magazine/` both re-checked HTTP 200
+  (`curl -4`, 129,015 B / 45,406 B).
+- Feature: `apps/lede` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/lede`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Lede — News Magazine Template", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Poppins 300–600) → root layout `<head>`, Vite `src/index.css`
+  → `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app
+  root + `packages/ui`, `@custom-variant dark`, `@theme` tokens ported
+  1:1 — navy `#04091e`, primary scale `#f6214b`, heading `#222222`, body
+  `#777777`, page `#ecf0f1`, fb/tw/yt/rss + the Poppins font var — and
+  the `@layer base` body rule); components byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`cn`), with `'use client'` prepended to exactly 2 files (`Navbar`
+  — menu + Post Types dropdown state, `Newsletter` — form state);
+  `page`, `layout`, `TopBar`, `LogoStrip`, `NewsTicker`, `TopPosts`,
+  `PostRow`, `LatestNews`, `AdWidget`, `PopularPosts`, `RelevantStories`,
+  `Sidebar`, `EditorsPick`, `MostPopular`, `SocialNetworks`, `Footer`,
+  `SectionTitle`, `TagPill`, `PostMeta`, `icons` stay server components
+  (footer year at build time); `src/test/setup.ts` = the twin's
+  (jest-dom + in-memory Storage polyfill); 16 component test files ported
+  - `layout.test` (metadata + Poppins stylesheet) replacing `App.test`'s
+    `document.title` assertion, and `page.test` carrying `App.test`'s
+    composition/landmark assertions plus a shell-class check and a
+    `lg:grid-cols-12` / `col-span-8` / `col-span-4` layout check.
+- Per-app `bash scripts/verify-app.sh lede` → **`==> OK: lede passed the
+per-app gate`**: tsc **0 errors** (root tsconfig covers 42
+  `apps/lede` files) · eslint **0 errors** · vitest **18 files, 32/32
+  passed**, coverage **100%** (124/124 stmts, 32/32 branches, 56/56
+  funcs, 119/119 lines, "No files with missing coverage", 23 files fully
+  covered) · `npm run build` Next.js 16.5.1 (Turbopack) static export OK
+  (3 pages; `apps/lede/out/index.html` has `<title>Lede — News Magazine
+Template</title>`, the Poppins stylesheet, the componentdock.com credit
+  and **all 32 `lede-*` picsum seeds** — hero 1–3, ads 3, news 1–4, pop
+  1–7, rel 1–3, side 1–4, ig 1–8).
+- Provenance greps `colorlib` (case-insensitive) over `apps/lede`
+  (excluding `.next`/`out`/`node_modules`) → **0 files**, 0 bad
+  filenames (`*colorlib*`/`*magazine*`); the source name appears only as
+  the generic genre word inside `metadata.title` "Lede — News Magazine
+  Template" and its test assertion — byte-identical to the React twin's
+  `index.html`/`App.tsx` title (no `colorlib.com` URL anywhere);
+  `'use client'` on exactly 2
+  files (`Navbar.tsx`, `Newsletter.tsx`); Prettier clean on spec + app +
+  README + TEMPLATES + PIPELINE (repo-wide `prettier --check` flags 38
+  pre-existing files outside this template — untouched).
 
 Iteration 223 — `ochre` (2026-12-27), all run for real:
 
@@ -15246,9 +15329,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Magazine → `lede`
-2. Magdesign → `newsprint`
-3. Meranda → `newswire`
+1. Magdesign → `newsprint`
+2. Meranda → `newswire`
+3. Miniblog → `tidbit`
 
 ## Open decisions
 

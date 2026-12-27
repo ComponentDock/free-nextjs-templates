@@ -61,48 +61,48 @@ export) + React 19 + Tailwind CSS 4 + TypeScript.
   2. Top posts `section.top-post-area` (`pt-10`):
      - left `col-lg-8` — large feature image (900×600 seeded photo);
        overlay `rgba(0,0,0,0.4)` + details absolute `bottom: 30px;
-       left: 40px`: tag pill **"Food Habit"** (`#f6214b`, white,
+left: 40px`: tag pill **"Food Habit"** (`#f6214b`, white,
        `padding: 4px 30px`), `<h3>` "A Discount Toner Cartridge Is Better
        Than Ever." (white), meta line (user **Mark wiens** / calendar
        **03 April, 2018** / comments **06 Comments**; white 12px 300).
      - right `col-lg-4` — 2 × smaller stacked posts (500×400 seeded
        photo, same pattern with `<h4>` title).
      - full-width white `.news-tracker-wrap` — `<h6><span>Breaking
-       News:</span> <a>Astronomy Binoculars A Great Alternative</a></h6>`;
+News:</span> <a>Astronomy Binoculars A Great Alternative</a></h6>`;
        span `#f6214b`, weight 500.
   3. Latest posts area — `container` > `lg:grid-cols-12`:
      - Main `lg:col-span-8`:
        a. "Latest News" — dark navy pill `SectionTitle`; **4 rows**
-          image-left (`col-span-5`, 400×300 photo + tag pill: Lifestyle /
-          Science / Travel / Fashion) / text-right (`col-span-7`, `<h4>`
-          title max-w 300px hover `#f6214b`, meta #777 12px 300, excerpt
-          lorem paragraph).
+       image-left (`col-span-5`, 400×300 photo + tag pill: Lifestyle /
+       Science / Travel / Fashion) / text-right (`col-span-7`, `<h4>`
+       title max-w 300px hover `#f6214b`, meta #777 12px 300, excerpt
+       lorem paragraph).
        b. `.ad-widget` — full-width 728×90 ad banner placeholder.
        c. "Popular Posts" — dark pill title; full-width feature image
-          (800×420) with overlay + tags "Food Habit" + white `<h3>` +
-          white meta; then 2 × `.single-popular-post` side by side
-          (400×260 photo + tag Travel + `<h4>` + meta + excerpt).
+       (800×420) with overlay + tags "Food Habit" + white `<h3>` +
+       white meta; then 2 × `.single-popular-post` side by side
+       (400×260 photo + tag Travel + `<h4>` + meta + excerpt).
        d. "Relavent Stories" (sic, kept verbatim from the reference) —
-          dark pill title; **3 rows** identical to the Latest News rows
-          (tags: Lifestyle / Science / Travel).
+       dark pill title; **3 rows** identical to the Latest News rows
+       (tags: Lifestyle / Science / Travel).
      - Sidebar `lg:col-span-4` — widgets, each with a dark navy pill
        heading (`padding: 12px 20px`):
        a. "Editor's Pick" — feature image (400×260) + tag pill + `<h4>` +
-          meta + excerpt; then 3 mini rows (80×60 thumb + `<h6>` title +
-          "date / N Comments").
+       meta + excerpt; then 3 mini rows (80×60 thumb + `<h6>` title +
+       "date / N Comments").
        b. ad placeholder (300×250).
        c. "Newsletter" — intro paragraph ("Here, I focus on a range of
-          items and features that we use in life without giving them a
-          second thought."), email input (placeholder "Email Address") +
-          **Subcribe** button (sic — `#f6214b`, white 12px 500, square),
-          trailing line "You can unsubscribe us at any time"; submitting
-          swaps in a success message.
+       items and features that we use in life without giving them a
+       second thought."), email input (placeholder "Email Address") +
+       **Subcribe** button (sic — `#f6214b`, white 12px 500, square),
+       trailing line "You can unsubscribe us at any time"; submitting
+       swaps in a success message.
        d. "Most Popular" — **4** thumb rows (80×60 + `<h6>` + meta).
        e. "Social Networks" — **4** full-width colored rows (icon +
-          "983 Likes/Followers/Subscriber/Subscribe" left, link right
-          with left border): fb `#4c63a2` (Like our page), tw `#69c9ff`
-          (Follow Us), yt `#c41713` (Subscribe), rss `#f17300`
-          (Subscribe).
+       "983 Likes/Followers/Subscriber/Subscribe" left, link right
+       with left border): fb `#4c63a2` (Like our page), tw `#69c9ff`
+       (Follow Us), yt `#c41713` (Subscribe), rss `#f17300`
+       (Subscribe).
   4. Footer (`bg #04091e`) — row of **4** link widgets (**Top Products**,
      **Quick Links**, **Features**, **Resources**; white h4, links `#777`
      300 hover white) + **Instragram Feed** column (sic — 8 square
@@ -386,17 +386,17 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for `apps/lede/src/**`
-- [ ] Build succeeds (`npm run build --workspace @free-nextjs-templates/lede` → `out/index.html`)
-- [ ] Section order matches the reference 1:1 (header top bar → logo strip → nav bar → top-post hero → breaking-news ticker → latest news → ad → popular posts → relevant stories → sidebar widgets → footer)
-- [ ] Design tokens from the reference used in `@theme` (navy #04091e, accent #f6214b, heading #222222, text #777777, page bg #ecf0f1, social fb #4c63a2 / tw #69c9ff / yt #c41713 / rss #f17300, Poppins)
-- [ ] Square corners throughout (radius 0); subscribe button #f6214b bg / white / 8px 20px; category tag pills #f6214b / white / 4px 30px; section-title pills dark navy / white uppercase
-- [ ] Hero overlays rgba(0,0,0,0.4) with headline + meta absolute bottom-left
-- [ ] Placeholder images are seeded picsum (no copied assets); icons from lucide-react / inline SVG for brands
-- [ ] `'use client'` on exactly 2 files (`Navbar`, `Newsletter`); page and layout stay server components
-- [ ] README Templates status + BOTH TEMPLATES.md Magazine lines (274 and 2282) marked `[x]`
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for `apps/lede/src/**`
+- [x] Build succeeds (`npm run build --workspace @free-nextjs-templates/lede` → `out/index.html`)
+- [x] Section order matches the reference 1:1 (header top bar → logo strip → nav bar → top-post hero → breaking-news ticker → latest news → ad → popular posts → relevant stories → sidebar widgets → footer)
+- [x] Design tokens from the reference used in `@theme` (navy #04091e, accent #f6214b, heading #222222, text #777777, page bg #ecf0f1, social fb #4c63a2 / tw #69c9ff / yt #c41713 / rss #f17300, Poppins)
+- [x] Square corners throughout (radius 0); subscribe button #f6214b bg / white / 8px 20px; category tag pills #f6214b / white / 4px 30px; section-title pills dark navy / white uppercase
+- [x] Hero overlays rgba(0,0,0,0.4) with headline + meta absolute bottom-left
+- [x] Placeholder images are seeded picsum (no copied assets); icons from lucide-react / inline SVG for brands
+- [x] `'use client'` on exactly 2 files (`Navbar`, `Newsletter`); page and layout stay server components
+- [x] README Templates status + BOTH TEMPLATES.md Magazine lines (274 and 2282) marked `[x]`
 - [x] Footer credits Component Dock with a link to https://www.componentdock.com/
 - [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the PR
