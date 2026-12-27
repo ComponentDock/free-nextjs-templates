@@ -328,26 +328,26 @@ base` body rule (weight 300, lh 1.7).
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/tidbit`,
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the app
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/tidbit`,
       static export produces `out/index.html`)
-- [ ] Section order matches the React twin 1:1 (Navbar → Hero →
+- [x] Section order matches the React twin 1:1 (Navbar → Hero →
       RecentPosts → Pagination → RetroSection → Subscribe → Footer)
-- [ ] Design tokens from the twin used in `@theme` (accent blue #2f89fc,
+- [x] Design tokens from the twin used in `@theme` (accent blue #2f89fc,
       hover #046df4, ink #000, body #808080, meta #b3b3b3, soft #f8f9fa,
       footer #333333, Muli font)
-- [ ] Square buttons (radius 0), rounded post images (4px), category pills,
+- [x] Square buttons (radius 0), rounded post images (4px), category pills,
       40px circular pagination with active accent circle
-- [ ] Hero/retro cards: image + dark bottom gradient + white headline +
+- [x] Hero/retro cards: image + dark bottom gradient + white headline +
       date; off-canvas mobile menu with dark backdrop
-- [ ] Placeholder images are seeded picsum (no copied assets); icons from
+- [x] Placeholder images are seeded picsum (no copied assets); icons from
       lucide-react / inline SVG for brands
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] ALL THREE TEMPLATES.md Miniblog lines (277, 458, 1173) marked `[x]`
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] ALL THREE TEMPLATES.md Miniblog lines (277, 458, 1173) marked `[x]`
       after bookkeeping
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text

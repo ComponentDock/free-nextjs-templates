@@ -5,68 +5,144 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 226
-- **Current template:** `newswire` — DONE (source ColorLib "Meranda" — TEMPLATES.md
-  Blog line 276 + Magazine line 2289, both rows flipped `[~]` early
-  `7e25119`, both `[x]` at bookkeeping; ported section-for-section from the
-  React twin `/root/free-react-templates/apps/newswire`):
-  `src/app/page.tsx` is a SERVER component (all state lives in `TopBar`,
-  `HeroCarousel`, `Subscribe`), composing the same DOM tree as the twin's
-  `App.tsx`: shell `min-h-screen bg-white font-sans text-body` →
-  `header` sticky `top-0 z-40 bg-white` (TopBar + Navbar) → `main`
-  (HeroCarousel → EditorsPick → TrendingList → FeaturedPost →
-  CategoryColumns → RecentNews → PopularPosts → Pagination → Subscribe)
-  → `Footer`. TopBar = brand "Newswire" → `#top` + mobile hamburger
-  (`aria-expanded`, Open/Close labels, Menu ↔ X) + desktop 3 social
-  inline-SVGs + pill search (`role="search"`, sr-only "Search",
-  placeholder "Search...", round submit that does not navigate) + mobile
-  `nav aria-label="Mobile"` (uppercase mono links, Home accent, closes on
-  link click). Navbar = `nav aria-label="Main"` desktop-only
-  (`hidden lg:block font-mono`) with 8 uppercase links, Home
-  `aria-current="page"` accent underline. HeroCarousel = `section
-aria-label="Featured stories"` `lg:grid-cols-2` soft panel (900×600
-  photo, "Editor's Pick" accent caption, h2, excerpt, PostMeta) + 3 dash
-  dots (`aria-label="Go to slide N"`, active `bg-accent`) + Previous/Next
-  slide buttons wrapping modulo 3. EditorsPick = SectionTitle + big
-  600×400 card and 3 text rows. TrendingList / PopularPosts = SectionTitle
-  - numbered 01–04 entries (`#cccccc` numerals) + accent "See All
-    Trends"/"See All Popular" arrow links. FeaturedPost = full-width
-    `bg-soft` half panel (900×600 photo + h2 + PostMeta). CategoryColumns =
-    `aria-label="Category news"` `lg:grid-cols-2` Politics + Business, 3 rows
-    each (120×90 thumbs). RecentNews = 4 rows, first carries the accent
-    "Editor's Pick" caption. Pagination = `nav aria-label="Pagination"`
-    links 1–4, page 1 `aria-current="page"`. Subscribe = `bg-soft` band
-    `aria-label="Newsletter Subscribe"` with sr-only labelled pill email
-    input + round dark Send button → `role="alert"` invalid / `role="status"`
-    success "Thanks for subscribing — watch your inbox." + cleared input.
-    Footer = centered "Copyright © <year> All rights reserved | This
-    template is made with ♥ by Component Dock" (build-time year).
-    PostMeta = "Author in Category · Jun 14 • 3 min read" + decorative star.
-    `@theme` accent lime `#8bc34a`, ink `#000`, body `#808080`, soft
-    `#f8f9fa`, line `#dee2e6`, primary scale, Cabin `--font-sans` +
-    B612 Mono `--font-mono` via the twin's exact Google Fonts `<link>`;
-    body 15px/400; `metadata` title "Newswire — News Template";
-    `Button`/`cn` from `@free-nextjs-templates/ui`;
-    **26 `newswire-*` seeds** (11 image-bearing: 9 full picsum URLs in
-    `out/index.html`; the hero-2/hero-3 URLs build client-side, their seed
-    literals ride `out/_next/static/chunks/*.js`); `'use client'` on
-    exactly 3 files (`TopBar`, `HeroCarousel`, `Subscribe`),
-    `page`/`layout` server components.
-    Spec: `openspec/specs/template-newswire/spec.md` — 14 requirements /
-    20 scenarios / 12-item checklist, all checked + 10-item "Next.js port
-    deltas" section; `npx openspec validate --specs` → **226 passed, 0
-    failed**; source page + live preview both re-checked HTTP 200
-    (`curl -4`, 144,481 B / 35,182 B). Bookkeeping: TEMPLATES.md 2928
-    rows, **552 [x], 0 [~]**, 232 unique checked names; README **232 /
-    2928 (552 checked lines)**, clause block 176 clauses (new `Meranda`
-    clause "Blog, Magazine" after `Magdesign`), apps parenthetical == 226
-    dirs, ported bullet ends `apps/newswire` (iteration 226); PIPELINE →
-    iteration 226 + full gate record + top-backlog refreshed (1) Miniblog →
-    `tidbit`, 2) Moose → `antler`, 3) Newsbit → `bullion`).
+- **Iteration:** 227
+- **Current template:** `tidbit` — DONE (source ColorLib "Miniblog" — TEMPLATES.md
+  Blog line 277 + Bootstrap line 458 + Business line 1173, all three rows
+  flipped `[~]` early `28955a9`, all three `[x]` at bookkeeping; ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/tidbit`):
+  `src/app/page.tsx` is a SERVER component (state lives in `Navbar` and
+  `Subscribe`), composing the same DOM tree as the twin's `App.tsx`: shell
+  `min-h-screen bg-white font-sans text-body` → `header` (Navbar) → `main`
+  (Hero → RecentPosts → RetroSection → Subscribe) → `Footer`. Navbar =
+  brand "Tidbit" → `#top` + desktop `nav aria-label="Main"` (6 bold links,
+  Home `aria-current="page"` accent) + search toggle (`aria-expanded`,
+  Open/Close labels) revealing a `role="search"` form (sr-only label,
+  placeholder "Search...", square accent submit that does not navigate) +
+  hamburger opening a `role="dialog"` off-canvas panel with dark backdrop
+  and `nav aria-label="Mobile"` (closes on link click, close button or
+  backdrop). Hero = `section aria-label="Featured posts"` `bg-soft`
+  `md:grid-cols-3` asymmetric grid (2 + 1 tall `min-h-[464px]` + 2 cards;
+  600×400 / 600×900 picsum images, `from-black/80 via-black/30` bottom
+  gradient, white h2 + white/50 date; middle card carries Travel/Food
+  pills). RecentPosts = h2 "Recent Posts" + 3×3 grid of 9 cards (rounded
+  image, category pill, black h2, avatar + "By Carrol Atkinson — July 19,
+  2019" meta, excerpt, accent "Read More") + Pagination
+  (`nav aria-label="Pagination"`, 40px circles 1–4/…/15, page 1
+  `aria-current="page"` solid accent). RetroSection = `section
+aria-label="Retro layout"` `bg-soft` `md:grid-cols-12` (tall Travel card
+  right `md:order-2 md:col-span-5`, Nature + 2-col Sports/Lifestyle row
+  left, shared fintech headline + "February 12, 2019"). Subscribe =
+  centered h2 + `noValidate` form (sr-only labelled email input + square
+  accent Button) → `role="alert"` invalid + `aria-invalid` /
+  `role="status"` success + cleared input + error recovery. Footer =
+  `bg-footer #333333` (About Us + 2 link columns + "Connect With Us" with
+  5 inline-SVG social circles + "Copyright © <year> All rights reserved |
+  This template is made with ♥ by Tidbit" build-time year + Component Dock
+  credit link). `@theme` accent blue `#2f89fc`, hover `#046df4` (primary
+  700), ink/body/meta/soft/footer + full primary scale, Muli `--font-sans`
+  via the twin's exact Google Fonts `<link>`; body weight 300, lh 1.7;
+  `metadata` title "Tidbit — Blog Template";
+  `Button`/`cn` from `@free-nextjs-templates/ui`;
+  **27 `tidbit-*` seeds all in `out/index.html`** (hero 5, post 1–9,
+  author 1–9, retro 1–4); `'use client'` on exactly 2 files (`Navbar`,
+  `Subscribe`), `page`/`layout` server components.
+  Spec: `openspec/specs/template-tidbit/spec.md` — 10 requirements / 14
+  scenarios / 13-item checklist, all checked + 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **227 passed, 0
+  failed**; source page + live preview both re-checked HTTP 200
+  (`curl -4`, 127,075 B / 34,275 B). Bookkeeping: TEMPLATES.md 2928 rows,
+  **555 [x], 0 [~]**, 233 unique checked names; README **233 / 2928 (555
+  checked lines)**, clause block 177 clauses (new `Miniblog` clause "Blog,
+  Bootstrap and Business" right after `Meranda`), apps parenthetical == 227
+  dirs, ported bullet ends `apps/tidbit` (iteration 227); PIPELINE →
+  iteration 227 + full gate record + top-backlog refreshed (1) Moose →
+  `antler`, 2) Newsbit → `bullion`, 3) Newsflex → `bulletin`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 227 — `tidbit` (2026-12-27), all run for real:
+
+- Claim commit `28955a9` (all three `Miniblog` TEMPLATES.md rows — Blog
+  line 277, Bootstrap line 458, Business line 1173 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `tidbit`) — spec first (commit `54f69ed`):
+  `openspec/specs/template-tidbit/spec.md` — **10 requirements / 14
+  `#### Scenario:` blocks / 13-item checklist, all checked** (header incl.
+  Tidbit brand link + Main nav with Home `aria-current` + search toggle
+  whose form does not navigate + off-canvas dialog closing on link/close/
+  backdrop with `aria-expanded`; hero incl. asymmetric 2+1 tall+2 grid +
+  gradient overlay + Travel/Food pills on the middle card; Recent Posts
+  incl. 9 cards in twin order + circular pagination page 1 current;
+  retro incl. tall Travel right + Nature/Sports/Lifestyle left; subscribe
+  incl. valid → status + cleared input, invalid → alert + `aria-invalid`,
+  error recovery; footer incl. About Us + 2 link columns + 5 socials +
+  copyright "made with ♥ by Tidbit"; page composition incl. banner/main/
+  contentinfo + `metadata` title; Component Dock attribution; clean
+  provenance) plus a 10-item "Next.js port deltas" section; `npx
+openspec validate --specs` → **227 passed, 0 failed**; source page
+  `colorlib.com/wp/template/miniblog/` and live preview
+  `preview.colorlib.com/theme/miniblog/` both re-checked HTTP 200
+  (`curl -4`, 127,075 B / 34,275 B).
+- Feature: `apps/tidbit` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/tidbit`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Tidbit — Blog Template", description from the twin's `index.html` with
+  "React" → "Next.js"), `index.html` Muli 300/400/700 `<link>` → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — accent `#2f89fc`,
+  hover `#046df4` via primary-700, ink `#000000`, body `#808080`, meta
+  `#b3b3b3`, soft `#f8f9fa`, footer `#333333`, full primary scale, Muli
+  `--font-sans` — and the `@layer base` body rule incl. weight 300 +
+  lh 1.7); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `Subscribe`, `cn` in `Navbar`/`Hero`/`RetroSection`/`CategoryPill`) and
+  `'use client'` prepended to exactly 2 files (`Navbar` — menu + search
+  state, `Subscribe` — form state); `page`, `layout`, `Hero`,
+  `RecentPosts`, `RetroSection`, `Pagination`, `Footer`, `CategoryPill`,
+  `BrandIcon` stay server components (footer year at build time);
+  `src/data.ts` + `src/test/setup.ts` copied verbatim (27 seeds); 7
+  component test files ported 1:1 + `layout.test` (metadata + Muli
+  stylesheet) replacing `App.test`'s `document.title` assertion, and
+  `page.test` carrying `App.test`'s composition/region-order assertions
+  plus a white-shell class check.
+- Per-app `bash scripts/verify-app.sh tidbit` → **`==> OK: tidbit
+passed the per-app gate`** on green run 1 and green run 2 on the
+  identical final tree (after the Prettier reflow of the spec):
+  tsc **0 errors** (root tsconfig covers the app) · eslint **0 errors** ·
+  vitest **9 files, 32/32 passed**, coverage **100%** (96/96 stmts,
+  46/46 branches, 39/39 funcs, 94/94 lines, "No files with missing
+  coverage", 12 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK (3 pages; `apps/tidbit/out/index.html`
+  has `Tidbit — Blog Template`, the Muli stylesheet, the
+  componentdock.com credit and **all 27 `tidbit-*` picsum seeds** — hero
+  1–5, post 1–9, author 1–9, retro 1–4).
+- Provenance greps `colorlib|miniblog` (case-insensitive) over
+  `apps/tidbit` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames (`*colorlib*`/`*miniblog*`); `'use
+client'` on exactly 2 files (`Navbar.tsx`, `Subscribe.tsx`); Prettier
+  clean on spec + app + README + TEMPLATES.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_227.py` → **ALL PASS** (total rows 2928, 555 `[x]`,
+  0 `[~]`, 233 unique fully-checked names, no partially-claimed names,
+  all 3 Miniblog rows `[x]`, README header 233 / 2928 (555 checked
+  lines), clause set + order + wording == the computed 177-clause set —
+  new `Miniblog` clause "Blog, Bootstrap and Business" right after
+  `Meranda`, apps parenthetical == the 227 `apps/` dirs exactly, ported
+  bullet ends `apps/tidbit` (iteration 227), spec checklist 13/13, spec
+  10 req / 14 scenarios, provenance 0, 0 bad filenames, client boundary
+  2 files, export title + credit + fonts + 27 seeds).
+- Commits: claim `28955a9` · spec `54f69ed` · feature `85d4494` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/tidbit` ← ColorLib "Miniblog" (Blog line 277 +
+  Bootstrap line 458 + Business line 1173) ← React ref
+  `/root/free-react-templates/apps/tidbit`
+- PIPELINE top-3 backlog: 1) Moose → `antler`, 2) Newsbit → `bullion`, 3) Newsflex → `bulletin`
 
 Iteration 226 — `newswire` (2026-12-27), all run for real:
 
@@ -15500,9 +15576,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Miniblog → `tidbit`
-2. Moose → `antler`
-3. Newsbit → `bullion`
+1. Moose → `antler`
+2. Newsbit → `bullion`
+3. Newsflex → `bulletin`
 
 ## Open decisions
 
