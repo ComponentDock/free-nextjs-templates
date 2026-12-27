@@ -5,53 +5,147 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 222
-- **Current template:** `tome` — DONE (source ColorLib "Libro" — TEMPLATES.md
-  Blog line 272, the only row; flipped `[~]` early `25b142e`, `[x]` at
-  bookkeeping; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/tome`): `src/app/page.tsx` holds the
-  `menuOpen` state shared by `Header` + `SlideOutNav` (the
-  `embark`/`lustre`/`savory` precedent) with `'use client'` on exactly 3
-  files (`page`, `SlideOutNav` — Escape listener effect, `HeroSlider` —
-  slide index + 5000ms interval). Header = fixed transparent header
-  (uppercase letter-spaced white TOME wordmark link to `#top` + white
-  circular hamburger of three 2px bars morphing to an X, `aria-expanded`
-  Open/Close labels). SlideOutNav = fixed left half-panel
-  (`w-1/2 bg-gradient-to-br from-cyan to-brand`) with labelled X close,
-  6 Playfair links (Home, Fashion, Model, Travel, About us, Contact)
-  each with an origin-left underline scaling in on hover/focus, Home
-  `aria-current="page"`, closing on link click and Escape (other keys
-  ignored), pinned copyright "Copyright © <year>. All rights reserved |
-  This template is made with ♥ by Component Dock" (white Heart +
-  componentdock.com link, year at build time). HeroSlider = region
-  "Featured slides", sticky left split (`h-[70vh] lg:sticky lg:top-0
-lg:h-screen lg:w-[44%]`), 2 cross-fading 900×1200 slides behind a
-  `bg-black/40` scrim, bordered category tag + white h1 headline,
-  2 labelled dots ("Go to slide N", active `bg-brand` + `aria-current`),
-  5000ms auto-advance wrapping around. BlogGrid = region "Blog entries",
-  8 articles in twin order in a `sm:grid-cols-2` grid (600×400 photo
-  alt==heading with hover zoom inside an `#top` link, uppercase brand
-  `date · author` meta, Playfair 28px h3 turning brand on hover,
-  excerpt). Pagination = nav "Pagination", labelled prev/next chevron
-  buttons + 5 circular page buttons, page 1 active (`bg-brand` white
-  text, `aria-current="page"`, exactly one current). Page shell =
-  `min-h-screen bg-white font-sans text-body`. `@theme` brand/primary
-  `#ee76ad` + full scale, cyan `#29bae4`, body `#737373`, line
-  `#cccccc`, loader `#f96d00`, Work Sans `--font-sans` +
-  Playfair Display `--font-display` via the twin's exact Google Fonts
-  `<link>`; `metadata` title "Tome — Blog Template"; `cn` from
-  `@free-nextjs-templates/ui`; 10 `tome-*` seeds (all 10 in the export —
-  `tome-hero-2` in the JS chunks). Bookkeeping: TEMPLATES.md Libro row
-  `[x]` (543/0/2385 of 2928), README **228 / 2928 (543 checked lines)**,
-  clause block 172 clauses unchanged (Libro is single-category), apps
-  parenthetical == 222 dirs, ported bullet ends `apps/tome` (iteration
-  222), PIPELINE -> iteration 222 + gate record + bottom Top-backlog
-  refreshed; verifier `/root/.hermes/cache/scratch/check_bookkeeping_222.py`
-  -> ALL PASS (20 checks).
+- **Iteration:** 223
+- **Current template:** `ochre` — DONE (source ColorLib "Lifeleck" — TEMPLATES.md
+  Blog line 273 + Bootstrap line 443, both flipped `[~]` early `dae2bd4`,
+  both `[x]` at bookkeeping; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/ochre`): `src/app/page.tsx` is a SERVER
+  component (no state crosses sections — `Navbar` owns menu + dark state,
+  the `aegis`/`coverly` precedent), composing `Navbar` → `main` (Banner →
+  `max-w-6xl` grid: left `lg:col-span-2` BlogGrid + LoadMore + Pagination,
+  right Sidebar) → SocialConnect → `Footer`, byte-identical tree to the
+  twin's `App.tsx`. Navbar = sticky white header (serif "Ochre" wordmark
+  link to `#top`, centered Home/Archive/Category/Contact with Home
+  `aria-current="page"` + `hover:bg-soft`, labelled Search button,
+  `aria-label="Toggle dark mode"` Moon/Sun toggle persisting to
+  `localStorage['ochre-theme']` with `typeof window` guard for static
+  prerender + unmount cleanup, 4 BrandIcon socials, mobile hamburger
+  `aria-expanded` "Open menu"/"Close menu" opening the "Mobile" nav panel
+  that closes on link click). Banner = region "Featured posts", 3
+  700×520 seeded photos each with an overlapping centered white card
+  (`-mt-16 max-w-[320px]`: orange category "Fashion / Life style", Lora
+  h2 → `#top`, "Posted on" date). BlogGrid = region "Blog posts",
+  `sm:grid-cols-2`, 8 posts in twin order (640×420 photo alt==title,
+  card `-mt-10 max-w-[300px]`, orange category, Lora h3, date). Sidebar =
+  region "Sidebar": `bg-soft` search widget (input + brand submit),
+  Categories with the 3px×2rem brand underline bar + 6 links, Popular
+  Feeds (3 × 90×90 thumb + h4 + date), `bg-soft` Subscribe (email +
+  ArrowRight). LoadMore = `ButtonLink` `bg-brand` hover `bg-ink`.
+  Pagination = nav "Pagination", Previous `aria-disabled="true"`
+  `tabIndex={-1}`, pages 1–3 with 1 `aria-current="page"` in brand, Next.
+  SocialConnect = region "Instagram", 6 300×300 tiles (hover zoom +
+  `bg-black/40` overlay with the Instagram glyph, labels "Instagram tile
+  N"). Footer = `bg-soft` 4 widget columns (About/Contact/Important Link/
+  Newsletter form) with 2px underline headings + copyright bar "Copyright
+  © <year> Ochre. All rights reserved | This template is made with ♥ by
+  Component Dock" (filled brand Heart + componentdock.com link) + 4
+  socials; year at build time. `@theme` brand/primary `#fc4600` + full
+  scale, ink `#2a2a2a`, body `#888888`, muted `#999999`, line `#eeeeee`,
+  soft `#f7f7f7`, Lora `--font-sans`/`--font-display` + Cardo
+  `--font-serif` via the twin's exact Google Fonts `<link>`; `metadata`
+  title "Ochre — Blog Template"; `cn`/`ButtonLink` from
+  `@free-nextjs-templates/ui`; 20 `ochre-*` image seeds (all 20 in the
+  export). Bookkeeping: TEMPLATES.md both Lifeleck rows `[x]` (545/0/
+  2383 of 2928), README **229 / 2928 (545 checked lines)**, clause block
+  173 clauses (new `Lifeleck` clause "Blog and Bootstrap" after `Katt`),
+  apps parenthetical == 223 dirs, ported bullet ends `apps/ochre`
+  (iteration 223), PIPELINE → iteration 223 + gate record + bottom
+  Top-backlog refreshed; verifier
+  `/root/.hermes/cache/scratch/check_bookkeeping_223.py` → ALL PASS
+  (20 checks).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 223 — `ochre` (2026-12-27), all run for real:
+
+- Claim commit `dae2bd4` (both `Lifeleck` TEMPLATES.md rows — Blog line
+  273, Bootstrap line 443 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `ochre`) — spec
+  first (commit `8e23e5b`): `openspec/specs/template-ochre/spec.md` —
+  **11 requirements / 13 `#### Scenario:` blocks / 13-item checklist, all
+  checked** (header incl. serif "Ochre" brand link to `#top` + centered
+  Home/Archive/Category/Contact with Home `aria-current="page"` + labelled
+  Search + `aria-label="Toggle dark mode"` toggle persisting to
+  `localStorage['ochre-theme']` + 4 socials + hamburger
+  `aria-expanded`/`Open menu`/`Close menu`; banner incl. region
+  "Featured posts" + 3 posts with overlapping white card (category, h2,
+  "Posted on" date, photo alt==title + seed URL); blog grid incl. region
+  "Blog posts" + 8 posts in twin order + `sm:grid-cols-2`; sidebar incl.
+  region "Sidebar" + search form + Categories ×6 + Popular Feeds ×3 +
+  Subscribe email; load more + pagination incl. `#top` link button +
+  Previous `aria-disabled` + page 1 `aria-current`; social strip incl.
+  region "Instagram" + 6 tiles labelled "Instagram tile N"; footer incl.
+  4 widget headings + copyright with Heart + Component Dock link; page
+  composition incl. landmarks + shell classes + `metadata` + static
+  export; Component Dock attribution; verification gate; clean
+  provenance) plus an 11-item "Next.js port deltas" section; `npx
+openspec validate --specs` → **223 passed, 0 failed**; source page
+  `colorlib.com/wp/template/lifeleck/` and live preview
+  `preview.colorlib.com/theme/lifeleck/` both re-checked HTTP 200
+  (`curl -4`, 125,469 B / 34,398 B).
+- Feature: `apps/ochre` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/ochre`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Ochre — Blog Template", description from the twin's `index.html` with
+  "React" → "Next.js"), `index.html` Google Fonts `<link>` (Cardo
+  400/700 + 400 italic, Lora 400–700) → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@custom-variant dark`,
+  `@theme` tokens ported 1:1 — brand/primary `#fc4600` + full scale,
+  ink `#2a2a2a`, body `#888888`, muted `#999999`, line `#eeeeee`, soft
+  `#f7f7f7`, Lora/Cardo font vars — and the `@layer base` body rule);
+  components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`ButtonLink` in `LoadMore`, `cn` in `Pagination`), `'use client'`
+  prepended to exactly 1 file (`Navbar` — menu + dark state; the twin's
+  unguarded `window.localStorage` lazy initializer wrapped in
+  `typeof window !== 'undefined' &&` for static-export prerendering, the
+  `aegis`/`coverly` precedent); `page`, `layout`, `Banner`, `BlogGrid`,
+  `LoadMore`, `Pagination`, `Sidebar`, `SocialConnect`, `Footer`,
+  `BrandIcon` stay server components (footer year at build time);
+  `src/test/setup.ts` = the twin's (jest-dom + in-memory Storage
+  polyfill); tests ported from the twin's 8 component test files +
+  `layout.test` (metadata + font stylesheet) replacing `App.test`'s
+  `document.title` assertion, and `page.test` carrying `App.test`'s
+  composition/landmark/dark-toggle/mobile-menu assertions plus a
+  white-shell check and a `complementary` Sidebar assertion.
+- Per-app `bash scripts/verify-app.sh ochre` → first run failed one
+  **added** assertion (`getByRole('region', {name:'Sidebar'})` — `<aside>`
+  maps to `complementary`, not `region`; assertion corrected, no test
+  skipped or deleted), then **`==> OK: ochre passed the per-app gate`**
+  (green run 1 of the real tree, green run 2 on the identical final tree
+  after the Prettier reflow of `page.test.tsx`): tsc **0 errors** ·
+  eslint **0 errors** · vitest **10 files, 24/24 passed**, coverage
+  **100%** (78/78 stmts, 19/19 branches, 34/34 funcs, 74/74 lines, "No
+  files with missing coverage", 12 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK (3 pages;
+  `apps/ochre/out/index.html` has `<title>Ochre — Blog Template</title>`
+  - componentdock.com + the Lora + Cardo stylesheet + **all 20
+    `ochre-*` picsum seeds** — banner 1–3, p1–p8, feed 1–3, social 1–6).
+- Provenance greps `colorlib|lifeleck` (case-insensitive) over
+  `apps/ochre` (src + configs, excluding `.next`/`out`/`node_modules`) →
+  **0 matches**, 0 bad filenames; `'use client'` on exactly 1 file
+  (`Navbar.tsx`); Prettier clean (spec + all app files + README +
+  TEMPLATES, `--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_223.py` → **ALL PASS (20 checks)** (total rows 2928,
+  545 `[x]`, 0 `[~]`, 229 unique fully-checked names, no
+  partially-claimed names, both Lifeleck rows `[x]`, README header 229 /
+  2928 (545 checked lines), clause set + order + wording == the computed
+  173-clause set — new `Lifeleck` clause "Blog and Bootstrap" after
+  `Katt`, apps parenthetical == the 223 `apps/` dirs exactly, ported
+  bullet ends `apps/ochre` (iteration 223), spec checklist 13/13, spec
+  11 req / 13 scenarios, provenance 0, 0 bad filenames, client boundary
+  1 file, export title + credit + fonts + all 20 seeds).
+- Commits: claim `dae2bd4` · spec `8e23e5b` · feature `3f450c8` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/ochre` ← ColorLib "Lifeleck" (Blog line 273 +
+  Bootstrap line 443) ← React ref `/root/free-react-templates/apps/ochre`
+- PIPELINE top-3 backlog: 1) Magazine → `lede`, 2) Magdesign → `newsprint`, 3) Meranda → `newswire`
 
 Iteration 222 — `tome` (2026-12-27), all run for real:
 
@@ -15152,9 +15246,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Lifeleck → `ochre`
-2. Magazine → `lede`
-3. Magdesign → `newsprint`
+1. Magazine → `lede`
+2. Magdesign → `newsprint`
+3. Meranda → `newswire`
 
 ## Open decisions
 

@@ -322,29 +322,29 @@ instead.
 
 ## Verification checklist
 
-- [ ] `apps/ochre` exists with package name `@free-nextjs-templates/ochre`
-- [ ] Fonts Lora (400–700) + Cardo (400/700 + 400 italic) via Google
+- [x] `apps/ochre` exists with package name `@free-nextjs-templates/ochre`
+- [x] Fonts Lora (400–700) + Cardo (400/700 + 400 italic) via Google
       Fonts `<link>` in the root layout
-- [ ] Brand orange `#fc4600`, dark `#2a2a2a`, body `#888888`, line
+- [x] Brand orange `#fc4600`, dark `#2a2a2a`, body `#888888`, line
       `#eeeeee`, soft `#f7f7f7` defined in `@theme`
-- [ ] Section order matches the reference 1:1 (header → banner (3) →
+- [x] Section order matches the reference 1:1 (header → banner (3) →
       blog grid (8, 2-col) + sidebar (search/categories/feeds/subscribe)
       → load more + pagination → social strip (6 tiles) → footer (4
       widgets))
-- [ ] Overlapping white card pattern on banner and post cards
-- [ ] Dark mode toggle persists to `localStorage['ochre-theme']` with
+- [x] Overlapping white card pattern on banner and post cards
+- [x] Dark mode toggle persists to `localStorage['ochre-theme']` with
       `typeof window` guard for static-export prerendering
-- [ ] Per-app gate passes: `scripts/verify-app.sh ochre` (typecheck +
+- [x] Per-app gate passes: `scripts/verify-app.sh ochre` (typecheck +
       lint + 100% coverage tests + build)
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] TEMPLATES.md: mark BOTH Lifeleck copies (lines 273 and 443) `[x]`
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] TEMPLATES.md: mark BOTH Lifeleck copies (lines 273 and 443) `[x]`
       and README status regenerated (229 / 2928, 545 checked lines)
-- [ ] Commit text states: source template (ColorLib Lifeleck), preview
+- [x] Commit text states: source template (ColorLib Lifeleck), preview
       URL, design tokens, what differs (rename, picsum placeholders)
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the
       commit text
-- [ ] `'use client'` on exactly one file (`Navbar`); page and layout stay
+- [x] `'use client'` on exactly one file (`Navbar`); page and layout stay
       server components
