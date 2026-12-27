@@ -24,45 +24,45 @@ run; update this file at the end of every run.
   link click). Navbar = `nav aria-label="Main"` desktop-only
   (`hidden lg:block font-mono`) with 8 uppercase links, Home
   `aria-current="page"` accent underline. HeroCarousel = `section
-  aria-label="Featured stories"` `lg:grid-cols-2` soft panel (900×600
+aria-label="Featured stories"` `lg:grid-cols-2` soft panel (900×600
   photo, "Editor's Pick" accent caption, h2, excerpt, PostMeta) + 3 dash
   dots (`aria-label="Go to slide N"`, active `bg-accent`) + Previous/Next
   slide buttons wrapping modulo 3. EditorsPick = SectionTitle + big
   600×400 card and 3 text rows. TrendingList / PopularPosts = SectionTitle
-  + numbered 01–04 entries (`#cccccc` numerals) + accent "See All
-  Trends"/"See All Popular" arrow links. FeaturedPost = full-width
-  `bg-soft` half panel (900×600 photo + h2 + PostMeta). CategoryColumns =
-  `aria-label="Category news"` `lg:grid-cols-2` Politics + Business, 3 rows
-  each (120×90 thumbs). RecentNews = 4 rows, first carries the accent
-  "Editor's Pick" caption. Pagination = `nav aria-label="Pagination"`
-  links 1–4, page 1 `aria-current="page"`. Subscribe = `bg-soft` band
-  `aria-label="Newsletter Subscribe"` with sr-only labelled pill email
-  input + round dark Send button → `role="alert"` invalid / `role="status"`
-  success "Thanks for subscribing — watch your inbox." + cleared input.
-  Footer = centered "Copyright © <year> All rights reserved | This
-  template is made with ♥ by Component Dock" (build-time year).
-  PostMeta = "Author in Category · Jun 14 • 3 min read" + decorative star.
-  `@theme` accent lime `#8bc34a`, ink `#000`, body `#808080`, soft
-  `#f8f9fa`, line `#dee2e6`, primary scale, Cabin `--font-sans` +
-  B612 Mono `--font-mono` via the twin's exact Google Fonts `<link>`;
-  body 15px/400; `metadata` title "Newswire — News Template";
-  `Button`/`cn` from `@free-nextjs-templates/ui`;
-  **26 `newswire-*` seeds** (11 image-bearing: 9 full picsum URLs in
-  `out/index.html`; the hero-2/hero-3 URLs build client-side, their seed
-  literals ride `out/_next/static/chunks/*.js`); `'use client'` on
-  exactly 3 files (`TopBar`, `HeroCarousel`, `Subscribe`),
-  `page`/`layout` server components.
-  Spec: `openspec/specs/template-newswire/spec.md` — 14 requirements /
-  20 scenarios / 12-item checklist, all checked + 10-item "Next.js port
-  deltas" section; `npx openspec validate --specs` → **226 passed, 0
-  failed**; source page + live preview both re-checked HTTP 200
-  (`curl -4`, 144,481 B / 35,182 B). Bookkeeping: TEMPLATES.md 2928
-  rows, **552 [x], 0 [~]**, 232 unique checked names; README **232 /
-  2928 (552 checked lines)**, clause block 176 clauses (new `Meranda`
-  clause "Blog, Magazine" after `Magdesign`), apps parenthetical == 226
-  dirs, ported bullet ends `apps/newswire` (iteration 226); PIPELINE →
-  iteration 226 + full gate record + top-backlog refreshed (1) Miniblog →
-  `tidbit`, 2) Moose → `antler`, 3) Newsbit → `bullion`).
+  - numbered 01–04 entries (`#cccccc` numerals) + accent "See All
+    Trends"/"See All Popular" arrow links. FeaturedPost = full-width
+    `bg-soft` half panel (900×600 photo + h2 + PostMeta). CategoryColumns =
+    `aria-label="Category news"` `lg:grid-cols-2` Politics + Business, 3 rows
+    each (120×90 thumbs). RecentNews = 4 rows, first carries the accent
+    "Editor's Pick" caption. Pagination = `nav aria-label="Pagination"`
+    links 1–4, page 1 `aria-current="page"`. Subscribe = `bg-soft` band
+    `aria-label="Newsletter Subscribe"` with sr-only labelled pill email
+    input + round dark Send button → `role="alert"` invalid / `role="status"`
+    success "Thanks for subscribing — watch your inbox." + cleared input.
+    Footer = centered "Copyright © <year> All rights reserved | This
+    template is made with ♥ by Component Dock" (build-time year).
+    PostMeta = "Author in Category · Jun 14 • 3 min read" + decorative star.
+    `@theme` accent lime `#8bc34a`, ink `#000`, body `#808080`, soft
+    `#f8f9fa`, line `#dee2e6`, primary scale, Cabin `--font-sans` +
+    B612 Mono `--font-mono` via the twin's exact Google Fonts `<link>`;
+    body 15px/400; `metadata` title "Newswire — News Template";
+    `Button`/`cn` from `@free-nextjs-templates/ui`;
+    **26 `newswire-*` seeds** (11 image-bearing: 9 full picsum URLs in
+    `out/index.html`; the hero-2/hero-3 URLs build client-side, their seed
+    literals ride `out/_next/static/chunks/*.js`); `'use client'` on
+    exactly 3 files (`TopBar`, `HeroCarousel`, `Subscribe`),
+    `page`/`layout` server components.
+    Spec: `openspec/specs/template-newswire/spec.md` — 14 requirements /
+    20 scenarios / 12-item checklist, all checked + 10-item "Next.js port
+    deltas" section; `npx openspec validate --specs` → **226 passed, 0
+    failed**; source page + live preview both re-checked HTTP 200
+    (`curl -4`, 144,481 B / 35,182 B). Bookkeeping: TEMPLATES.md 2928
+    rows, **552 [x], 0 [~]**, 232 unique checked names; README **232 /
+    2928 (552 checked lines)**, clause block 176 clauses (new `Meranda`
+    clause "Blog, Magazine" after `Magdesign`), apps parenthetical == 226
+    dirs, ported bullet ends `apps/newswire` (iteration 226); PIPELINE →
+    iteration 226 + full gate record + top-backlog refreshed (1) Miniblog →
+    `tidbit`, 2) Moose → `antler`, 3) Newsbit → `bullion`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
@@ -106,18 +106,18 @@ Iteration 226 — `newswire` (2026-12-27), all run for real:
   `font-size: 15px`); components identical to the twin except
   `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`,
   `cn`) and `'use client'` prepended to exactly 3 files (`TopBar` — menu
-  + query state, `HeroCarousel` — slide index, `Subscribe` — form state);
-  `page`, `layout`, `Navbar`, `EditorsPick`, `TrendingList`,
-  `FeaturedPost`, `CategoryColumns`, `RecentNews`, `PopularPosts`,
-  `Pagination`, `Footer`, `PostMeta`, `SectionTitle`, `BrandIcon` stay
-  server components (footer year at build time); `src/data.ts` copied
-  verbatim (26 seeds); `src/test/setup.ts` = the twin's (jest-dom +
-  in-memory Storage polyfill); 11 component test files ported 1:1 +
-  `layout.test` (metadata + Cabin/B612 stylesheet) replacing `App.test`'s
-  `document.title` assertion, and `page.test` carrying `App.test`'s
-  composition/landmark assertions plus a white-shell class check.
+  - query state, `HeroCarousel` — slide index, `Subscribe` — form state);
+    `page`, `layout`, `Navbar`, `EditorsPick`, `TrendingList`,
+    `FeaturedPost`, `CategoryColumns`, `RecentNews`, `PopularPosts`,
+    `Pagination`, `Footer`, `PostMeta`, `SectionTitle`, `BrandIcon` stay
+    server components (footer year at build time); `src/data.ts` copied
+    verbatim (26 seeds); `src/test/setup.ts` = the twin's (jest-dom +
+    in-memory Storage polyfill); 11 component test files ported 1:1 +
+    `layout.test` (metadata + Cabin/B612 stylesheet) replacing `App.test`'s
+    `document.title` assertion, and `page.test` carrying `App.test`'s
+    composition/landmark assertions plus a white-shell class check.
 - Per-app `bash scripts/verify-app.sh newswire` → **`==> OK: newswire
-  passed the per-app gate`** on green run 1 and green run 2 on the
+passed the per-app gate`** on green run 1 and green run 2 on the
   identical final tree:
   tsc **0 errors** (root tsconfig covers the app) · eslint **0 errors** ·
   vitest **15 files, 29/29 passed**, coverage **100%** (89/89 stmts,
@@ -135,7 +135,7 @@ Iteration 226 — `newswire` (2026-12-27), all run for real:
 client'` on exactly 3 files (`TopBar.tsx`, `HeroCarousel.tsx`,
   `Subscribe.tsx`); Prettier clean on spec + app + README + TEMPLATES.
 - Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
-  check_bookkeeping_226.py` → **ALL PASS** (total rows 2928, 552 `[x]`,
+check_bookkeeping_226.py` → **ALL PASS** (total rows 2928, 552 `[x]`,
   0 `[~]`, 232 unique fully-checked names, no partially-claimed names,
   both Meranda rows `[x]`, README header 232 / 2928 (552 checked lines),
   clause set + order + wording == the computed 176-clause set — new
