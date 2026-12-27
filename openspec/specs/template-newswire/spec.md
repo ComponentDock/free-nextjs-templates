@@ -370,25 +370,25 @@ base` body rule.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/newswire`,
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the app
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/newswire`,
       static export produces `out/index.html`)
-- [ ] Section order matches the React twin 1:1 (TopBar → Navbar →
+- [x] Section order matches the React twin 1:1 (TopBar → Navbar →
       HeroCarousel → EditorsPick → TrendingList → FeaturedPost →
       CategoryColumns → RecentNews → PopularPosts → Pagination → Subscribe
       → Footer)
-- [ ] Design tokens from the twin used in `@theme` (accent lime #8bc34a,
+- [x] Design tokens from the twin used in `@theme` (accent lime #8bc34a,
       ink #000, body #808080, soft #f8f9fa, Cabin + B612 Mono, 15px body)
-- [ ] Hero carousel dots + prev/next wrap modulo 3; numbered lists 01–04;
+- [x] Hero carousel dots + prev/next wrap modulo 3; numbered lists 01–04;
       pagination page 1 current
-- [ ] Placeholder images are seeded picsum (no copied assets); icons from
+- [x] Placeholder images are seeded picsum (no copied assets); icons from
       lucide-react / inline SVG for brands
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] BOTH TEMPLATES.md Meranda lines (276, 2289) marked `[x]` after
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] BOTH TEMPLATES.md Meranda lines (276, 2289) marked `[x]` after
       bookkeeping
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text

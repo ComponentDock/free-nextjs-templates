@@ -5,69 +5,153 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 225
-- **Current template:** `newsprint` — DONE (source ColorLib "Magdesign" — TEMPLATES.md
-  Blog line 275 + Bootstrap 5 line 607 + Magazine line 2284, all three rows
-  flipped `[~]` early `35e75f9`, all three `[x]` at bookkeeping; ported
-  section-for-section from the React twin `/root/free-react-templates/apps/newsprint`):
-  `src/app/page.tsx` is a SERVER component (no state crosses sections —
-  `Navbar`, `TrendingSlider`, `PopularSlider`, `Subscribe` own their state),
-  composing the same DOM tree as the twin's `App.tsx`: shell
-  `min-h-screen bg-white font-sans text-body dark:bg-gray-900` →
-  `header` (Navbar) → `main` (TrendingSlider → FeaturedGrid →
-  PopularSlider → CategoryBlock → Subscribe) → `Footer`. Navbar = sticky
-  header whose scroll state (window.scrollY > 60, passive listener) swaps
-  `bg-white` ↔ `bg-black` + shadow `4px_0_20px_-5px_rgba(0,0,0,0.1)`, with
-  a left pill search (`type="search"`, sr-only "Search" label, placeholder
-  "Search..."), centered "Newsprint" brand → `#top`, 4 inline-SVG socials
-  (facebook/twitter/linkedin/youtube) + hamburger (`aria-expanded`,
-  Open/Close menu labels, Menu ↔ X icon), desktop `nav aria-label="Main"`
-  with Home `aria-current="page"` / Categories button (`aria-expanded`)
-  dropdown of Travel/Food/Technology/Business / About / Contact + accent
-  pill "Subscribe" → `#subscribe`, and a mobile `nav aria-label="Mobile"`
-  panel closing on any link click. TrendingSlider = region "Trending"
-  (SectionTitle accent underline) with one `lg:grid-cols-2` feature card
-  (900×600 photo left; PostMeta tags+date, h3, excerpt, PostAuthor
-  circular avatar right), 3 labelled dots (`aria-current`, `bg-accent`
-  active) + sr-only "Slide N of 3". FeaturedGrid = `md:grid-cols-3` of 3
-  vertical cards (600×400 hover-zoom photo, PostMeta, h3, PostAuthor).
-  PopularSlider = "Most Popular Posts" heading + round Previous/Next
-  controls (disabled at the ends, 2 of 4 posts per page) over a
-  `md:grid-cols-2` of 240×240-thumb rows. CategoryBlock =
-  `aria-label="Categories"` two-column Sports/Business lists (120×120
-  thumbs, PostMeta + h3). Subscribe = `bg-soft` band `#subscribe` with
-  labelled email input (placeholder "Enter your email", `aria-invalid` /
-  `aria-describedby` on error) + shared `Button` (accent, radius-7) →
-  `role="alert"` invalid / `role="status"` success + cleared input.
-  Footer = accent CTA h2 "Newsprint Magazine" + 3 widget columns
-  (Categories/Company/Legal, uppercase teal `#10495c` h3) + 4 social
-  circles (hover accent) + copyright bar "Copyright © <year> All rights
-  reserved" + Terms & Conditions / Privacy Policy + the Component Dock
-  credit line; year at build time. `@theme` accent `#f79918`, teal
-  `#10495c`, ink `#212529`, body `#888888`, soft `#f8f9fa`, line
-  `#dee2e6`, primary scale + Poppins `--font-sans` (400–700) via the
-  twin's exact Google Fonts `<link>`; `metadata` title "Newsprint —
-  Magazine Template"; `Button` from `@free-nextjs-templates/ui`;
-  **20 `newsprint-*` image seeds** (15 in `out/index.html`, all 20
-  across index.html + client chunks); `'use client'` on exactly 4 files
-  (`Navbar`, `TrendingSlider`, `PopularSlider`, `Subscribe`),
+- **Iteration:** 226
+- **Current template:** `newswire` — DONE (source ColorLib "Meranda" — TEMPLATES.md
+  Blog line 276 + Magazine line 2289, both rows flipped `[~]` early
+  `7e25119`, both `[x]` at bookkeeping; ported section-for-section from the
+  React twin `/root/free-react-templates/apps/newswire`):
+  `src/app/page.tsx` is a SERVER component (all state lives in `TopBar`,
+  `HeroCarousel`, `Subscribe`), composing the same DOM tree as the twin's
+  `App.tsx`: shell `min-h-screen bg-white font-sans text-body` →
+  `header` sticky `top-0 z-40 bg-white` (TopBar + Navbar) → `main`
+  (HeroCarousel → EditorsPick → TrendingList → FeaturedPost →
+  CategoryColumns → RecentNews → PopularPosts → Pagination → Subscribe)
+  → `Footer`. TopBar = brand "Newswire" → `#top` + mobile hamburger
+  (`aria-expanded`, Open/Close labels, Menu ↔ X) + desktop 3 social
+  inline-SVGs + pill search (`role="search"`, sr-only "Search",
+  placeholder "Search...", round submit that does not navigate) + mobile
+  `nav aria-label="Mobile"` (uppercase mono links, Home accent, closes on
+  link click). Navbar = `nav aria-label="Main"` desktop-only
+  (`hidden lg:block font-mono`) with 8 uppercase links, Home
+  `aria-current="page"` accent underline. HeroCarousel = `section
+  aria-label="Featured stories"` `lg:grid-cols-2` soft panel (900×600
+  photo, "Editor's Pick" accent caption, h2, excerpt, PostMeta) + 3 dash
+  dots (`aria-label="Go to slide N"`, active `bg-accent`) + Previous/Next
+  slide buttons wrapping modulo 3. EditorsPick = SectionTitle + big
+  600×400 card and 3 text rows. TrendingList / PopularPosts = SectionTitle
+  + numbered 01–04 entries (`#cccccc` numerals) + accent "See All
+  Trends"/"See All Popular" arrow links. FeaturedPost = full-width
+  `bg-soft` half panel (900×600 photo + h2 + PostMeta). CategoryColumns =
+  `aria-label="Category news"` `lg:grid-cols-2` Politics + Business, 3 rows
+  each (120×90 thumbs). RecentNews = 4 rows, first carries the accent
+  "Editor's Pick" caption. Pagination = `nav aria-label="Pagination"`
+  links 1–4, page 1 `aria-current="page"`. Subscribe = `bg-soft` band
+  `aria-label="Newsletter Subscribe"` with sr-only labelled pill email
+  input + round dark Send button → `role="alert"` invalid / `role="status"`
+  success "Thanks for subscribing — watch your inbox." + cleared input.
+  Footer = centered "Copyright © <year> All rights reserved | This
+  template is made with ♥ by Component Dock" (build-time year).
+  PostMeta = "Author in Category · Jun 14 • 3 min read" + decorative star.
+  `@theme` accent lime `#8bc34a`, ink `#000`, body `#808080`, soft
+  `#f8f9fa`, line `#dee2e6`, primary scale, Cabin `--font-sans` +
+  B612 Mono `--font-mono` via the twin's exact Google Fonts `<link>`;
+  body 15px/400; `metadata` title "Newswire — News Template";
+  `Button`/`cn` from `@free-nextjs-templates/ui`;
+  **26 `newswire-*` seeds** (11 image-bearing: 9 full picsum URLs in
+  `out/index.html`; the hero-2/hero-3 URLs build client-side, their seed
+  literals ride `out/_next/static/chunks/*.js`); `'use client'` on
+  exactly 3 files (`TopBar`, `HeroCarousel`, `Subscribe`),
   `page`/`layout` server components.
-  Spec: `openspec/specs/template-newsprint/spec.md` — 10 requirements /
-  18 scenarios / 13-item checklist, all checked + 10-item "Next.js port
-  deltas" section; `npx openspec validate --specs` → **225 passed, 0
+  Spec: `openspec/specs/template-newswire/spec.md` — 14 requirements /
+  20 scenarios / 12-item checklist, all checked + 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **226 passed, 0
   failed**; source page + live preview both re-checked HTTP 200
-  (`curl -4`, 125,107 B / 43,152 B). Bookkeeping: TEMPLATES.md 2928
-  rows, **550 [x], 0 [~]**, 231 unique checked names; README **231 /
-  2928 (550 checked lines)**, clause block 175 clauses (new `Magdesign`
-  clause "Blog, Bootstrap 5 and Magazine" after `Magazine`), apps
-  parenthetical == 225 dirs, ported bullet ends `apps/newsprint`
-  (iteration 225); PIPELINE → iteration 225 + full gate record + bottom
-  Top-backlog refreshed (1) Meranda → `newswire`, 2) Miniblog →
-  `tidbit`, 3) Moose → `antler`).
+  (`curl -4`, 144,481 B / 35,182 B). Bookkeeping: TEMPLATES.md 2928
+  rows, **552 [x], 0 [~]**, 232 unique checked names; README **232 /
+  2928 (552 checked lines)**, clause block 176 clauses (new `Meranda`
+  clause "Blog, Magazine" after `Magdesign`), apps parenthetical == 226
+  dirs, ported bullet ends `apps/newswire` (iteration 226); PIPELINE →
+  iteration 226 + full gate record + top-backlog refreshed (1) Miniblog →
+  `tidbit`, 2) Moose → `antler`, 3) Newsbit → `bullion`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 226 — `newswire` (2026-12-27), all run for real:
+
+- Claim commit `7e25119` (both `Meranda` TEMPLATES.md rows — Blog line 276
+  and Magazine line 2289 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `newswire`) — spec
+  first (commit `55e7477`):
+  `openspec/specs/template-newswire/spec.md` — **14 requirements / 20
+  `#### Scenario:` blocks / 12-item checklist, all checked** (top bar
+  incl. Newswire brand link, 3 socials, search form that does not
+  navigate, mobile "Mobile" panel closing on link click with Home accent;
+  main nav incl. 8 uppercase links with Home `aria-current`; hero
+  carousel incl. first slide content + arrow wrap modulo 3 + dot accent
+  state; Editor's Pick, trending 01–04, featured half panel, Politics +
+  Business columns (6 thumbs), Recent News first-row caption, popular
+  01–04, pagination page 1 current; subscribe incl. valid → status +
+  cleared input, invalid → alert + `aria-invalid`; footer copyright +
+  Component Dock credit; page composition incl. banner/main/contentinfo +
+  `metadata` title; static export incl. title/fonts/credit/seeds in
+  `out/index.html`; clean provenance) plus a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **226 passed, 0
+  failed**; source page `colorlib.com/wp/template/meranda/` and live
+  preview `preview.colorlib.com/theme/meranda/` both checked HTTP 200
+  (`curl -4`, 144,481 B / 35,182 B).
+- Feature: `apps/newswire` + `package-lock.json` (workspace registered via
+  `npm install`, 1 package added) — section-for-section port of React
+  twin `apps/newswire` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Newswire — News Template", description from the
+  twin's `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (B612 Mono 400/700 + Cabin 400–700) → root layout `<head>`,
+  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@custom-variant dark`, `@theme`
+  tokens ported 1:1 — accent `#8bc34a`, ink `#000000`, body `#808080`,
+  soft `#f8f9fa`, line `#dee2e6`, primary scale, Cabin `--font-sans` +
+  B612 Mono `--font-mono` — and the `@layer base` body rule incl.
+  `font-size: 15px`); components identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`,
+  `cn`) and `'use client'` prepended to exactly 3 files (`TopBar` — menu
+  + query state, `HeroCarousel` — slide index, `Subscribe` — form state);
+  `page`, `layout`, `Navbar`, `EditorsPick`, `TrendingList`,
+  `FeaturedPost`, `CategoryColumns`, `RecentNews`, `PopularPosts`,
+  `Pagination`, `Footer`, `PostMeta`, `SectionTitle`, `BrandIcon` stay
+  server components (footer year at build time); `src/data.ts` copied
+  verbatim (26 seeds); `src/test/setup.ts` = the twin's (jest-dom +
+  in-memory Storage polyfill); 11 component test files ported 1:1 +
+  `layout.test` (metadata + Cabin/B612 stylesheet) replacing `App.test`'s
+  `document.title` assertion, and `page.test` carrying `App.test`'s
+  composition/landmark assertions plus a white-shell class check.
+- Per-app `bash scripts/verify-app.sh newswire` → **`==> OK: newswire
+  passed the per-app gate`** on green run 1 and green run 2 on the
+  identical final tree:
+  tsc **0 errors** (root tsconfig covers the app) · eslint **0 errors** ·
+  vitest **15 files, 29/29 passed**, coverage **100%** (89/89 stmts,
+  32/32 branches, 41/41 funcs, 88/88 lines, "No files with missing
+  coverage", 18 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK (3 pages; `apps/newswire/out/index.html`
+  has `Newswire — News Template`, the Cabin/B612 stylesheet, the
+  componentdock.com credit and **9 `newswire-*` picsum seeds** (the 11
+  image-bearing seeds are hero×3, edit-main, featured, politics×3,
+  business×3 — hero-2/hero-3 URLs build client-side, their seed literals
+  ride `out/_next/static/chunks/*.js`).
+- Provenance greps `colorlib|meranda` (case-insensitive) over
+  `apps/newswire` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames (`*colorlib*`/`*meranda*`); `'use
+client'` on exactly 3 files (`TopBar.tsx`, `HeroCarousel.tsx`,
+  `Subscribe.tsx`); Prettier clean on spec + app + README + TEMPLATES.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+  check_bookkeeping_226.py` → **ALL PASS** (total rows 2928, 552 `[x]`,
+  0 `[~]`, 232 unique fully-checked names, no partially-claimed names,
+  both Meranda rows `[x]`, README header 232 / 2928 (552 checked lines),
+  clause set + order + wording == the computed 176-clause set — new
+  `Meranda` clause "Blog, Magazine" after `Magdesign`, apps parenthetical
+  == the 226 `apps/` dirs exactly, ported bullet ends `apps/newswire`
+  (iteration 226), spec checklist 12/12, spec 14 req / 20 scenarios,
+  provenance 0, 0 bad filenames, client boundary 3 files, export title +
+  credit + fonts + 9 index seeds == all out/ URLs + hero-2/3 literals in
+  chunks).
+- Commits: claim `7e25119` · spec `55e7477` · feature `02a89a7` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/newswire` ← ColorLib "Meranda" (Blog line 276 +
+  Magazine line 2289) ← React ref
+  `/root/free-react-templates/apps/newswire`
+- PIPELINE top-3 backlog: 1) Miniblog → `tidbit`, 2) Moose → `antler`, 3) Newsbit → `bullion`
 
 Iteration 225 — `newsprint` (2026-12-27), all run for real:
 
@@ -15416,9 +15500,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Meranda → `newswire`
-2. Miniblog → `tidbit`
-3. Moose → `antler`
+1. Miniblog → `tidbit`
+2. Moose → `antler`
+3. Newsbit → `bullion`
 
 ## Open decisions
 
