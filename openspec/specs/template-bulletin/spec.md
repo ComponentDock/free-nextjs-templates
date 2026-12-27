@@ -284,13 +284,13 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 2. `index.html` Google Fonts `<link>` (Raleway 300–900) → root layout
    `<head>`; `layout.test.tsx` asserts the stylesheet link.
 3. Vite `src/index.css` → `src/app/globals.css` with `@import 'tailwindcss'`
-   + `@source` for the app root and `packages/ui/src`, the twin's
-   `@custom-variant dark`, `@theme` tokens 1:1 (accent `#ef1b48`, mist
-   `#f0f4f8`, ink `#232323`, inklight `#404040`, meta `#636363`,
-   ash `#8a8a8a`, pale `#a9a9a9`, hairline `#d6dfe2`, field `#d4dfe3`, the
-   full primary scale, Raleway `--font-sans`), the `@layer base` body rule
-   (14px, lh 1.7) and the `ticker-scroll` keyframes + `.animate-ticker`
-   marquee class.
+   - `@source` for the app root and `packages/ui/src`, the twin's
+     `@custom-variant dark`, `@theme` tokens 1:1 (accent `#ef1b48`, mist
+     `#f0f4f8`, ink `#232323`, inklight `#404040`, meta `#636363`,
+     ash `#8a8a8a`, pale `#a9a9a9`, hairline `#d6dfe2`, field `#d4dfe3`, the
+     full primary scale, Raleway `--font-sans`), the `@layer base` body rule
+     (14px, lh 1.7) and the `ticker-scroll` keyframes + `.animate-ticker`
+     marquee class.
 4. `App.tsx` composition → `src/app/page.tsx` (server component) rendering
    the same DOM tree: `div` shell → `Navbar` → `main` (Ticker + Hero +
    the `lg:grid-cols-3` row [NewsTabs | Sidebar] + VideoSection + TopNews +
