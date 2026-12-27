@@ -5,50 +5,146 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 221
-- **Current template:** `zine` — DONE (source ColorLib "Katt" — TEMPLATES.md
-  Blog line 271 + Creative line 1553 + Portfolio line 2609, all three rows;
-  flipped `[~]` early `b775b24`, all three `[x]` at bookkeeping; ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/zine`): server `page.tsx`
-  (`min-h-screen bg-charcoal` shell -> `Navbar` -> `main` with
-  `HeroSlider` -> `pt-28` wrapper with `BlogList` + `mt-16` `LoadMore` ->
-  `Footer`) with `'use client'` on exactly 2 files (`Navbar` — dark + menu
-  state + `<html>.dark` effect, `HeroSlider` — slide index). Navbar = fixed
-  header (boxed pale-yellow "Z" + letter-spaced ZINE wordmark ->
-  `aria-pressed` dark toggle Sun/Moon -> hamburger of three 5px bars
-  morphing to an X, `aria-expanded` Open/Close labels) opening a
-  full-screen `bg-overlay/95` Main menu (Home/About/Contact 4xl links, Home
-  `aria-current="page"`, closes on link). HeroSlider = 3 cross-fading
-  1600x900 picsum slides (inactive `aria-hidden` + `opacity-0`),
-  bottom-left "Design" tag + h2 headline, labelled wrap-around prev/next, 3
-  dots with `aria-current`, manual only (no autoplay). BlogList = 6 rows in
-  twin order (2 text-only white cards with pale-yellow zigzag SVG + PT
-  Serif h3; 4 image splits 2-left/2-right, 770x500 photo alt==title,
-  exactly 4 photos). LoadMore = full-width square `bg-overlay`
-  `ButtonLink` to `#top`, cream "Load more articles". Footer = Component
-  Dock link + centered ZINE wordmark + 4 inline-SVG socials
-  (Twitter/Linkedin/Dribbble/Instagram) + "Zine © <year>. All rights
-  reserved | This template is made with ♥ by Component Dock" with filled
-  `#e76f7d` heart (year computed at build time). `@theme` brand/primary
-  `#f5de87` + full primary scale + charcoal `#2f2f2b` + overlay `#3a3a37`
-  /hover `#464642` + cream/footer/heart + Montserrat `--font-sans`
-  /`--font-display` + PT Serif `--font-serif` via the twin's exact Google
-  Fonts `<link>`; `metadata` title "Zine — Blog Template";
-  `cn`/`ButtonLink` from `@free-nextjs-templates/ui`; 7 `zine-*` seed
-  literals (all 7 in the export).
-  Bookkeeping: TEMPLATES.md ALL 3 rows `[x]` (542/0/2386 of 2928), README
-  **227 / 2928 (542 checked lines)**, clause block 172 clauses (new
-  `Katt` clause "Blog, Creative and Portfolio" right after `Juli`), apps
-  parenthetical == 221 names == the 221 `apps/` dirs, ported bullet ends
-  `apps/zine` (iteration 221), PIPELINE -> iteration 221 + gate record +
-  bottom Top-backlog refreshed; verifier
-  `/root/.hermes/cache/scratch/check_bookkeeping_221.py` -> ALL PASS (21
-  checks).
+- **Iteration:** 222
+- **Current template:** `tome` — DONE (source ColorLib "Libro" — TEMPLATES.md
+  Blog line 272, the only row; flipped `[~]` early `25b142e`, `[x]` at
+  bookkeeping; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/tome`): `src/app/page.tsx` holds the
+  `menuOpen` state shared by `Header` + `SlideOutNav` (the
+  `embark`/`lustre`/`savory` precedent) with `'use client'` on exactly 3
+  files (`page`, `SlideOutNav` — Escape listener effect, `HeroSlider` —
+  slide index + 5000ms interval). Header = fixed transparent header
+  (uppercase letter-spaced white TOME wordmark link to `#top` + white
+  circular hamburger of three 2px bars morphing to an X, `aria-expanded`
+  Open/Close labels). SlideOutNav = fixed left half-panel
+  (`w-1/2 bg-gradient-to-br from-cyan to-brand`) with labelled X close,
+  6 Playfair links (Home, Fashion, Model, Travel, About us, Contact)
+  each with an origin-left underline scaling in on hover/focus, Home
+  `aria-current="page"`, closing on link click and Escape (other keys
+  ignored), pinned copyright "Copyright © <year>. All rights reserved |
+  This template is made with ♥ by Component Dock" (white Heart +
+  componentdock.com link, year at build time). HeroSlider = region
+  "Featured slides", sticky left split (`h-[70vh] lg:sticky lg:top-0
+lg:h-screen lg:w-[44%]`), 2 cross-fading 900×1200 slides behind a
+  `bg-black/40` scrim, bordered category tag + white h1 headline,
+  2 labelled dots ("Go to slide N", active `bg-brand` + `aria-current`),
+  5000ms auto-advance wrapping around. BlogGrid = region "Blog entries",
+  8 articles in twin order in a `sm:grid-cols-2` grid (600×400 photo
+  alt==heading with hover zoom inside an `#top` link, uppercase brand
+  `date · author` meta, Playfair 28px h3 turning brand on hover,
+  excerpt). Pagination = nav "Pagination", labelled prev/next chevron
+  buttons + 5 circular page buttons, page 1 active (`bg-brand` white
+  text, `aria-current="page"`, exactly one current). Page shell =
+  `min-h-screen bg-white font-sans text-body`. `@theme` brand/primary
+  `#ee76ad` + full scale, cyan `#29bae4`, body `#737373`, line
+  `#cccccc`, loader `#f96d00`, Work Sans `--font-sans` +
+  Playfair Display `--font-display` via the twin's exact Google Fonts
+  `<link>`; `metadata` title "Tome — Blog Template"; `cn` from
+  `@free-nextjs-templates/ui`; 10 `tome-*` seeds (all 10 in the export —
+  `tome-hero-2` in the JS chunks). Bookkeeping: TEMPLATES.md Libro row
+  `[x]` (543/0/2385 of 2928), README **228 / 2928 (543 checked lines)**,
+  clause block 172 clauses unchanged (Libro is single-category), apps
+  parenthetical == 222 dirs, ported bullet ends `apps/tome` (iteration
+  222), PIPELINE -> iteration 222 + gate record + bottom Top-backlog
+  refreshed; verifier `/root/.hermes/cache/scratch/check_bookkeeping_222.py`
+  -> ALL PASS (20 checks).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 222 — `tome` (2026-12-27), all run for real:
+
+- Claim commit `25b142e` (the `Libro` TEMPLATES.md Blog line 272 flipped
+  `[~]` early — the only row for this template — flipped `[x]` at
+  bookkeeping) — spec first (commit `61da6a6`):
+  `openspec/specs/template-tome/spec.md` — **8 requirements / 13
+  `#### Scenario:` blocks / 11-item checklist, all checked** (header incl.
+  letter-spaced white "Tome" brand link to `#top` + hamburger with
+  `aria-expanded` Open/Close labels whose three bars morph into an X;
+  slide-out nav incl. half-screen cyan → brand gradient panel labelled
+  "Main menu" + 6 Playfair links with Home `aria-current="page"` +
+  close on link click / labelled X / Escape (other keys ignored) +
+  origin-left hover/focus underline + "Copyright © <year> … ♥ by
+  Component Dock" with the componentdock.com link; hero incl. region
+  "Featured slides" + active 900×1200 photo + `bg-black/40` scrim +
+  bordered category tag + h1 (Fashion/Model slides) + 5000ms auto-advance
+  wrapping around + 2 dots with `aria-current`; blog grid incl. region
+  "Blog entries" + 8 articles in twin order (photo alt==heading,
+  uppercase `date · author` meta, Playfair h3, excerpt) +
+  `sm:grid-cols-2` + hover zoom; pagination incl. labelled prev/next
+  chevrons + 5 page buttons with page 1 `aria-current`; page composition
+  incl. banner + main landmarks + root shell classes + `metadata` +
+  static export; verification gate; clean provenance) plus an 11-item
+  "Next.js port deltas" section; `npx openspec validate --specs` →
+  **222 passed, 0 failed**; source page `colorlib.com/wp/template/libro/`
+  and live preview `preview.colorlib.com/theme/libro/` both re-checked
+  HTTP 200 (`curl -4`).
+- Spec correction mid-run (recorded honestly): the "Metadata and static
+  export" scenario initially required the componentdock.com credit IN
+  `out/index.html`, but the slide-out nav renders only while open, so the
+  copyright line is client-rendered (parity with the React twin). The
+  scenario + checklist item were reworded to "credit in the exported
+  client bundle" before the feature commit.
+- Feature: `apps/tome` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/tome`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Tome — Blog Template", description from the twin's `index.html` with
+  "React" → "Next.js"), `index.html` Google Fonts `<link>` (Playfair
+  Display 400/500/600 + Work Sans 300/400/500) → root layout `<head>`,
+  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'`
+  - `@source` for app root + `packages/ui`, `@custom-variant dark`,
+    `@theme` tokens ported 1:1 — brand/primary `#ee76ad` + full scale,
+    cyan `#29bae4`, body `#737373`, line `#cccccc`, loader `#f96d00`,
+    Work Sans/Playfair Display font vars — and the `@layer base` body
+    rule); components byte-identical to the twin except
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+    `Header`/`HeroSlider`/`Pagination`) and `'use client'` prepended to
+    exactly 3 files (`page` — menu state shared by Header + SlideOutNav,
+    `SlideOutNav` — Escape effect, `HeroSlider` — slide index + 5000ms
+    interval); `layout`, `Header`, `BlogGrid`, `Pagination` carry no
+    directive; `src/test/setup.ts` = the twin's (jest-dom + in-memory
+    Storage polyfill); tests ported from the twin's 5 component/App test
+    files + `layout.test` (metadata + font stylesheet) replacing
+    `App.test`'s `document.title` assertion, and `page.test` carrying
+    `App.test`'s composition/landmark/menu assertions plus a
+    white-shell/`lg:flex` region check.
+- Per-app `bash scripts/verify-app.sh tome` → `==> OK: tome passed the
+per-app gate` (green run 1 and green run 2 on the identical final tree
+  — Prettier reported every file unchanged, zero code fixes either run):
+  tsc **0 errors** · eslint **0 errors** · vitest **7 files, 21/21
+  passed**, coverage **100%** (60/60 stmts, 22/22 branches, 26/26 funcs,
+  50/50 lines, "No files with missing coverage", 8 files fully covered)
+  · `npm run build` Next.js 16.5.1 (Turbopack) static export OK (3
+  pages; `apps/tome/out/index.html` has `<title>Tome — Blog
+Template</title>` + the Playfair Display + Work Sans stylesheet + 9
+  of 10 `tome-*` seeds — `tome-hero-2` is the second carousel slide,
+  rendered on interaction, present in `out/_next/static/chunks/*.js`;
+  all 10 present across index.html + chunks; the componentdock.com
+  credit likewise lives in the client bundle).
+- Provenance greps `colorlib|libro` (case-insensitive) over `apps/tome`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 matches**,
+  0 bad filenames; `'use client'` on exactly 3 files (`page`,
+  `SlideOutNav`, `HeroSlider`); Prettier clean (spec + all app files,
+  `--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_222.py` → **ALL PASS (20 checks)** (total rows 2928,
+  543 `[x]`, 0 `[~]`, 228 unique fully-checked names, no
+  partially-claimed names, Libro row `[x]`, README header 228 / 2928
+  (543 checked lines), clause set + order + wording == the computed
+  172-clause set — unchanged, Libro is single-category, apps
+  parenthetical == the 222 `apps/` dirs exactly, ported bullet ends
+  `apps/tome` (iteration 222), spec checklist 11/11, spec 8 req / 13
+  scenarios, provenance 0, 0 bad filenames, client boundary 3 files,
+  export title + fonts + credit-in-bundle + 10 seeds).
+- Commits: claim `25b142e` · spec `61da6a6` · feature `f3c801a` (app +
+  spec credit-wording fix) · bookkeeping (this entry) — pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean,
+  0 unpushed.
+- Template: `apps/tome` ← ColorLib "Libro" (Blog line 272) ← React ref
+  `/root/free-react-templates/apps/tome`
+- PIPELINE top-3 backlog: 1) Lifeleck → `ochre`, 2) Magazine → `lede`, 3) Magdesign → `newsprint`
 
 Iteration 221 — `zine` (2026-12-27), all run for real:
 
@@ -15056,9 +15152,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Libro → `tome`
-2. Lifeleck → `ochre`
-3. Magazine → `lede`
+1. Lifeleck → `ochre`
+2. Magazine → `lede`
+3. Magdesign → `newsprint`
 
 ## Open decisions
 

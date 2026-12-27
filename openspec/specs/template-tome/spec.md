@@ -292,14 +292,14 @@ instead.
 
 ## Verification checklist
 
-- [ ] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] Header — letter-spaced white "Tome" brand link to `#top`, hamburger (`aria-expanded`, "Open menu"/"Close menu" labels) whose three bars morph into an X
-- [ ] Slide-out nav — half-screen cyan → brand gradient panel labelled "Main menu", 6 Playfair links with Home `aria-current="page"`, close on link click and on the labelled X, Escape closes (other keys do not), origin-left hover/focus underline, "Copyright © <year> … ♥ by Component Dock" with the componentdock.com link
-- [ ] Hero — region "Featured slides", active 900×1200 photo + `bg-black/40` scrim, bordered category tag + h1 headline (Fashion/Model slides), 5000ms auto-advance wrapping around, 2 dots with `aria-current` and brand fill
-- [ ] Blog grid — region "Blog entries", 8 articles in twin order (600×400 photo alt==heading, uppercase `date · author` meta, Playfair h3, excerpt), `sm:grid-cols-2`, hover zoom
-- [ ] Pagination — nav "Pagination", labelled prev/next chevrons + 5 page buttons, page 1 `aria-current="page"` with brand fill, exactly one current
-- [ ] Page composition — `banner` + `main` (hero region, blog region, pagination) + root `min-h-screen bg-white font-sans text-body`
-- [ ] Metadata and static export — title "Tome — Blog Template" and the Playfair Display + Work Sans stylesheet in `out/index.html`, componentdock.com credit in the exported client bundle (slide-out nav renders only while open), no server-only APIs
-- [ ] Verification gate — `scripts/verify-app.sh tome` green: tsc 0 errors, eslint 0 errors, vitest 100% coverage, `next build` static export
-- [ ] `@free-nextjs-templates/ui` used for cn; `'use client'` on exactly `page`, `SlideOutNav`, `HeroSlider`
-- [ ] Bookkeeping — Libro row (Blog line 272) `[x]`, README status regenerated (228 / 2928, 543 checked lines), PIPELINE.md at iteration 222
+- [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
+- [x] Header — letter-spaced white "Tome" brand link to `#top`, hamburger (`aria-expanded`, "Open menu"/"Close menu" labels) whose three bars morph into an X
+- [x] Slide-out nav — half-screen cyan → brand gradient panel labelled "Main menu", 6 Playfair links with Home `aria-current="page"`, close on link click and on the labelled X, Escape closes (other keys do not), origin-left hover/focus underline, "Copyright © <year> … ♥ by Component Dock" with the componentdock.com link
+- [x] Hero — region "Featured slides", active 900×1200 photo + `bg-black/40` scrim, bordered category tag + h1 headline (Fashion/Model slides), 5000ms auto-advance wrapping around, 2 dots with `aria-current` and brand fill
+- [x] Blog grid — region "Blog entries", 8 articles in twin order (600×400 photo alt==heading, uppercase `date · author` meta, Playfair h3, excerpt), `sm:grid-cols-2`, hover zoom
+- [x] Pagination — nav "Pagination", labelled prev/next chevrons + 5 page buttons, page 1 `aria-current="page"` with brand fill, exactly one current
+- [x] Page composition — `banner` + `main` (hero region, blog region, pagination) + root `min-h-screen bg-white font-sans text-body`
+- [x] Metadata and static export — title "Tome — Blog Template" and the Playfair Display + Work Sans stylesheet in `out/index.html`, componentdock.com credit in the exported client bundle (slide-out nav renders only while open), no server-only APIs
+- [x] Verification gate — `scripts/verify-app.sh tome` green: tsc 0 errors, eslint 0 errors, vitest 100% coverage, `next build` static export
+- [x] `@free-nextjs-templates/ui` used for cn; `'use client'` on exactly `page`, `SlideOutNav`, `HeroSlider`
+- [x] Bookkeeping — Libro row (Blog line 272) `[x]`, README status regenerated (228 / 2928, 543 checked lines), PIPELINE.md at iteration 222
