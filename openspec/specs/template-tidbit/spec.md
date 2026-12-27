@@ -63,9 +63,9 @@ CSS 4 + TypeScript.
   4. **RetroSection** `section aria-label="Retro layout"` `bg-soft` —
      `md:grid-cols-12`: right (`md:order-2 md:col-span-5`) one tall Travel
      card; left (`md:order-1 md:col-span-7`) a Nature card (smaller text)
-     + a 2-column row of Sports and Lifestyle cards; all share headline
-     "The 20 Biggest Fintech Companies In America 2019" and date
-     "February 12, 2019".
+     - a 2-column row of Sports and Lifestyle cards; all share headline
+       "The 20 Biggest Fintech Companies In America 2019" and date
+       "February 12, 2019".
   5. **Subscribe** `section aria-labelledby="subscribe-heading"` — centered
      h2 "Subscribe to our newsletter", description, `noValidate` form:
      sr-only labelled email input + square accent "Subscribe" button →
@@ -95,7 +95,7 @@ CSS 4 + TypeScript.
   - Square buttons (radius 0), rounded images (4px), 40px circular
     pagination with solid accent active circle.
   - Hero/retro cards: image + `bg-gradient-to-t from-black/80 via-black/30
-    to-transparent` overlay + white headline (18px) + white/50 date.
+to-transparent` overlay + white headline (18px) + white/50 date.
   - Font: **Muli** 300/400/700 via Google Fonts `<link>`; `--font-sans`.
 
 - **Recreation decisions:** photos → seeded picsum placeholders
@@ -305,7 +305,7 @@ Component Dock (`https://www.componentdock.com/`) instead.
      `@custom-variant dark`, `@theme` tokens 1:1 (accent `#2f89fc`, ink
      `#000000`, body `#808080`, meta `#b3b3b3`, soft `#f8f9fa`, footer
      `#333333`, the primary scale, Muli `--font-sans`) and the `@layer
-     base` body rule (weight 300, lh 1.7).
+base` body rule (weight 300, lh 1.7).
 4. `App.tsx` composition → `src/app/page.tsx` (server component) rendering
    the same DOM tree: `div` shell → `header` (Navbar) → `main` (Hero,
    RecentPosts, RetroSection, Subscribe) → `Footer`. All `href="#top"`
