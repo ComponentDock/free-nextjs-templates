@@ -299,31 +299,31 @@ paints its own credit line, the recreation SHALL credit Component Dock
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the
       app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/persona`,
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/persona`,
       static export produces `out/index.html`)
-- [ ] Section order matches the React twin 1:1 (Header → Hero + ActionBar →
+- [x] Section order matches the React twin 1:1 (Header → Hero + ActionBar →
       Services → Projects → Clients → Experience → Contact → Footer)
-- [ ] Design tokens from the twin used in `@theme` (accent #1a73e8, navy
+- [x] Design tokens from the twin used in `@theme` (accent #1a73e8, navy
       #1c1e26, ink #111827, body #374151, meta #4b5563, mist #f8fafc,
       frost #f0f4ff, primary scale, system sans)
-- [ ] Header: fixed transparent, dot-separated uppercase menu, blurred
+- [x] Header: fixed transparent, dot-separated uppercase menu, blurred
       navy scroll state, mobile dialog listing all six links
-- [ ] Hero: blurred full-bleed photo, 3-line bold white headline, white
+- [x] Hero: blurred full-bleed photo, 3-line bold white headline, white
       pill CTA → #contact; left action bar desktop-only with 5 labelled
       buttons
-- [ ] Services 3-col grid, Projects numbered 01–06 grid with accent CTAs,
+- [x] Services 3-col grid, Projects numbered 01–06 grid with accent CTAs,
       Clients grayscale strip, Experience timeline, Contact validated form
       with `role="status"` success / `role="alert"` error
-- [ ] Footer dark navy `#1c1e26` with wordmark, 6 links, heart copyright +
+- [x] Footer dark navy `#1c1e26` with wordmark, 6 links, heart copyright +
       Component Dock link
-- [ ] `'use client'` on exactly 2 files; `page`/`layout` are server
+- [x] `'use client'` on exactly 2 files; `page`/`layout` are server
       components
-- [ ] No ColorLib/source-slug strings anywhere under `apps/persona/`;
+- [x] No ColorLib/source-slug strings anywhere under `apps/persona/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: all five Personal Wordpress Themes rows (Blog 283,
+- [x] TEMPLATES.md: all five Personal Wordpress Themes rows (Blog 283,
       Creative 1563, Personal 2499, Portfolio 2627, Seo 2869) marked `[x]`

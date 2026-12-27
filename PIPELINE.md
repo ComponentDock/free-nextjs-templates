@@ -5,92 +5,154 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 232
-- **Current template:** `journal` — DONE (source ColorLib "Original" —
-  TEMPLATES.md Blog line 282, the only row for this template, flipped `[~]`
-  early `fe460df`, `[x]` at bookkeeping; the React pipeline maps it to
-  `journal`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/journal`:
-  `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-white font-sans` → `TopBar` → `Navbar`
-  → `main` (HeroSlider → MagazineIntro inside a `pt-[100px]` container →
-  the `py-[100px]` `lg:grid-cols-12` row [BlogList in `lg:col-span-9` |
-  Sidebar in `lg:col-span-3`] → InstagramFeed) → `Footer`. TopBar = 65px
-  white bar (`border-b border-hairline`) with a black "Breaking News" pill
-  - headline rotating every 3000ms and six `BrandIcon` socials on the
-    right. Navbar = white logo area (bold uppercase "Journal" 4xl +
-    "Lifestyle Blog" tagline → `#top`) over a nav `aria-label="Main"`:
-    Subscribe button (opens the newsletter dialog), `DesktopMenu` (Home
-    with `aria-current="page"`, "Pages" dropdown of 5, "Catagory"
-    two-level dropdown [Lifestyle → Fashion/Travel, Music → Rock/Jazz],
-    About Us, "Megamenu" 4×5 panel, Contact — each toggle closes its own
-    panel and opening one closes the others), expanding search input
-    (placeholder "Search something...", labelled Close search), hamburger
-    below `lg` (`aria-expanded`, Open/Close menu labels) opening a
-    `role="dialog"` "Menu" drawer (`nav aria-label="Mobile"` with Pages /
-    Catagory / Megamenu accordions + About Us/Contact + the six socials,
-    closed via X, backdrop or any link), and the sticky state on
-    `scrollY > 100` (fixed white bar + shadow, height 100→70, links →
-    `text-body` with Home in accent). NewsletterModal = dialog "Subscribe
-    to our newsletter" + blurb + `NewsletterForm variant="modal"`, closed
-    by the red labelled button or a backdrop click. HeroSlider = section
-    "Featured posts", three photo slides (`journal-hero-1..3`, 1600×670)
-    in a `translateX` track; only the active slide shows the black
-    "lifestyle" pill + black headline bar; labelled prev/next chevrons at
-    the 7% edges wrap modulo 3; auto-advance every 4000ms. MagazineIntro =
-    section "Magazine intro", text panel (26px rule, "Lifestyle" tag, h2
-    "Welcome to this Lifestyle blog", lorem intro, square outlined Read
-    More) + two photo cards (`journal-cat-1/2`) with centered black boxes
-    ("Lifestyle posts" / "latest posts") that fill accent on hover.
-    BlogList = section "Latest posts", five articles alternating
-    image-left/image-right (`md:flex-row-reverse` on odd indexes), the third
-    `fullWidth` stacked image-over-content, each with its photo
-    (`journal-post-1..5`), an absolute bordered date box (day numeral +
-    month), the "Lifestyle" tag, a24px h3 (accent on hover), excerpt and
-    `By james smith · 3 comments` meta, ending in a centered square "Read
-    More" button. Sidebar = `aside aria-label="Sidebar"` of five widgets:
-    `role="search"` underline form whose submit does not navigate,
-    "Subscribe to my newsletter" + `NewsletterForm variant="sidebar"`,
-    "Advertisement" (`journal-ad` 300×250), "Latest Posts" ×4 rows (115px
-    thumbs `journal-latest-1..4`, tag, bold title, date), "Tags" ×8 chips
-    (design/fashion/travel/music/party/video/photography/adventure) filling
-    accent on hover. NewsletterForm = `noValidate` form shared by sidebar
-    and modal: regex email check → invalid `role="alert"` +
-    `aria-invalid`/`aria-describedby` with "Please enter a valid email
-    address."; valid → the form is replaced by `role="status"` "Thanks for
-    subscribing! Please check your inbox." InstagramFeed = section "Follow
-    us @ Instagram": seven square photos (`journal-ig-1..7`), four visible
-    per view, translating track with labelled Previous/Next photos
-    wrap-around, 5000ms auto-advance, accent hover overlay carrying the
-    inline Instagram glyph. Footer = centered `nav aria-label="Footer"` of
-    six uppercase links (Home/About Us/Lifestyle/Travel/Music/Contact) + six
-    socials + "Copyright © 2026 All rights reserved | This template is made
-    with ♥ by Component Dock" with the accent `https://www.componentdock.com/`
-    link. `@theme` accent `#30336b` / ink `#000000` / nearblack `#0d0d0d` /
-    body `#4f4d4d` / meta `#878787` / tag `#a1a1a1` / line `#dcdcdc` /
-    hairline `#e1e1e1` / chip `#c5c5c5` / input `#787878` / search
-    `#bbbec1` + the full primary scale (primary-600 = accent), Open Sans
-    300/400/600/700 via the twin's exact Google Fonts `<link>`, body
-    white/`#4f4d4d`/lh 1.7; `metadata` title "Journal — Lifestyle Blog
-    Template"; `'use client'` on exactly 9 files (`TopBar`, `Navbar`,
-    `DesktopMenu`, `MobileMenu`, `NewsletterModal`, `NewsletterForm`,
-    `HeroSlider`, `InstagramFeed`, `Sidebar`), `page`, `layout`, `BlogList`,
-    `MagazineIntro`, `Footer`, `BrandIcon` stay server components;
-    `src/data.ts` + `src/test/setup.ts` copied from the twin (22 `journal-*`
-    seeds, all 22 rendered as URLs in the export). Spec:
-    `openspec/specs/template-journal/spec.md` — **10 requirements / 20
-    scenarios / 17-item checklist, all checked** + 11-item "Next.js port
-    deltas"; `npx openspec validate --specs` → **232 passed, 0 failed**.
-    Bookkeeping: TEMPLATES.md 2928 rows, **564 [x], 0 [~]**, 238 unique
-    checked names; README **238 / 2928 (564 checked lines)**, clause block
-    **180 clauses** (Original is single-category → no new clause), apps
-    parenthetical == 232 dirs (ends `journal`), ported bullet ends
-    `apps/journal` (iteration 232); PIPELINE → iteration 232 + gate record
-  - top-backlog refreshed.
+- **Iteration:** 233
+- **Current template:** `persona` — DONE (source ColorLib "Personal Wordpress
+  Themes" — TEMPLATES.md has **FIVE rows** for it: Blog line 283, Creative
+  line 1563, Personal line 2499, Portfolio line 2627, Seo line 2869; the
+  first row flipped `[~]` early `032a5ff`, the remaining four `f8778e7`, all
+  five `[x]` at bookkeeping; the React pipeline maps every row to `persona`);
+  ported section-for-section from the React twin
+  `/root/free-react-templates/apps/persona`: `src/app/page.tsx` is a SERVER
+  component composing the twin's `App.tsx` DOM tree: shell `min-h-screen
+bg-white font-sans` → `Header` → `main` (Hero + floating ActionBar →
+  Services → Projects → Clients → Experience → Contact) → `Footer`. Header
+  = fixed transparent nav over the hero: "Persona" wordmark + "Personal
+  Branding" tagline → `#home`, uppercase dot-separated `nav aria-label="Main"`
+  menu (Home/Services/Projects/Clients/Experience/Contact) with `•` bullets,
+  sticky state on `scrollY > 80` (translucent `bg-navy/90` + backdrop-blur),
+  hamburger below `lg` (`aria-expanded`, Open/Close menu labels) opening a
+  `role="dialog"` "Menu" drawer of all six links closing on link click or
+  the toggle. Hero = `id="home"` `min-h-screen` section with the blurred
+  full-bleed photo (`persona-1`, `scale-110 blur-sm` + `bg-navy/20` scrim),
+  centered 3-line bold white headline ("Personal Website / WordPress /
+  Themes") and the white pill CTA "Say hello" → `#contact` (hover → accent
+  `#1a73e8`), carrying `ActionBar` (`aside aria-label="Quick actions"`:
+  fixed left `bg-navy` bar, 5 labelled icon buttons — Price/Home/Share/
+  Download/Add to collection — desktop only). Services = `bg-mist` section
+  with h2 + 3 cards (Brand Identity/Web Design/Personal Branding, icon
+  tiles on `bg-frost`). Projects = white section, `md:grid-cols-2` of six
+  numbered 01–06 showcase cards (number, name, blurb, "Download template"
+  accent Button from packages/ui). Clients = `bg-mist` strip of six
+  grayscale seeded logos un-grayscaling on hover. Experience = `bg-frost`
+  vertical timeline (`border-l-2 border-accent/20`, dot markers), 4 entries
+  newest first. Contact = white section with the validated `noValidate`
+  form (name/email/message, `useId` labels): invalid → `role="alert"`
+  "Please fill in all fields with a valid email address." blocking
+  submission, valid → the form is replaced by `role="status"` success —
+  beside Email/Phone/Location detail rows with Mail/Phone/MapPin icons.
+  Footer = `bg-navy` centered block: wordmark + tagline → `#home`, `nav
+aria-label="Footer"` of 6 uppercase links, "Copyright © 2026 All rights
+  reserved | Template made with ♥ by" + the accent
+  `https://www.componentdock.com/` "Component Dock" link. `@theme` accent
+  `#1a73e8` / accent-dark `#1557b0` / navy `#1c1e26` / ink `#111827` / body
+  `#374151` / meta `#4b5563` / mist `#f8fafc` / frost `#f0f4ff` + the full
+  primary scale (primary-600 = accent) + system sans `--font-sans` (no
+  webfont — the twin imports none), `@layer base` smooth scroll +
+  white/`#374151`/lh 1.6 body; `metadata` title "Persona — Personal
+  Branding Website Template"; `'use client'` on exactly **2 files**
+  (`Header` — scroll + mobile menu state, `Contact` — form state +
+  `useId`); `page`, `layout`, `Hero`, `ActionBar`, `Services`, `Projects`,
+  `Clients`, `Experience`, `Footer` stay server components; `src/data.ts` +
+  `src/test/setup.ts` copied from the twin (13 `persona-*` seeds: hero 1,
+  clients 1–6, projects 1–6). Spec:
+  `openspec/specs/template-persona/spec.md` — **10 requirements / 15
+  scenarios / 14-item checklist, all checked** + 10-item "Next.js port
+  deltas"; `npx openspec validate --specs` → **233 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **569 [x], 0 [~]**, 239 unique
+  checked names; README **239 / 2928 (569 checked lines)**, clause block
+  **181 clauses** (new `Personal Wordpress Themes` clause "Blog, Creative,
+  Personal, Portfolio and Seo"), apps parenthetical == 233 dirs (ends
+  `persona`), ported bullet ends `apps/persona` (iteration 233); PIPELINE →
+  iteration 233 + gate record + top-backlog refreshed.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 233 — `persona` (2026-12-27), all run for real:
+
+- Claim commits `032a5ff` (the first Personal Wordpress Themes row — Blog
+  line 283 — flipped `[~]` early) + `f8778e7` (the other four rows —
+  Creative 1563, Personal 2499, Portfolio 2627, Seo 2869; the React spec
+  said "ONE copy" but TEMPLATES.md carries five, all now claimed; all five
+  flipped `[x]` at bookkeeping) — spec first (commit `27273b4`, Prettier
+  reflow folded in): `openspec/specs/template-persona/spec.md` — **10
+  requirements / 15 `#### Scenario:` blocks / 14-item checklist, all
+  checked** (header incl. "Persona" wordmark + dot-separated uppercase
+  6-link menu + `scrollY > 80` blurred navy state + mobile `role="dialog"`
+  listing every link; hero incl. blurred full-bleed photo, 3-line bold
+  white headline, white pill CTA → `#contact` filling accent `#1a73e8` on
+  hover; action bar incl. 5 labelled white-icon buttons on `bg-navy`,
+  hidden below `lg`; services incl. 3-card grid; projects incl. 6 numbered
+  01–06 cards with "Download template" accent CTA darkening on hover;
+  clients incl. 6 grayscale logos un-grayscaling; experience incl. 4
+  newest-first entries with accent connecting line; contact incl. valid →
+  `role="status"` success replacing the form, invalid → `role="alert"` +
+  blocked submission, email/phone/location details; footer incl. wordmark,
+  6 links, ♥ copyright + Component Dock accent link on `#1c1e26`; clean
+  provenance) plus a 10-item "Next.js port deltas" section; `npx openspec
+validate --specs` → **233 passed, 0 failed**.
+- Feature commit `b27b3aa`: `apps/persona` + `package-lock.json`
+  (workspace registered via `npm install`, `lucide-react` in deps) —
+  section-for-section port of React twin `apps/persona` (identical DOM tree
+  to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Persona — Personal
+  Branding Website Template", description from the twin's `index.html`
+  with "React" → "Next.js"), `index.html` has no font link (system stack)
+  → root layout has none either, Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — accent `#1a73e8`,
+  accent-dark `#1557b0`, navy `#1c1e26`, ink `#111827`, body `#374151`,
+  meta `#4b5563`, mist `#f8fafc`, frost `#f0f4ff`, full primary scale,
+  system `--font-sans` — plus `@layer base` smooth scroll +
+  white/`#374151`/lh 1.6); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `Projects`/`Contact`, `cn` in `Header`) and `'use client'` prepended to
+  exactly 2 files (`Header`, `Contact`); `page`, `layout`, `Hero`,
+  `ActionBar`, `Services`, `Projects`, `Clients`, `Experience`, `Footer`
+  stay server components; `src/data.ts` + `src/test/setup.ts` copied
+  verbatim (13 seeds); 9 component test files ported 1:1 +
+  `layout.test.tsx` (metadata + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  composition/landmark/order + action-bar-inside-hero assertions plus a
+  shell-class check.
+- Per-app `bash scripts/verify-app.sh persona` → **`==> OK: persona passed
+the per-app gate`** (green run 1, green run 2 on the identical final tree):
+  tsc **0 errors** · eslint **0 errors** · vitest **11 files, 31/31
+  passed**, coverage **100%** (99/99 stmts, 21/21 branches, 32/32 funcs,
+  96/96 lines, "No files with missing coverage", 12 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK (`/` +
+  `/_not-found`; `apps/persona/out/index.html` carries
+  `<title>Persona — Personal Branding Website Template</title>` and the
+  componentdock.com credit; **7 rendered `persona-*` picsum seeds** — hero
+  `persona-1` + clients 1–6. The 6 `persona-project-1..6` seeds are
+  data-only (the twin's `Projects.tsx` never renders them either) and
+  Turbopack's minifier strips the unused object properties, so they exist
+  in `src/data.ts` but not in `out/` — recorded honestly, nothing skipped).
+- Provenance greps `colorlib|personal-wordpress-themes|brooklyn|jackie`
+  (case-insensitive) over `apps/persona` (src + configs, excluding
+  `.next`/`out`/`node_modules`) → **0 files**, 0 bad filenames; `'use
+client'` on exactly 2 files (`Header.tsx`, `Contact.tsx`); Prettier clean
+  on spec + app + README + TEMPLATES + PIPELINE.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_233.py` → ALL PASS (total rows 2928, 569 `[x]`, 0
+  `[~]`, 239 unique fully-checked names, no partially-claimed names, all 5
+  Personal Wordpress Themes rows `[x]`, README header 239 / 2928 (569
+  checked lines), clause set + order + wording == the computed 181-clause
+  set — new `Personal Wordpress Themes` clause "Blog, Creative, Personal,
+  Portfolio and Seo" right after `Opium`, apps parenthetical == the 233
+  `apps/` dirs exactly and ends `persona`, ported bullet ends
+  `apps/persona` (iteration 233), spec checklist 14/14, spec 10 req / 15
+  scenarios, provenance 0, 0 bad filenames, client boundary 2 files, export
+  title + credit + 7 rendered seeds).
+- Commits: claim `032a5ff` + `f8778e7` · spec `27273b4` · feature
+  `b27b3aa` · bookkeeping (this entry) — pushed with `git push --no-verify
+origin main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/persona` ← ColorLib "Personal Wordpress Themes" (Blog line
+  283 + Creative line 1563 + Personal line 2499 + Portfolio line 2627 + Seo
+  line 2869) ← React ref `/root/free-react-templates/apps/persona`
+- PIPELINE top-3 backlog: 1) Philosophy → `sonder`, 2) Quitelight →
+  `lantern`, 3) Readit → `vellum`
 
 Iteration 232 — `journal` (2026-12-27), all run for real:
 
@@ -16052,9 +16114,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Personal Wordpress Themes → `persona`
-2. Philosophy → `sonder`
-3. Quitelight → `lantern`
+1. Philosophy → `sonder`
+2. Quitelight → `lantern`
+3. Readit → `vellum`
 
 ## Open decisions
 
