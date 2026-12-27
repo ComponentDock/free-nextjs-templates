@@ -317,32 +317,32 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/antler`,
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the app
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/antler`,
       static export produces `out/index.html`)
-- [ ] Section order matches the React twin 1:1 (Navbar → Hero → BlogList →
+- [x] Section order matches the React twin 1:1 (Navbar → Hero → BlogList →
       Newsletter → Footer)
-- [ ] Design tokens from the twin used in `@theme` (accent #588da8, ink
+- [x] Design tokens from the twin used in `@theme` (accent #588da8, ink
       #313b44, soft #f8f9fa, footer #141b25, primary scale, Poppins)
-- [ ] Hero: wordmark "Antler" 16vw/900/ink with a hollow mid-word 2-letter
+- [x] Hero: wordmark "Antler" 16vw/900/ink with a hollow mid-word 2-letter
       span (1px stroke), light intro headline + paragraph left, 70px
       circular avatar author card right
-- [ ] Blog list: 6 alternating rows (white/image-left, ink/image-right via
+- [x] Blog list: 6 alternating rows (white/image-left, ink/image-right via
       `md:order-last`), meta + 45px/800 titles (white on dark rows) +
       author block; centered "View all articles" + chevron
-- [ ] Newsletter: fused input (radius 5px 0 0 5px, border ink) + Subscribe
+- [x] Newsletter: fused input (radius 5px 0 0 5px, border ink) + Subscribe
       button (bg ink, radius 0 5px 5px 0), alert/status/error-recovery
       states
-- [ ] Footer: `#141b25`, brand + blurb + 3 accent social circles, "Info"
+- [x] Footer: `#141b25`, brand + blurb + 3 accent social circles, "Info"
       chevron links, contact block, black copyright bar "made with ♥ by
       Antler" + Component Dock credit
-- [ ] Placeholder images seeded (`picsum.photos/seed/antler-<n>/<w>/<h>`);
+- [x] Placeholder images seeded (`picsum.photos/seed/antler-<n>/<w>/<h>`);
       no copied assets; Poppins via Google Fonts `<link>`
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] `TEMPLATES.md` Moose row (line 278) marked `[x]` after bookkeeping
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] `TEMPLATES.md` Moose row (line 278) marked `[x]` after bookkeeping
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text

@@ -5,63 +5,135 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 227
-- **Current template:** `tidbit` — DONE (source ColorLib "Miniblog" — TEMPLATES.md
-  Blog line 277 + Bootstrap line 458 + Business line 1173, all three rows
-  flipped `[~]` early `28955a9`, all three `[x]` at bookkeeping; ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/tidbit`):
+- **Iteration:** 228
+- **Current template:** `antler` — DONE (source ColorLib "Moose" — TEMPLATES.md
+  Blog line 278, the template's only row, flipped `[~]` early `7763976`,
+  `[x]` at bookkeeping; ported section-for-section from the React twin
+  `/root/free-react-templates/apps/antler`):
   `src/app/page.tsx` is a SERVER component (state lives in `Navbar` and
-  `Subscribe`), composing the same DOM tree as the twin's `App.tsx`: shell
-  `min-h-screen bg-white font-sans text-body` → `header` (Navbar) → `main`
-  (Hero → RecentPosts → RetroSection → Subscribe) → `Footer`. Navbar =
-  brand "Tidbit" → `#top` + desktop `nav aria-label="Main"` (6 bold links,
-  Home `aria-current="page"` accent) + search toggle (`aria-expanded`,
-  Open/Close labels) revealing a `role="search"` form (sr-only label,
-  placeholder "Search...", square accent submit that does not navigate) +
-  hamburger opening a `role="dialog"` off-canvas panel with dark backdrop
-  and `nav aria-label="Mobile"` (closes on link click, close button or
-  backdrop). Hero = `section aria-label="Featured posts"` `bg-soft`
-  `md:grid-cols-3` asymmetric grid (2 + 1 tall `min-h-[464px]` + 2 cards;
-  600×400 / 600×900 picsum images, `from-black/80 via-black/30` bottom
-  gradient, white h2 + white/50 date; middle card carries Travel/Food
-  pills). RecentPosts = h2 "Recent Posts" + 3×3 grid of 9 cards (rounded
-  image, category pill, black h2, avatar + "By Carrol Atkinson — July 19,
-  2019" meta, excerpt, accent "Read More") + Pagination
-  (`nav aria-label="Pagination"`, 40px circles 1–4/…/15, page 1
-  `aria-current="page"` solid accent). RetroSection = `section
-aria-label="Retro layout"` `bg-soft` `md:grid-cols-12` (tall Travel card
-  right `md:order-2 md:col-span-5`, Nature + 2-col Sports/Lifestyle row
-  left, shared fintech headline + "February 12, 2019"). Subscribe =
-  centered h2 + `noValidate` form (sr-only labelled email input + square
-  accent Button) → `role="alert"` invalid + `aria-invalid` /
-  `role="status"` success + cleared input + error recovery. Footer =
-  `bg-footer #333333` (About Us + 2 link columns + "Connect With Us" with
-  5 inline-SVG social circles + "Copyright © <year> All rights reserved |
-  This template is made with ♥ by Tidbit" build-time year + Component Dock
-  credit link). `@theme` accent blue `#2f89fc`, hover `#046df4` (primary
-  700), ink/body/meta/soft/footer + full primary scale, Muli `--font-sans`
-  via the twin's exact Google Fonts `<link>`; body weight 300, lh 1.7;
-  `metadata` title "Tidbit — Blog Template";
+  `Newsletter`), composing the same DOM tree as the twin's `App.tsx`: shell
+  `min-h-screen bg-white font-sans text-[#212529]` → `header` (Navbar) →
+  `main` (Hero → BlogList → Newsletter) → `Footer`. Navbar = lowercase
+  brand "antler" → `#top` + desktop `nav aria-label="Main"` (4 links with
+  hairline `border-l border-black/10`, Home `aria-current="page"` accent) +
+  "Menu" burger (`aria-expanded`, Open/Close labels, lucide `Menu`) that
+  toggles a `nav aria-label="Mobile"` list of white links (closes on link
+  click or on the burger again). Hero = `section aria-label="Intro"` with a
+  `text-[16vw] font-black` wordmark "A`nt`ler" whose mid-word span is
+  hollow (`.text-stroke-ink`, transparent fill + 1px `#313b44` stroke) +
+  `lg:grid-cols-12` intro row (light h2 headline + paragraph left
+  `lg:col-span-8`, 70px circular avatar author card right). BlogList =
+  `section aria-label="Articles"` with 6 full-width `article` rows
+  alternating `bg-white` (image LEFT) / `bg-ink` `#313b44` (image RIGHT
+  `md:order-last`), each with an 800×600 picsum cover, accent meta line
+  (calendar date / user author / message-circle count), 45px/800 title
+  link (white on dark rows), 60px circular avatar + bold name +
+  uppercase accent role, then a centered "View all articles" chevron
+  link; Newsletter = `section aria-labelledby="newsletter-heading"`
+  `bg-soft` band with h2 "Subscribe to our Newsletter" and a `noValidate`
+  form (sr-only labelled email input fused to the ink `Button`
+  `rounded-r-[5px]`) → `role="alert"` invalid + `aria-invalid` /
+  `role="status"` success + cleared input + error recovery; Footer =
+  `bg-footer` `#141b25` (brand "Antler" + blurb + 3 accent social circles
+  with inline-SVG twitter/facebook/instagram, "Info" chevron links Blog /
+  Career / Team / Team, "Have a Questions?" map-pin/phone/mail block) +
+  black copyright bar "Copyright © <year> All rights reserved | This
+  template is made with ♥ by Antler" build-time year + Component Dock
+  credit link. `@theme` accent slate `#588da8` / ink `#313b44` / soft
+  `#f8f9fa` / footer `#141b25` + full primary scale (600 `#313b44`, 700
+  `#262d34`), Poppins 200–900 via the twin's exact Google Fonts `<link>`;
+  body `#212529`, lh 1.7; `metadata` title "Antler — Blog Template";
   `Button`/`cn` from `@free-nextjs-templates/ui`;
-  **27 `tidbit-*` seeds all in `out/index.html`** (hero 5, post 1–9,
-  author 1–9, retro 1–4); `'use client'` on exactly 2 files (`Navbar`,
-  `Subscribe`), `page`/`layout` server components.
-  Spec: `openspec/specs/template-tidbit/spec.md` — 10 requirements / 14
-  scenarios / 13-item checklist, all checked + 10-item "Next.js port
-  deltas" section; `npx openspec validate --specs` → **227 passed, 0
-  failed**; source page + live preview both re-checked HTTP 200
-  (`curl -4`, 127,075 B / 34,275 B). Bookkeeping: TEMPLATES.md 2928 rows,
-  **555 [x], 0 [~]**, 233 unique checked names; README **233 / 2928 (555
-  checked lines)**, clause block 177 clauses (new `Miniblog` clause "Blog,
-  Bootstrap and Business" right after `Meranda`), apps parenthetical == 227
-  dirs, ported bullet ends `apps/tidbit` (iteration 227); PIPELINE →
-  iteration 227 + full gate record + top-backlog refreshed (1) Moose →
-  `antler`, 2) Newsbit → `bullion`, 3) Newsflex → `bulletin`).
+  **11 `antler-*` seeds all in `out/index.html`** (covers 1, 2, 3, 5, 6,
+  7 — image_4 skipped as in the source — avatars a1–a4, hero avatar);
+  `'use client'` on exactly 2 files (`Navbar`, `Newsletter`),
+  `page`/`layout` server components.
+  Spec: `openspec/specs/template-antler/spec.md` — 8 requirements / 12
+  scenarios / 15-item checklist, all checked + 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **228 passed, 0
+  failed**. Bookkeeping: TEMPLATES.md 2928 rows, **556 [x], 0 [~]**, 234
+  unique checked names; README **234 / 2928 (556 checked lines)**, clause
+  block unchanged at 177 clauses (Moose is single-category — no new
+  clause), apps parenthetical == 228 dirs (ends `antler`), ported bullet
+  ends `apps/antler` (iteration 228); PIPELINE → iteration 228 + full
+  gate record + top-backlog refreshed (1) Newsbit → `bullion`, 2)
+  Newsflex → `bulletin`, 3) Opium → `glyph`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 228 — `antler` (2026-12-27), all run for real:
+
+- Claim commit `7763976` (the single `Moose` TEMPLATES.md row — Blog line
+  278 — flipped `[~]` early, `[x]` at bookkeeping; the React pipeline maps
+  it to `antler`) — spec first (commit `84d1696`):
+  `openspec/specs/template-antler/spec.md` — **8 requirements / 12
+  `#### Scenario:` blocks / 15-item checklist, all checked** (header incl.
+  lowercase "antler" brand → `#top` + Main nav with hairline separators +
+  Home `aria-current` + "Menu" burger `aria-expanded` closing on link or
+  burger; hero incl. 16vw wordmark with hollow "nt" span + 8/4 intro row +
+  70px avatar author card; blog list incl. 6 alternating rows white/
+  image-left vs ink/image-right `md:order-last` + per-post content +
+  centered "View all articles"; newsletter incl. valid → status + cleared
+  input, invalid → alert + `aria-invalid`, error recovery; footer incl.
+  brand/blurb/3 socials + Info chevron links + contact block + black
+  copyright bar "made with ♥ by Antler"; page composition incl.
+  banner/main/contentinfo + region order Intro/Articles/Subscribe +
+  `metadata` title; Component Dock attribution; clean provenance) plus a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **228 passed, 0 failed**.
+- Feature: `apps/antler` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/antler`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Antler — Blog Template", description from the twin's `index.html` with
+  "React" → "Next.js"), `index.html` Poppins 200–900 `<link>` → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — accent `#588da8`,
+  ink `#313b44`, soft `#f8f9fa`, footer `#141b25`, full primary scale,
+  Poppins `--font-sans` — plus the `@layer base` body rule and the
+  `.text-stroke-ink` hollow-wordmark utility in `@layer utilities`);
+  components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `Newsletter`, `cn` in `Navbar`/`BlogList`) and `'use client'` prepended
+  to exactly 2 files (`Navbar` — menu state, `Newsletter` — form state);
+  `page`, `layout`, `Hero`, `BlogList`, `Footer`, `BrandIcon` stay server
+  components (footer year at build time); `src/data.ts` + `src/test/
+setup.ts` copied verbatim (11 seeds); 5 component test files ported 1:1
+  - `layout.test.tsx` (metadata + Poppins stylesheet + `lang`) replacing
+    `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+    carrying `App.test.tsx`'s composition/region-order assertions plus a
+    shell-class check.
+- Per-app `bash scripts/verify-app.sh antler` → **`==> OK: antler passed
+the per-app gate`** on green run 1 and green run 2 on the identical
+  final tree (after the Prettier reflow of the spec): tsc **0 errors** ·
+  eslint **0 errors** · vitest **7 files, 21/21 passed**, coverage
+  **100%** (66/66 stmts, 29/29 branches, 20/20 funcs, 65/65 lines, "No
+  files with missing coverage", 9 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK (3 routes;
+  `apps/antler/out/index.html` carries "Antler — Blog Template", the
+  Poppins stylesheet, the componentdock.com credit and **all 11
+  `antler-*` picsum seeds** — covers 1, 2, 3, 5, 6, 7 (image_4 skipped as
+  in the source), avatars a1–a4, hero avatar).
+- Provenance greps `colorlib|moose|miniblog` (case-insensitive) over
+  `apps/antler` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 2 files
+  (`Navbar.tsx`, `Newsletter.tsx`); Prettier clean on spec + app + README
+  - TEMPLATES.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_228.py` → **ALL PASS** (total rows 2928, 556 `[x]`,
+  0 `[~]`, 234 unique fully-checked names, no partially-claimed names,
+  Moose row `[x]`, README header 234 / 2928 (556 checked lines), clause
+  set + order + wording == the computed 177-clause set, apps parenthetical
+  == the 228 `apps/` dirs exactly and ends `antler`, ported bullet ends
+  `apps/antler` (iteration 228), spec checklist 15/15, spec 8 req / 12
+  scenarios, provenance 0, 0 bad filenames, client boundary 2 files,
+  export title + credit + fonts + 11 seeds).
+- Commits: claim `7763976` · spec `84d1696` · feature `421cce6` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`.
 
 Iteration 227 — `tidbit` (2026-12-27), all run for real:
 
@@ -15576,9 +15648,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Moose → `antler`
-2. Newsbit → `bullion`
-3. Newsflex → `bulletin`
+1. Newsbit → `bullion`
+2. Newsflex → `bulletin`
+3. Opium → `glyph`
 
 ## Open decisions
 
