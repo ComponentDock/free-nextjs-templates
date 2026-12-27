@@ -349,24 +349,24 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/newsprint`,
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the app
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/newsprint`,
       static export produces `out/index.html`)
-- [ ] Section order matches the reference 1:1 (navbar → Trending slider →
+- [x] Section order matches the reference 1:1 (navbar → Trending slider →
       featured grid → Most Popular slider → Sports/Business categories →
       subscribe → footer)
-- [ ] Design tokens from the reference used in `@theme` (accent orange
+- [x] Design tokens from the reference used in `@theme` (accent orange
       #f79918, dark teal #10495c, body #888, headings #212529, Poppins)
-- [ ] Pill CTAs (radius 30px), form controls/thumbnails radius 7px,
+- [x] Pill CTAs (radius 30px), form controls/thumbnails radius 7px,
       circular avatars; orange accent on hover/active/dots
-- [ ] Sticky navbar turns solid black with shadow on scroll
-- [ ] Placeholder images are seeded picsum (no copied assets); icons from
+- [x] Sticky navbar turns solid black with shadow on scroll
+- [x] Placeholder images are seeded picsum (no copied assets); icons from
       lucide-react / inline SVG for brands
 - [x] Footer credits Component Dock with a link to https://www.componentdock.com/
 - [x] ALL THREE TEMPLATES.md Magdesign lines (275, 607, 2284) marked `[x]`
       after bookkeeping
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit text

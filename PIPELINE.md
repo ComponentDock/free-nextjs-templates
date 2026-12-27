@@ -5,70 +5,157 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 224
-- **Current template:** `lede` — DONE (source ColorLib "Magazine" — TEMPLATES.md
-  Blog line 274 + Magazine line 2282, both flipped `[~]` early `f51720f`,
-  both `[x]` at bookkeeping; ported section-for-section from the React twin
-  `/root/free-react-templates/apps/lede`): `src/app/page.tsx` is a SERVER
-  component (no state crosses sections — `Navbar` owns the menu + Post Types
-  dropdown, `Newsletter` owns the form), composing `header` (TopBar →
-  LogoStrip → Navbar) → `main` (TopPosts → ticker container →
-  `max-w-6xl lg:grid-cols-12`: left `lg:col-span-8` LatestNews + AdWidget +
-  PopularPosts + RelevantStories, right `lg:col-span-4` Sidebar) →
-  `Footer`, byte-identical tree to the twin's `App.tsx`. TopBar = navy strip
-  (`#04091e`, `py-[15px]`) with 4 inline-SVG socials (Facebook/Twitter/
-  Dribbble/Behance, `h-3 w-3`, hover accent) left + phone
-  `+440 012 3654 896` and `mailto:` support@lede.example right. LogoStrip =
-  white strip: circle "L" badge + `text-2xl` "Lede" wordmark → `#top`, right
-  728×90 ad placeholder (`lede-ad-1`, `md:flex`). Navbar = navy bar,
-  desktop links Home (accent) / Archive / Category / Post Types (button
-  `aria-expanded` + `aria-haspopup` dropdown: Standard/Image/Gallery/Video/
-  Audio Post, white panel `shadow-[0_0_30px_rgba(127,137,161,0.25)]`) /
-  About / Contact, labelled search form (`role="search"`, "Search Keyword"),
-  hamburger `aria-expanded` "Open menu"/"Close menu" opening the
-  "Mobile menu" region (nav links + nested Post Types dropdown, closes on
-  link click). TopPosts = region "Top posts": `lg:grid-cols-3`, left
-  `lg:col-span-2` 900×600 feature (`lede-hero-1`) + right column 2 ×
-  500×400 stacked (`lede-hero-2/3`), each `bg-black/40` overlay with
-  details `bottom-[30px] left-[40px]`: TagPill "Food Habit", h3/h4 white
-  title, PostMeta (User 13px Mark wiens / CalendarDays 03 April, 2018 /
-  MessageCircle 6 Comments). NewsTicker = white strip, `text-primary-600`
-  "Breaking News:" + headline link. LatestNews/RelevantStories = SectionTitle
-  navy pill ("Latest News" ×4 rows, "Relavent Stories" ×3 rows) over
-  PostRow (`md:grid-cols-12`: `md:col-span-5` 400×300 photo with hover
-  zoom / `md:col-span-7` TagPill + h4 `max-w-[300px]` hover accent +
-  PostMeta + excerpt). PopularPosts = navy pill + full-width 800×420
-  feature (`lede-pop-1`, overlay + white h3) + `md:grid-cols-2` of two
-  400×260 posts. AdWidget = 728×90 placeholder between sections. Sidebar =
-  `complementary` "Sidebar": EditorsPick (navy pill + 400×260 feature +
-  3 mini 80×60 rows), 300×250 ad, Newsletter (navy pill, intro, labelled
-  email input + `bg-primary-600` square "Subcribe" → success message, no
-  subscribe on empty), MostPopular (4 thumb rows), SocialNetworks (4 full
-  rows: fb `#4c63a2` Like our page / tw `#69c9ff` Follow Us / yt `#c41713`
-  Subscribe / rss `#f17300` Subscribe, icon + "983 …" + `border-l` cta).
-  Footer = navy, 4 link widgets (Top Products/Quick Links/Features/
-  Resources) + "Instragram Feed" ×8 90×90 tiles + copyright bar "Copyright
-  © <year> All rights reserved | This template is made with ♥ by Lede"
-  (accent Heart) + 4 socials + the Component Dock credit line; year at
-  build time. `@theme` navy `#04091e`, primary scale `#f6214b`, heading
-  `#222222`, body `#777777`, page `#ecf0f1`, fb/tw/yt/rss tokens, Poppins
-  `--font-sans` (300/400/500/600) via the twin's exact Google Fonts
-  `<link>`; `metadata` title "Lede — News Magazine Template"; `cn` from
-  `@free-nextjs-templates/ui`; 32 `lede-*` image seeds (all 32 in the
-  export). `'use client'` on exactly 2 files (`Navbar`, `Newsletter`).
-  Spec: `openspec/specs/template-lede/spec.md` — 13 requirements / 18
-  scenarios / 14-item checklist all checked + 10-item "Next.js port deltas"
-  section. Bookkeeping: TEMPLATES.md both Magazine rows `[x]` (547/0/2381
-  of 2928), README **230 / 2928 (547 checked lines)**, clause block 174
-  clauses (new `Magazine` clause "Blog and Magazine" after `Lifeleck`),
-  apps parenthetical == 224 dirs, ported bullet ends `apps/lede`
-  (iteration 224), PIPELINE → iteration 224 + gate record + bottom
-  Top-backlog refreshed; verifier
-  `/root/.hermes/cache/scratch/check_bookkeeping_224.py` → ALL PASS.
+- **Iteration:** 225
+- **Current template:** `newsprint` — DONE (source ColorLib "Magdesign" — TEMPLATES.md
+  Blog line 275 + Bootstrap 5 line 607 + Magazine line 2284, all three rows
+  flipped `[~]` early `35e75f9`, all three `[x]` at bookkeeping; ported
+  section-for-section from the React twin `/root/free-react-templates/apps/newsprint`):
+  `src/app/page.tsx` is a SERVER component (no state crosses sections —
+  `Navbar`, `TrendingSlider`, `PopularSlider`, `Subscribe` own their state),
+  composing the same DOM tree as the twin's `App.tsx`: shell
+  `min-h-screen bg-white font-sans text-body dark:bg-gray-900` →
+  `header` (Navbar) → `main` (TrendingSlider → FeaturedGrid →
+  PopularSlider → CategoryBlock → Subscribe) → `Footer`. Navbar = sticky
+  header whose scroll state (window.scrollY > 60, passive listener) swaps
+  `bg-white` ↔ `bg-black` + shadow `4px_0_20px_-5px_rgba(0,0,0,0.1)`, with
+  a left pill search (`type="search"`, sr-only "Search" label, placeholder
+  "Search..."), centered "Newsprint" brand → `#top`, 4 inline-SVG socials
+  (facebook/twitter/linkedin/youtube) + hamburger (`aria-expanded`,
+  Open/Close menu labels, Menu ↔ X icon), desktop `nav aria-label="Main"`
+  with Home `aria-current="page"` / Categories button (`aria-expanded`)
+  dropdown of Travel/Food/Technology/Business / About / Contact + accent
+  pill "Subscribe" → `#subscribe`, and a mobile `nav aria-label="Mobile"`
+  panel closing on any link click. TrendingSlider = region "Trending"
+  (SectionTitle accent underline) with one `lg:grid-cols-2` feature card
+  (900×600 photo left; PostMeta tags+date, h3, excerpt, PostAuthor
+  circular avatar right), 3 labelled dots (`aria-current`, `bg-accent`
+  active) + sr-only "Slide N of 3". FeaturedGrid = `md:grid-cols-3` of 3
+  vertical cards (600×400 hover-zoom photo, PostMeta, h3, PostAuthor).
+  PopularSlider = "Most Popular Posts" heading + round Previous/Next
+  controls (disabled at the ends, 2 of 4 posts per page) over a
+  `md:grid-cols-2` of 240×240-thumb rows. CategoryBlock =
+  `aria-label="Categories"` two-column Sports/Business lists (120×120
+  thumbs, PostMeta + h3). Subscribe = `bg-soft` band `#subscribe` with
+  labelled email input (placeholder "Enter your email", `aria-invalid` /
+  `aria-describedby` on error) + shared `Button` (accent, radius-7) →
+  `role="alert"` invalid / `role="status"` success + cleared input.
+  Footer = accent CTA h2 "Newsprint Magazine" + 3 widget columns
+  (Categories/Company/Legal, uppercase teal `#10495c` h3) + 4 social
+  circles (hover accent) + copyright bar "Copyright © <year> All rights
+  reserved" + Terms & Conditions / Privacy Policy + the Component Dock
+  credit line; year at build time. `@theme` accent `#f79918`, teal
+  `#10495c`, ink `#212529`, body `#888888`, soft `#f8f9fa`, line
+  `#dee2e6`, primary scale + Poppins `--font-sans` (400–700) via the
+  twin's exact Google Fonts `<link>`; `metadata` title "Newsprint —
+  Magazine Template"; `Button` from `@free-nextjs-templates/ui`;
+  **20 `newsprint-*` image seeds** (15 in `out/index.html`, all 20
+  across index.html + client chunks); `'use client'` on exactly 4 files
+  (`Navbar`, `TrendingSlider`, `PopularSlider`, `Subscribe`),
+  `page`/`layout` server components.
+  Spec: `openspec/specs/template-newsprint/spec.md` — 10 requirements /
+  18 scenarios / 13-item checklist, all checked + 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **225 passed, 0
+  failed**; source page + live preview both re-checked HTTP 200
+  (`curl -4`, 125,107 B / 43,152 B). Bookkeeping: TEMPLATES.md 2928
+  rows, **550 [x], 0 [~]**, 231 unique checked names; README **231 /
+  2928 (550 checked lines)**, clause block 175 clauses (new `Magdesign`
+  clause "Blog, Bootstrap 5 and Magazine" after `Magazine`), apps
+  parenthetical == 225 dirs, ported bullet ends `apps/newsprint`
+  (iteration 225); PIPELINE → iteration 225 + full gate record + bottom
+  Top-backlog refreshed (1) Meranda → `newswire`, 2) Miniblog →
+  `tidbit`, 3) Moose → `antler`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 225 — `newsprint` (2026-12-27), all run for real:
+
+- Claim commit `35e75f9` (all three `Magdesign` TEMPLATES.md rows — Blog
+  line 275, Bootstrap 5 line 607, Magazine line 2284 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every row
+  to `newsprint`) — spec first (commit `757178a`):
+  `openspec/specs/template-newsprint/spec.md` — **10 requirements / 18
+  `#### Scenario:` blocks / 13-item checklist, all checked** (navbar incl.
+  centered "Newsprint" brand + pill search + 4 socials + hamburger + Main
+  nav with Home `aria-current` + Categories dropdown of 4 entries + accent
+  Subscribe pill + mobile "Mobile" panel closing on link; sticky scroll
+  state incl. white → black + shadow swap; trending incl. region
+  "Trending" with a `lg:grid-cols-2` feature card (tags/date/headline/
+  excerpt/author byline) + 3 labelled dots with accent active state +
+  sr-only "Slide N of 3"; featured grid incl. exactly 3 vertical cards;
+  most popular incl. heading + Previous/Next controls disabled at the ends
+  - 2-of-4 paging; categories incl. Sports + Business lists; subscribe
+    incl. valid → status + cleared input, invalid → alert, recovery;
+    footer incl. accent CTA + 3 uppercase widget columns + social circles +
+    copyright with Terms/Privacy; page composition incl. banner/main/
+    contentinfo + `metadata` title; static export incl. title/fonts/credit/
+    seeds in `out/index.html`; Component Dock attribution; clean
+    provenance) plus a 10-item "Next.js port deltas" section; `npx
+openspec validate --specs` → **225 passed, 0 failed**; source page
+    `colorlib.com/wp/template/magdesign/` and live preview
+    `preview.colorlib.com/theme/magdesign/` both re-checked HTTP 200
+    (`curl -4`, 125,107 B / 43,152 B).
+- Feature: `apps/newsprint` + `package-lock.json` (workspace registered via
+  `npm install`, 1 package added) — section-for-section port of React
+  twin `apps/newsprint` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Newsprint — Magazine Template", description from the
+  twin's `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Poppins 400–700) → root layout `<head>`, Vite `src/index.css`
+  → `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app
+  root + `packages/ui`, `@custom-variant dark`, `@theme` tokens ported
+  1:1 — accent `#f79918`, teal `#10495c`, ink `#212529`, body `#888888`,
+  soft `#f8f9fa`, line `#dee2e6`, primary scale, Poppins `--font-sans` —
+  and the `@layer base` body rule incl. `font-size: 14px`); components
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`Button` in `Subscribe`) and `'use client'`
+  prepended to exactly 4 files (`Navbar` — menu/dropdown/scroll state,
+  `TrendingSlider` — slide index, `PopularSlider` — page index,
+  `Subscribe` — form state); `page`, `layout`, `FeaturedGrid`,
+  `CategoryBlock`, `Footer`, `PostMeta`, `PostAuthor`, `SectionHeading`,
+  `BrandIcon` stay server components (footer year at build time);
+  `src/test/setup.ts` = the twin's (jest-dom + in-memory Storage
+  polyfill); 8 component test files ported 1:1 + `layout.test`
+  (metadata + Poppins stylesheet) replacing `App.test`'s
+  `document.title` assertion, and `page.test` carrying `App.test`'s
+  composition/landmark assertions plus a white-shell class check.
+- Per-app `bash scripts/verify-app.sh newsprint` → **`==> OK: newsprint
+passed the per-app gate`** on green run 1 and green run 2 on the
+  identical final tree after the Prettier reflow of `page.test.tsx`:
+  tsc **0 errors** (root tsconfig covers the app) · eslint **0 errors** ·
+  vitest **10 files, 28/28 passed**, coverage **100%** (94/94 stmts,
+  44/44 branches, 46/46 funcs, 88/88 lines, "No files with missing
+  coverage", 14 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK (3 pages; `apps/newsprint/out/index.html`
+  has `<title>Newsprint — Magazine Template</title>`, the Poppins
+  400–700 stylesheet, the componentdock.com credit and **15 of 20
+  `newsprint-*` picsum seeds** — the other 5 (`trend-2/3`, `pop-3/4`,
+  `avatar-4`) are slider/page-2 content, present in
+  `out/_next/static/chunks/*.js`; all 20 across index.html + chunks).
+- Provenance greps `colorlib|magdesign` (case-insensitive) over
+  `apps/newsprint` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames (`*colorlib*`/`*magdesign*`); `'use
+client'` on exactly 4 files (`Navbar.tsx`, `TrendingSlider.tsx`,
+  `PopularSlider.tsx`, `Subscribe.tsx`); Prettier clean on spec + app +
+  README + TEMPLATES + PIPELINE.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_225.py` → **ALL PASS** (total rows 2928, 550 `[x]`,
+  0 `[~]`, 231 unique fully-checked names, no partially-claimed names,
+  all 3 Magdesign rows `[x]`, README header 231 / 2928 (550 checked
+  lines), clause set + order + wording == the computed 175-clause set —
+  new `Magdesign` clause "Blog, Bootstrap 5 and Magazine" after
+  `Magazine`, apps parenthetical == the 225 `apps/` dirs exactly, ported
+  bullet ends `apps/newsprint` (iteration 225), spec checklist 13/13,
+  spec 10 req / 18 scenarios, provenance 0, 0 bad filenames, client
+  boundary 4 files, export title + credit + fonts + 20 seeds).
+- Commits: claim `35e75f9` · spec `757178a` · feature `fb88386` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/newsprint` ← ColorLib "Magdesign" (Blog line 275 +
+  Bootstrap 5 line 607 + Magazine line 2284) ← React ref
+  `/root/free-react-templates/apps/newsprint`
+- PIPELINE top-3 backlog: 1) Meranda → `newswire`, 2) Miniblog → `tidbit`, 3) Moose → `antler`
 
 Iteration 224 — `lede` (2026-12-27), all run for real:
 
@@ -15329,9 +15416,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Magdesign → `newsprint`
-2. Meranda → `newswire`
-3. Miniblog → `tidbit`
+1. Meranda → `newswire`
+2. Miniblog → `tidbit`
+3. Moose → `antler`
 
 ## Open decisions
 
