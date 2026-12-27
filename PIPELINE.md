@@ -5,85 +5,178 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 230
-- **Current template:** `bulletin` — DONE (source ColorLib "NewsFlex" —
-  TEMPLATES.md Blog line 280 + Magazine line 2292, both flipped `[~]`
-  early `21bdf8b`, both `[x]` at bookkeeping; ported section-for-section
-  from the React twin `/root/free-react-templates/apps/bulletin`):
+- **Iteration:** 231
+- **Current template:** `glyph` — DONE (source ColorLib "Opium" —
+  TEMPLATES.md Blog line 281 + Fashion line 1805 + Personal line 2497, all
+  three flipped `[~]` early `caf3e66`, all three `[x]` at bookkeeping; the
+  React pipeline maps every row to `glyph`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/glyph`):
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-white font-sans text-ink` → `header`
-  (Navbar) → `main` (Ticker → Hero → `mx-auto grid max-w-7xl gap-14 px-4
-pt-[100px] pb-[70px] lg:grid-cols-3` row holding `lg:col-span-2`
-  [NewsTabs] + Sidebar → VideoSection → TopNews → BigAdd) → `Footer`.
-  Navbar = white header with two-tone "Bull"/"etin" wordmark → `#top`,
-  desktop `nav aria-label="Main"` (International / Local News / Pages /
-  Sport / Lifestyle — International (6 children) and Pages (2 children)
-  render `aria-expanded`/`aria-haspopup` dropdowns closing on link click
-  with rotating chevron), teal `bg-teal-500` "YOUR ADD HERE" header ad
-  (subtitle "Insert your advertisement here"), hamburger below `lg`
-  (`aria-expanded`, Open/Close menu labels, lucide Menu/X) opening `nav
-aria-label="Mobile"` listing every item (children inline, simple items
-  as "Browse <label>") closing on any link or the burger. Ticker =
-  `bg-mist` bar — solid accent "Trending" box + headline list rendered
-  twice under `.animate-ticker` (40s `ticker-scroll` marquee,
-  `translateX(-50%)` loop) of 5 `#news` links. Hero = 2-slide carousel
-  in `lg:grid-cols-2` — one large post (`h-72 lg:h-full`, 800×600) +
-  two stacked (`h-44 lg:h-auto`, 800×400), each `<a aria-label=title>`
-  with `group-hover:scale-105` cover, `bg-gradient-to-t from-black/70
-via-black/40 to-black/10` overlay, white date + h3 title (accent on
-  hover), prev/next buttons (`aria-label`, `bg-white/80` → accent) that
-  wrap around, `useEffect` `setInterval` auto-advance every 5000ms.
-  NewsTabs = `border-b` header with "All the news" h2 +
-  `role="tablist"` (LATEST default / POPULAR / INTERNATIONAL / LOCAL,
-  active `border-b-2 border-accent text-accent`, inactive transparent +
-  `text-ash hover:text-accent`) + `role="tabpanel"` `lg:grid-cols-2`
-  grid — 2 `PostCard`s (600×400 img, date, 22px semibold title, "by
-  <bold author>") + 6 `ThumbRow`s (120×120 img, date, h5 title); four
-  panes of data filter client-side. Sidebar = `aside space-y-8
-lg:pl-10` — `NewsletterForm` (`bg-mist p-8`, h4 + blurb + `noValidate`
-  form: 54px `bg-field` centered italic input + 54px `Button` Subscribe
-  `rounded-none text-lg`, zod → invalid `role="alert"` + `aria-invalid`
-  - `aria-describedby`, valid `role="status"` + cleared input, typing
-    clears the error) + ADVERTISEMENT box (`h-64 border-hairline bg-mist`).
-    VideoSection = `bg-ink` — bg image + `bg-black/60` overlay, 63×63
-    accent `Play` link (`hover:bg-black`), date + h2 title, strip under
-    `border-t-2 border-accent` with 6 cards (`sm:grid-cols-2
-lg:grid-cols-3`, accent play badge over `bg-black/30`, white 22px
-    title on hover-accent). TopNews = `py-[100px]` `md:grid-cols-2
-lg:grid-cols-3` grid of 6 `PostCard`s. BigAdd = `pb-[100px]` "YOUR AD
-    HERE" box (`h-28 border-hairline bg-mist`). Footer = white — centered
-    two-tone wordmark over `border-t-2 border-hairline`, `aria-label`
-    footer nav (Contact Us / Closed Captioning / Site Map) + 6 social
-    `BrandIcon` links (Pinterest / Facebook / Twitter / Dribbble / Behance
-    / LinkedIn), copyright bar "Copyright © 2026 All rights reserved | This
-    template is made with ♥ by Component Dock" (componentdock.com link).
-    `@theme` accent `#ef1b48` / mist `#f0f4f8` / ink `#232323` / inklight
-    `#404040` / meta `#636363` / ash `#8a8a8a` / pale `#a9a9a9` / hairline
-    `#d6dfe2` / field `#d4dfe3` + full primary scale (600 `#ef1b48`, 700
-    `#c8143b`), Raleway 300–900 `--font-sans` via the twin's exact Google
-    Fonts `<link>`, body 14px/1.7; `metadata` title "Bulletin — News
-    Magazine Template"; `Button`/`cn` from `@free-nextjs-templates/ui`;
-    all 51 `bulletin-*` seeds (50 in `src/data.ts` + `video-bg` in
-    `VideoSection.tsx`) present in `out/` (24 rendered in
-    `out/index.html` — hero 1–3, latest 1–8, top 1–6, video 1–6 +
-    video-bg; hero 4–6 and the popular/international/local panes hydrate
-    from the JS bundle, exactly as in the twin); `'use client'` on exactly
-    4 files (`Navbar`, `Hero`, `NewsTabs`, `NewsletterForm`), `page`,
-    `layout` and the other 9 components stay server components.
-    Spec: `openspec/specs/template-bulletin/spec.md` — 10 requirements / 17
-    scenarios / 16-item checklist, all checked + 11-item "Next.js port
-    deltas" section; `npx openspec validate --specs` → **230 passed, 0
-    failed**. Bookkeeping: TEMPLATES.md 2928 rows, **560 [x], 0 [~]**, 236
-    unique checked names; README **236 / 2928 (560 checked lines)**, clause
-    block 179 clauses (new `Newsflex` clause "Blog and Magazine"), apps
-    parenthetical == 230 dirs (ends `bulletin`), ported bullet ends
-    `apps/bulletin` (iteration 230); PIPELINE → iteration 230 + full gate
-    record + top-backlog refreshed (1) Opium → `glyph`, 2) Original →
-    `journal`, 3) Personal Wordpress Themes → `persona`).
+  DOM tree: shell `min-h-screen bg-white font-sans text-body` → `header`
+  (Navbar) → `main` (Hero → `mx-auto max-w-6xl px-4 py-[120px] lg:px-6`
+  row holding the `lg:grid-cols-12` grid [BlogGrid + Pagination in
+  `lg:col-span-8` | Sidebar in `lg:col-span-4`]) → `Footer`. Navbar =
+  absolutely-positioned transparent header: two-tone-free bold uppercase
+  "Glyph" wordmark → `#top`, desktop `nav aria-label="Main"` with Home
+  (`aria-current="page"`, accent) / Category / Archive / Contact links +
+  a "Pages" `aria-expanded`/`aria-haspopup` dropdown (Single Blog,
+  Elements) closing on toggle, 4 `BrandIcon` socials behind a left
+  hairline, hamburger below `lg` (`aria-expanded`, Open/Close menu
+  labels, lucide Menu/X) opening a `role="dialog"` drawer (backdrop
+  `bg-black/60` closes on click, `nav aria-label="Mobile"` listing every
+  link + an expandable Pages block + the socials, closing on any link or
+  the X). Hero = `bg-soft bg-cover bg-center` photo bg (`glyph-hero`
+  1600×700) with a right-aligned white card (`shadow-[0px_10px_20px_0px_
+rgba(153,153,153,0.1)]`, `p-8 md:p-12`) in an `aria-live="polite"`
+  region: black pill "Gadgets", Calendar "March 14, 2018" + MessageSquare
+  "05" meta, bold h2 title, excerpt, 38px `rounded-[5px]` outlined Read
+  More → accent on hover, prev/next 40px buttons (`aria-label`, wrapping
+  modulo) and a `useEffect` `setInterval` auto-advance every 4000ms.
+  BlogGrid = `section aria-label="Latest posts"` with 9 `article`s in
+  `md:grid-cols-2 lg:grid-cols-3`, each: 3:2 image with
+  `group-hover:scale-105`, white panel pulled `-mt-25` (100px) with the
+  soft shadow + `p-10`, `CategoryPill variant="grid"`, date/comments
+  meta, 24px h3 title (accent on hover), excerpt, Read More. Pagination =
+  `nav aria-label="Blog pagination"` with 01–04 + 09 links, active 01
+  `aria-current="page"` black/white, inactive `border-line` →
+  `hover:text-accent`. Sidebar = `aside aria-label="Sidebar"` of five
+  `border border-line bg-soft p-[30px]` widgets, each with a
+  `WidgetTitle` h3 (30×4px accent bar in `pl-[50px]` 21px bold): Search
+  (`role="search"` form, 50px input + 50px Search submit, `onSubmit`
+  preventDefault), About author (150px round avatar alt "Charlie Barber",
+  name, accent uppercase role, bio, 4 socials), Popular Posts (4 rows:
+  80px thumb + title + "0X Hours ago"), Newsletter (blurb +
+  `NewsletterForm variant="sidebar"`), Post Categories (Technology 37 /
+  Lifestyle 24 / Fashion 59 / Art 29 / Food 15 / Architecture 09 /
+  Adventure 44, `border-dotted` separators, accent on hover).
+  NewsletterForm = `noValidate` form shared by sidebar (40px input +
+  black Subscribe) and footer (40px `bg-foot-input` input + accent
+  icon-only `Button` with ArrowRight): regex email check → invalid
+  `role="alert"` + `aria-invalid`/`aria-describedby`, valid →
+  `role="status"` + cleared input. Footer = `bg-footer` four columns
+  (`lg:col-span-3/4/3/2`: About Us, Newsletter "Stay updated with our
+  latest trends" + `NewsletterForm variant="footer"`, Instagram Feed
+  `grid-cols-3` × 6 80px thumbs, Follow Us "Let us be social" + 4 muted
+  socials) over a `border-t border-foot-input` copyright bar: "Copyright
+  © All rights reserved" + "This template is made with ♥ by" + accent
+  componentdock.com link. `@theme` accent `#6f6fff` / ink `#000000` /
+  body+meta `#777777` / soft `#f9f9ff` / line `#e9e9e9` / footer
+  `#222222` / foot-input `#191919` + full primary scale, Inconsolata
+  400/700 `--font-sans` via the twin's exact Google Fonts `<link>`, body
+  white/`#777777`/lh 1.7; `metadata` title "Glyph — Blog Template";
+  `Button`/`cn` from `@free-nextjs-templates/ui`; `'use client'` on
+  exactly 4 files (`Navbar`, `Hero`, `Sidebar`, `NewsletterForm`),
+  `page`, `layout`, `BlogGrid`, `Pagination`, `Footer`, `BrandIcon`,
+  `CategoryPill` stay server components; `src/data.ts` + `src/test/
+setup.ts` copied verbatim (22 `glyph-*` data seeds + `glyph-hero` bg in
+  `Hero.tsx` + `glyph-author` avatar in `Sidebar.tsx` = 24; the 3
+  `glyph-hero-N` slide seeds are data-only, never
+  rendered as images — exactly as in the twin). Spec:
+  `openspec/specs/template-glyph/spec.md` — **7 requirements / 16
+  scenarios / 15-item checklist, all checked** + 10-item "Next.js port
+  deltas"; `npx openspec validate --specs` → **231 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **563 [x], 0 [~]**, 237 unique
+  checked names; README **237 / 2928 (563 checked lines)**, clause block
+  **180 clauses** (new `Opium` clause "Blog, Fashion and Personal"), apps
+  parenthetical == 231 dirs (ends `glyph`), ported bullet ends
+  `apps/glyph` (iteration 231); PIPELINE → iteration 231 + gate record +
+  top-backlog refreshed.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 231 — `glyph` (2026-12-27), all run for real:
+
+- Claim commit `caf3e66` (all three `Opium` TEMPLATES.md rows — Blog line
+  281, Fashion line 1805 and Personal line 2497 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `glyph`) — spec first (commit `d3c955b`, Prettier reflow folded
+  into the spec commit): `openspec/specs/template-glyph/spec.md` —
+  **7 requirements / 16 `#### Scenario:` blocks / 15-item checklist, all
+  checked** (navbar incl. "Glyph" wordmark → `#top` + 4 links + Home
+  `aria-current` + "Pages" dropdown `aria-expanded`/`aria-haspopup` with
+  Single Blog/Elements + 4 socials + dialog mobile menu listing every
+  link, expandable Pages block, closable via X/backdrop/any link; hero
+  incl. 3 slides with pill "Gadgets" + "March 14, 2018" + "05" + title +
+  excerpt + Read More, wrapping prev/next and 4000ms auto-advance; blog
+  grid incl. 9 cards in 3 columns with -100px overlapping white panel +
+  soft shadow, pill/date/comments/accent-hover title/excerpt/Read More;
+  pagination incl. 01–04 + 09 with black active `aria-current`; sidebar
+  incl. search (submit does not navigate), author "Charlie Barber /
+  Senior blog writer", 4 popular posts, newsletter (valid →
+  `role="status"` + cleared input, invalid → `role="alert"` +
+  `aria-invalid`, recovery), 7 categories with counts; footer incl. 4
+  columns (About / Newsletter tagline + form / Instagram Feed 3×2 /
+  Follow Us "Let us be social") + copyright with heart + Component Dock
+  accent link; page composition incl. banner/main/contentinfo + region
+  order Featured posts → Latest posts → Sidebar + `metadata` title;
+  Component Dock attribution; clean provenance) plus a 10-item "Next.js
+  port deltas" section; `npx openspec validate --specs` → **231 passed, 0
+  failed**.
+- Feature: `apps/glyph` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/glyph`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Glyph — Blog Template", description from the twin's `index.html` with
+  "React" → "Next.js"), `index.html` Inconsolata 400/700 `<link>` → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — accent `#6f6fff`,
+  ink `#000000`, body/meta `#777777`, soft `#f9f9ff`, line `#e9e9e9`,
+  footer `#222222`, foot-input `#191919`, full primary scale, Inconsolata
+  `--font-sans` — plus the `@layer base` body rule white/`#777777`/lh
+  1.7); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `NewsletterForm`, `cn` in `Navbar`/`BrandIcon`/`CategoryPill`/
+  `Pagination`) and `'use client'` prepended to exactly 4 files
+  (`Navbar` — menu/dropdown state, `Hero` — slide index + 4000ms
+  interval, `Sidebar` — search `onSubmit`, `NewsletterForm` — form
+  state); `page`, `layout`, `BlogGrid`, `Pagination`, `Footer`,
+  `BrandIcon`, `CategoryPill` stay server components; `src/data.ts` +
+  `src/test/setup.ts` copied verbatim (22 data seeds + `glyph-hero` bg);
+  9 component test files ported 1:1 + `layout.test.tsx` (metadata +
+  Inconsolata stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying
+  `App.test.tsx`'s composition/landmark/order assertions plus a
+  shell-class check (`text-body`).
+- Per-app `bash scripts/verify-app.sh glyph` → **`==> OK: glyph passed
+the per-app gate`** (green run 1; green run 2 on the final tree after
+  Prettier reported every file unchanged): tsc **0 errors** · eslint
+  **0 errors** · vitest **11 files, 44/44 passed**, coverage **100%**
+  (138/138 stmts, 42/42 branches, 48/48 funcs, 133/133 lines, "No files
+  with missing coverage", 12 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK (`/` + `/_not-found`,
+  `apps/glyph/out/index.html` carries `<title>Glyph — Blog Template</title>`,
+  the Inconsolata stylesheet, the componentdock.com credit and **21 of 24
+  `glyph-*` seeds as rendered URLs** — hero bg, posts 1–9, author,
+  popular 1–4, instagram 1–6; the 3 `glyph-hero-N` slide seeds are
+  data-only strings in the JS bundle, never rendered as images, exactly
+  as in the twin — all 24 seed literals present across `out/`).
+- Provenance greps `colorlib|opium` (case-insensitive) over `apps/glyph`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 files**,
+  0 bad filenames; `'use client'` on exactly 4 files (`Navbar.tsx`,
+  `Hero.tsx`, `Sidebar.tsx`, `NewsletterForm.tsx`); Prettier clean on
+  spec + app + README + TEMPLATES + PIPELINE.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_231.py` → ALL PASS (total rows 2928, 563 `[x]`, 0
+  `[~]`, 237 unique fully-checked names, no partially-claimed names, all
+  3 Opium rows `[x]`, README header 237 / 2928 (563 checked lines),
+  clause set + order + wording == the computed 180-clause set — new
+  `Opium` clause "Blog, Fashion and Personal" right after `Newsflex`,
+  apps parenthetical == the 231 `apps/` dirs exactly and ends `glyph`,
+  ported bullet ends `apps/glyph` (iteration 231), spec checklist 15/15,
+  spec 7 req / 16 scenarios, provenance 0, 0 bad filenames, client
+  boundary 4 files, export title + credit + Inconsolata + 21 index seeds
+  (24 seed literals in `out/`, all src seeds present)).
+- Commits: claim `caf3e66` · spec `d3c955b` · feature `2b5178a` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/glyph` ← ColorLib "Opium" (Blog line 281 + Fashion
+  line 1805 + Personal line 2497) ← React ref
+  `/root/free-react-templates/apps/glyph`
+- PIPELINE top-3 backlog: 1) Original → `journal`, 2) Personal Wordpress
+  Themes → `persona`, 3) Philosophy → `sonder`
 
 Iteration 230 — `bulletin` (2026-12-27), all run for real:
 
@@ -15847,9 +15940,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Opium → `glyph`
-2. Original → `journal`
-3. Personal Wordpress Themes → `persona`
+1. Original → `journal`
+2. Personal Wordpress Themes → `persona`
+3. Philosophy → `sonder`
 
 ## Open decisions
 
