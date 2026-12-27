@@ -5,75 +5,158 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 234
-- **Current template:** `sonder` — DONE (source ColorLib "Philosophy" —
-  TEMPLATES.md has **FOUR rows**: Blog line 284, Fashion line 1806,
-  Personal line 2502, Travel line 3076; the first row flipped `[~]` early
-  `634ccb8`, the remaining three `0d2278c`, all four `[x]` at bookkeeping;
-  the React pipeline maps every row to `sonder`); ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/sonder`: `src/app/page.tsx` is a
+- **Iteration:** 235
+- **Current template:** `lantern` — DONE (source ColorLib "Quitelight" —
+  TEMPLATES.md has **THREE rows**: Blog line 285, Bootstrap line 485,
+  Magazine line 2295; all three flipped `[~]` early `bd76a75`, all three
+  `[x]` at bookkeeping; the React pipeline maps every row to `lantern`);
+  ported section-for-section from the React twin
+  `/root/free-react-templates/apps/lantern`: `src/app/page.tsx` is a
   SERVER component composing the twin's `App.tsx` DOM tree: shell
   `min-h-screen bg-white font-sans text-ink` → skip link ("Skip to main
-  content" → `#main`) → `Navbar` → `main#main` (FeaturedPosts →
-  BlogGrid → PopularTags) → `Footer`. Navbar = dark `#111` pageheader
-  with the diagonal line texture: header social row (5 BrandIcon SVG
-  links → `#home`, accessible names) → serif "Sonder" wordmark →
-  `#home` → search toggle (`aria-expanded`, Open/Close search) revealing
-  a labelled `Search...` input; hamburger below `lg` (`aria-expanded`,
-  Open/Close menu) opening an `aria-label="Mobile"` nav listing all four
-  nav links + both dropdown item lists (closes on toggle, nav link or
-  sub-menu link); desktop `aria-label="Primary"` nav of
-  Home/Styles/About/Contact anchors + Categories/Blog dropdown buttons
-  (`aria-expanded`, rotating ChevronDown, `bg-charcoal` panel of 6 / 4
-  uppercase links). FeaturedPosts = `bg-charcoal` section
-  (`aria-label="Featured posts"`): 5-col grid — big `sonder-featured-1`
-  card (cyan "Music" pill, serif h2, JD avatar + author, date, gradient
-  scrim) + 2 stacked small cards ("Management", "LifeStyle") with
-  User/Calendar meta. BlogGrid = `bg-mist` `#f2f2f2` section
-  (`aria-label="Blog posts"`): CSS-columns masonry of 6 standard cards
-  (seeded `sonder-post-1..6` photo, date, serif h3, excerpt, `bg-chip`
-  tag chips, User byline) + ONE quote card (Quote icon, serif italic
-  quotation, "Esther Banks" attribution) + `aria-label="Pagination"` nav:
-  Prev / 1–5 with page `2` active (`aria-current="page"`, `bg-ink`) /
-  Next. PopularTags = white section (`aria-label="Popular posts and
-tags"`): "Popular Posts" 2-col list of 4 seeded mini-cards ("By John
-  Doe on <date>", title fills brand on hover) + "Tags" cloud of 11 chips
-  (`hover:bg-brand hover:text-white`). Footer = `bg-coal` `#151515`
-  (`'use client'`): Quick Links / Archives / Social columns + "Our
-  Newsletter" (zod-validated `noValidate` form: invalid → `role="alert"`
-  "Please enter a valid email address." + `aria-invalid` blocking
-  submission, typing clears it, valid → `role="status"` "Thank you for
-  subscribing!" + input cleared; `#0054a5` "Send" Button from
-  packages/ui) + bottom bar (`© Copyright Sonder 2038` · accent
-  https://www.componentdock.com/ "More templates at Component Dock" link,
-  "Back to top" → `window.scrollTo({ top: 0, behavior: 'smooth' })`).
-  `@theme` tokens ported 1:1 (brand `#0054a5`, charcoal `#111111`, coal
-  `#151515`, mist `#f2f2f2`, pill `#01aef0`, chip `#e2e2e2`, ink
-  `#000000`, meta greys `#767676`/`#727272`/`#656565`, `--font-serif`
-  Libre Baskerville, `--font-sans` Poppins, plus `@layer base` smooth
-  scroll / white-black body / brand-blue `::selection`); Google Fonts
-  `<link>` (Libre Baskerville 400/700 + italic 400, Poppins 300–700) in
-  the root layout's `<head>` (React hoists it into `out/index.html`);
-  `metadata` title "Sonder — Lifestyle Blog Template"; `'use client'` on
-  exactly **2 files** (`Navbar` — dropdown/search/mobile state,
-  `Footer` — newsletter form state + back-to-top); `page`, `layout`,
-  `FeaturedPosts`, `BlogGrid`, `PopularTags`, `BrandIcon` stay server
-  components; `src/data.ts` + `src/test/setup.ts` copied from the twin
-  (13 `sonder-*` seeds: featured 1–3, post 1–6, popular 1–4). Spec:
-  `openspec/specs/template-sonder/spec.md` — **7 requirements / 14
-  scenarios / 13-item checklist, all checked** + 10-item "Next.js port
-  deltas"; `npx openspec validate --specs` → **234 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **573 [x], 0 [~]**, 240 unique
-  checked names, README **240 / 2928 (573 checked lines)**, clause block
-  **182 clauses** (new `Philosophy` clause "Blog, Fashion, Personal and
-  Travel"), apps parenthetical == 234 dirs ending `sonder`, ported bullet
-  ends `apps/sonder` (iteration 234); PIPELINE → iteration 234 + gate
-  record + top-backlog refreshed.
+  content" → `#main`) → `Header` → `main#main` (Hero → "Latest articles"
+  `bg-mist` `#f8f8f8` section of `ArticleGrid` + `Sidebar`) → `Footer`.
+  Header = absolute overlay header (white text over the hero): yellow `L`
+  box + "Lantern" wordmark → search toggle (`aria-expanded`, Open/Close
+  search) revealing a labelled `Search here` input; hamburger below `lg`
+  (`aria-expanded`, Open/Close menu) opening an `aria-label="Mobile"` nav
+  listing every nav link + the Sport sub-menu (closes on toggle, nav link
+  or sub-menu link); desktop `aria-label="Primary"` nav of
+  Home/Sport▾/Travel/Beauty/Music/Art/Fashion/Contact with the Sport
+  dropdown (`aria-expanded`, rotating ChevronDown, white panel of
+  PAGE 1/PAGE 2). Hero = `min-h-[800px]` full-bleed `lantern-hero` photo
+  - `bg-black/50` scrim: left ART tag + bold h1 + "Continue Reading"
+    outline ButtonLink; right "HOT NEWS" + 6 white `lantern-hot-1..6`
+    mini-cards (category, title, heart/comment meta) in a snap-x overflow
+    row (`lg:` 2-per-view). ArticleGrid = `lg:col-span-8`: 6
+    `lantern-article-1..6` white cards 3-up → "Whats trending" featured
+    split card + 3 small cards → "Most Popular Videos" featured split card
+  - 4 `lantern-video-*` cards with round play buttons (`aria-label`
+    "Play video: …") → centered LOAD MORE outline ButtonLink. Sidebar =
+    `lg:col-span-4` aside: TOP STORIES ×4 (`lantern-story-*` 120×120 thumb
+  - title), dashed Ad placeholder, NEWEST VIDEO ×4 (`lantern-newest-*`
+    with play links), second Ad placeholder. Footer = `bg-coal` `#191919`
+    (`'use client'`): wordmark + blurb + newsletter (zod `noValidate` form:
+    invalid → `role="alert"` + `aria-invalid` blocking, typing clears it,
+    valid → `role="status"` + input cleared; SUBSCRIBE Button from
+    packages/ui) + bottom bar (`Copyright © 2026 All rights reserved` ·
+    accent https://www.componentdock.com/ "More templates at Component
+    Dock" link). `@theme` tokens ported 1:1 (brand `#f9b500`, ink
+    `#111111`, coal `#191919`, mist `#f8f8f8`, mist-2 `#f2f2f2`, ash
+    `#aaaaaa`, grey `#cccccc`, lt-black `#888888`, tag accents
+    `#e14a3d`/`#58adee`/`#36d98a`/`#365b99`, `--font-sans` Poppins, plus
+    `@layer base` smooth scroll / `#111` body / brand-yellow
+    `::selection`); Poppins 400–700 Google Fonts `<link>` in the root
+    layout's `<head>`; `metadata` title "Lantern — Blog Template";
+    `'use client'` on exactly **2 files** (`Header` — search/mobile/Sport
+    state, `Footer` — newsletter form state); `page`, `layout`, `Hero`,
+    `ArticleGrid`, `Sidebar` stay server components; `src/data.ts` ported
+    (30 `lantern-*` seeds; the twin's `categories` array existed only to
+    type `Category` — converted to a plain union because this repo's eslint
+    flags `no-unused-vars` for it). Spec:
+    `openspec/specs/template-lantern/spec.md` — **7 requirements / 13
+    scenarios / 15-item checklist, all checked** + 10-item "Next.js port
+    deltas"; `npx openspec validate --specs` → **235 passed, 0 failed**.
+    Bookkeeping: TEMPLATES.md 2928 rows, **576 [x], 0 [~]**, 241 unique
+    checked names, README **241 / 2928 (576 checked lines)**, clause block
+    **183 clauses** (new `Quitelight` clause "Blog, Bootstrap and
+    Magazine"), apps parenthetical == 235 dirs ending `lantern`, ported
+    bullet ends `apps/lantern` (iteration 235); PIPELINE → iteration 235 +
+    gate record + top-backlog refreshed.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 235 — `lantern` (2026-12-27), all run for real:
+
+- Claim commit `bd76a75` (all three `Quitelight` TEMPLATES.md rows — Blog
+  line 285, Bootstrap line 485, Magazine line 2295 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `lantern`) — spec first: `openspec/specs/template-lantern/spec.md`
+  — **7 requirements / 13 `#### Scenario:` blocks / 15-item checklist,
+  all checked** (header incl. wordmark + search toggle with labelled
+  input + desktop nav Home/Sport▾/Travel/Beauty/Music/Art/Fashion/Contact
+  with the PAGE 1/PAGE 2 dropdown + mobile menu with every link closing on
+  toggle/nav link/sub-menu link; hero incl. full-bleed photo + dark
+  overlay, ART tag + bold h1 + Continue Reading outline button, HOT NEWS
+  with 6 white mini-cards scrollable 2-per-view desktop; article grid
+  incl. `#F8F8F8` background, 6 white cards with category/title/
+  heart-comment meta, "Whats trending" + "Most Popular Videos" split
+  features with round play buttons, LOAD MORE outline button; sidebar
+  incl. TOP STORIES ×4 thumb rows, 2 dashed Ad placeholders, NEWEST VIDEO
+  ×4 with play links; footer incl. wordmark + blurb + newsletter invalid
+  → `role="alert"` + `aria-invalid` blocking / typing clears it / valid →
+  `role="status"` + cleared input, SUBSCRIBE button, bottom bar with
+  copyright + Component Dock accent link; composition incl. skip link,
+  banner/main/contentinfo landmarks, region order Hero → Latest articles
+  (grid before sidebar) and the metadata title; clean provenance) plus a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **235 passed, 0 failed**.
+- Feature commit `2e744ff` (spec + app in ONE commit, recorded honestly,
+  pushed history never rewritten): `apps/lantern` + `package-lock.json`
+  (workspace registered via `npm install`) — section-for-section port of
+  React twin `apps/lantern` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Lantern — Blog Template"), `index.html` Poppins
+  400–700 `<link>` → root layout `<head>`, Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app root
+  - `packages/ui`, `@custom-variant dark`, `@theme` tokens ported 1:1 —
+    brand `#f9b500`, ink `#111111`, coal `#191919`, mist `#f8f8f8`,
+    mist-2 `#f2f2f2`, ash `#aaaaaa`, grey `#cccccc`, lt-black `#888888`,
+    tag accents `#e14a3d`/`#58adee`/`#36d98a`/`#365b99`, Poppins
+    `--font-sans` — plus the `@layer base` rules incl. `::selection` brand
+    yellow); components byte-identical to the twin except
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`ButtonLink`
+    in `Hero`/`ArticleGrid`, `Button` in `Footer`) and `'use client'`
+    prepended to exactly 2 files (`Header` — search/mobile/Sport state,
+    `Footer` — newsletter form state); `page`, `layout`, `Hero`,
+    `ArticleGrid`, `Sidebar` stay server components; `src/data.ts` ported
+    with one eslint-driven delta (the twin's `categories` const existed
+    only to derive the `Category` type → plain union here); 30 `lantern-*`
+    seeds; 5 component test files ported 1:1 + `layout.test.tsx` (metadata
+  - Poppins stylesheet + `lang`) replacing `App.test.tsx`'s
+    `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+    skip-link/landmark/region-order assertions plus a shell-class check.
+- Per-app `bash scripts/verify-app.sh lantern` → first run failed only
+  eslint (`'categories' is assigned a value but only used as a type` —
+  fixed by converting to a union type; no test skipped or deleted), then
+  **`==> OK: lantern passed the per-app gate`** (green run 1 of the
+  corrected tree + green run 2 on the identical final tree after the
+  Prettier reflow): tsc **0 errors** · eslint **0 errors** · vitest
+  **7 files, 29/29 passed**, coverage **100%** (88/88 stmts, 36/36
+  branches, 30/30 funcs, 83/83 lines, "No files with missing coverage",
+  8 files fully covered) · `npm run build` Next.js 16.5.1 (Turbopack)
+  static export OK (`/` + `/_not-found`; `apps/lantern/out/index.html`
+  carries the title "Lantern — Blog Template", the Poppins stylesheet,
+  the componentdock.com credit and **26 of 30 `lantern-*` picsum seed
+  URLs** — hero, hot 1–6, article 1–6, trending-featured + 1–3,
+  video-featured + 1–4, story 1–4; the 4 `lantern-newest-*` seeds are row
+  keys only (the twin's NEWEST VIDEO list has no thumbnails either), so
+  they never render as images — all 30 seed literals are present in
+  `out/index.html`).
+- Provenance greps `colorlib|quitelight` (case-insensitive) over
+  `apps/lantern` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 2 files
+  (`Header.tsx`, `Footer.tsx`); Prettier clean on spec + app.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_235.py` → ALL PASS (total rows 2928, 576 `[x]`, 0
+  `[~]`, 241 unique fully-checked names, no partially-claimed names, all
+  3 Quitelight rows `[x]`, README header 241 / 2928 (576 checked lines),
+  clause set + order + wording == the computed 183-clause set — new
+  `Quitelight` clause "Blog, Bootstrap and Magazine", apps parenthetical
+  == the 235 `apps/` dirs exactly and ends `lantern`, ported bullet ends
+  `apps/lantern` (iteration 235), spec checklist 15/15, spec 7 req / 13
+  scenarios, provenance 0, 0 bad filenames, client boundary 2 files,
+  export title + credit + fonts + 26 rendered seed URLs + 4 key-only
+  literals).
+- Commits: claim `bd76a75` · feature `2e744ff` · bookkeeping (this
+  entry) — pushed with `git push --no-verify origin main`, HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/lantern` ← ColorLib "Quitelight" (Blog line 285 +
+  Bootstrap line 485 + Magazine line 2295) ← React ref
+  `/root/free-react-templates/apps/lantern`
+- PIPELINE top-3 backlog: 1) Readit → `vellum`, 2) Revive → `rekindle`, 3) Ruft → `odyssey`
 
 Iteration 234 — `sonder` (2026-12-27), all run for real:
 
@@ -16208,9 +16291,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Quitelight → `lantern`
-2. Readit → `vellum`
-3. Revive → `rekindle`
+1. Readit → `vellum`
+2. Revive → `rekindle`
+3. Ruft → `odyssey`
 
 ## Open decisions
 

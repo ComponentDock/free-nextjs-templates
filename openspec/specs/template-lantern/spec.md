@@ -260,8 +260,10 @@ instead.
       app
 - [x] Build succeeds (`npm run build -w @free-nextjs-templates/lantern`,
       static export produces `out/index.html` with the metadata title, the
-      Poppins stylesheet, the componentdock.com credit and the `lantern-*`
-      picsum seeds)
+      Poppins stylesheet, the componentdock.com credit and all 26 rendered
+      `lantern-*` picsum seeds — the 4 `lantern-newest-*` seeds are row
+      keys only, never images in the twin either, and appear in the export
+      as literals)
 - [x] Section order matches the React twin 1:1 (skip link → Header → Hero
       → Latest articles (ArticleGrid + Sidebar) → Footer)
 - [x] Design tokens from the twin used in `@theme` (brand #f9b500, ink
