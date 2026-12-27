@@ -5,69 +5,163 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 233
-- **Current template:** `persona` — DONE (source ColorLib "Personal Wordpress
-  Themes" — TEMPLATES.md has **FIVE rows** for it: Blog line 283, Creative
-  line 1563, Personal line 2499, Portfolio line 2627, Seo line 2869; the
-  first row flipped `[~]` early `032a5ff`, the remaining four `f8778e7`, all
-  five `[x]` at bookkeeping; the React pipeline maps every row to `persona`);
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/persona`: `src/app/page.tsx` is a SERVER
-  component composing the twin's `App.tsx` DOM tree: shell `min-h-screen
-bg-white font-sans` → `Header` → `main` (Hero + floating ActionBar →
-  Services → Projects → Clients → Experience → Contact) → `Footer`. Header
-  = fixed transparent nav over the hero: "Persona" wordmark + "Personal
-  Branding" tagline → `#home`, uppercase dot-separated `nav aria-label="Main"`
-  menu (Home/Services/Projects/Clients/Experience/Contact) with `•` bullets,
-  sticky state on `scrollY > 80` (translucent `bg-navy/90` + backdrop-blur),
-  hamburger below `lg` (`aria-expanded`, Open/Close menu labels) opening a
-  `role="dialog"` "Menu" drawer of all six links closing on link click or
-  the toggle. Hero = `id="home"` `min-h-screen` section with the blurred
-  full-bleed photo (`persona-1`, `scale-110 blur-sm` + `bg-navy/20` scrim),
-  centered 3-line bold white headline ("Personal Website / WordPress /
-  Themes") and the white pill CTA "Say hello" → `#contact` (hover → accent
-  `#1a73e8`), carrying `ActionBar` (`aside aria-label="Quick actions"`:
-  fixed left `bg-navy` bar, 5 labelled icon buttons — Price/Home/Share/
-  Download/Add to collection — desktop only). Services = `bg-mist` section
-  with h2 + 3 cards (Brand Identity/Web Design/Personal Branding, icon
-  tiles on `bg-frost`). Projects = white section, `md:grid-cols-2` of six
-  numbered 01–06 showcase cards (number, name, blurb, "Download template"
-  accent Button from packages/ui). Clients = `bg-mist` strip of six
-  grayscale seeded logos un-grayscaling on hover. Experience = `bg-frost`
-  vertical timeline (`border-l-2 border-accent/20`, dot markers), 4 entries
-  newest first. Contact = white section with the validated `noValidate`
-  form (name/email/message, `useId` labels): invalid → `role="alert"`
-  "Please fill in all fields with a valid email address." blocking
-  submission, valid → the form is replaced by `role="status"` success —
-  beside Email/Phone/Location detail rows with Mail/Phone/MapPin icons.
-  Footer = `bg-navy` centered block: wordmark + tagline → `#home`, `nav
-aria-label="Footer"` of 6 uppercase links, "Copyright © 2026 All rights
-  reserved | Template made with ♥ by" + the accent
-  `https://www.componentdock.com/` "Component Dock" link. `@theme` accent
-  `#1a73e8` / accent-dark `#1557b0` / navy `#1c1e26` / ink `#111827` / body
-  `#374151` / meta `#4b5563` / mist `#f8fafc` / frost `#f0f4ff` + the full
-  primary scale (primary-600 = accent) + system sans `--font-sans` (no
-  webfont — the twin imports none), `@layer base` smooth scroll +
-  white/`#374151`/lh 1.6 body; `metadata` title "Persona — Personal
-  Branding Website Template"; `'use client'` on exactly **2 files**
-  (`Header` — scroll + mobile menu state, `Contact` — form state +
-  `useId`); `page`, `layout`, `Hero`, `ActionBar`, `Services`, `Projects`,
-  `Clients`, `Experience`, `Footer` stay server components; `src/data.ts` +
-  `src/test/setup.ts` copied from the twin (13 `persona-*` seeds: hero 1,
-  clients 1–6, projects 1–6). Spec:
-  `openspec/specs/template-persona/spec.md` — **10 requirements / 15
-  scenarios / 14-item checklist, all checked** + 10-item "Next.js port
-  deltas"; `npx openspec validate --specs` → **233 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **569 [x], 0 [~]**, 239 unique
-  checked names; README **239 / 2928 (569 checked lines)**, clause block
-  **181 clauses** (new `Personal Wordpress Themes` clause "Blog, Creative,
-  Personal, Portfolio and Seo"), apps parenthetical == 233 dirs (ends
-  `persona`), ported bullet ends `apps/persona` (iteration 233); PIPELINE →
-  iteration 233 + gate record + top-backlog refreshed.
+- **Iteration:** 234
+- **Current template:** `sonder` — DONE (source ColorLib "Philosophy" —
+  TEMPLATES.md has **FOUR rows**: Blog line 284, Fashion line 1806,
+  Personal line 2502, Travel line 3076; the first row flipped `[~]` early
+  `634ccb8`, the remaining three `0d2278c`, all four `[x]` at bookkeeping;
+  the React pipeline maps every row to `sonder`); ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/sonder`: `src/app/page.tsx` is a
+  SERVER component composing the twin's `App.tsx` DOM tree: shell
+  `min-h-screen bg-white font-sans text-ink` → skip link ("Skip to main
+  content" → `#main`) → `Navbar` → `main#main` (FeaturedPosts →
+  BlogGrid → PopularTags) → `Footer`. Navbar = dark `#111` pageheader
+  with the diagonal line texture: header social row (5 BrandIcon SVG
+  links → `#home`, accessible names) → serif "Sonder" wordmark →
+  `#home` → search toggle (`aria-expanded`, Open/Close search) revealing
+  a labelled `Search...` input; hamburger below `lg` (`aria-expanded`,
+  Open/Close menu) opening an `aria-label="Mobile"` nav listing all four
+  nav links + both dropdown item lists (closes on toggle, nav link or
+  sub-menu link); desktop `aria-label="Primary"` nav of
+  Home/Styles/About/Contact anchors + Categories/Blog dropdown buttons
+  (`aria-expanded`, rotating ChevronDown, `bg-charcoal` panel of 6 / 4
+  uppercase links). FeaturedPosts = `bg-charcoal` section
+  (`aria-label="Featured posts"`): 5-col grid — big `sonder-featured-1`
+  card (cyan "Music" pill, serif h2, JD avatar + author, date, gradient
+  scrim) + 2 stacked small cards ("Management", "LifeStyle") with
+  User/Calendar meta. BlogGrid = `bg-mist` `#f2f2f2` section
+  (`aria-label="Blog posts"`): CSS-columns masonry of 6 standard cards
+  (seeded `sonder-post-1..6` photo, date, serif h3, excerpt, `bg-chip`
+  tag chips, User byline) + ONE quote card (Quote icon, serif italic
+  quotation, "Esther Banks" attribution) + `aria-label="Pagination"` nav:
+  Prev / 1–5 with page `2` active (`aria-current="page"`, `bg-ink`) /
+  Next. PopularTags = white section (`aria-label="Popular posts and
+tags"`): "Popular Posts" 2-col list of 4 seeded mini-cards ("By John
+  Doe on <date>", title fills brand on hover) + "Tags" cloud of 11 chips
+  (`hover:bg-brand hover:text-white`). Footer = `bg-coal` `#151515`
+  (`'use client'`): Quick Links / Archives / Social columns + "Our
+  Newsletter" (zod-validated `noValidate` form: invalid → `role="alert"`
+  "Please enter a valid email address." + `aria-invalid` blocking
+  submission, typing clears it, valid → `role="status"` "Thank you for
+  subscribing!" + input cleared; `#0054a5` "Send" Button from
+  packages/ui) + bottom bar (`© Copyright Sonder 2038` · accent
+  https://www.componentdock.com/ "More templates at Component Dock" link,
+  "Back to top" → `window.scrollTo({ top: 0, behavior: 'smooth' })`).
+  `@theme` tokens ported 1:1 (brand `#0054a5`, charcoal `#111111`, coal
+  `#151515`, mist `#f2f2f2`, pill `#01aef0`, chip `#e2e2e2`, ink
+  `#000000`, meta greys `#767676`/`#727272`/`#656565`, `--font-serif`
+  Libre Baskerville, `--font-sans` Poppins, plus `@layer base` smooth
+  scroll / white-black body / brand-blue `::selection`); Google Fonts
+  `<link>` (Libre Baskerville 400/700 + italic 400, Poppins 300–700) in
+  the root layout's `<head>` (React hoists it into `out/index.html`);
+  `metadata` title "Sonder — Lifestyle Blog Template"; `'use client'` on
+  exactly **2 files** (`Navbar` — dropdown/search/mobile state,
+  `Footer` — newsletter form state + back-to-top); `page`, `layout`,
+  `FeaturedPosts`, `BlogGrid`, `PopularTags`, `BrandIcon` stay server
+  components; `src/data.ts` + `src/test/setup.ts` copied from the twin
+  (13 `sonder-*` seeds: featured 1–3, post 1–6, popular 1–4). Spec:
+  `openspec/specs/template-sonder/spec.md` — **7 requirements / 14
+  scenarios / 13-item checklist, all checked** + 10-item "Next.js port
+  deltas"; `npx openspec validate --specs` → **234 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **573 [x], 0 [~]**, 240 unique
+  checked names, README **240 / 2928 (573 checked lines)**, clause block
+  **182 clauses** (new `Philosophy` clause "Blog, Fashion, Personal and
+  Travel"), apps parenthetical == 234 dirs ending `sonder`, ported bullet
+  ends `apps/sonder` (iteration 234); PIPELINE → iteration 234 + gate
+  record + top-backlog refreshed.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 234 — `sonder` (2026-12-27), all run for real:
+
+- Claim commits `634ccb8` (the first Philosophy row — Blog line 284 —
+  flipped `[~]` early) + `0d2278c` (the other three rows — Fashion 1806,
+  Personal 2502, Travel 3076 — all flipped `[x]` at bookkeeping; the
+  React spec said "FOUR copies" and TEMPLATES.md carries exactly four) —
+  spec first: `openspec/specs/template-sonder/spec.md` — **7
+  requirements / 14 `#### Scenario:` blocks / 13-item checklist, all
+  checked** (header incl. serif wordmark + diagonal-textured `#111`
+  pageheader, 5 social links, search toggle with labelled input,
+  Categories 6-item / Blog 4-item dropdowns with `aria-expanded`, mobile
+  menu listing every link and closing on toggle/link; featured incl. 1
+  big + 2 small cards with cyan pills, serif titles, author + date and
+  seeded photos; grid incl. masonry on `#f2f2f2` with 6 standard cards +
+  1 quote card and Prev/1–5/Next pagination with page 2
+  `aria-current="page"`; popular/tags incl. 4 mini-cards with "By … on …"
+  lines and 11 hover-fill chips; footer incl. Quick Links / Archives /
+  Social columns, newsletter invalid → `role="alert"` + `aria-invalid`
+  / valid → `role="status"` success + cleared input, `#0054a5` Send
+  button, bottom bar with © Copyright Sonder 2038 + Component Dock accent
+  link + smooth back-to-top; composition incl. skip link,
+  banner/main/contentinfo landmarks and the metadata title; clean
+  provenance) plus a 10-item "Next.js port deltas" section; `npx
+openspec validate --specs` → **234 passed, 0 failed**.
+- Feature commit `9b9f86f` (spec + app landed in ONE commit — a single
+  `git add -A` staged both before the commit ran; recorded honestly, the
+  pushed history is never rewritten): `apps/sonder` + `package-lock.json`
+  (workspace registered via `npm install`, `zod` added) — section-for-
+  section port of React twin `apps/sonder` (identical DOM tree to its
+  `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Sonder — Lifestyle Blog
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Google Fonts `<link>` → root layout `<head>`
+  (Libre Baskerville + Poppins, `crossOrigin="anonymous"`), Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@custom-variant dark`,
+  `@theme` tokens ported 1:1 — brand `#0054a5`, charcoal `#111111`, coal
+  `#151515`, mist `#f2f2f2`, pill `#01aef0`, chip `#e2e2e2`, ink
+  `#000000`, meta `#767676`/`#727272`/`#656565`, serif/sans font stacks
+  — plus `@layer base` smooth scroll + white/`#000` body +
+  `::selection`); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `Footer`) and `'use client'` prepended to exactly 2 files (`Navbar`,
+  `Footer`); `page`, `layout`, `FeaturedPosts`, `BlogGrid`,
+  `PopularTags`, `BrandIcon` stay server components; `src/data.ts` +
+  `src/test/setup.ts` copied verbatim (13 seeds); 5 component test files
+  ported 1:1 + `layout.test.tsx` (metadata + Libre Baskerville/Poppins
+  stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
+  assertion, and `page.test.tsx` carrying `App.test.tsx`'s skip link,
+  landmark composition, ≥10 articles and region-order assertions plus a
+  shell-class check. Two twin comments naming the source design were
+  reworded to neutral "reference design" wording; the mobile-menu test's
+  `docs/ai-context.md` pointer (absent in this repo) was reworded too.
+- Per-app `bash scripts/verify-app.sh sonder` → **`==> OK: sonder passed
+the per-app gate`** (green run 1 + green run 2 on the identical final
+  tree): tsc **0 errors** · eslint **0 errors** · vitest **7 files,
+  28/28 passed**, coverage **100%** (87/87 stmts, 41/41 branches, 35/35
+  funcs, 84/84 lines, "No files with missing coverage", 9 files fully
+  covered) · `npm run build` Next.js 16.5.1 (Turbopack) static export OK
+  (`/` + `/_not-found`; `apps/sonder/out/index.html` carries
+  `<title>Sonder — Lifestyle Blog Template</title>`, the Libre
+  Baskerville + Poppins Google Fonts stylesheet, the componentdock.com
+  credit and **all 13 `sonder-*` picsum seeds** — featured 1–3, post
+  1–6, popular 1–4).
+- Provenance greps `colorlib|philosophy` (case-insensitive) over
+  `apps/sonder` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 2 files
+  (`Navbar.tsx`, `Footer.tsx`); Prettier clean on spec + app + README +
+  TEMPLATES + PIPELINE.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_234.py` → ALL PASS (total rows 2928, 573 `[x]`, 0
+  `[~]`, 240 unique fully-checked names, no partially-claimed names, all
+  4 Philosophy rows `[x]`, README header 240 / 2928 (573 checked lines),
+  clause set + order + wording == the computed 182-clause set — new
+  `Philosophy` clause "Blog, Fashion, Personal and Travel", apps
+  parenthetical == the 234 `apps/` dirs exactly and ends `sonder`,
+  ported bullet ends `apps/sonder` (iteration 234), spec checklist 13/13,
+  spec 7 req / 14 scenarios, provenance 0, 0 bad filenames, client
+  boundary 2 files, export title + credit + fonts + 13 seeds).
+- Commits: claim `634ccb8` + `0d2278c` · spec+feature `9b9f86f` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/sonder` ← ColorLib "Philosophy" (Blog line 284 +
+  Fashion line 1806 + Personal line 2502 + Travel line 3076) ← React ref
+  `/root/free-react-templates/apps/sonder`
+- PIPELINE top-3 backlog: 1) Quitelight → `lantern`, 2) Readit →
+  `vellum`, 3) Revive → `rekindle`
 
 Iteration 233 — `persona` (2026-12-27), all run for real:
 
@@ -16114,9 +16208,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Philosophy → `sonder`
-2. Quitelight → `lantern`
-3. Readit → `vellum`
+1. Quitelight → `lantern`
+2. Readit → `vellum`
+3. Revive → `rekindle`
 
 ## Open decisions
 

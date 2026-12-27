@@ -266,34 +266,34 @@ instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the
       app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/sonder`,
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/sonder`,
       static export produces `out/index.html` with the metadata title, the
       Google Fonts stylesheet, the componentdock.com credit and the
       `sonder-*` picsum seeds)
-- [ ] Section order matches the React twin 1:1 (skip link → Navbar →
+- [x] Section order matches the React twin 1:1 (skip link → Navbar →
       FeaturedPosts → BlogGrid → PopularTags → Footer)
-- [ ] Design tokens from the twin used in `@theme` (brand #0054a5, charcoal
+- [x] Design tokens from the twin used in `@theme` (brand #0054a5, charcoal
       #111111, coal #151515, mist #f2f2f2, pill #01aef0, chip #e2e2e2, ink
       #000000, meta greys, Libre Baskerville + Poppins)
-- [ ] Header: dark `#111` diagonal-textured bar, serif wordmark, social
+- [x] Header: dark `#111` diagonal-textured bar, serif wordmark, social
       icons, search toggle, desktop nav with both dropdowns, mobile menu
       with every link
-- [ ] Featured block 1 big + 2 small cards with cyan pills, serif titles,
+- [x] Featured block 1 big + 2 small cards with cyan pills, serif titles,
       author + date; masonry grid on `#f2f2f2` with 6 standard + 1 quote
       card and pagination (page 2 current); popular posts 4 mini-cards +
       11 tag chips on white
-- [ ] Footer `#151515`: Quick Links / Archives / Social columns,
+- [x] Footer `#151515`: Quick Links / Archives / Social columns,
       newsletter form with `role="alert"` error / `role="status"` success,
       `#0054a5` Send button, bottom bar with copyright + Component Dock
       link + back-to-top
-- [ ] `'use client'` on exactly 2 files; `page`/`layout` are server
+- [x] `'use client'` on exactly 2 files; `page`/`layout` are server
       components
-- [ ] No ColorLib/source-slug strings anywhere under `apps/sonder/`;
+- [x] No ColorLib/source-slug strings anywhere under `apps/sonder/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: all four Philosophy rows (Blog 284, Fashion 1806,
+- [x] TEMPLATES.md: all four Philosophy rows (Blog 284, Fashion 1806,
       Personal 2502, Travel 3076) marked `[x]`
