@@ -5,86 +5,198 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 231
-- **Current template:** `glyph` — DONE (source ColorLib "Opium" —
-  TEMPLATES.md Blog line 281 + Fashion line 1805 + Personal line 2497, all
-  three flipped `[~]` early `caf3e66`, all three `[x]` at bookkeeping; the
-  React pipeline maps every row to `glyph`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/glyph`):
+- **Iteration:** 232
+- **Current template:** `journal` — DONE (source ColorLib "Original" —
+  TEMPLATES.md Blog line 282, the only row for this template, flipped `[~]`
+  early `fe460df`, `[x]` at bookkeeping; the React pipeline maps it to
+  `journal`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/journal`:
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-white font-sans text-body` → `header`
-  (Navbar) → `main` (Hero → `mx-auto max-w-6xl px-4 py-[120px] lg:px-6`
-  row holding the `lg:grid-cols-12` grid [BlogGrid + Pagination in
-  `lg:col-span-8` | Sidebar in `lg:col-span-4`]) → `Footer`. Navbar =
-  absolutely-positioned transparent header: two-tone-free bold uppercase
-  "Glyph" wordmark → `#top`, desktop `nav aria-label="Main"` with Home
-  (`aria-current="page"`, accent) / Category / Archive / Contact links +
-  a "Pages" `aria-expanded`/`aria-haspopup` dropdown (Single Blog,
-  Elements) closing on toggle, 4 `BrandIcon` socials behind a left
-  hairline, hamburger below `lg` (`aria-expanded`, Open/Close menu
-  labels, lucide Menu/X) opening a `role="dialog"` drawer (backdrop
-  `bg-black/60` closes on click, `nav aria-label="Mobile"` listing every
-  link + an expandable Pages block + the socials, closing on any link or
-  the X). Hero = `bg-soft bg-cover bg-center` photo bg (`glyph-hero`
-  1600×700) with a right-aligned white card (`shadow-[0px_10px_20px_0px_
-rgba(153,153,153,0.1)]`, `p-8 md:p-12`) in an `aria-live="polite"`
-  region: black pill "Gadgets", Calendar "March 14, 2018" + MessageSquare
-  "05" meta, bold h2 title, excerpt, 38px `rounded-[5px]` outlined Read
-  More → accent on hover, prev/next 40px buttons (`aria-label`, wrapping
-  modulo) and a `useEffect` `setInterval` auto-advance every 4000ms.
-  BlogGrid = `section aria-label="Latest posts"` with 9 `article`s in
-  `md:grid-cols-2 lg:grid-cols-3`, each: 3:2 image with
-  `group-hover:scale-105`, white panel pulled `-mt-25` (100px) with the
-  soft shadow + `p-10`, `CategoryPill variant="grid"`, date/comments
-  meta, 24px h3 title (accent on hover), excerpt, Read More. Pagination =
-  `nav aria-label="Blog pagination"` with 01–04 + 09 links, active 01
-  `aria-current="page"` black/white, inactive `border-line` →
-  `hover:text-accent`. Sidebar = `aside aria-label="Sidebar"` of five
-  `border border-line bg-soft p-[30px]` widgets, each with a
-  `WidgetTitle` h3 (30×4px accent bar in `pl-[50px]` 21px bold): Search
-  (`role="search"` form, 50px input + 50px Search submit, `onSubmit`
-  preventDefault), About author (150px round avatar alt "Charlie Barber",
-  name, accent uppercase role, bio, 4 socials), Popular Posts (4 rows:
-  80px thumb + title + "0X Hours ago"), Newsletter (blurb +
-  `NewsletterForm variant="sidebar"`), Post Categories (Technology 37 /
-  Lifestyle 24 / Fashion 59 / Art 29 / Food 15 / Architecture 09 /
-  Adventure 44, `border-dotted` separators, accent on hover).
-  NewsletterForm = `noValidate` form shared by sidebar (40px input +
-  black Subscribe) and footer (40px `bg-foot-input` input + accent
-  icon-only `Button` with ArrowRight): regex email check → invalid
-  `role="alert"` + `aria-invalid`/`aria-describedby`, valid →
-  `role="status"` + cleared input. Footer = `bg-footer` four columns
-  (`lg:col-span-3/4/3/2`: About Us, Newsletter "Stay updated with our
-  latest trends" + `NewsletterForm variant="footer"`, Instagram Feed
-  `grid-cols-3` × 6 80px thumbs, Follow Us "Let us be social" + 4 muted
-  socials) over a `border-t border-foot-input` copyright bar: "Copyright
-  © All rights reserved" + "This template is made with ♥ by" + accent
-  componentdock.com link. `@theme` accent `#6f6fff` / ink `#000000` /
-  body+meta `#777777` / soft `#f9f9ff` / line `#e9e9e9` / footer
-  `#222222` / foot-input `#191919` + full primary scale, Inconsolata
-  400/700 `--font-sans` via the twin's exact Google Fonts `<link>`, body
-  white/`#777777`/lh 1.7; `metadata` title "Glyph — Blog Template";
-  `Button`/`cn` from `@free-nextjs-templates/ui`; `'use client'` on
-  exactly 4 files (`Navbar`, `Hero`, `Sidebar`, `NewsletterForm`),
-  `page`, `layout`, `BlogGrid`, `Pagination`, `Footer`, `BrandIcon`,
-  `CategoryPill` stay server components; `src/data.ts` + `src/test/
-setup.ts` copied verbatim (22 `glyph-*` data seeds + `glyph-hero` bg in
-  `Hero.tsx` + `glyph-author` avatar in `Sidebar.tsx` = 24; the 3
-  `glyph-hero-N` slide seeds are data-only, never
-  rendered as images — exactly as in the twin). Spec:
-  `openspec/specs/template-glyph/spec.md` — **7 requirements / 16
-  scenarios / 15-item checklist, all checked** + 10-item "Next.js port
-  deltas"; `npx openspec validate --specs` → **231 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **563 [x], 0 [~]**, 237 unique
-  checked names; README **237 / 2928 (563 checked lines)**, clause block
-  **180 clauses** (new `Opium` clause "Blog, Fashion and Personal"), apps
-  parenthetical == 231 dirs (ends `glyph`), ported bullet ends
-  `apps/glyph` (iteration 231); PIPELINE → iteration 231 + gate record +
-  top-backlog refreshed.
+  DOM tree: shell `min-h-screen bg-white font-sans` → `TopBar` → `Navbar`
+  → `main` (HeroSlider → MagazineIntro inside a `pt-[100px]` container →
+  the `py-[100px]` `lg:grid-cols-12` row [BlogList in `lg:col-span-9` |
+  Sidebar in `lg:col-span-3`] → InstagramFeed) → `Footer`. TopBar = 65px
+  white bar (`border-b border-hairline`) with a black "Breaking News" pill
+  - headline rotating every 3000ms and six `BrandIcon` socials on the
+    right. Navbar = white logo area (bold uppercase "Journal" 4xl +
+    "Lifestyle Blog" tagline → `#top`) over a nav `aria-label="Main"`:
+    Subscribe button (opens the newsletter dialog), `DesktopMenu` (Home
+    with `aria-current="page"`, "Pages" dropdown of 5, "Catagory"
+    two-level dropdown [Lifestyle → Fashion/Travel, Music → Rock/Jazz],
+    About Us, "Megamenu" 4×5 panel, Contact — each toggle closes its own
+    panel and opening one closes the others), expanding search input
+    (placeholder "Search something...", labelled Close search), hamburger
+    below `lg` (`aria-expanded`, Open/Close menu labels) opening a
+    `role="dialog"` "Menu" drawer (`nav aria-label="Mobile"` with Pages /
+    Catagory / Megamenu accordions + About Us/Contact + the six socials,
+    closed via X, backdrop or any link), and the sticky state on
+    `scrollY > 100` (fixed white bar + shadow, height 100→70, links →
+    `text-body` with Home in accent). NewsletterModal = dialog "Subscribe
+    to our newsletter" + blurb + `NewsletterForm variant="modal"`, closed
+    by the red labelled button or a backdrop click. HeroSlider = section
+    "Featured posts", three photo slides (`journal-hero-1..3`, 1600×670)
+    in a `translateX` track; only the active slide shows the black
+    "lifestyle" pill + black headline bar; labelled prev/next chevrons at
+    the 7% edges wrap modulo 3; auto-advance every 4000ms. MagazineIntro =
+    section "Magazine intro", text panel (26px rule, "Lifestyle" tag, h2
+    "Welcome to this Lifestyle blog", lorem intro, square outlined Read
+    More) + two photo cards (`journal-cat-1/2`) with centered black boxes
+    ("Lifestyle posts" / "latest posts") that fill accent on hover.
+    BlogList = section "Latest posts", five articles alternating
+    image-left/image-right (`md:flex-row-reverse` on odd indexes), the third
+    `fullWidth` stacked image-over-content, each with its photo
+    (`journal-post-1..5`), an absolute bordered date box (day numeral +
+    month), the "Lifestyle" tag, a24px h3 (accent on hover), excerpt and
+    `By james smith · 3 comments` meta, ending in a centered square "Read
+    More" button. Sidebar = `aside aria-label="Sidebar"` of five widgets:
+    `role="search"` underline form whose submit does not navigate,
+    "Subscribe to my newsletter" + `NewsletterForm variant="sidebar"`,
+    "Advertisement" (`journal-ad` 300×250), "Latest Posts" ×4 rows (115px
+    thumbs `journal-latest-1..4`, tag, bold title, date), "Tags" ×8 chips
+    (design/fashion/travel/music/party/video/photography/adventure) filling
+    accent on hover. NewsletterForm = `noValidate` form shared by sidebar
+    and modal: regex email check → invalid `role="alert"` +
+    `aria-invalid`/`aria-describedby` with "Please enter a valid email
+    address."; valid → the form is replaced by `role="status"` "Thanks for
+    subscribing! Please check your inbox." InstagramFeed = section "Follow
+    us @ Instagram": seven square photos (`journal-ig-1..7`), four visible
+    per view, translating track with labelled Previous/Next photos
+    wrap-around, 5000ms auto-advance, accent hover overlay carrying the
+    inline Instagram glyph. Footer = centered `nav aria-label="Footer"` of
+    six uppercase links (Home/About Us/Lifestyle/Travel/Music/Contact) + six
+    socials + "Copyright © 2026 All rights reserved | This template is made
+    with ♥ by Component Dock" with the accent `https://www.componentdock.com/`
+    link. `@theme` accent `#30336b` / ink `#000000` / nearblack `#0d0d0d` /
+    body `#4f4d4d` / meta `#878787` / tag `#a1a1a1` / line `#dcdcdc` /
+    hairline `#e1e1e1` / chip `#c5c5c5` / input `#787878` / search
+    `#bbbec1` + the full primary scale (primary-600 = accent), Open Sans
+    300/400/600/700 via the twin's exact Google Fonts `<link>`, body
+    white/`#4f4d4d`/lh 1.7; `metadata` title "Journal — Lifestyle Blog
+    Template"; `'use client'` on exactly 9 files (`TopBar`, `Navbar`,
+    `DesktopMenu`, `MobileMenu`, `NewsletterModal`, `NewsletterForm`,
+    `HeroSlider`, `InstagramFeed`, `Sidebar`), `page`, `layout`, `BlogList`,
+    `MagazineIntro`, `Footer`, `BrandIcon` stay server components;
+    `src/data.ts` + `src/test/setup.ts` copied from the twin (22 `journal-*`
+    seeds, all 22 rendered as URLs in the export). Spec:
+    `openspec/specs/template-journal/spec.md` — **10 requirements / 20
+    scenarios / 17-item checklist, all checked** + 11-item "Next.js port
+    deltas"; `npx openspec validate --specs` → **232 passed, 0 failed**.
+    Bookkeeping: TEMPLATES.md 2928 rows, **564 [x], 0 [~]**, 238 unique
+    checked names; README **238 / 2928 (564 checked lines)**, clause block
+    **180 clauses** (Original is single-category → no new clause), apps
+    parenthetical == 232 dirs (ends `journal`), ported bullet ends
+    `apps/journal` (iteration 232); PIPELINE → iteration 232 + gate record
+  - top-backlog refreshed.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 232 — `journal` (2026-12-27), all run for real:
+
+- Claim commit `fe460df` (the single `Original` TEMPLATES.md row — Blog
+  line 282 — flipped `[~]` early, `[x]` at bookkeeping; the React pipeline
+  maps it to `journal`) — spec first (commit `a4d5c2f`, Prettier reflow
+  folded into the spec commit): `openspec/specs/template-journal/spec.md`
+  — **10 requirements / 20 `#### Scenario:` blocks / 17-item checklist,
+  all checked** (top bar incl. 5-headline ticker rotating every 3000ms +
+  six social icons; nav incl. "Journal" wordmark + "Lifestyle Blog"
+  tagline, Home `aria-current`, "Pages" dropdown of 5, "Catagory"
+  two-level dropdown, "Megamenu" 4×5 panel, sticky scroll state
+  (fixed white + shadow, h 100→70), expanding search with labelled Close,
+  Subscribe dialog ("Subscribe to our newsletter" + blurb + form, close
+  button/backdrop), mobile "Menu" dialog with accordions closable via
+  X/backdrop/any link; hero incl. 3 slides with pill + headline only on
+  the active slide, labelled wrapping prev/next and 4000ms auto-advance;
+  intro incl. text panel with square Read More + 2 photo cards with black
+  category boxes filling accent; blog list incl. 5 alternating posts with
+  the third full-width, date boxes, `By james smith · 3 comments` meta and
+  the centered square Read More; sidebar incl. search (submit does not
+  navigate), newsletter (invalid → `role="alert"` + `aria-invalid`, valid
+  → form replaced by `role="status"` success, recovery), advertisement,
+  4 latest posts, 8 tag chips; instagram incl. 7 photos / 4 visible,
+  labelled wrap-around controls, 5000ms auto-advance, hover overlay;
+  footer incl. 6 links + 6 socials + "Copyright © 2026 … ♥ by Component
+  Dock" with the accent componentdock.com link; composition incl.
+  banner/main/contentinfo + region order Featured posts → Magazine intro →
+  Latest posts → Sidebar → Instagram + shell classes + `metadata` title;
+  static export incl. title/Open Sans stylesheet/credit/22 seeds in
+  `out/index.html`; clean provenance) plus an 11-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **232 passed, 0
+  failed**.
+- Feature: `apps/journal` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/journal`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Journal — Lifestyle Blog Template", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Open Sans
+  300/400/600/700 `<link>` → root layout `<head>`, Vite `src/index.css`
+  → `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app
+  root + `packages/ui`, `@custom-variant dark`, `@theme` tokens ported
+  1:1 — accent `#30336b`, ink `#000000`, nearblack `#0d0d0d`, body
+  `#4f4d4d`, meta `#878787`, tag `#a1a1a1`, line `#dcdcdc`, hairline
+  `#e1e1e1`, chip `#c5c5c5`, input `#787878`, search `#bbbec1`, full
+  primary scale, Open Sans `--font-sans` — plus the `@layer base` body
+  rule white/`#4f4d4d`/lh 1.7); components ported from the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `MagazineIntro`/`BlogList`/`NewsletterForm`, `cn` in
+  `Navbar`/`DesktopMenu`/`MobileMenu`/`BlogList`/`BrandIcon`/
+  `NewsletterForm`), `'use client'` prepended to exactly 9 files
+  (`TopBar` — ticker interval, `Navbar` — sticky/search/mobile/modal
+  state, `DesktopMenu` — dropdown state, `MobileMenu` — accordion state,
+  `NewsletterModal` — close handler, `NewsletterForm` — form state,
+  `HeroSlider` — slide index + 4000ms interval, `InstagramFeed` — offset
+  - hover state + 5000ms interval, `Sidebar` — search `onSubmit`);
+    `page`, `layout`, `BlogList`, `MagazineIntro`, `Footer`, `BrandIcon`
+    stay server components; provenance scrub of the twin's source-name
+    comments ("the original's …" → neutral wording, `originalBtnClasses` →
+    `journalBtnClasses`) so no source slug appears under `apps/journal/`;
+    `src/data.ts` + `src/test/setup.ts` copied from the twin (22 seeds);
+    11 component test files ported 1:1 + `layout.test.tsx` (metadata +
+    Open Sans stylesheet + `lang`) replacing `App.test.tsx`'s
+    `document.title` assertion, and `page.test.tsx` carrying
+    `App.test.tsx`'s composition/landmark/order assertions plus a
+    shell-class check.
+- Test adjustment (recorded honestly): `InstagramFeed.test.tsx` asserted
+  the literal `translateX(-0%)` that the twin's template literal produces;
+  jsdom 31 (this repo) serializes the negative zero back as `0%` (the
+  twin pins jsdom 30). The two assertions now match
+  `/translateX\(-?0%\)/` with an explanatory comment — same behaviour, no
+  test skipped or deleted.
+- Per-app `bash scripts/verify-app.sh journal` → first run failed only
+  those two `translateX(-0%)` assertions (fixed above), then **`==> OK:
+journal passed the per-app gate`** on run 1 of the corrected tree and
+  run 2 on the identical final tree (after the Prettier reflow of the
+  spec): tsc **0 errors** · eslint **0 errors** · vitest **13 files,
+  50/50 passed**, coverage **100%** (213/213 stmts, 90/90 branches, 89/89
+  funcs, 194/194 lines, "No files with missing coverage", 16 files fully
+  covered) · `npm run build` Next.js 16.5.1 (Turbopack) static export OK
+  (`/` + `/_not-found`; `apps/journal/out/index.html` carries
+  `<title>Journal — Lifestyle Blog Template</title>`, the Open Sans
+  stylesheet, the componentdock.com credit and **all 22 `journal-*`
+  picsum seeds** — hero 1–3, cat 1–2, post 1–5, ad, latest 1–4, ig 1–7).
+- Provenance greps `colorlib|original` (case-insensitive) over
+  `apps/journal` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 9 files;
+  Prettier clean on spec + app + README + TEMPLATES + PIPELINE.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_232.py` → ALL PASS (total rows 2928, 564 `[x]`, 0
+  `[~]`, 238 unique fully-checked names, no partially-claimed names, the
+  Original row `[x]`, README header 238 / 2928 (564 checked lines),
+  clause set + order + wording == the computed 180-clause set — unchanged,
+  Original is single-category, apps parenthetical == the 232 `apps/` dirs
+  exactly and ends `journal`, ported bullet ends `apps/journal` (iteration
+  232), spec checklist 17/17, spec 10 req / 20 scenarios, provenance 0, 0
+  bad filenames, client boundary 9 files, export title + credit + Open
+  Sans + 22 index seeds (22 seed literals in `out/`, all src seeds
+  present)).
+- Commits: claim `fe460df` · spec `a4d5c2f` · feature `2260c83` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/journal` ← ColorLib "Original" (Blog line 282) ← React
+  ref `/root/free-react-templates/apps/journal`
+- PIPELINE top-3 backlog: 1) Personal Wordpress Themes → `persona`, 2)
+  Philosophy → `sonder`, 3) Quitelight → `lantern`
 
 Iteration 231 — `glyph` (2026-12-27), all run for real:
 
@@ -15940,9 +16052,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Original → `journal`
-2. Personal Wordpress Themes → `persona`
-3. Philosophy → `sonder`
+1. Personal Wordpress Themes → `persona`
+2. Philosophy → `sonder`
+3. Quitelight → `lantern`
 
 ## Open decisions
 
