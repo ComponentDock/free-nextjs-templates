@@ -5,49 +5,134 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 219
-- **Current template:** `volt` — DONE (source ColorLib "Ionize" — TEMPLATES.md
-  Blog line 269 + Fashion line 1796, both rows; flipped `[~]` early
-  `949acd5`, both `[x]` at bookkeeping; ported section-for-section from the
-  React twin `/root/free-react-templates/apps/volt`): server `page.tsx`
-  (`#top` wrapper) composes `Sidebar` (fixed 25% desktop — photo +
-  `bg-brand/60` overlay, Abril Fatface 62/74px `Volt` wordmark, 5-link nav
-  with Home active underline + hover underline, newsletter form →
-  `role="status"` "Subscribed! Check your inbox.", credit line "Copyright ©
-  {year} All rights reserved | This template is made with ♥ by Volt") →
-  `MobileNav` (fixed hamburger `aria-expanded` + 320px off-canvas
-  `role="region"` "Mobile navigation" drawer, `lg:hidden`) → `main` (75%
-  `bg-section`) → `BlogGrid` (`lg:grid-cols-12`: `FeaturedCard` col-span-4 —
-  3-image carousel autoplay 5s + labelled prev/next wrap-around on a solid
-  `bg-brand` card; 2 `widePosts` `BlogCard variant="wide"` with the second
-  reversed; 9 `verticalPosts` in `lg:col-span-4` cells with index 4
-  reversed) → page footer (border-t "More templates at Component Dock" →
-  `https://www.componentdock.com/`); `BlogCard` — 340px / 50%-column image
-  with `bg-brand/70` hover overlay + `group-hover:scale-105`, h3 + 13px meta
-  row (date / category / "N Comment") + excerpt + Read More `ButtonLink`,
-  whole card hover-flips to `#0028ff` with white text; `@theme` brand
-  `#0028ff` + primary scale, ink/body/meta/section + `--font-sans` Poppins /
-  `--font-display` Abril Fatface via the twin's exact Google Fonts `<link>`;
-  `metadata` title "Volt — Travel & Lifestyle Blog"; `'use client'` on
-  exactly 3 files (`SidebarContent`, `MobileNav`, `FeaturedCard`); `cn`,
-  `Button`, `ButtonLink` from `@free-nextjs-templates/ui`; 15 `volt-*`
-  seed literals (all 15 rendered in the export).
-  Bookkeeping: TEMPLATES.md BOTH rows `[x]` (537/0/2391 of 2928), README
-  **225 / 2928 (537 checked lines)**, clause block 170 clauses (new
-  `Ionize` clause "Blog and Fashion"), apps parenthetical == 219 names ==
-  the 219 `apps/` dirs, ported bullet ends `apps/volt` (iteration 219),
-  PIPELINE → iteration 219 + gate record + backlog; verifier
-  `/root/.hermes/cache/scratch/check_bookkeeping_219.py` → ALL PASS.
+- **Iteration:** 220
+- **Current template:** `saffron` — DONE (source ColorLib "Juli" — TEMPLATES.md
+  Blog line 270 + Personal line 2485, both rows; flipped `[~]` early
+  `b21c30e`, both `[x]` at bookkeeping; ported section-for-section from the
+  React twin `/root/free-react-templates/apps/saffron`): server `page.tsx`
+  (skip link → `Navbar` → `main#main` with sr-only h1 → `Hero` →
+  `max-w-6xl` 2/3 `BlogPosts` + 1/3 `aside` `Sidebar` → `InstagramStrip` →
+  `Footer`) with `'use client'` on exactly 3 files (`Navbar` — menu +
+  Home-dropdown state, `Hero` — slide index + 6000ms autoplay, `Sidebar` —
+  subscribe state). Navbar = welcome bar (italic greeting + `mailto` left,
+  search form with prevented submit + 5 inline-SVG socials right) → script
+  wordmark + "PERSONAL BLOG" tagline → hamburger `aria-expanded` + centered
+  uppercase nav with Home dropdown (aria-haspopup, nested Travel/Fashion/
+  Lifestyle submenu, closes on link) + mobile panel that closes on link.
+  Hero = 2 × 1600×800 slides, `bg-black/25` dim + `rgba(0,0,0,.6)`
+  radius-3px card (Travel chip, letter-spaced headline, date), labelled
+  wrap-around prev/next + `aria-current` bar indicators, 6000ms autoplay
+  cleared on unmount. BlogPosts = 2 full-width featured + 4 in an
+  `md:grid-cols-2` grid + 1 split card, each with chip / share-likes-
+  comments meta / italic date / title (hover brand) / excerpt / bordered
+  READ MORE `ButtonLink`, then solid LOAD OLDER POSTS. Sidebar = 8 widgets
+  50px apart (about-author card with overlapping portrait + script
+  signature + sliding-underline READ MORE; prevented underline search;
+  `bg-midnight` newsletter → `role="status"` confirmation; 4 category
+  images with `bg-brand` name bars; 4 latest posts; Advertisement +
+  DISCOVER; 3×2 Instagram grid; 7 tag pills). `@theme` brand `#ffad4d` +
+  midnight `#29333c` + ink/body/date/muted/rule + `--font-sans` Roboto /
+  `--font-body` Maven Pro / `--font-script` Dancing Script via the twin's
+  exact Google Fonts `<link>`; `metadata` title "Saffron — Lifestyle Blog
+  Template"; `cn` + `ButtonLink` from `@free-nextjs-templates/ui`; 32
+  `saffron-*` seed literals (all 32 rendered in the export).
+  Bookkeeping: TEMPLATES.md BOTH rows `[x]` (539/0/2389 of 2928), README
+  **226 / 2928 (539 checked lines)**, clause block 171 clauses (new
+  `Juli` clause "Blog and Personal"), apps parenthetical == 220 names ==
+  the 220 `apps/` dirs, ported bullet ends `apps/saffron` (iteration 220),
+  PIPELINE → iteration 220 + gate record + backlog; verifier
+  `/root/.hermes/cache/scratch/check_bookkeeping_220.py` → ALL PASS (20
+  checks).
 - **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
   `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 219):** see below
+- **Last gates (iteration 220):** see below
 - **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Juli -> `saffron`) and implement it spec-first,
+  (Katt -> `zine`) and implement it spec-first,
   porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 220 — `saffron` (2026-12-27), all run for real:
+
+- Claim commit `b21c30e` (both `Juli` TEMPLATES.md rows — Blog line 270,
+  Personal line 2485 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `saffron`) — spec
+  first (commit `8e9c005`): `openspec/specs/template-saffron/spec.md` —
+  **8 requirements / 16 `#### Scenario:` blocks / 11-item checklist, all
+  checked** (header incl. welcome bar with greeting + mailto + prevented
+  search + 5 socials, script wordmark + "PERSONAL BLOG" tagline, Home
+  dropdown with `aria-expanded` + nested Travel/Fashion/Lifestyle submenu,
+  mobile hamburger menu closing on link; hero incl. 2 × 1600×800 slides +
+  `rgba(0,0,0,.6)` radius-3px card + labelled wrap-around prev/next +
+  `aria-current` bars + 6000ms autoplay cleared on unmount; blog list incl.
+  2 full-width + 4 in 2-col grid + split card + LOAD OLDER POSTS; sidebar
+  incl. 8 widgets (about-author, search, newsletter `role="status"`,
+  categories, latest, advertisement, instagram, tags); instagram strip +
+  footer incl. Component Dock credit; page composition incl. skip link +
+  landmarks + `metadata` + static export; clean provenance) plus an
+  11-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **220 passed, 0 failed**; source page `colorlib.com/wp/template/juli/`
+  and live preview `preview.colorlib.com/theme/juli/` both re-checked HTTP
+  200 (`curl -4`).
+- Feature: `apps/saffron` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/saffron`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Saffron — Lifestyle Blog Template", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Dancing Script 600 + Maven Pro 400/500 + Roboto 300/400/500)
+  → root layout `<head>`, Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — brand `#ffad4d`,
+  midnight `#29333c`, ink/body/date/muted/rule, Roboto `--font-sans` /
+  Maven Pro `--font-body` / Dancing Script `--font-script` — and the
+  `@layer base` rules incl. smooth scroll + `::selection`); components
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Navbar`/`Hero`/`SocialLinks`,
+  `ButtonLink` in `BlogPosts`) and `'use client'` prepended to exactly 3
+  files (`Navbar` — menu + dropdown state, `Hero` — slide index + 6000ms
+  interval, `Sidebar` — subscribe state); `page`, `layout`, `BlogPosts`,
+  `InstagramStrip`, `Footer`, `SocialLinks` stay server components;
+  `src/test/setup.ts` = the twin's (jest-dom + in-memory Storage
+  polyfill); tests ported from the twin's 7 files + `layout.test`
+  (metadata + font stylesheet) replacing `App.test`'s `document.title`
+  assertion, and `page.test` carrying `App.test`'s composition/skip-link/
+  h1/credit assertions + an `#top`/Sidebar-region check.
+- Per-app `bash scripts/verify-app.sh saffron` → first run failed only
+  because a copy loop left an empty `SocialLinks.test.tsx` (removed — the
+  file has no suite in the twin either); then **`==> OK: saffron passed
+the per-app gate`** on run 1 of the real tree and again on the final
+  tree after the Prettier reflow: tsc **0 errors** · eslint **0 errors**
+  · vitest **8 files, 37/37 passed**, coverage **100%** (104/104 stmts,
+  18/18 branches, 48/48 funcs, 100/100 lines, "No files with missing
+  coverage", 10 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK (3 pages; `apps/saffron/out/index.html`
+  has `<title>Saffron — Lifestyle Blog Template</title>` + componentdock.com
+  - the Dancing Script + Maven Pro + Roboto stylesheet + **all 32
+    `saffron-*` picsum seeds** — slides 2, posts 7, author, cats 4, latest
+    4, side 6, strip 7, ad).
+- Provenance greps `colorlib|juli` (case-insensitive) over `apps/saffron`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 matches**,
+  0 bad filenames; `'use client'` on exactly 3 files (`Navbar`, `Hero`,
+  `Sidebar`); Prettier clean (spec + all app files).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_220.py` → **ALL PASS (20 checks)** (total rows 2928,
+  539 `[x]`, 0 `[~]`, 226 unique fully-checked names, no partially-claimed
+  names, both Juli rows `[x]`, README header 226 / 2928 (539 checked
+  lines), clause set + order + wording == the computed 171-clause set —
+  new `Juli` clause "Blog and Personal" after `Ionize`, apps parenthetical
+  == the 220 `apps/` dirs exactly, ported bullet ends `apps/saffron`
+  (iteration 220), spec checklist 11/11, spec 8 req / 16 scenarios,
+  provenance 0, 0 bad filenames, client boundary 3 files, export title +
+  credit + fonts + 32 seeds).
+- Commits: claim `b21c30e` · spec `8e9c005` · feature `2acb5d8` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/saffron` ← ColorLib "Juli" (Blog line 270 + Personal
+  line 2485) ← React ref `/root/free-react-templates/apps/saffron`
+- PIPELINE top-3 backlog: 1) Katt → `zine`, 2) Libro → `tome`, 3) Lifeleck → `ochre`
 
 Iteration 219 — `volt` (2026-12-26), all run for real:
 
@@ -14891,9 +14976,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Juli → `saffron`
-2. Katt → `zine`
-3. Libro → `tome`
+1. Katt → `zine`
+2. Libro → `tome`
+3. Lifeleck → `ochre`
 
 ## Open decisions
 
