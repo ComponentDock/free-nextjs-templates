@@ -321,33 +321,33 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/bulletin`,
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for the app
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/bulletin`,
       static export produces `out/index.html`)
-- [ ] Section order matches the React twin 1:1 (Navbar → Ticker → Hero →
+- [x] Section order matches the React twin 1:1 (Navbar → Ticker → Hero →
       NewsTabs | Sidebar → VideoSection → TopNews → BigAdd → Footer)
-- [ ] Design tokens from the twin used in `@theme` (accent #ef1b48, mist
+- [x] Design tokens from the twin used in `@theme` (accent #ef1b48, mist
       #f0f4f8, ink #232323, greys #404040/#636363/#8a8a8a/#a9a9a9,
       hairline #d6dfe2, field #d4dfe3, primary scale, Raleway)
-- [ ] Hero carousel: 2 slides × 3 posts, auto-advance 5s, prev/next
+- [x] Hero carousel: 2 slides × 3 posts, auto-advance 5s, prev/next
       controls wrapping around, gradient overlays + white captions
-- [ ] Tabs: LATEST default, 4 tabs, 2 large + 6 small posts per pane,
+- [x] Tabs: LATEST default, 4 tabs, 2 large + 6 small posts per pane,
       accent active-tab underline
-- [ ] Ticker: accent "Trending" box + duplicated headline list under
+- [x] Ticker: accent "Trending" box + duplicated headline list under
       `.animate-ticker` marquee
-- [ ] Newsletter: 54px `bg-field` centered italic input + 54px accent
+- [x] Newsletter: 54px `bg-field` centered italic input + 54px accent
       button, zod → `role="alert"`/`aria-invalid` vs `role="status"` +
       cleared input
-- [ ] Video: 63×63 accent play button over `bg-black/60` overlay, date +
+- [x] Video: 63×63 accent play button over `bg-black/60` overlay, date +
       h2 title, 6-card strip under `border-t-2 border-accent`
-- [ ] Footer: centered two-tone wordmark over 2px hairline, 3 nav links,
+- [x] Footer: centered two-tone wordmark over 2px hairline, 3 nav links,
       6 social icons, copyright with Component Dock link
-- [ ] `'use client'` on exactly 4 files (Navbar, Hero, NewsTabs,
+- [x] `'use client'` on exactly 4 files (Navbar, Hero, NewsTabs,
       NewsletterForm); `page`/`layout` are server components
-- [ ] No ColorLib/preview-slug strings anywhere under `apps/bulletin/`;
+- [x] No ColorLib/preview-slug strings anywhere under `apps/bulletin/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: BOTH Newsflex rows (Blog line 280, Magazine line 2292)
+- [x] TEMPLATES.md: BOTH Newsflex rows (Blog line 280, Magazine line 2292)
       marked `[x]`

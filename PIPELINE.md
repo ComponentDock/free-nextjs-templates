@@ -5,82 +5,173 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 229
-- **Current template:** `bullion` — DONE (source ColorLib "Newsbit" —
-  TEMPLATES.md Blog line 279 + Magazine line 2291, both flipped `[~]`
-  early `fc933c8`, both `[x]` at bookkeeping; ported section-for-section
-  from the React twin `/root/free-react-templates/apps/bullion`):
+- **Iteration:** 230
+- **Current template:** `bulletin` — DONE (source ColorLib "NewsFlex" —
+  TEMPLATES.md Blog line 280 + Magazine line 2292, both flipped `[~]`
+  early `21bdf8b`, both `[x]` at bookkeeping; ported section-for-section
+  from the React twin `/root/free-react-templates/apps/bulletin`):
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
   DOM tree: shell `min-h-screen bg-white font-sans text-ink` → `header`
-  (TopBar + Header) → `main` (HeroMosaic + the `mx-auto grid max-w-7xl
-gap-14 px-4 py-14 lg:grid-cols-3` row holding `space-y-14 lg:col-span-2`
-  [RecentNews → CryptoMining] + Sidebar) → `Footer`. TopBar = `bg-dark`
-  `#191919` utility bar with 4 left links (About / Advertise / Submit
-  Press Release / Contact) + 5 right social icon links (Facebook / Twitter
-  / Google / Instagram / Bitcoin, inline-SVG `BrandIcon`, `aria-label`led).
-  Header = white row with bold uppercase "Bullion" → `#top`, desktop `nav
-aria-label="Main"` (NEWS / EVENTS / EXPLAINED / CONTACT + "Guides &
-  analytics" dropdown button `aria-expanded`/`aria-haspopup` opening a
-  bordered Page 1 / Page 2 submenu that closes on link click), search
-  toggle (`aria-expanded`, Open/Close search labels, lucide Search/X)
-  revealing a `role="search"` form (sr-only labelled "Search here" input +
-  Search submit) that collapses on re-toggle, hamburger below `lg`
-  (`aria-expanded`, Open/Close menu labels) opening `nav aria-label="Mobile"`
-  with the nav links + dropdown block (`#eee` separators) closing on any
-  link or the burger. HeroMosaic = `lg:h-[600px] lg:grid-rows-3` 3-col
-  grid — big story `h-96 lg:col-span-2 lg:row-span-2` (1200×800) + two
-  stacked right tiles + three bottom-row tiles (600×450), each an `<a>`
-  with cover image (`group-hover:scale-105`), `bg-gradient-to-t
-from-black/70 via-black/40 to-black/10` overlay, white h3 caption
-  (`text-xl lg:text-2xl` big / `text-sm` small, accent on hover) +
-  `StoryMeta` light variant. RecentNews = `SectionTitle` "Recent News"
-  (`border-b border-subline pb-5 mb-10`) + `md:grid-cols-2` large card
-  (600×450, headline as alt, ink-author `StoryMeta`, blurb) + four
-  `MiniPostRow`s (100×100 thumb + h5 + "by <author>, <date>"). CryptoMining
-  = `SectionTitle` "Crypto Mining News" + 5 image cards (`md:grid-cols-2`)
-  - `ButtonLink variant="outline"` "View more crypto mining events"
-    (`h-[45px] rounded-[2px] border-accent text-accent uppercase
-hover:bg-accent hover:text-black`). Sidebar = `aside lg:pl-10` with
-    solid `bg-accent` 6-row price ticker (white row borders), "Popular
-    Posts" + 4 `MiniPostRow`s, banner (image + `bg-ink/70` overlay +
-    "Available for mobile & desktop" + accent "Download for free" link),
-    `NewsletterForm`. NewsletterForm = `SectionTitle` "Newsletter" + blurb +
-    `noValidate` form — 45px accent-bordered input (`aria-invalid` +
-    `aria-describedby` on error) fused with 45×45 `bg-accent` paper-plane
-    submit (`hover:bg-ink hover:text-white`), zod validation → invalid =
-    `role="alert"` / no status, valid = `role="status"` + cleared input,
-    typing clears the error, later valid submit recovers. Footer =
-    `bg-dark text-subline` 3-col grid (white uppercase "Bullion" → `#top` +
-    blurb + copyright "Copyright © 2026 … made with ♥ by Component Dock"
-    with the componentdock.com link | two "Most Popular" columns, accent h5,
-    2 bold white headline links each with `border-t border-white/20`
-    separators) + divider + bottom bar (4 legal links left, same 5 social
-    icons right). `@theme` accent `#f9b500` / dark `#191919` / ink `#111111`
-    / meta `#888` / ash `#aaa` / subline `#ccc` / softedge `#ddd` /
-    separator `#eee` + full primary scale (600 `#f9b500`, 700 `#d99d00`),
-    Encode Sans Expanded 300–800 `--font-sans` via the twin's exact Google
-    Fonts `<link>`, `@layer base` body 14px/1.7; `metadata` title "Bullion —
-    Crypto News Template"; `ButtonLink`/`cn` from
-    `@free-nextjs-templates/ui`; **21 of 25 `bullion-*` seeds in
-    `out/index.html`** (hero 1–6, recent-1, mini 1–4, mine 1–5, pop 1–4,
-    banner-1 — the 4 `fp` footer entries are data-only, never rendered as
-    images, exactly as in the twin); `'use client'` on exactly 2 files
-    (`Header`,
-    `NewsletterForm`), `page`/`layout` server components.
-    Spec: `openspec/specs/template-bullion/spec.md` — 9 requirements / 17
-    scenarios / 17-item checklist, all checked + 10-item "Next.js port
-    deltas" section; `npx openspec validate --specs` → **229 passed, 0
-    failed**. Bookkeeping: TEMPLATES.md 2928 rows, **558 [x], 0 [~]**, 235
-    unique checked names; README **235 / 2928 (558 checked lines)**, clause
-    block 178 clauses (new `Newsbit` clause "Blog and Magazine"), apps
-    parenthetical == 229 dirs (ends `bullion`), ported bullet ends
-    `apps/bullion` (iteration 229); PIPELINE → iteration 229 + full gate
-    record + top-backlog refreshed (1) Newsflex → `bulletin`, 2) Opium →
-    `glyph`, 3) Original → `journal`).
+  (Navbar) → `main` (Ticker → Hero → `mx-auto grid max-w-7xl gap-14 px-4
+pt-[100px] pb-[70px] lg:grid-cols-3` row holding `lg:col-span-2`
+  [NewsTabs] + Sidebar → VideoSection → TopNews → BigAdd) → `Footer`.
+  Navbar = white header with two-tone "Bull"/"etin" wordmark → `#top`,
+  desktop `nav aria-label="Main"` (International / Local News / Pages /
+  Sport / Lifestyle — International (6 children) and Pages (2 children)
+  render `aria-expanded`/`aria-haspopup` dropdowns closing on link click
+  with rotating chevron), teal `bg-teal-500` "YOUR ADD HERE" header ad
+  (subtitle "Insert your advertisement here"), hamburger below `lg`
+  (`aria-expanded`, Open/Close menu labels, lucide Menu/X) opening `nav
+aria-label="Mobile"` listing every item (children inline, simple items
+  as "Browse <label>") closing on any link or the burger. Ticker =
+  `bg-mist` bar — solid accent "Trending" box + headline list rendered
+  twice under `.animate-ticker` (40s `ticker-scroll` marquee,
+  `translateX(-50%)` loop) of 5 `#news` links. Hero = 2-slide carousel
+  in `lg:grid-cols-2` — one large post (`h-72 lg:h-full`, 800×600) +
+  two stacked (`h-44 lg:h-auto`, 800×400), each `<a aria-label=title>`
+  with `group-hover:scale-105` cover, `bg-gradient-to-t from-black/70
+via-black/40 to-black/10` overlay, white date + h3 title (accent on
+  hover), prev/next buttons (`aria-label`, `bg-white/80` → accent) that
+  wrap around, `useEffect` `setInterval` auto-advance every 5000ms.
+  NewsTabs = `border-b` header with "All the news" h2 +
+  `role="tablist"` (LATEST default / POPULAR / INTERNATIONAL / LOCAL,
+  active `border-b-2 border-accent text-accent`, inactive transparent +
+  `text-ash hover:text-accent`) + `role="tabpanel"` `lg:grid-cols-2`
+  grid — 2 `PostCard`s (600×400 img, date, 22px semibold title, "by
+  <bold author>") + 6 `ThumbRow`s (120×120 img, date, h5 title); four
+  panes of data filter client-side. Sidebar = `aside space-y-8
+lg:pl-10` — `NewsletterForm` (`bg-mist p-8`, h4 + blurb + `noValidate`
+  form: 54px `bg-field` centered italic input + 54px `Button` Subscribe
+  `rounded-none text-lg`, zod → invalid `role="alert"` + `aria-invalid`
+  - `aria-describedby`, valid `role="status"` + cleared input, typing
+    clears the error) + ADVERTISEMENT box (`h-64 border-hairline bg-mist`).
+    VideoSection = `bg-ink` — bg image + `bg-black/60` overlay, 63×63
+    accent `Play` link (`hover:bg-black`), date + h2 title, strip under
+    `border-t-2 border-accent` with 6 cards (`sm:grid-cols-2
+lg:grid-cols-3`, accent play badge over `bg-black/30`, white 22px
+    title on hover-accent). TopNews = `py-[100px]` `md:grid-cols-2
+lg:grid-cols-3` grid of 6 `PostCard`s. BigAdd = `pb-[100px]` "YOUR AD
+    HERE" box (`h-28 border-hairline bg-mist`). Footer = white — centered
+    two-tone wordmark over `border-t-2 border-hairline`, `aria-label`
+    footer nav (Contact Us / Closed Captioning / Site Map) + 6 social
+    `BrandIcon` links (Pinterest / Facebook / Twitter / Dribbble / Behance
+    / LinkedIn), copyright bar "Copyright © 2026 All rights reserved | This
+    template is made with ♥ by Component Dock" (componentdock.com link).
+    `@theme` accent `#ef1b48` / mist `#f0f4f8` / ink `#232323` / inklight
+    `#404040` / meta `#636363` / ash `#8a8a8a` / pale `#a9a9a9` / hairline
+    `#d6dfe2` / field `#d4dfe3` + full primary scale (600 `#ef1b48`, 700
+    `#c8143b`), Raleway 300–900 `--font-sans` via the twin's exact Google
+    Fonts `<link>`, body 14px/1.7; `metadata` title "Bulletin — News
+    Magazine Template"; `Button`/`cn` from `@free-nextjs-templates/ui`;
+    all 51 `bulletin-*` seeds (50 in `src/data.ts` + `video-bg` in
+    `VideoSection.tsx`) present in `out/` (24 rendered in
+    `out/index.html` — hero 1–3, latest 1–8, top 1–6, video 1–6 +
+    video-bg; hero 4–6 and the popular/international/local panes hydrate
+    from the JS bundle, exactly as in the twin); `'use client'` on exactly
+    4 files (`Navbar`, `Hero`, `NewsTabs`, `NewsletterForm`), `page`,
+    `layout` and the other 9 components stay server components.
+    Spec: `openspec/specs/template-bulletin/spec.md` — 10 requirements / 17
+    scenarios / 16-item checklist, all checked + 11-item "Next.js port
+    deltas" section; `npx openspec validate --specs` → **230 passed, 0
+    failed**. Bookkeeping: TEMPLATES.md 2928 rows, **560 [x], 0 [~]**, 236
+    unique checked names; README **236 / 2928 (560 checked lines)**, clause
+    block 179 clauses (new `Newsflex` clause "Blog and Magazine"), apps
+    parenthetical == 230 dirs (ends `bulletin`), ported bullet ends
+    `apps/bulletin` (iteration 230); PIPELINE → iteration 230 + full gate
+    record + top-backlog refreshed (1) Opium → `glyph`, 2) Original →
+    `journal`, 3) Personal Wordpress Themes → `persona`).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 230 — `bulletin` (2026-12-27), all run for real:
+
+- Claim commit `21bdf8b` (both `Newsflex` TEMPLATES.md rows — Blog line 280
+  and Magazine line 2292 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `bulletin`) — spec
+  first (commit `9eef973`, Prettier reflow folded into the feature commit):
+  `openspec/specs/template-bulletin/spec.md` — **10 requirements / 17
+  `#### Scenario:` blocks / 16-item checklist, all checked** (navbar incl.
+  two-tone "Bull"/"etin" wordmark + 5 links + "YOUR ADD HERE" ad + mobile
+  menu listing every item and closable; ticker incl. accent "Trending" box
+  - duplicated headline marquee; hero incl. 2 slides × 3 posts with
+    gradient overlays, prev/next wrapping and 5s auto-advance; tabs incl.
+    LATEST default + 4 tabs + 2 large/6 small panes + accent active
+    underline + sidebar widgets; newsletter incl. invalid → alert +
+    `aria-invalid` no status, valid → status + cleared input; video incl.
+    63×63 play button + date/h2 + 6-card strip under `border-t-2
+border-accent`; top news incl. 6 cards 3-per-row; big add incl.
+    placeholder + 100px bottom margin; footer incl. wordmark over hairline +
+    3 nav links + 6 socials + "made with ♥ by Component Dock" copyright;
+    page composition incl. banner/main/contentinfo + all headings +
+    `metadata` title; Component Dock attribution; clean provenance) plus an
+    11-item "Next.js port deltas" section; `npx openspec validate --specs`
+    → **230 passed, 0 failed**.
+- Feature: `apps/bulletin` + `package-lock.json` (workspace registered via
+  `npm install`, `zod ^4.6.5` added as a direct dependency) —
+  section-for-section port of React twin `apps/bulletin` (identical DOM
+  tree to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Bulletin — News Magazine
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Raleway 300–900 `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — accent `#ef1b48`,
+  mist `#f0f4f8`, ink `#232323`, inklight `#404040`, meta `#636363`,
+  ash `#8a8a8a`, pale `#a9a9a9`, hairline `#d6dfe2`, field `#d4dfe3`,
+  full primary scale, Raleway `--font-sans` — plus the `@layer base` body
+  rule 14px/1.7 and the `ticker-scroll` keyframes + `.animate-ticker`
+  marquee class); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `NewsletterForm`, `cn` in `Navbar`/`Hero`/`NewsTabs`), `'use client'`
+  prepended to exactly 4 files (`Navbar` — dropdown/mobile-menu state,
+  `Hero` — carousel state + interval, `NewsTabs` — tab state,
+  `NewsletterForm` — form state) and a provenance scrub of the twin's
+  source-CSS class comments (`.newsbox-*` → neutral, source wordmark
+  comment reworded) so no source name/preview slug appears anywhere under
+  `apps/bulletin/`; `page`, `layout`, `Ticker`, `Sidebar`, `VideoSection`,
+  `TopNews`, `BigAdd`, `PostCard`, `ThumbRow`, `Footer`, `BrandIcon` stay
+  server components; `src/data.ts` + `src/test/setup.ts` copied verbatim;
+  10 component test files ported 1:1 + `layout.test.tsx` (metadata +
+  Raleway stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  composition/landmark/heading assertions plus a shell-class check.
+- Per-app `bash scripts/verify-app.sh bulletin` → **`==> OK: bulletin
+passed the per-app gate`** (green run 1; green run 2 on the final tree
+  after Prettier reported every file unchanged): tsc **0 errors** ·
+  eslint **0 errors** · vitest **12 files, 24/24 passed**, coverage
+  **100%** (109/109 stmts, 36/36 branches, 45/45 funcs, 102/102 lines,
+  "No files with missing coverage", 16 files fully covered) · `npm run
+build` Next.js 16.5.1 (Turbopack) static export OK (`/` +
+  `/_not-found`, `apps/bulletin/out/index.html` carries
+  `<title>Bulletin — News Magazine Template</title>`, the Raleway
+  stylesheet, the componentdock.com credit and **24 of 51 `bulletin-*`
+  picsum seeds** — hero 1–3, latest 1–8, top 1–6, video 1–6 + video-bg;
+  hero 4–6 and the popular/international/local panes hydrate from the JS
+  bundle, all 51 seeds present somewhere in `out/`, matching the twin).
+- Provenance greps `colorlib|newsbox|newsflex` (case-insensitive) over
+  `apps/bulletin` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 4 files
+  (`Navbar.tsx`, `Hero.tsx`, `NewsTabs.tsx`, `NewsletterForm.tsx`);
+  Prettier clean on spec + app + README + TEMPLATES.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_230.py` → ALL PASS (total rows 2928, 560 `[x]`, 0
+  `[~]`, 236 unique fully-checked names, no partially-claimed names, both
+  Newsflex rows `[x]`, README header 236 / 2928 (560 checked lines),
+  clause set + order + wording == the computed 179-clause set — new
+  `Newsflex` clause "Blog and Magazine", apps parenthetical == the 230
+  `apps/` dirs exactly and ends `bulletin`, ported bullet ends
+  `apps/bulletin` (iteration 230), spec checklist 16/16, spec 10 req / 17
+  scenarios, provenance 0, 0 bad filenames, client boundary 4 files,
+  export title + credit + Raleway + 24 index seeds (51 seeds total in
+  `out/`, all src seeds present)).
+- Commits: claim `21bdf8b` · spec `9eef973` · feature `75e299d` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/bulletin` ← ColorLib "NewsFlex" (Blog line 280 +
+  Magazine line 2292) ← React ref `/root/free-react-templates/apps/bulletin`
+- PIPELINE top-3 backlog: 1) Opium → `glyph`, 2) Original → `journal`, 3) Personal Wordpress Themes → `persona`
 
 Iteration 229 — `bullion` (2026-12-27), all run for real:
 
@@ -15756,9 +15847,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Newsflex → `bulletin`
-2. Opium → `glyph`
-3. Original → `journal`
+1. Opium → `glyph`
+2. Original → `journal`
+3. Personal Wordpress Themes → `persona`
 
 ## Open decisions
 
