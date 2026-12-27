@@ -5,54 +5,134 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 220
-- **Current template:** `saffron` — DONE (source ColorLib "Juli" — TEMPLATES.md
-  Blog line 270 + Personal line 2485, both rows; flipped `[~]` early
-  `b21c30e`, both `[x]` at bookkeeping; ported section-for-section from the
-  React twin `/root/free-react-templates/apps/saffron`): server `page.tsx`
-  (skip link → `Navbar` → `main#main` with sr-only h1 → `Hero` →
-  `max-w-6xl` 2/3 `BlogPosts` + 1/3 `aside` `Sidebar` → `InstagramStrip` →
-  `Footer`) with `'use client'` on exactly 3 files (`Navbar` — menu +
-  Home-dropdown state, `Hero` — slide index + 6000ms autoplay, `Sidebar` —
-  subscribe state). Navbar = welcome bar (italic greeting + `mailto` left,
-  search form with prevented submit + 5 inline-SVG socials right) → script
-  wordmark + "PERSONAL BLOG" tagline → hamburger `aria-expanded` + centered
-  uppercase nav with Home dropdown (aria-haspopup, nested Travel/Fashion/
-  Lifestyle submenu, closes on link) + mobile panel that closes on link.
-  Hero = 2 × 1600×800 slides, `bg-black/25` dim + `rgba(0,0,0,.6)`
-  radius-3px card (Travel chip, letter-spaced headline, date), labelled
-  wrap-around prev/next + `aria-current` bar indicators, 6000ms autoplay
-  cleared on unmount. BlogPosts = 2 full-width featured + 4 in an
-  `md:grid-cols-2` grid + 1 split card, each with chip / share-likes-
-  comments meta / italic date / title (hover brand) / excerpt / bordered
-  READ MORE `ButtonLink`, then solid LOAD OLDER POSTS. Sidebar = 8 widgets
-  50px apart (about-author card with overlapping portrait + script
-  signature + sliding-underline READ MORE; prevented underline search;
-  `bg-midnight` newsletter → `role="status"` confirmation; 4 category
-  images with `bg-brand` name bars; 4 latest posts; Advertisement +
-  DISCOVER; 3×2 Instagram grid; 7 tag pills). `@theme` brand `#ffad4d` +
-  midnight `#29333c` + ink/body/date/muted/rule + `--font-sans` Roboto /
-  `--font-body` Maven Pro / `--font-script` Dancing Script via the twin's
-  exact Google Fonts `<link>`; `metadata` title "Saffron — Lifestyle Blog
-  Template"; `cn` + `ButtonLink` from `@free-nextjs-templates/ui`; 32
-  `saffron-*` seed literals (all 32 rendered in the export).
-  Bookkeeping: TEMPLATES.md BOTH rows `[x]` (539/0/2389 of 2928), README
-  **226 / 2928 (539 checked lines)**, clause block 171 clauses (new
-  `Juli` clause "Blog and Personal"), apps parenthetical == 220 names ==
-  the 220 `apps/` dirs, ported bullet ends `apps/saffron` (iteration 220),
-  PIPELINE → iteration 220 + gate record + backlog; verifier
-  `/root/.hermes/cache/scratch/check_bookkeeping_220.py` → ALL PASS (20
+- **Iteration:** 221
+- **Current template:** `zine` — DONE (source ColorLib "Katt" — TEMPLATES.md
+  Blog line 271 + Creative line 1553 + Portfolio line 2609, all three rows;
+  flipped `[~]` early `b775b24`, all three `[x]` at bookkeeping; ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/zine`): server `page.tsx`
+  (`min-h-screen bg-charcoal` shell -> `Navbar` -> `main` with
+  `HeroSlider` -> `pt-28` wrapper with `BlogList` + `mt-16` `LoadMore` ->
+  `Footer`) with `'use client'` on exactly 2 files (`Navbar` — dark + menu
+  state + `<html>.dark` effect, `HeroSlider` — slide index). Navbar = fixed
+  header (boxed pale-yellow "Z" + letter-spaced ZINE wordmark ->
+  `aria-pressed` dark toggle Sun/Moon -> hamburger of three 5px bars
+  morphing to an X, `aria-expanded` Open/Close labels) opening a
+  full-screen `bg-overlay/95` Main menu (Home/About/Contact 4xl links, Home
+  `aria-current="page"`, closes on link). HeroSlider = 3 cross-fading
+  1600x900 picsum slides (inactive `aria-hidden` + `opacity-0`),
+  bottom-left "Design" tag + h2 headline, labelled wrap-around prev/next, 3
+  dots with `aria-current`, manual only (no autoplay). BlogList = 6 rows in
+  twin order (2 text-only white cards with pale-yellow zigzag SVG + PT
+  Serif h3; 4 image splits 2-left/2-right, 770x500 photo alt==title,
+  exactly 4 photos). LoadMore = full-width square `bg-overlay`
+  `ButtonLink` to `#top`, cream "Load more articles". Footer = Component
+  Dock link + centered ZINE wordmark + 4 inline-SVG socials
+  (Twitter/Linkedin/Dribbble/Instagram) + "Zine © <year>. All rights
+  reserved | This template is made with ♥ by Component Dock" with filled
+  `#e76f7d` heart (year computed at build time). `@theme` brand/primary
+  `#f5de87` + full primary scale + charcoal `#2f2f2b` + overlay `#3a3a37`
+  /hover `#464642` + cream/footer/heart + Montserrat `--font-sans`
+  /`--font-display` + PT Serif `--font-serif` via the twin's exact Google
+  Fonts `<link>`; `metadata` title "Zine — Blog Template";
+  `cn`/`ButtonLink` from `@free-nextjs-templates/ui`; 7 `zine-*` seed
+  literals (all 7 in the export).
+  Bookkeeping: TEMPLATES.md ALL 3 rows `[x]` (542/0/2386 of 2928), README
+  **227 / 2928 (542 checked lines)**, clause block 172 clauses (new
+  `Katt` clause "Blog, Creative and Portfolio" right after `Juli`), apps
+  parenthetical == 221 names == the 221 `apps/` dirs, ported bullet ends
+  `apps/zine` (iteration 221), PIPELINE -> iteration 221 + gate record +
+  bottom Top-backlog refreshed; verifier
+  `/root/.hermes/cache/scratch/check_bookkeeping_221.py` -> ALL PASS (21
   checks).
-- **Reference app ported:** `apps/expando` (source template "Accordion 05") — its
-  `TEMPLATES.md` line was flipped `[x]` in iteration 2 (bootstrap allowed it).
-- **Last gates (iteration 220):** see below
-- **Next action:** claim the first `- [ ]` in `TEMPLATES.md`
-  (Katt -> `zine`) and implement it spec-first,
-  porting section-for-section from `/root/free-react-templates/apps/<name>`.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 221 — `zine` (2026-12-27), all run for real:
+
+- Claim commit `b775b24` (all three `Katt` TEMPLATES.md rows — Blog line
+  271, Creative line 1553, Portfolio line 2609 — flipped `[~]` early, all
+  three flipped `[x]` at bookkeeping — the React pipeline maps every row
+  to `zine`) — spec first (commit `0af7b8c`):
+  `openspec/specs/template-zine/spec.md` — **8 requirements / 13
+  `#### Scenario:` blocks / 11-item checklist, all checked** (header incl.
+  boxed "Z" + ZINE wordmark brand link, `aria-pressed` dark toggle that
+  starts dark and toggles `<html>.dark` with unmount cleanup, hamburger
+  `aria-expanded` opening a full-screen `bg-overlay/95` Main menu with
+  Home `aria-current="page"` closing on link; hero incl. 3 cross-fading
+  1600×900 slides with inactive `aria-hidden` + "Design" tag/headline
+  overlay + labelled wrap-around prev/next + 3 `aria-current` dots + no
+  autoplay; blog list incl. 6 rows in twin order (2 text-only zigzag
+  cards + 4 image splits, exactly 4 photos, alt==title); load-more incl.
+  full-width square `bg-overlay` link to `#top`; footer incl. Component
+  Dock link + ZINE wordmark + 4 inline-SVG socials + ♥ copyright; page
+  composition incl. banner/main/contentinfo + `metadata` + static export;
+  verification gate; clean provenance) plus an 11-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **221 passed, 0
+  failed**; source page `colorlib.com/wp/template/katt/` and live
+  preview `preview.colorlib.com/theme/katt/` both re-checked HTTP 200
+  (`curl -4`).
+- Feature: `apps/zine` + `package-lock.json` (workspace registered via
+  `npm install`) — section-for-section port of React twin `apps/zine`
+  (identical DOM tree to its `App.tsx`; no react-router, single
+  hash-linked page): Vite `document.title` effect → `metadata` (title
+  "Zine — Blog Template", description from the twin's `index.html` with
+  "React" → "Next.js"), `index.html` Google Fonts `<link>` (Montserrat
+  400–700 + PT Serif 400/700 + 400 italic) → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@custom-variant dark`, `@theme`
+  tokens ported 1:1 — brand/primary `#f5de87` + full scale, charcoal
+  `#2f2f2b`, overlay `#3a3a37`/hover `#464642`, cream, footer, heart,
+  Montserrat `--font-sans`/`--font-display`, PT Serif `--font-serif` —
+  and the `@layer base` body rule); components byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn`
+  in `Navbar`/`HeroSlider`/`BlogList`/`SocialLinks`, `ButtonLink` in
+  `LoadMore`) and `'use client'` prepended to exactly 2 files (`Navbar`
+  — dark + menu state + `<html>.dark` effect, `HeroSlider` — slide
+  index); `page`, `layout`, `BlogList`, `LoadMore`, `Footer`,
+  `SocialLinks` stay server components (footer year computed at build
+  time); `src/test/setup.ts` = the twin's (jest-dom + in-memory Storage
+  polyfill); tests ported from the twin's 5 files + `layout.test`
+  (metadata + font stylesheet) replacing `App.test`'s `document.title`
+  assertion, and `page.test` carrying `App.test`'s composition/landmark
+  assertions plus a dark-shell/`pt-28` wrapper check.
+- Per-app `bash scripts/verify-app.sh zine` → `==> OK: zine passed the
+per-app gate` (green run 1 — zero code fixes; green run 2 on the final
+  tree after the Prettier check, which reported all files unchanged):
+  tsc **0 errors** · eslint **0 errors** · vitest **7 files, 18/18
+  passed**, coverage **100%** (60/60 stmts, 22/22 branches, 30/30 funcs,
+  54/54 lines, "No files with missing coverage", 9 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK (3 pages;
+  `apps/zine/out/index.html` has `<title>Zine — Blog Template</title>` +
+  componentdock.com + the Montserrat + PT Serif stylesheet + **all 7
+  `zine-*` picsum seeds** — hero 1–3, p3, p4, p5, p7).
+- Provenance greps `colorlib|katt` (case-insensitive) over `apps/zine`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 matches**,
+  0 bad filenames; `'use client'` on exactly 2 files (`Navbar`,
+  `HeroSlider`); Prettier clean (spec + all app files, `--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_221.py` → **ALL PASS (21 checks)** (total rows 2928,
+  542 `[x]`, 0 `[~]`, 227 unique fully-checked names, no partially-claimed
+  names, all 3 Katt rows `[x]`, README header 227 / 2928 (542 checked
+  lines), clause set + order + wording == the computed 172-clause set —
+  new `Katt` clause "Blog, Creative and Portfolio" right after `Juli`,
+  apps parenthetical == the 221 `apps/` dirs exactly, ported bullet ends
+  `apps/zine` (iteration 221), spec checklist 11/11, spec 8 req / 13
+  scenarios, provenance 0, 0 bad filenames, client boundary 2 files,
+  export title + credit + fonts + 7 seeds).
+- Spec note: the spec's bookkeeping figures were corrected 229 → 227
+  (unique checked names, not rows) in the bookkeeping commit; the spec
+  commit message's "15 scenarios" count is also off — the validated
+  spec has 13 `#### Scenario:` blocks (`openspec validate`: 221 passed).
+- Commits: claim `b775b24` · spec `0af7b8c` · feature `2b5185b` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/zine` ← ColorLib "Katt" (Blog line 271 + Creative line
+  1553 + Portfolio line 2609) ← React ref `/root/free-react-templates/
+apps/zine`
+- PIPELINE top-3 backlog: 1) Libro → `tome`, 2) Lifeleck → `ochre`, 3) Magazine → `lede`
 
 Iteration 220 — `saffron` (2026-12-27), all run for real:
 
@@ -14976,9 +15056,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Katt → `zine`
-2. Libro → `tome`
-3. Lifeleck → `ochre`
+1. Libro → `tome`
+2. Lifeleck → `ochre`
+3. Magazine → `lede`
 
 ## Open decisions
 

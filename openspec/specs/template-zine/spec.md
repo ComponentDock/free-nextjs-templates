@@ -275,7 +275,7 @@ The template SHALL pass the per-app verification gate before shipping.
   `@free-nextjs-templates/ui` (knip-style guard: no duplicate local copies)
 - **AND** at bookkeeping, TEMPLATES.md SHALL mark ALL THREE Katt rows (Blog
   line 271, Creative line 1553, Portfolio line 2609) `[x]` and `README.md`
-  status counts SHALL be regenerated (229 / 2928, 542 checked lines)
+  status counts SHALL be regenerated (227 / 2928, 542 checked lines)
 
 ### Requirement: No source-site references in the app
 
@@ -308,4 +308,4 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
 - [x] Metadata and static export — title "Zine — Blog Template" in `out/index.html`, Montserrat + PT Serif stylesheet present, no server-only APIs
 - [x] Verification gate — `scripts/verify-app.sh zine` green: tsc 0 errors, eslint 0 errors, vitest 100% coverage, `next build` static export
 - [x] `@free-nextjs-templates/ui` used for ButtonLink/cn; `'use client'` on exactly `Navbar`, `HeroSlider`
-- [x] Bookkeeping — all three Katt rows `[x]`, README status regenerated (229 / 2928, 542 checked lines), PIPELINE.md at iteration 221
+- [x] Bookkeeping — all three Katt rows `[x]`, README status regenerated (227 / 2928, 542 checked lines), PIPELINE.md at iteration 221
