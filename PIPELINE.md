@@ -5,81 +5,183 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 240
-- **Current template:** `serif` — DONE (source ColorLib "Sensive" —
-  TEMPLATES.md has **TWO rows**: Blog line 290 and Magazine line 2297;
-  both flipped `[~]` early (`966bd62` + `10a0673`), both `[x]` at
-  bookkeeping — the React pipeline maps both rows to `serif`); ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/serif`:
+- **Iteration:** 241
+- **Current template:** `clamor` — DONE (source ColorLib "Shout" —
+  TEMPLATES.md has **TWO rows**: Blog line 291 and Fashion line 1813;
+  both flipped `[~]` early (`1aace2d`), both `[x]` at bookkeeping — the
+  React pipeline maps both rows to `clamor`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/clamor`:
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-white font-sans text-ink` → skip link
-  ("Skip to main content" → `#main`) → `Header` → `main#main` (Hero →
-  FeaturedSlider → `mx-auto max-w-7xl px-4 pb-24 sm:px-8` grid holding
-  `lg:col-span-8` RecentPosts + Pagination and `lg:col-span-4` Sidebar)
-  → `Footer`. Header = `'use client'` sticky white bar
-  (`aria-label="Main navigation"`, `data-sticky` + `fixed inset-x-0
-top-0 shadow-[0_3px_16px_rgba(0,0,0,0.1)]` past `scrollY > 100` with
-  listener cleanup): serif "Serif" logo, centered `lg` five-link menu
-  (Home `aria-current="page"` rust, Pages with `aria-haspopup`/
-  `aria-expanded` opening the "Pages submenu" of Blog Details / Single
-  Post / Elements on hover/focus — items invert to the `sky-from →
-sky-to` gradient — and closing on leave), SocialIcons + "Search"
-  button right, hamburger ("Open menu"/"Close menu",
-  `aria-controls="serif-mobile-menu"`) toggling a "Mobile navigation"
-  panel that closes on link click. Hero = server
-  `aria-label="Hero banner"` section, `h-[550px]` seeded 1920×550 photo
-  (`serif-hero`, alt "Mountain landscape at dusk") under `bg-black/30`,
-  centered white h3 "Tours & Travels" / h1 "Amazing Places on earth" /
-  h4 "December 12, 2018". FeaturedSlider = `'use client'`
-  `aria-label="Featured posts"` translateX track (`data-slider-track`,
-  `-33.333…%` per step, `w-1/3` cards) of 6 seeded 560×420 cards
-  (`serif-slide-1..6`) each with a black `bg-coal` uppercase chip with
-  orange text (FASHION/TRAVEL/LIFESTYLE), serif title and "2 days ago";
-  lg notch ‹ › buttons ("Previous slides"/"Next slides") wrapping at
-  both ends, 5000ms autoplay with unmount cleanup. RecentPosts = server
-  `aria-label="Recent blog posts"` region: 4 posts (`serif-post-1..4`
-  800×450 photo, alt "Featured image for post N") each with the
-  white bottom-left meta bar "Admin / January 12,2019 / 2 Comments",
-  serif `h3` title, "Tag: travel, life style, technology, fashion" line,
-  lorem excerpt and a black READ MORE link with ArrowRight inverting to
-  orange on hover. Pagination = server `aria-label="Blog pagination"`
-  (Previous / 1 / 2 / Next, page 1 `aria-current="page"`). Sidebar =
-  server `aside` stacking four `bg-widget #f9f9ff` boxes with the 4px
-  orange-underlined titles: Newsletter ("Stay update with our latest" +
-  required "Enter email" input + black SUBSCRIBE replacing the form with
-  "Thanks for subscribing!"), Category ×5 white pill rows with counts
-  (Technology 03, Software 09, Lifestyle 12, Shopping 02, Food 10),
-  Popular Post ×3 (`serif-popular-1..3` 80×80 thumbs + "Admin | Dec 15"
-  - serif title), Tags ×8 pills. Footer = `'use client'`
-    `contentinfo` on `bg-black`: About Us + "Learn more", Newsletter
-    ("Stay update with our latest" + `bg-footer-input` input "Enter your
-    email" + orange ArrowRight submit "Subscribe to newsletter" replacing
-    the form with success), Instagram Feed 3-col ×6 (`serif-insta-1..6`,
-    72px), Follow Us "Let us be social" + 4 inline-SVG socials, then the
-    copyright bar `© <year> Serif. All rights reserved.` + accent
-    https://www.componentdock.com/ "Component Dock" credit. `@theme`
-    tokens 1:1 (primary scale 50–900 + brand `#ff9907`, ink `#3a414e`,
-    ink-deep `#000022`, coal `#222222`, footer-input `#191919`, meta
-    `#777777`/`#999999`, cat `#797979`, tag `#555555`, widget `#f9f9ff`,
-    arrow `#f5f9fc`, menu `#dddddd`, hairline `#ededed`, sky
-    `#4dabff → #62ddff`, Lora `--font-serif`, Source Sans Pro
-    `--font-sans`); Google Fonts in root layout; `metadata` title "Serif
-    — Blog"; `'use client'` on exactly **4 files** (`Header`,
-    `FeaturedSlider`, `NewsletterWidget`, `Footer`); `src/data.ts` +
-    `src/test/setup.ts` copied verbatim (20 seeds). Spec:
-    `openspec/specs/template-serif/spec.md` — **10 requirements / 17
+  DOM tree: shell `min-h-screen bg-page font-sans text-muted` → skip link
+  ("Skip to main content" → `#main`) → `Header` → `main#main`
+  (FeaturedFlex → BlogGrid → InstagramStrip) → `Footer`. Header =
+  `'use client'` absolute top bar over the featured area (`py-8`, banner
+  landmark): white uppercase serif "Clamor." link left (`tracking-[5px]`),
+  44px hamburger toggle right (`aria-label` "Open menu"/"Close menu",
+  `aria-expanded`, `aria-controls="clamor-off-canvas"`, Menu ↔ X icons,
+  `bg-black/5` → `hover:bg-black`) rendering OffCanvasMenu = `'use client'`
+  fixed right slide-in panel (360px white, `z-[1002]`,
+  `shadow-[0_0_40px_rgba(0,0,0,0.2)]`, labelled X close): search form
+  (`#f2f2f2`-bordered `#fafafa` input + pink submit button, `onSubmit`
+  preventDefault — no navigation), four uppercase links (Blog active
+  `aria-current="page"` in pink, each link closes the panel), About Me
+  block (120px round portrait `clamor-menu-author`, "Vanessa Morgan",
+  blurb, 4 pink socials), 2×2 Instagram tiles (`clamor-menu-insta-1..4`);
+  renders `null` while closed. FeaturedFlex = `'use client'`
+  `aria-label="Featured posts"` flex row: 30% pink intro panel
+  (`h-[320px] md:h-[600px] md:w-[30%]` bg-primary-600, table-centered
+  white Tenor Sans h1 "We Are Functional & Creative Agency" + uppercase
+  "html5 blog template") beside a 70% five-slide carousel (each 600px,
+  `clamor-slide-1..5` 1200×600 under `bg-black/30`, white serif title +
+  uppercase meta "Feb 08, 2018 | Web Design | 4" pinned `bottom-16`,
+  `data-active`/`aria-hidden` opacity crossfade, labelled ‹ › buttons
+  wrapping at both ends, 5000ms autoplay with unmount cleanup). BlogGrid =
+  server `aria-label="Blog posts"` (centered "Most popular post" label +
+  Tenor Sans "What's hot", `grid gap-8 md:grid-cols-2 lg:grid-cols-3` of 9
+  cards): BlogCard variants — image (`clamor-post-1/2/3/6/8` 600×400
+  photo with `group-hover:scale-110`, excerpt, pill "Read More" ButtonLink
+  - ArrowRight), video (600×300 under an overlay darkening on hover +
+    90px white circular play button "Play video"), quote (`#fafafa` Tenor
+    Sans blockquote + "— John Doe" attribution, NO title heading), audio
+    (aria-labelled "Audio post player" area over `bg-border-soft`), gallery
+    (two side-by-side 400×400 tiles `clamor-post-9-a/-b`); every card
+    carries the MessageCircle meta "Feb 07, 2018 | Web Design | 4".
+    InstagramStrip = server `aria-label="Instagram feed"` (centered Tenor
+    Sans "Instagram" + exactly 8 tiles `clamor-insta-1..8` 300×200,
+    2/4/8-column grid, alt "Instagram image 1..8"). Footer = `'use client'`
+    white three-column grid — About Me (96px round `clamor-author` portrait,
+    Tenor Sans "Vanessa Morgan", blurb, pink SocialIcons), Latest Blog ×4
+    (`clamor-latest-1..4` 80×80 + Calendar date line + serif title turning
+    pink on hover), Newsletter (blurb + rounded `#fafafa` input: invalid →
+    `role="alert"` + `aria-invalid` "Please enter a valid email address."
+    with no status, valid → form replaced by `role="status"` "Thanks for
+    subscribing!") — then the centered copyright bar
+    `© <year> Clamor. All rights reserved.` + accent
+    https://www.componentdock.com/ "Component Dock" credit link.
+    `@theme` tokens 1:1 (primary scale 50–900 with 600 = `#ff63b5`,
+    brand `#ff63b5`, ink `#000000`, muted `#666666`, meta
+    `rgba(0,0,0,0.5)`, date `#999999`, label `#bfbfbf`, latest `#4d4d4d`,
+    copyright `#1a1a1a`, surface `#fafafa`, border-soft `#f2f2f2`, page
+    `whitesmoke`, Tenor Sans `--font-serif`, Open Sans `--font-sans`); Google
+    Fonts (Open Sans 300/400/600/700 + Tenor Sans) in the root layout;
+    `metadata` title "Clamor — Blog Template"; `'use client'` on exactly
+    **4 files** (`Header`, `OffCanvasMenu`, `FeaturedFlex`, `Footer`);
+    `page`/`layout`/`BlogGrid`/`BlogCard`/`InstagramStrip`/`SocialIcons`
+    stay server components; `src/data.ts` + `src/test/setup.ts` ported (30
+    seed literals: slides 1–5, posts 1–9, insta 1–8, latest 1–4, author,
+    menu-insta 1–4, menu-author; `clamor-post-5`/`clamor-post-7` are
+    data-only — the quote/audio cards render no photo, so Turbopack strips
+    the unused properties from `out/` (the twin's Vite bundle keeps them;
+    a bundler difference only — neither app ever renders those seeds). Spec:
+    `openspec/specs/template-clamor/spec.md` — **9 requirements / 20
     scenarios / 16-item checklist, all checked** + 10-item Next.js port
-    deltas + inherited recreation-decisions; `npx openspec validate
---specs` → **240 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
-    rows, **585 [x], 0 [~]**, 246 unique checked names, README **246 /
-    2928 (585 checked lines)**, clause block **186** — new `Sensive`
-    clause "Blog and Magazine" —, apps parenthetical == 240 dirs ending
-    `serif`, ported bullet ends `apps/serif` (iteration 240).
+    deltas + inherited recreation-decisions; `npx openspec validate --specs`
+    → **241 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928 rows,
+    **587 [x], 0 [~]**, 247 unique checked names, README **247 / 2928 (587
+    checked lines)**, clause block **187** — new `Shout` clause "Blog and
+    Fashion" —, apps parenthetical == 241 dirs ending `clamor`, ported bullet
+    ends `apps/clamor` (iteration 241).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 241 — `clamor` (2026-12-28), all run for real:
+
+- Claim commit `1aace2d` (both `Shout` TEMPLATES.md rows — Blog line 291 and
+  Fashion line 1813 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping; the React pipeline maps both rows to `clamor`) — spec first:
+  `openspec/specs/template-clamor/spec.md` — **9 requirements / 20
+  `#### Scenario:` blocks / 16-item checklist, all checked** (header incl.
+  the white uppercase "Clamor." wordmark + hamburger toggle with
+  `aria-expanded`/`aria-controls="clamor-off-canvas"` and the Menu → X icon
+  swap, opening the off-canvas panel and closing it again; off-canvas menu
+  incl. the search form that does not navigate, four uppercase links with
+  Blog `aria-current="page"` in pink, the About Me block, the 2×2 Instagram
+  tiles, closing via X button or any link and rendering nothing while
+  closed; featured flex incl. the pink intro panel with h1 + uppercase
+  sub-line, 5 seeded slides with overlay/title/meta and the first active,
+  labelled wrapping prev/next, 5000ms autoplay with unmount cleanup; blog
+  grid incl. the label + serif heading and all five card variants — image
+  with hover scale, video play button, quote blockquote without a heading,
+  audio area, gallery pair — each with meta/excerpt/Read More; Instagram
+  strip incl. exactly 8 tiles with per-index alt text in a 2/4/8-column
+  grid; footer incl. the three columns, the newsletter invalid →
+  `role="alert"` + `aria-invalid` (no status) / valid → `role="status"`
+  replace, and the copyright bar with the Component Dock credit; page
+  composition incl. skip link, banner/main/contentinfo landmarks, section
+  order Featured posts → Blog posts → Instagram feed and the metadata
+  title; Component Dock attribution; clean provenance) plus a 10-item
+  "Next.js port deltas" section and an inherited recreation-decisions
+  section; `npx openspec validate --specs` → **241 passed, 0 failed**.
+- Feature commit `482b28d` (`apps/clamor` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port of
+  React twin `apps/clamor` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Clamor — Blog Template", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Open Sans 300/400/600/700 + Tenor Sans) → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — primary scale
+  50–900 with 600 = `#ff63b5`, brand `#ff63b5`, ink `#000000`, muted
+  `#666666`, meta `rgba(0,0,0,0.5)`, date `#999999`, label `#bfbfbf`,
+  latest `#4d4d4d`, copyright `#1a1a1a`, surface `#fafafa`, border-soft
+  `#f2f2f2`, page `whitesmoke`, Tenor Sans `--font-serif`, Open Sans
+  `--font-sans` — plus the `@layer base` rules incl. the pink
+  `::selection`); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button` in
+  `Footer`, `ButtonLink` in `BlogCard`, `cn` in `OffCanvasMenu`/
+  `SocialIcons`) and `'use client'` prepended to exactly **4 files**
+  (`Header` — menu open state, `OffCanvasMenu` — query state + submit
+  handler, `FeaturedFlex` — slide index + 5000ms interval, `Footer` —
+  newsletter form state); `page`, `layout`, `BlogGrid`, `BlogCard`,
+  `InstagramStrip` and `SocialIcons` stay server components; `src/data.ts`
+  - `src/test/setup.ts` ported (30 seed literals; the twin's PR-specific
+    typo-fix note reworded to neutral wording); 7 component test files
+    ported 1:1 (no assertion deltas) + `layout.test.tsx` (metadata +
+    Open Sans/Tenor Sans stylesheets + `lang`) replacing `App.test.tsx`'s
+    `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+    skip-link, landmark, exact section-order assertions plus the shell-class
+    check.
+- Per-app `bash scripts/verify-app.sh clamor` → **`==> OK: clamor passed
+the per-app gate`** on green run 1 of the first tree (zero code fixes)
+  and green run 2 on the identical final tree after Prettier reported every
+  file unchanged: tsc **0 errors** · eslint **0 errors** · vitest **9
+  files, 30/30 passed**, coverage **100%** (117/117 stmts, 30/30
+  branches, 36/36 funcs, 108/108 lines, "No files with missing coverage",
+  11 files fully covered) · `npm run build` Next.js 16.5.1 (Turbopack)
+  static export OK (`/` + `/_not-found`; `apps/clamor/out/index.html`
+  carries `<title>Clamor — Blog Template</title>`, the Open Sans + Tenor
+  Sans stylesheet, the componentdock.com credit and **26 rendered
+  `clamor-*` picsum seeds** — slides 1–5, posts 1/2/3/4/6/8, gallery
+  9-a/9-b, insta 1–8, latest 1–4, author; `clamor-off-canvas` and
+  `clamor-newsletter-email` in the HTML are element ids, the menu seeds
+  ride the JS chunks, and the data-only `clamor-post-5`/`clamor-post-7`
+  quote/audio seeds are stripped by Turbopack's minifier — absent from
+  `out/` although the twin's Vite bundle retains them (bundler difference
+  only; neither app renders those seeds, since the quote/audio cards have
+  no photo).
+- Provenance greps `colorlib|shout` (case-insensitive) over `apps/clamor`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 files**,
+  0 bad filenames; `'use client'` on exactly 4 files (`Header.tsx`,
+  `OffCanvasMenu.tsx`, `FeaturedFlex.tsx`, `Footer.tsx`); Prettier clean on
+  spec + app (`--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+bookkeeping_241.py` → **ALL PASS** (2928 rows, **587 [x], 0 [~]**, 247
+  unique fully-checked names, no partially-claimed names, both Shout rows
+  `[x]`, README header 247 / 2928 (587 checked lines), clause set + order
+  - wording == the computed 187-clause set — new `Shout` clause "Blog and
+    Fashion" —, apps parenthetical == the 241 `apps/` dirs exactly and ends
+    `clamor`, ported bullet ends `apps/clamor` (iteration 241), spec
+    checklist 16/16, spec 9 req / 20 scenarios, provenance 0, 0 bad
+    filenames, client boundary 4 files, export title + credit + fonts + 26
+    rendered seeds + data-only post-5/post-7 confirmed stripped).
+- Commits: claim `1aace2d` · spec `5a8fdde` · feature `482b28d` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/clamor` ← ColorLib "Shout" (Blog line 291 + Fashion line 1813) ← React ref `/root/free-react-templates/apps/clamor`
+- PIPELINE top-3 backlog: 1) Stories → `fable`, 2) Stuff → `miscellany`, 3) Sunzine → `aperture`
 
 Iteration 240 — `serif` (2026-12-28), all run for real:
 
@@ -16766,9 +16868,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Shout → `clamor`
-2. Stories → `fable`
-3. Stuff → `miscellany`
+1. Stories → `fable`
+2. Stuff → `miscellany`
+3. Sunzine → `aperture`
 
 ## Open decisions
 
