@@ -26,8 +26,8 @@ name with the monorepo stack: Next.js App Router with static export + React 19
   pure-black four-column footer (About Us, Newsletter with orange arrow
   button, Instagram Feed ×6, Follow Us) over a copyright bar
   (source: https://colorlib.com/wp/template/sensive/).
-  TEMPLATES.md has **ONE copy** of this item (Blog line 290 — mark it `[x]`
-  when done).
+  TEMPLATES.md has **TWO copies** of this item (Blog line 290 and
+  Magazine line 2297 — mark both `[x]` when done).
 - **Preview URL:** https://preview.colorlib.com/theme/sensive/ (the live DOM
   and stylesheet were analyzed in the React twin's prep; the screenshot
   `sensive-free-template.jpg` matches: orange-accented editorial blog, sticky
@@ -411,4 +411,5 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
       `Pagination`/`Sidebar`/widgets/`SocialIcons` are server components
 - [x] No ColorLib/source-slug strings anywhere under `apps/serif/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [x] TEMPLATES.md: the single Sensive row (Blog line 290) marked `[x]`
+- [x] TEMPLATES.md: BOTH Sensive rows (Blog line 290, Magazine line 2297)
+      marked `[x]`
