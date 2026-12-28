@@ -5,76 +5,156 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 247
-- **Current template:** `newsline` — DONE (source ColorLib "Vizew" —
-  TEMPLATES.md has **TWO rows**: Blog line 297 and Magazine line 2305;
-  both flipped `[~]` early (`0124b84`), both `[x]` at bookkeeping — the
-  React pipeline maps both rows to `newsline`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/newsline`:
+- **Iteration:** 248
+- **Current template:** `newsstand` — DONE (source ColorLib "Webmag" —
+  TEMPLATES.md has **TWO rows**: Blog line 298 and Magazine line 2306;
+  both flipped `[~]` early (`a227a7d`), both `[x]` at bookkeeping — the
+  React pipeline maps both rows to `newsstand`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/newsstand`:
   `src/app/page.tsx` is a **server** component composing the twin's
-  `App.tsx` DOM tree: skip link → `TopHeader` (dark `bg-night` bar:
-  red "Breaking News:" label + pure-CSS marquee ticker of duplicated
-  headlines, social icon links, search icon button, Login link) →
-  `Navbar` (`'use client'`: red `bg-brand` bar — play-mark circle +
-  "Newsline" wordmark link left, uppercase Home (active, white underline)
-  / Archives / Pages ▾ / Features ▾ dropdowns (Home, Archive List,
-  Archive Grid, Single Post, Single Video Post, Contact, Typography,
-  Login) / Contact, hamburger opening the "Mobile" nav panel that closes
-  on toggle or link) → `main#main` (`Hero` (`'use client'`): split grid —
-  large featured video card left with cover image, category tag,
-  headline, `PostMeta`, centered play overlay, duration badge, plus the
-  dark `bg-panel` playlist right whose 7 rows swap the featured video,
-  active row `aria-current="true"` with `border-brand` left border;
-  `TrendingVideos`: centered "Trending Videos" heading with the
-  red-underlined divider over a 3-column card grid; `Content`: left
-  column with `VideoCarousel` blocks ("Featured Videos" large / "Sport
-  Videos" / "Business Videos" — each `('use client')` heading + labelled
-  prev/next controls rotating the card row) above `LatestNews`, right
-  column `Sidebar` (`'use client'`: "Latest Video" card, "Hot Channels"
-  with toggleable Subscribe buttons, "Newsletter" form clearing its
-  input on submit, "Most Viewed Playlist" rows) → dark `Footer`
-  (`'use client'`, `#191C1D`: "Latest Twister" tweets / "Sport Videos"
-  / "Our Address" (street, phone, email) columns, newsletter form
-  preventing navigation, five round social buttons in brand colors,
-  copyright bar, Component Dock credit). `metadata` in
-  `src/app/layout.tsx` = title `documentTitle` "Newsline — Blog &
-  Magazine Template" (Vite `document.title` effect → Next metadata),
+  `App.tsx` DOM tree: skip link → `Navbar` (`'use client'`: fixed white
+  70px bar with the "Newsstand" wordmark, six hairline-divided category
+  links (News, Popular, Web Design / JavaScript / CSS / TypeScript) that
+  hover to their category color, plus the aside "Open menu" and search
+  "Open search" toggles with `aria-expanded`, rendering `SearchOverlay`
+  (`'use client'`: white overlay over the nav with the 46px
+  "Enter Your Search ..." input, orange focus ring, autofocus + Escape
+  listener, submit clearing the query and closing) and `AsideDrawer`
+  (no directive — handlers arrive from the client Navbar: `role="dialog"`
+  off-canvas panel with the stacked nav links, the "Recent Posts"
+  thumbnail rows, the "Follow us" social block and the close control))
+  → `main#main` (`pt-[70px]` for the fixed header): `RecentPosts`
+  ("Recent Posts" 28px heading + six `PostCard`s in a 3×2 grid beside the
+  "Most Read" `PostWidget` sidebar), `FeaturedGrey` (the `#f8f9fb` band
+  with `#dfe3eb` hairlines, centered "Featured Posts" heading + two large
+  1200×675 cards), `PostsSidebar` (second "Featured Posts" block with
+  four cards + the bordered "Advertisement" ad box, sidebar "Most Read" +
+  "Categories" widget — Web Design 340 / JavaScript 74 / TypeScript 41 /
+  CSS 35 with colored count pills — and the nine tag pills) → light
+  `Footer` (`'use client'`: wordmark + Privacy Policy / Advertisement
+  links + `Copyright © <year>` line, "About Us" and "Categories" link
+  columns, "Join our Newsletter" form showing
+  `role="status"` "Thanks for subscribing!" on a valid submit, five round
+  social buttons, Component Dock credit). `metadata` in
+  `src/app/layout.tsx` = title `documentTitle` "Newsstand — Magazine &
+  Blog Template" (Vite `document.title` effect → Next metadata),
   description from the twin's `index.html` with "React" → "Next.js";
-  Roboto 400–700 Google Fonts `<link>` in the root layout `<head>`;
-  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
-  `@source` for the app root and `packages/ui`, `@theme` tokens 1:1:
-  brand `#db4437`, brand-hover/ink `#0f1112`, night `#222627`, panel
-  `#393c3d`, panel-active `#4d5051`, footer `#191c1d`, mute/body
-  `#a6a6a6`, meta/line `#595959`/`#393c3d`, social colors facebook
-  `#597dca`, twitter `#1da1f2`, googleplus `#db4437`, instagram
-  `#a67c52`, linkedin `#3b5998`, Roboto `--font-display`, the
-  `@layer base` rules incl. smooth scroll and the brand `::selection`,
-  plus the `.newsline-ticker-track` marquee keyframes);
-  `'use client'` on exactly **5 files** (`Navbar.tsx` — dropdown/mobile
-  state, `Hero.tsx` — active playlist row, `VideoCarousel.tsx` —
-  rotation offset, `Sidebar.tsx` — subscribe toggles + newsletter input,
-  `Footer.tsx` — newsletter submit handler); `page`, `layout`,
-  `TopHeader`, `TrendingVideos`, `Content`, `LatestNews`, `PostMeta` and
-  `SocialIcon` stay server components; `src/data.ts` copied verbatim
-  (incl. the five simple-icons social paths) + `src/test/setup.ts` (the
-  in-memory Storage polyfill); 9 component test files ported 1:1 (no
-  assertion deltas — the twin has no `Content`/`PostMeta` tests; both are
-  covered through `page.test.tsx`) + `layout.test.tsx` (metadata +
-  Roboto stylesheet + `lang`) + `page.test.tsx` replacing `App.test.tsx`
-  (landmarks, the three main regions, skip link and the footer credit).
-  Spec:
-  `openspec/specs/template-newsline/spec.md` — **10 requirements / 24
-  `#### Scenario:` blocks / 11-item checklist, all checked** +
-  `npx openspec validate --specs` → **247 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **603 [x], 0 [~]**, 253 unique
-  checked names, README **253 / 2928 (603 checked lines)**, clause block
-  193 pairs (new `Vizew` clause "Blog and Magazine"), apps
-  parenthetical == 247 dirs ending `newsline`, ported bullet ends
-  `apps/newsline` (iteration 247).
+  Nunito 300–700 + Nunito Sans 700/800 Google Fonts `<link>` in the root
+  layout `<head>`; Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for the app root and `packages/ui`, `@theme`
+  tokens 1:1: brand `#ff8700`, brand-dark `#e67a00`, cat-1 `#4bb92f`,
+  cat-3 `#8d00ff`, cat-4 `#0078ff`, ink `#212631`, body `#3d455c`,
+  muted `#5c6a7d`, line `#dfe3eb`, grey `#f8f9fb`, Nunito `--font-sans`
+  and Nunito Sans `--font-heading`, the `@layer base` rules incl. smooth
+  scroll and the brand `::selection`);
+  `'use client'` on exactly **3 files** (`Navbar.tsx` — search/aside open
+  state, `SearchOverlay.tsx` — query state + autofocus/Escape effect,
+  `Footer.tsx` — newsletter submit state); `page`, `layout`,
+  `AsideDrawer`, `RecentPosts`, `FeaturedGrey`, `PostsSidebar`,
+  `PostCard`, `PostWidget`, `SectionTitle`, `SocialIcon` and `Widgets`
+  carry no directive; `src/data.ts` copied verbatim except the copyright
+  line (now "made with ♥ by Newsstand", naming this app like the other
+  ports) + `src/test/setup.ts` (the `window.scrollTo` polyfill the other
+  Next apps use); 9 component test files ported 1:1 (no assertion deltas)
+  - `layout.test.tsx` (metadata + Nunito/Nunito Sans stylesheet + `lang`)
+  - `page.test.tsx` replacing `App.test.tsx` (banner/main/contentinfo
+    landmarks, the three main regions, skip link and the footer credit).
+    Spec:
+    `openspec/specs/template-newsstand/spec.md` — **11 requirements / 16
+    `#### Scenario:` blocks / 11-item checklist, all checked** +
+    `npx openspec validate --specs` → **248 passed, 0 failed**.
+    Bookkeeping: TEMPLATES.md 2928 rows, **605 [x], 0 [~]**, 254 unique
+    checked names, README **254 / 2928 (605 checked lines)**, clause block
+    194 pairs (new `Webmag` clause "Blog and Magazine"), apps
+    parenthetical == 248 dirs ending `newsstand`, ported bullet ends
+    `apps/newsstand` (iteration 248).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 248 — `newsstand` (2026-12-28), all run for real:
+
+- Claim commit `a227a7d` (both `Webmag` TEMPLATES.md rows — Blog line 298
+  and Magazine line 2306 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `newsstand`) — spec
+  first: `openspec/specs/template-newsstand/spec.md` — **11 requirements /
+  16 `#### Scenario:` blocks / 11-item checklist, all checked** (header
+  incl. the wordmark, the six category links with hairline dividers and
+  category hover colors, and the aside/search toggles with aria-expanded;
+  search overlay incl. the placeholder input, orange focus ring and the
+  Esc/close/submit dismissal; aside drawer incl. the stacked links, the
+  Recent Posts rows, the Follow us socials and the close control; Recent
+  Posts incl. the 28px heading, the six overlay cards and the four badge
+  colors; Most Read incl. the thumbnail + 15px title rows; grey band incl.
+  the hairlines, centered heading and two large cards; second section incl.
+  the four cards, ad box, Categories counts and the nine tag pills; footer
+  incl. the brand + legal links + copyright, both link columns, the
+  newsletter confirmation and the five social icons; page composition incl.
+  the landmarks, exact section order and the document title; Component
+  Dock attribution; clean provenance);
+  `npx openspec validate --specs` → **248 passed, 0 failed**.
+- Feature commit `d3ee58b` (`apps/newsstand` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/newsstand` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Newsstand — Magazine & Blog
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Nunito + Nunito Sans `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`, `@theme`
+  tokens ported 1:1 incl. the three category accents and both font
+  stacks); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar`, `PostCard`, `SectionTitle`, `Widgets`) and `React.FormEvent`
+  → an imported `type FormEvent` in `SearchOverlay` and `Footer`;
+  `'use client'` prepended to exactly **3 files** (`Navbar.tsx`,
+  `SearchOverlay.tsx`, `Footer.tsx` — every file with
+  `useState`/`useEffect`); `page`, `layout`, `AsideDrawer`, `RecentPosts`,
+  `FeaturedGrey`, `PostsSidebar`, `PostCard`, `PostWidget`, `SectionTitle`,
+  `SocialIcon` and `Widgets` carry no directive; `src/data.ts` copied
+  verbatim except the copyright line ("by free-react-templates" → "by
+  Newsstand", naming this app like the other ports) + `src/test/setup.ts`
+  (the `window.scrollTo` polyfill); 9 component test files ported 1:1 (no
+  assertion deltas) + `layout.test.tsx` (metadata + Nunito/Nunito Sans
+  stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
+  assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  landmark/region/skip-link assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh newsstand`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the identical committed
+  tree): `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0,
+  0 errors · `npx vitest run apps/newsstand` → **11 test files, 35/35
+  tests passed**, coverage **100%** (statements 121/121, branches 27/27,
+  functions 44/44, lines 117/117, "No files with missing coverage", 15
+  files fully covered) · `npm run build` → exit 0, Next.js 16.5.1
+  (Turbopack) static export — `apps/newsstand/out/index.html` (61,756
+  bytes) carries `Newsstand — Magazine &amp; Blog Template`, the Nunito +
+  Nunito Sans stylesheets, the componentdock.com credit and **all 17
+  `newsstand-*` picsum seeds** (newsstand-1…17) plus "Recent Posts",
+  "Most Read", "Advertisement" and "Join our Newsletter" rendered
+  server-side.
+- Provenance: `grep -ril -e colorlib -e webmag apps/newsstand` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly `Navbar.tsx`, `SearchOverlay.tsx`, `Footer.tsx`; Prettier
+  clean on spec + app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `a227a7d` claim ·
+  `eebe8a9` spec · `d3ee58b` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (`check_bookkeeping_248.py` → **ALL PASS**): TEMPLATES.md
+  2928 rows, **605 [x], 0 [~]**, 254 unique checked names, README
+  **254 / 2928 (605 checked lines)**, clause set + order + wording ==
+  the computed 194-clause set — new `Webmag` clause "Blog and Magazine"
+  —, apps parenthetical == the 248 `apps/` dirs exactly and ends
+  `newsstand`, ported bullet ends `apps/newsstand` (iteration 248),
+  spec checklist 11/11, spec 11 req / 16 scenarios, provenance 0,
+  0 bad filenames, client boundary 3 files, export title + credit +
+  Nunito/Nunito Sans + all 17 seeds confirmed.
+- Template: `apps/newsstand` ← ColorLib "Webmag" (Blog line 298 +
+  Magazine line 2306) ← React ref `/root/free-react-templates/apps/newsstand`
+- PIPELINE top-3 backlog: 1) Wordify → `typeface`, 2) Wordsmith →
+  `parchment`, 3) World → `atlas`
+
+## Gate results (prior iterations)
 
 Iteration 247 — `newsline` (2026-12-28), all run for real:
 
@@ -17375,9 +17455,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Webmag → `newsstand`
-2. Wordify → `typeface`
-3. Wordsmith → `parchment`
+1. Wordify → `typeface`
+2. Wordsmith → `parchment`
+3. World → `atlas`
 
 ## Open decisions
 

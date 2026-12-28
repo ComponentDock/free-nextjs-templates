@@ -331,8 +331,8 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for `openspec/specs/template-newsstand`
-- [ ] `bash scripts/verify-app.sh newsstand` passes (typecheck + lint + 100%
+- [x] `npx openspec validate --specs` passes for `openspec/specs/template-newsstand`
+- [x] `bash scripts/verify-app.sh newsstand` passes (typecheck + lint + 100%
       coverage tests + build)
 - [x] Section order matches the reference 1:1: fixed header → Recent Posts +
       Most Read sidebar → grey Featured band → Featured Posts + sidebar
@@ -355,5 +355,5 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 - [x] Footer credits Component Dock with a link to https://www.componentdock.com/
 - [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: BOTH Webmag rows (lines 298, 2306) flipped `[~]` early
+- [x] TEMPLATES.md: BOTH Webmag rows (lines 298, 2306) flipped `[~]` early
       and `[x]` at bookkeeping
