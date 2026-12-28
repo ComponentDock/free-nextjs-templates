@@ -6,7 +6,8 @@ Serif is a single-page editorial magazine-style blog website template in the
 free-nextjs-templates monorepo. It is a Next.js App Router recreation of the
 ColorLib "Sensive" blog template (see TEMPLATES.md), built under a different
 name with the monorepo stack: Next.js App Router with static export + React 19
-+ Tailwind CSS 4 + TypeScript.
+
+- Tailwind CSS 4 + TypeScript.
 
 ## Design reference (replication findings)
 
@@ -313,7 +314,7 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
    `layout.test.tsx` asserts the hoisted stylesheet. `next/font` is avoided
    because its bundler-only loader does not run under vitest.
 3. Vite `src/index.css` → `src/app/globals.css` with `@import
-   'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
+'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
    twin's `@theme` tokens 1:1 (primary scale + brand `#ff9907`, ink
    `#3a414e`, ink-deep `#000022`, coal `#222222`, footer-input `#191919`,
    meta `#777777`/`#999999`, cat `#797979`, tag `#555555`, widget
@@ -343,10 +344,10 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
    picsum URLs).
 8. `App.test.tsx` splits into `layout.test.tsx` (metadata + font stylesheets
    - `lang`) and `page.test.tsx` (skip link, landmark composition, section
-   order of the three labelled main regions, shell classes); the seven
-   component test files port 1:1 with no assertion deltas (the slider's
-   initial `translateX(-0%)` assertion already tolerates `0%` via
-   `/translateX\(-?0%\)/`).
+     order of the three labelled main regions, shell classes); the seven
+     component test files port 1:1 with no assertion deltas (the slider's
+     initial `translateX(-0%)` assertion already tolerates `0%` via
+     `/translateX\(-?0%\)/`).
 9. Provenance scrub: no file under `apps/serif/` may name the source design
    or its domain (the twin's neutral "reference content/stylesheet" wording
    in `data.ts`/`globals.css` is kept; the fixed-copy note is reworded to
