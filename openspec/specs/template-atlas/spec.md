@@ -453,29 +453,29 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-atlas`
-- [ ] `bash scripts/verify-app.sh atlas` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh atlas` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Section order matches the reference 1:1: fixed header (ATLAS logo →
+- [x] Section order matches the reference 1:1: fixed header (ATLAS logo →
       nav with Pages dropdown → search trigger) → 600/450/400px hero slider + numbered posts strip → "Don't Miss" tabs → "What's Trending" tabs →
       4-widget sidebar → 3-card row → Latest Articles / Most Popular Videos
       → Load More → #161616 footer
-- [ ] Brand blue `#0000ff`, footer `#161616`, ink `#000`, muted `#8d8d8d`,
+- [x] Brand blue `#0000ff`, footer `#161616`, ink `#000`, muted `#8d8d8d`,
       divider `#f1f1f1`, border `#d7d7d7`, input `#959595`, extra-dark
       `#232323`, paper `#fff`, rgba(0,0,0,0.7) hero overlay and the
       Ubuntu + Work Sans stacks in `@theme`; fonts loaded via Google Fonts
       `<link>` in the root layout
-- [ ] No source assets copied (picsum seeds `atlas-<n>`, Google Fonts link,
+- [x] No source assets copied (picsum seeds `atlas-<n>`, Google Fonts link,
       lucide icons + inline SVG brand icons only)
-- [ ] Two tab groups ("Don't Miss" + "What's Trending") implemented with
+- [x] Two tab groups ("Don't Miss" + "What's Trending") implemented with
       client-side state; panes share one post dataset
-- [ ] Hero slider + hero-post strip + trending slider implemented as
+- [x] Hero slider + hero-post strip + trending slider implemented as
       state-based carousels (fake timers in tests where needed)
-- [ ] `'use client'` on exactly 7 files (`CategoryTabs`, `Footer`,
+- [x] `'use client'` on exactly 7 files (`CategoryTabs`, `Footer`,
       `HeroPostStrip`, `HeroSlider`, `Navbar`, `SearchOverlay`,
       `TrendingSlider`); `page` and `layout` stay server components
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR

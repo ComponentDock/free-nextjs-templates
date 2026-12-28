@@ -5,64 +5,159 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 250
-- **Current template:** `parchment` — DONE (source ColorLib "Wordsmith", ONE
-  TEMPLATES.md row — Blog line 300, flipped `[~]` early (`7bbf443`), `[x]`
-  at bookkeeping); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/parchment` (no react-router — single
-  hash-linked one-pager): `src/app/page.tsx` is a **server** component (the
-  twin's `App.tsx` owns no state; its `document.title` effect was dropped
-  for the `metadata` export) composing the same DOM tree: skip link →
-  `Header` (`'use client'`, owns `menuOpen` + `searchOpen`) — white 78px
-  absolute bar with the italic Libre Baskerville `parchment.` wordmark
-  left, `Navbar` (`'use client'`) centered uppercase Nunito Sans row Home
-  `[aria-current=page]` / Categories ▾ / Blog ▾ / Styles / About / Contact
-  with click+hover dropdowns on `#151515` and the full-screen mobile panel
-  (current link bold `#111860`, indented children), SEARCH trigger +
-  `SearchOverlay` (`'use client'`, autofocus + Escape) with the giant 6rem
-  underline input and "Press Enter to begin your search." → `main#main`
-  (`FeaturedSlider` (`'use client'`) 600px desktop / 372px mobile region
-  `aria-label="Featured posts"`: `parchment-1…3` picsum under a 40% black
-  overlay, white Libre Baskerville headline + 42px avatar meta, 70px
-  circular prev/next arrows, three 10px dots with a 3px active ring,
-  wrap-around navigation; `EntriesGrid` `#f2f2f2` section with 12 white
-  `EntryCard`s — indigo `#1d28a1` uppercase category, hover-scaled thumb,
-  serif title, date pinned near the card bottom — in a 3/2/1 grid, plus
-  `Pagination` (`'use client'`) prev / 1–5 / … / 8 / next with the current
-  page on `#111860`; `ExtraSection` white s-extra — Popular Posts 2-col ×6,
-  Categories, Site Links — each under a 1px rule + 90px × 2px `#111860`
-  bar) → `Footer` (`'use client'`, no background — the `#111860` page
-  background shows through: About paragraphs + newsletter form with the
-  mail-icon input and black Send swapping to a success message, five
-  inline-SVG socials, `© Copyright All rights reserved | This template is
-made with ♥ by Parchment` + the Component Dock credit). `metadata` in
-  `src/app/layout.tsx` = title `documentTitle` "Parchment — Minimal Blog
-  Template"; Libre Baskerville (400/700/italic) + Nunito Sans (400/600/700/ 800) Google Fonts `<link>` in the root layout; `globals.css` `@theme`
-  1:1 (brand `#111860`, hover `#0d134a`, link `#1d28a1`, ink, paper,
-  section `#f2f2f2`, dropdown `#151515`, hover-gray `#dddddd`,
-  `--font-heading` Libre Baskerville + `--font-body` Nunito Sans) and
-  `@layer base` 1:1 (navy body, rgba(0,0,0,.8) text, 18px/1.8333);
-  `'use client'` on exactly **6 files** (`Header`, `Navbar`,
-  `SearchOverlay`, `FeaturedSlider`, `Pagination`, `Footer`); `layout`,
-  `page`, `Logo`, `EntriesGrid`, `EntryCard`, `ExtraSection`, `SocialIcon`
-  carry no directive; `src/data.ts` byte-identical to the twin; 11
-  component test files ported 1:1 (no assertion deltas) +
-  `layout.test.tsx` (metadata + Libre Baskerville/Nunito Sans stylesheet +
-  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
-  `page.test.tsx` carrying `App.test.tsx`'s landmark/region/skip-link/
-  hamburger/search-overlay assertions plus the footer-credit check.
-  Spec: `openspec/specs/template-parchment/spec.md` — **9 requirements /
-  14 `#### Scenario:` blocks / 12-item checklist, all checked** +
-  `npx openspec validate --specs` → **250 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **607 [x], 0 [~]**, 256 unique
-  checked names, README **256 / 2928 (607 checked lines)**, clause block
-  194 pairs (unchanged — Wordsmith is single-category "Blog"), apps
-  parenthetical == 250 dirs ending `parchment`, ported bullet ends
-  `apps/parchment` (iteration 250).
+- **Iteration:** 251
+- **Current template:** `atlas` — DONE (source ColorLib "World", THREE
+  TEMPLATES.md rows — Blog line 301, Bootstrap line 542, Magazine line 2307,
+  all flipped `[~]` early (`e4e186a`), all `[x]` at bookkeeping); ported
+  section-for-section from the React twin `/root/free-react-templates/apps/atlas`
+  (no react-router — single one-pager): `src/app/page.tsx` is a **server**
+  component (the twin's `App.tsx` owns no state beyond its `document.title`
+  effect, which became the `metadata` export) composing the same DOM tree:
+  skip link → `Navbar` (`'use client'`, owns `menuOpen` + `dropdownOpen` +
+  `searchOpen`) — fixed transparent header at a 20px top offset with the
+  55px white-bottom-bordered bar: bold white uppercase Ubuntu `ATLAS`
+  wordmark left, Home (current) / Pages dropdown (Home, Catagory, Single
+  Blog, Regular Page on white) / Gadgets / Lifestyle / Video / Contact in
+  500-weight white, search trigger + white hamburger (mobile panel lists
+  every link with the current one in `#0000ff`) + `SearchOverlay`
+  (`'use client'` — autofocus + Escape, dark `bg-black/95` full-screen
+  panel with the pill input, 2px `#8d8d8d` border, placeholder "Search
+  something...") → `main#main` (`HeroSlider` (`'use client'`) 600/450/400px
+  region `aria-label="Hero slides"`: 2 picsum slides under a `bg-black/70`
+  overlay with labelled prev/next + dots (`aria-current`, brand `#0000ff`
+  active) wrapping; `HeroPostStrip` (`'use client'`, 4000ms auto-advance +
+  prev/next) — four 55px circular number badges (5px `#8d8d8d` border,
+  active ring blue) + 14px 700 titles over the hero bottom; content block
+  `py-[100px]` on `#fff` with the 1170px container: left 2/3 column holds
+  `CategoryTabs` (`'use client'`) ×2 — "Don't Miss" (featured pane: one
+  `FeaturedPost` card with chip/excerpt/meta + 4 `SmallPostRow`s) and
+  "What's Trending" (2×4 stacked rows + `TrendingSlider` (`'use client'`)
+  groups-of-4 with prev/next) — nine tabs each (All … Features, source
+  typo "Politices" kept), active tab black with the 2px `#0000ff` underline
+  on a 2px `#f1f1f1` bar; right 1/3 column `Sidebar` (`aside` with About
+  Atlas / Top Stories ×5 / Stay Connected ×6 36px social circles / Today's
+  Pick) → `FeaturedCards` (3 overlay cards, chip + white headline + meta)
+  → `LatestArticles` (4 `SmallPostRow size="md"` + 2 video `FeaturedPost`s)
+  → centered pill `ButtonLink` "Load More") → `Footer` (`'use client'`,
+  `#161616`, 70px padding: ATLAS logo + `Copyright © <year> All rights
+reserved`, the six-link 33.3% menu, Subscribe form with the underline
+  input swapping to `role="status"` success, plus the Component Dock
+  credit). `metadata` in `src/app/layout.tsx` = title `documentTitle`
+  "Atlas — Blog & Magazine Template"; Ubuntu (300–700) + Work Sans
+  (300–700) Google Fonts `<link>` in the root layout; `globals.css`
+  `@theme` 1:1 (brand `#0000ff`, footer `#161616`, ink `#000`, muted
+  `#8d8d8d`, divider `#f1f1f1`, border `#d7d7d7`, input `#959595`, paper
+  `#fff`, `--shadow-card`, Ubuntu `--font-heading` + Work Sans
+  `--font-body`) and `@layer base` 1:1 (white body, black ink, smooth
+  scroll, blue `::selection`); `'use client'` on exactly **7 files**
+  (`CategoryTabs`, `Footer`, `HeroPostStrip`, `HeroSlider`, `Navbar`,
+  `SearchOverlay`, `TrendingSlider`); `layout`, `page`, `FeaturedCards`,
+  `FeaturedPost`, `LatestArticles`, `PostBits`, `SectionTitle`, `Sidebar`,
+  `SmallPostRow` and `SocialIcon` carry no directive; `src/data.ts`
+  byte-identical to the twin; 15 component test files ported 1:1 (no
+  assertion deltas) + `layout.test.tsx` (metadata + Ubuntu/Work Sans
+  stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
+  assertion, and `page.test.tsx` carrying `App.test.tsx`'s landmark/region/
+  nine-tabs/pane-switch/search/mobile-menu assertions plus the
+  footer-credit check.
+  Spec: `openspec/specs/template-atlas/spec.md` — **12 requirements /
+  17 `#### Scenario:` blocks / 10-item checklist, all checked** +
+  `npx openspec validate --specs` → **251 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **610 [x], 0 [~]**, 257 unique
+  checked names, README **257 / 2928 (610 checked lines)**, clause block
+  195 pairs (new `World` clause "Blog, Bootstrap and Magazine"), apps
+  parenthetical == 251 dirs ending `atlas`, ported bullet ends
+  `apps/atlas` (iteration 251).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 251 — `atlas` (2026-12-28), all run for real:
+
+- Claim commit `e4e186a` (all three `World` TEMPLATES.md rows — Blog line
+  301, Bootstrap line 542, Magazine line 2307 — flipped `[~]` early, all
+  three flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `atlas`) — spec first: `openspec/specs/template-atlas/spec.md` —
+  **12 requirements / 17 `#### Scenario:` blocks / 10-item checklist, all
+  checked** (header incl. the fixed 20px-offset bar, the ATLAS wordmark, the
+  six nav links with Home current, the Pages dropdown with its four children
+  (source typo "Catagory" kept) and the search overlay with its
+  "Search something..." input; hero incl. the 600/450/400px slides under the
+  rgba(0,0,0,0.7) overlay with prev/next + dots, and the four-post numbered
+  strip with 55px badges and 4000ms auto-advance; Don't Miss incl. the nine
+  tabs with the blue underline, the featured card pane and the 97px-row
+  stack; What's Trending incl. the same nine tabs, the two row columns and
+  the sliding groups-of-4 carousel; sidebar incl. the four widgets with
+  their 2px rules; cards row incl. the three overlay cards; latest/videos
+  incl. the four horizontal rows and the two video cards; load more incl.
+  the centered blue pill; footer incl. the #161616 ground, the copyright,
+  the six-link menu and the subscribe swap-to-success; page composition incl.
+  landmarks, exact section order and the metadata title; Component Dock
+  attribution; clean provenance); `npx openspec validate --specs` →
+  **251 passed, 0 failed**.
+- Feature commit `a60ab1a` (`apps/atlas` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port of
+  React twin `apps/atlas` (identical DOM tree to its `App.tsx`; no
+  react-router, single one-pager): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Atlas — Blog & Magazine Template",
+  description written for the Next port), `index.html` Ubuntu + Work Sans
+  `<link>` → root layout `<head>`, Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app root +
+  `packages/ui`, `@theme` tokens ported 1:1 incl. the blue/dark/muted/
+  divider/border/input palette + `--shadow-card` and both font stacks, plus
+  the `@layer base` rules); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  CategoryTabs, FeaturedPost, HeroPostStrip, HeroSlider, Navbar, PostBits,
+  SectionTitle, SmallPostRow, TrendingSlider; `ButtonLink` in `page.tsx`);
+  `'use client'` prepended to exactly **7 files** (`CategoryTabs.tsx`,
+  `Footer.tsx`, `HeroPostStrip.tsx`, `HeroSlider.tsx`, `Navbar.tsx`,
+  `SearchOverlay.tsx`, `TrendingSlider.tsx` — every file with
+  `useState`/`useEffect`); `layout`, `page`, `FeaturedCards`,
+  `FeaturedPost`, `LatestArticles`, `PostBits`, `SectionTitle`, `Sidebar`,
+  `SmallPostRow` and `SocialIcon` carry no directive; `src/data.ts`
+  byte-identical to the twin + `src/test/setup.ts`; 15 component test files
+  ported 1:1 (no assertion deltas) + `layout.test.tsx` (metadata +
+  Ubuntu/Work Sans stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  landmark/region/nine-tabs/pane-switch/search/mobile-menu assertions plus
+  the footer-credit check.
+- Gates (`bash scripts/verify-app.sh atlas`, green run 1 on the first tree —
+  zero code fixes — green run 2 on the committed feature tree, and green
+  run 3 on the final bookkeeping tree): `npx tsc --noEmit` → exit 0,
+  0 errors · `npx eslint .` → exit 0, 0 errors · `npx vitest run
+apps/atlas` → **17 test files, 56/56 tests passed**, coverage **100%**
+  (statements 170/170, branches 55/55, functions 73/73, lines 150/150,
+  "No files with missing coverage", 18 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/atlas/out/index.html` (99,589 bytes) carries
+  `Atlas — Blog &amp; Magazine Template`, the Ubuntu + Work Sans
+  stylesheets, the componentdock.com credit, the `Copyright © 2026 All
+rights reserved` line and **35 `atlas-*` picsum seeds** (atlas-1…35;
+  atlas-36…39 are hero-strip row keys — that strip renders no photos in
+  the twin either).
+- Provenance: `grep -ril -e colorlib -e 'wp/template/world' apps/atlas`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `'use client'` on exactly `CategoryTabs.tsx`, `Footer.tsx`,
+  `HeroPostStrip.tsx`, `HeroSlider.tsx`, `Navbar.tsx`, `SearchOverlay.tsx`,
+  `TrendingSlider.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `e4e186a` claim ·
+  `785a712` spec · `a60ab1a` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **610 [x], 0 [~]**, 257 unique checked names, README **257 / 2928
+  (610 checked lines)** + parenthetical `atlas` + ported bullet
+  `apps/atlas` (iteration 251), clause block 195 pairs (new `World` clause
+  "Blog, Bootstrap and Magazine"), spec checklist 10/10, spec 12 req /
+  17 scenarios, provenance 0, 0 bad filenames, client boundary 7 files,
+  export title + credit + both font stacks confirmed.
+- Template: `apps/atlas` ← ColorLib "World" (Blog line 301 + Bootstrap line
+  542 + Magazine line 2307) ← React ref `/root/free-react-templates/apps/atlas`
+- PIPELINE top-3 backlog: 1) Yummy → `zesty`, 2) Yummy 2 → `umami`, 3)
+  Colorlib Booking 1 → `reservly`
+
+## Gate results (prior iterations)
 
 Iteration 250 — `parchment` (2026-12-28), all run for real:
 
@@ -17612,9 +17707,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. World → `atlas`
-2. Yummy → `zesty`
-3. Yummy 2 → `umami`
+1. Yummy → `zesty`
+2. Yummy 2 → `umami`
+3. Colorlib Booking 1 → `reservly`
 
 ## Open decisions
 
