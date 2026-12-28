@@ -121,8 +121,8 @@ Iteration 248 — `newsstand` (2026-12-28), all run for real:
   assertion, and `page.test.tsx` carrying `App.test.tsx`'s
   landmark/region/skip-link assertions plus the footer-credit check.
 - Gates (`bash scripts/verify-app.sh newsstand`, green run 1 on the first
-  tree — zero code fixes — and green run 2 on the identical committed
-  tree): `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0,
+  tree — zero code fixes — green run 2 on the identical committed feature
+  tree, and green run 3 re-run on the final bookkeeping tree): `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0,
   0 errors · `npx vitest run apps/newsstand` → **11 test files, 35/35
   tests passed**, coverage **100%** (statements 121/121, branches 27/27,
   functions 44/44, lines 117/117, "No files with missing coverage", 15
