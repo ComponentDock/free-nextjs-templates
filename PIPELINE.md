@@ -5,74 +5,163 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 238
-- **Current template:** `odyssey` — DONE (source ColorLib "Ruft" —
-  TEMPLATES.md has **THREE rows**: Blog line 288, Bootstrap line 496 and
-  Travel line 3079; all three flipped `[~]` early `0bd6962`, all three
-  `[x]` at bookkeeping — the React pipeline maps every row to `odyssey`);
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/odyssey`:
+- **Iteration:** 239
+- **Current template:** `sojourn` — DONE (source ColorLib "Sasha" —
+  TEMPLATES.md has **ONE row**: Blog line 289; flipped `[~]` early
+  `a692df1`, `[x]` at bookkeeping — the React pipeline maps it to
+  `sojourn`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/sojourn`:
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
   DOM tree: shell `min-h-screen bg-white font-sans text-ink` → skip link
-  ("Skip to main content" → `#main`) → `Navbar` → `main#main` (Hero →
-  `PostSlider` → `mx-auto max-w-7xl px-4 sm:px-6` grid holding
-  `lg:col-span-8` BlogList + `Sidebar` (`lg:col-span-4`)) → `Footer`.
-  Navbar = `'use client'` fixed bar (`SCROLL_THRESHOLD = 40`): paper-plane
-  `Send` logo + serif "Odyssey" wordmark, `lg` desktop list Home/Category/
-  Archive + Pages▾ (Elements) / Blog▾ (Blog Details) dropdown toggles with
-  `aria-expanded` + Contact (Home `aria-current="page"`), transparent →
-  `bg-brand/90` on scroll with cleanup, hamburger below `lg` revealing a
-  `bg-brand/95` panel where links and dropdown children close on click.
-  Hero = `'use client'` `aria-label="Travel destinations slideshow"` region
-  (slide index + wrap-around `goTo`): three seeded 1600×800 photo slides
-  crossfading (`opacity-100/0`, `aria-hidden` inactive), flat purple
-  gradient overlay (`bg-gradient-to-t from-brand/80 to-brand/80`), centered
-  white serif h1 "Charter Yacht" / "The Luxury Of Traveling", right-side
-  prev/next round arrow buttons, labelled dot indicators ("Go to slide N",
-  active `aria-current="true"`). PostSlider = `'use client'` region
-  "Featured posts" overlapping the hero (`-mt-16 md:-mt-24`): white card
-  per slide (author avatar `odyssey-author` + "Marvel Maison", meta row
-  Calendar date / Image Post / Food & Travel / 03 Comments, serif title
-  link, excerpt, pill `ButtonLink` Read More) on a `translateX(-N%)` track
-  with ‹ › round controls below (4 slides, wrap-around). BlogList = server
-  `aria-label="Blog posts"` region: 5 post rows (800×450 photo link →
-  serif h3 title link → excerpt → pill "continue Reading" → white meta
-  card with author avatar + the same 4-item meta line) + pagination nav
-  "Blog pagination" (Previous + 01 02 03 04 09 + Next, `aria-current` on
-  01, round pill links). Sidebar = `'use client'` complementary "Sidebar"
-  with five bordered `rounded-md` widgets: non-navigating search form
-  (input "Search Posts" + circular purple Search button), author widget
-  (`odyssey-writer` avatar, "Charlie ALison Barber", "Senior blog writer",
-  bio, `SocialIcons`), Popular Posts ×4 (`odyssey-popular-*` thumbs +
-  "02 hours ago"), "Post Categories" ×7 pill rows with counts (quirk
-  "Techlology" 37 kept), non-navigating Newsletter (`role="status"` on a
-  valid email, `role="alert"` on an invalid one, full-width purple
-  "Subscribe Now" `Button`). Footer = `'use client'` `bg-ink #222222`
-  contentinfo: About Us blurb, Newsletter "Stay updated with our latest
-  trends" + pill email form with purple ArrowRight button (submit does not
-  navigate), Instagram Feed 4-col ×8 (`odyssey-feed-*`), "Follow Us" +
-  "Let us be social" + 4 inline-SVG socials, bottom bar
-  `© <year> Odyssey. All rights reserved.` + accent
-  https://www.componentdock.com/ "Component Dock" credit. `@theme` tokens
-  1:1 (primary scale 50–900 + brand `#8050fa`, ink `#222222`, mist
-  `#f9f9ff`, soft `#e9e9e9`, meta `#888888`, Playfair Display serif,
-  Roboto sans); Google Fonts in root layout; `metadata` title "Odyssey —
-  Travel Blog Template"; `'use client'` on exactly **5 files** (`Navbar`,
-  `Hero`, `PostSlider`, `Sidebar`, `Footer`); `src/data.ts` ported verbatim
-  (22 rendered seeds + 4 unused slide-key seeds). Spec:
-  `openspec/specs/template-odyssey/spec.md` — **9 requirements / 18
-  scenarios / 16-item checklist, all checked** + 10-item "Next.js port
-  deltas" (incl. the jsdom `-0%` → `0%` transform-assertion delta) +
-  inherited recreation-decisions section; `npx openspec validate
---specs` → **238 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
-  rows, **582 [x], 0 [~]**, 244 unique checked names, README **244 /
-  2928 (582 checked lines)**, clause block **185** — new `Ruft` clause
-  "Blog, Bootstrap and Travel" —, apps parenthetical == 238 dirs ending
-  `odyssey`, ported bullet ends `apps/odyssey` (iteration 238).
+  ("Skip to main content" → `#main`) → `Header` → `main#main`
+  (BannerSlider → `mx-auto max-w-7xl px-4 sm:px-6` grid holding
+  `lg:col-span-8` PostGrid + `lg:col-span-4` Sidebar → InstagramStrip)
+  → `Footer`. Header = `'use client'` two-tier bar: light header-top
+  (serif "Sojourn" link + "Travel & Lifestyle Blog" tagline + hamburger
+  trigger with `aria-expanded`/`aria-controls`) over the dark `#171717`
+  header-bottom `nav aria-label="Main navigation"` (Home/Features/
+  Categories/About/Contact, Home `aria-current="page"` rust, hidden below
+  `lg`), plus a fixed left slide-in `role="dialog"` panel ("Slide-in
+  navigation") with X close button and overlay, body scroll locked while
+  open and released on close/unmount. BannerSlider = `'use client'`
+  `aria-label="Featured slides"` region, `h-[50vh] min-h-[360px]`: two
+  seeded 1600×900 photo slides crossfading (`opacity-100/0`,
+  `aria-hidden` inactive) under `bg-black/25`, centered white content
+  (bordered uppercase category tag "Lifestyle"/"Travel", uppercase serif
+  h2 "Natural summer"/"Cruise to Alaska", square white "Read More"
+  `ButtonLink` turning rust on hover), labelled dot indicators ("Go to
+  slide N", active `aria-current="true"`), round ‹ › chevron buttons
+  wrapping at both ends, 5000ms autoplay with unmount cleanup. PostGrid
+  = server `aria-label="Blog posts"` region: 8 posts in twin order
+  (`sojourn-post-1..8` 900×560 photo link → brand uppercase category →
+  serif h2 title link → meta list (date + MessageCircle comments + 3
+  `SocialIcons`) → lorem excerpt → square "Read more" `ButtonLink`),
+  posts 1 and 6 `md:col-span-2`. Sidebar = `'use client'`
+  `complementary "Sidebar"` with five bordered `rounded-none` widgets:
+  About the author (`sojourn-writer` avatar, "Emily Hart", "Travel writer
+  & photographer", bio), Newsletter (email input + full-width square
+  "Subscribe" `Button`; valid → `role="status"` "Thanks for
+  subscribing!", invalid → `role="alert"` + `aria-invalid`), Instagram
+  3-col ×6 (`sojourn-insta-1..6` hover zoom + dark overlay), Recent
+  Posts ×4 (`sojourn-recent-1..4` 100×100 thumbs + titles + dates),
+  dashed Advertisement widget (`sojourn-ad`, alt "Advertisement
+  placeholder"). InstagramStrip = server `aria-label="Instagram strip"`
+  section, exactly 6 linked `sojourn-strip-1..6` tiles, `grid-cols-3
+md:grid-cols-6`, hover zoom + overlay. Footer = server `contentinfo`
+  on white: serif "Sojourn" logo link, `© <year> Sojourn. All rights
+reserved.` + https://www.componentdock.com/ "Component Dock" credit,
+  4 inline-SVG socials right. `@theme` tokens 1:1 (primary scale 50–900
+  - brand `#af7152`, ink `#171717`, mist `#f7f7f7`, soft `#e1e1e1`,
+    hairline `#eaeaea`, meta `#999999`, Poppins `--font-serif`, Lato
+    `--font-sans`, Raleway `--font-body`); Google Fonts in root layout;
+    `metadata` title "Sojourn — Travel Blog Template"; `'use client'` on
+    exactly **3 files** (`Header`, `BannerSlider`, `Sidebar`);
+    `src/data.ts` + `src/test/setup.ts` copied verbatim (28 seeds). Spec:
+    `openspec/specs/template-sojourn/spec.md` — **9 requirements / 15
+    scenarios / 16-item checklist, all checked** + 10-item Next.js port
+    deltas + inherited recreation-decisions; `npx openspec validate
+--specs` → **239 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
+    rows, **583 [x], 0 [~]**, 245 unique checked names, README **245 /
+    2928 (583 checked lines)**, clause block **185** (Sasha is
+    single-category — no new clause), apps parenthetical == 239 dirs ending
+    `sojourn`, ported bullet ends `apps/sojourn` (iteration 239).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 239 — `sojourn` (2026-12-28), all run for real:
+
+- Claim commit `a692df1` (the single `Sasha` TEMPLATES.md row — Blog line
+  289 — flipped `[~]` early, `[x]` at bookkeeping; the React pipeline maps
+  it to `sojourn`) — spec first: `openspec/specs/template-sojourn/spec.md`
+  — **9 requirements / 15 `#### Scenario:` blocks / 16-item checklist, all
+  checked** (two-tier header incl. light top bar with serif "Sojourn" +
+  "Travel & Lifestyle Blog" tagline + hamburger trigger with
+  `aria-expanded`/`aria-controls`, dark `#171717` nav with five links +
+  Home `aria-current="page"` turning rust on hover, slide-in dialog
+  listing all five links closable via X button or overlay with body scroll
+  lock released on close and unmount; banner slider incl. 2 seeded
+  crossfading slides under the `rgba(0,0,0,0.25)` overlay, centered
+  bordered category tag + uppercase serif h2 + square Read More button,
+  labelled dots with `aria-current`, wrapping prev/next chevrons and
+  5000ms autoplay with cleanup; post grid incl. 8 posts in twin order with
+  photo/category/serif h2/meta (date + comments + 3 socials)/excerpt/square
+  Read more and posts 1 + 6 `md:col-span-2`; sidebar incl. the five
+  widgets — About the author (Emily Hart), Newsletter with
+  `role="status"`/`role="alert"` + `aria-invalid`, Instagram ×6, Recent
+  Posts ×4, Advertisement placeholder with its alt; Instagram strip incl.
+  exactly 6 linked tiles in 3 → 6 columns with hover zoom + overlay;
+  footer incl. the serif logo, the `© <year>` copyright with the Component
+  Dock credit link and 4 social icons; page composition incl. skip link,
+  banner/main/contentinfo landmarks, region order Featured slides → Blog
+  posts → Sidebar → Instagram strip → Footer and the metadata title;
+  Component Dock attribution; clean provenance) plus a 10-item "Next.js
+  port deltas" section and an inherited recreation-decisions section;
+  `npx openspec validate --specs` → **239 passed, 0 failed**.
+- Feature commit `3a8ed89` (`apps/sojourn` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/sojourn` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Sojourn — Travel Blog Template", description from the
+  twin's `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Poppins 300–700 + Lato 400/700 + Raleway 400/500/600) → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — primary scale
+  50–900 + brand `#af7152`, ink `#171717`, mist `#f7f7f7`, soft
+  `#e1e1e1`, hairline `#eaeaea`, meta `#999999`, Poppins `--font-serif`,
+  Lato `--font-sans`, Raleway `--font-body` — plus the `@layer base`
+  rules incl. the rust `::selection`); components byte-identical to the
+  twin except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`cn` in `Header`, `BannerSlider`, `PostGrid`, `SocialIcons`;
+  `ButtonLink` in `BannerSlider`, `PostGrid`; `Button` in `Sidebar`) and
+  `'use client'` prepended to exactly **3 files** (`Header` — menu state
+  - scroll-lock effect, `BannerSlider` — slide index + 5000ms interval,
+    `Sidebar` — newsletter form state); `page`, `layout`, `PostGrid`,
+    `InstagramStrip`, `Footer` and `SocialIcons` stay server components;
+    `src/data.ts` + `src/test/setup.ts` copied verbatim (28 seeds: banner
+    1–2, posts 1–8, insta 1–6, recent 1–4, strip 1–6, ad, writer);
+    6 component test files ported 1:1 (no assertion deltas) +
+    `layout.test.tsx` (metadata + Poppins/Lato/Raleway stylesheets +
+    `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+    `page.test.tsx` carrying `App.test.tsx`'s skip-link, landmark and
+    section-order assertions plus the shell-class check.
+- Per-app `bash scripts/verify-app.sh sojourn` → first run failed only
+  `tsc` (Footer.tsx had not been copied yet — added, no test skipped or
+  deleted), then **`==> OK: sojourn passed the per-app gate`** (green run
+  1 of the corrected tree + green run 2 on the identical final tree after
+  Prettier reflowed `page.test.tsx` + the spec): tsc **0 errors** ·
+  eslint **0 errors** · vitest **8 files, 31/31 passed**, coverage
+  **100%** (101/101 stmts, 27/27 branches, 37/37 funcs, 92/92 lines, "No
+  files with missing coverage", 10 files fully covered) · `npm run build`
+  Next.js 16.5.1 (Turbopack) static export OK (`/` + `/_not-found`;
+  `apps/sojourn/out/index.html` carries the title "Sojourn — Travel Blog
+  Template", the Poppins/Lato/Raleway stylesheet, the componentdock.com
+  credit and **all 28 `sojourn-*` picsum seeds** — banner 1–2, posts 1–8,
+  insta 1–6, recent 1–4, strip 1–6, ad, writer; `sojourn-slide-menu` is
+  the panel element id, not a seed).
+- Provenance greps `colorlib|sasha` (case-insensitive) over `apps/sojourn`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 files**, 0
+  bad filenames; `'use client'` on exactly 3 files (`Header.tsx`,
+  `BannerSlider.tsx`, `Sidebar.tsx`); Prettier clean on spec + app.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_239.py` → **ALL PASS** (2928 rows, **583 [x], 0
+  [~]**, 245 unique fully-checked names, no partially-claimed names, Sasha
+  row `[x]`, README header 245 / 2928 (583 checked lines), clause set +
+  order + wording == the computed 185-clause set — unchanged, Sasha is
+  single-category —, apps parenthetical == the 239 `apps/` dirs exactly
+  and ends `sojourn`, ported bullet ends `apps/sojourn` (iteration 239),
+  spec checklist 16/16, spec 9 req / 15 scenarios, provenance 0, 0 bad
+  filenames, client boundary 3 files, export title + credit + fonts + 28
+  seeds).
+- Commits: claim `a692df1` · spec `959219c` · feature `3a8ed89` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/sojourn` ← ColorLib "Sasha" (Blog line 289) ← React ref
+  `/root/free-react-templates/apps/sojourn`
+- PIPELINE top-3 backlog: 1) Sensive → `serif`, 2) Shout → `clamor`, 3)
+  Stories → `fable`
 
 Iteration 238 — `odyssey` (2026-12-28), all run for real:
 
@@ -16563,9 +16652,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Sasha → `sojourn`
-2. Sensive → `serif`
-3. Shout → `clamor`
+1. Sensive → `serif`
+2. Shout → `clamor`
+3. Stories → `fable`
 
 ## Open decisions
 
