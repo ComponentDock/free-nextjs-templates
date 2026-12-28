@@ -120,7 +120,7 @@ Iteration 246 — `montage` (2026-12-28), all run for real:
   assertions plus the footer-credit check.
 - Gates (`bash scripts/verify-app.sh montage`, green run 1 on the first
   tree — zero code fixes — and green run 2 on the identical committed
-  tree after Prettier reported every file unchanged): `npx tsc
+  tree after Prettier left every app file unchanged (no reflow needed)): `npx tsc
 --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
   `npx vitest run apps/montage` → **10 test files, 31/31 tests passed**,
   coverage **100%** (statements 98/98, branches 37/37, functions 44/44,
