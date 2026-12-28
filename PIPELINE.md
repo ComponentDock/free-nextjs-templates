@@ -133,6 +133,11 @@ Iteration 249 — `typeface` (2026-12-28), all run for real:
   Inconsolata stylesheets, the componentdock.com credit, the
   `Copyright © 2026 … by Typeface` line and **all 13 `typeface-*` picsum
   seeds** (typeface-1…13) rendered server-side.
+- Gate run 3 on the final bookkeeping tree (`153cc85`): identical results
+  — `verify-app.sh typeface` green (12 files / 42 tests, 100% coverage,
+  build OK). Note: the spec commit subject (`6fb4e82`) says "16
+  scenarios" — the real count is **21** (`grep -c '^#### Scenario:'`
+  on the spec), confirmed by `check_bookkeeping_249.py`.
 - Provenance: `grep -ril -e colorlib -e wordify apps/typeface`
   (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
   `'use client'` on exactly `page.tsx`, `Navbar.tsx`, `HeroSlider.tsx`,
