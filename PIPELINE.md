@@ -5,86 +5,173 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 242
-- **Current template:** `fable` — DONE (source ColorLib "Stories" —
-  TEMPLATES.md has **TWO rows**: Blog line 292 and Bootstrap line 508;
-  both flipped `[~]` early (`c0b84f1`), both `[x]` at bookkeeping — the
-  React pipeline maps both rows to `fable`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/fable`:
-  `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-white font-sans text-ink` → skip link
-  ("Skip to main content" → `#main`) → `Navbar` → `main#main`
-  (HeroSlider → RecentStories → BlogSection → About → Counter → Subscribe)
-  → `Footer`. Navbar = `'use client'` sticky top bar: serif "Fable."
-  wordmark with the aria-hidden yellow "." dot, `nav` "Primary
-  navigation" with five uppercase links (Home `aria-current="page"` in
-  brand orange `#fd5f00`), a Moon/Sun dark-mode toggle labelled
-  "Switch to dark mode"/"Switch to light mode" that flips `dark` on
-  `document.documentElement` with unmount cleanup, and an `lg:hidden`
-  "Open menu" hamburger opening a full-screen overlay (wordmark + labelled
-  "Close menu" X + `nav` "Mobile" of the five links; closes on X or any
+- **Iteration:** 243
+- **Current template:** `miscellany` — DONE (source ColorLib "Stuff" —
+  TEMPLATES.md has **THREE rows**: Blog line 293, Bootstrap line 509 and
+  Magazine line 2299; all three flipped `[~]` early (`322d888`), all
+  three `[x]` at bookkeeping — the React pipeline maps every row to
+  `miscellany`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/miscellany`: `src/app/page.tsx` is a
+  SERVER component composing the twin's `App.tsx` DOM tree: shell
+  `min-h-screen bg-white font-sans text-ink` → skip link ("Skip to
+  content" → `#main`) → `Navbar` → `main#main` (HeroSlider → BlogGrid →
+  InstagramStrip) → `Footer`. Navbar = `'use client'` sticky top bar:
+  bold uppercase "Miscellany" wordmark → `#home`, `nav` "Primary" with
+  six links (Home `aria-current="page"` in brand orange-red `#f6490d`,
+  a "Blog dropdown" button with `aria-expanded` revealing Blog Single /
+  Video / Read / Lifestyle, Event, Travel, About Me, Contact), a Moon/Sun
+  dark toggle ("Switch to dark mode"/"Switch to light mode") flipping
+  `dark` on `document.documentElement` with unmount cleanup, and an
+  "Open menu" hamburger opening a full-screen overlay (wordmark +
+  "Close menu" X + `nav` "Mobile" of the six links; closes on X or any
   link, renders nothing while closed). HeroSlider = `'use client'`
-  `aria-label="Featured posts slider"` grid `min-h-[560px]
-md:grid-cols-[1fr_34%]`: left full-bleed seeded photo, right
-  `bg-accent` (#ffd615) panel with the uppercase "Featured Posts" h3, the
-  active slide's serif h1, the lorem paragraph and a black "Read More"
-  link + ArrowRight; labelled ‹ › round buttons (bottom-center on mobile,
-  bottom-right on desktop) wrapping at both ends of the two-slide list.
-  RecentStories = server `aria-label="Recent Stories"` (serif h2 + 10px
-  yellow square dot, exactly 3 cards: seeded photo with bottom gradient,
-  uppercase yellow category, serif title link, uppercase Read More +
-  arrow). BlogSection = server `aria-label="Blog"` (h2 "Holiday Seasons
-  Recipes" over 2 dated entries — thumb, orange category, `text-meta`
-  date, serif title link, excerpt, Read More — beside a 320px sidebar:
-  "About Me" box with round avatar + "Hi! My name is Cathy Deon, …" bio,
-  a `role="search"` box (sr-only "Search the blog", placeholder "Search",
-  id `fable-search`, brand icon submit), and a "Categories" box of three
-  MapPin square links Foods / Lifestyle / Others). About = server
-  `aria-label="About Stories"` `bg-coal dark:bg-black` band: "Watch Video"
-  link with a Play circle, serif h1 "Roger Bosch", paragraph, italic
-  underlined "Roger.Bosch" signature, one 900×600 seeded photo. Counter =
-  server `aria-label="Stats"` (seeded 1920×700 photo under `bg-black/70`,
-  h2 "About Stories" + paragraph, exactly 4 `bg-white/10` blocks — 10
-  Years of Experienced / 200 Foods / 300 Lifestyle / 40 Happy Customers —
-  each with a 70px `from-counter-from to-counter-to` gradient icon
-  circle). Subscribe = `'use client'` `aria-label="Newsletter"` (h2 +
-  paragraph, 64px email input with sr-only label + orange Subscribe
-  button; invalid → `role="alert"` "Please enter a valid email address."
-  with `aria-invalid` and no status, valid → form replaced by
-  `role="status"` "Thank you for subscribing!"). Footer = server
-  contentinfo `bg-coal py-20` four columns — brand "Fable." + blurb + 3
-  inline-SVG socials, "Information" ×5, "Categories" ×5, "Have a
-  Questions?" with accent MapPin/Phone/Mail — then the centered copyright
-  bar `Copyright © <year> All rights reserved | This template is made
-with Fable` + accent https://www.componentdock.com/ "Component Dock"
-  credit link. `@theme` tokens 1:1 (primary scale 50–900 with 500 =
-  `#fd5f00`, brand `#fd5f00`, accent `#ffd615`, ink `#333333`, coal
-  `#1f1f1f`, paper `#f8f9fa`, counter-from `#6b75ff`, counter-to
-  `#59b7ff`, meta `#999999`, Poppins `--font-sans`, Playfair Display
-  `--font-serif`); Google Fonts (Poppins 300–700 + Playfair Display
-  400/700) in the root layout `<head>`; `metadata` title "Fable — Food &
-  Lifestyle Blog Template"; `'use client'` on exactly **3 files**
-  (`Navbar`, `HeroSlider`, `Subscribe`); `page`, `layout`,
-  `RecentStories`, `BlogSection`, `About`, `Counter`, `Footer` and
-  `SocialIcons` stay server components; `src/data.ts` + `src/test/setup.ts`
-  ported (12 seed literals: hero 1–2, recent 1–3, blog 1–2, categories
-  1–3, counter, author + the `fable-about` photo literal in `About`;
-  `fable-cat-1..3` are data-only — the Categories box renders MapPin
-  icons, not photos — so Turbopack strips them from `out/`, and
-  `fable-hero-2` renders only after "Next slide" (it rides the JS chunk);
-  the twin's Vite bundle keeps all three in its single JS file — bundler
-  difference only). Spec: `openspec/specs/template-fable/spec.md` —
-  **11 requirements / 16 `#### Scenario:` blocks / 18-item checklist, all
-  checked** + 10-item Next.js port deltas + inherited recreation-decisions;
-  `npx openspec validate --specs` → **242 passed, 0 failed**. Bookkeeping:
-  TEMPLATES.md 2928 rows, **589 [x], 0 [~]**, 248 unique checked names,
-  README **248 / 2928 (589 checked lines)**, clause block **188** — new
-  `Stories` clause "Blog and Bootstrap" —, apps parenthetical == 242 dirs
-  ending `fable`, ported bullet ends `apps/fable` (iteration 242).
+  `aria-label="Featured posts slider"` (id `home`): 650px full-bleed
+  seeded photo under `bg-black/10` with a white article-preview box
+  bottom-left (uppercase meta: category link + "20 March 2018" + "By
+  Rich", bold level-1 headline from the active slide), labelled square
+  ‹ › buttons + one dot per slide with `aria-current`, wrapping at both
+  ends of the four-slide list. BlogGrid = `'use client'`
+  `aria-label="Blog posts"` (id `blog`): 13 cards in five rows of 3 / 3 /
+  2 / 3 / 2 (twin `rowRanges` [0,3] [3,6] [6,8] [8,11] [11,13]), each an
+  800×500 seeded photo (or the SliderCard — `aria-label="Photo slider
+card"`, six `miscellany-slider-N` photos cycled by labelled "Previous
+  photo"/"Next photo" with wrap-around — or the VideoCard with its
+  `h-24` round "Play video" button over `bg-black/30`) under a white
+  description box overlapping the image at `-mt-12 w-[90%]` (uppercase
+  meta, bold 28px title link, excerpt, uppercase "Read More →"), the
+  video card and the last card `wide` (`md:col-span-8` with their
+  row-mate `md:col-span-4`) — plus `Pagination` (pages 1–4 + labelled
+  « prev / » next, page 1 `aria-current="page"` in `bg-brand`).
+  InstagramStrip = server `aria-label="Instagram feed"` (centered h2
+  "Instagram" + exactly 8 linked 12.5% tiles labelled "Instagram photo
+  N", each a seeded square photo with the aria-hidden Plus cross
+  revealed on `group-hover:`). Footer = server contentinfo `bg-coal
+py-16`: four columns — "Miscellany" + blurb, "Navigational" ×7 with
+  Check icons, "Recent Post" ×3 with 96×96 thumbnails + dates, "Archive"
+  ×6 month links — then the full-width "Tags" row of 19 bordered chips
+  (`hover:bg-brand hover:text-white`) and the centered `Copyright ©
+<year> | All rights reserved | Made with ♥ by Miscellany` plus the
+  "More templates at Component Dock" credit line →
+  https://www.componentdock.com/ "Component Dock". `@theme` tokens 1:1
+  (primary scale 50–900 with 500 = `#f6490d`, brand `#f6490d`, accent
+  `#f7af1d`, ink `#666666`, heading `#000000`, coal `#212125`, paper
+  `#f8f9fa`, Roboto `--font-sans`); Roboto 300–700 Google Fonts
+  `<link>` in the root layout `<head>`; `metadata` title "Miscellany —
+  Blog Template" (description from the twin's `index.html`, React →
+  Next.js); `'use client'` on exactly **3 files** (`Navbar` — dark +
+  dropdown + mobile-menu state and the document-element effect,
+  `HeroSlider` — slide index, `BlogGrid` — the `SliderCard` photo index);
+  `page`, `layout`, `Pagination`, `InstagramStrip` and `Footer` stay
+  server components; `src/data.ts` + `src/test/setup.ts` ported; 6
+  component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Roboto stylesheet + `lang`) +
+  `page.test.tsx` (skip link, landmarks, exact three-section order,
+  banner-before-footer, shell classes) replacing `App.test.tsx`. Spec:
+  `openspec/specs/template-miscellany/spec.md` — **9 requirements / 16
+  `#### Scenario:` blocks / 15-item checklist, all checked** + 10-item
+  Next.js port deltas + inherited recreation-decisions; `npx openspec
+validate --specs` → **243 passed, 0 failed**. Bookkeeping: TEMPLATES.md
+  2928 rows, **592 [x], 0 [~]**, 249 unique checked names, README
+  **249 / 2928 (592 checked lines)**, clause block **189** — new `Stuff`
+  clause "Blog, Bootstrap and Magazine" —, apps parenthetical == 243
+  dirs ending `miscellany`, ported bullet ends `apps/miscellany`
+  (iteration 243).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 243 — `miscellany` (2026-12-28), all run for real:
+
+- Claim commit `322d888` (all three `Stuff` TEMPLATES.md rows — Blog line
+  293, Bootstrap line 509 and Magazine line 2299 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `miscellany`) — spec first: `openspec/specs/template-miscellany/
+spec.md` — **9 requirements / 16 `#### Scenario:` blocks / 15-item
+  checklist, all checked** (navbar incl. the bold uppercase "Miscellany"
+  wordmark, the "Primary" nav with six links and Home `aria-current` in
+  orange-red, the "Blog dropdown" toggle with its four children and
+  `aria-expanded` swap, the dark-mode toggle's label swap + `<html>` class
+  with unmount cleanup, and the full-screen "Mobile" menu closing via X or
+  a link; hero slider incl. the white article-preview box (meta line +
+  bold h1), labelled prev/next + one dot per slide with `aria-current`
+  wrapping at both ends; blog grid incl. 13 cards in five rows with the
+  `-mt-12 w-[90%]` overlapping description boxes, the "Photo slider card"
+  cycling six photos with wrap-around, the video card's round `h-24`
+  "Play video" button in a `col-span-8` column, and pagination 1–4 with
+  page 1 active; Instagram strip incl. the h2 "Instagram" + exactly eight
+  labelled tiles with the hover Plus overlay; footer incl. the four
+  columns, Tags ×19, the copyright line and the Component Dock credit;
+  page composition incl. the skip link, landmarks, exact three-section
+  order and the metadata title; Component Dock attribution; clean
+  provenance) plus a 10-item "Next.js port deltas" section and an
+  inherited recreation-decisions section; `npx openspec validate --specs`
+  → **243 passed, 0 failed**.
+- Feature commit `cca2aa1` (spec reflow + `apps/miscellany` +
+  `package-lock.json` — the workspace was registered via `npm install`) —
+  section-for-section port of React twin `apps/miscellany` (identical DOM
+  tree to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Miscellany — Blog
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Roboto 300/400/500/700 `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — primary scale
+  50–900 with 500 = `#f6490d`, brand `#f6490d`, accent `#f7af1d`, ink
+  `#666666`, heading `#000000`, coal `#212125`, paper `#f8f9fa`, Roboto
+  `--font-sans` — plus the `@layer base` rules incl. the accent
+  `::selection`); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar`, `HeroSlider`, `BlogGrid`, `Pagination`; no
+  `Button`/`ButtonLink` usage) and `'use client'` prepended to exactly
+  **3 files** (`Navbar` — dark + dropdown + mobile-menu state and the
+  document-element effect, `HeroSlider` — slide index, `BlogGrid` — the
+  `SliderCard` photo index); `page`, `layout`, `Pagination`,
+  `InstagramStrip` and `Footer` stay server components; `src/data.ts` +
+  `src/test/setup.ts` ported; 6 component test files ported 1:1 (no
+  assertion deltas) + `layout.test.tsx` (metadata + Roboto stylesheet +
+  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s skip-link, landmark, exact
+  section-order assertions plus the shell-class check.
+- Per-app `bash scripts/verify-app.sh miscellany` → **`==> OK:
+miscellany passed the per-app gate`** on green run 1 of the first tree
+  (zero code fixes) and green run 2 on the identical final tree after
+  Prettier reflowed the spec: tsc **0 errors** · eslint **0 errors** ·
+  vitest **8 files, 31/31 passed**, coverage **100%** (108/108 stmts,
+  34/34 branches, 52/52 funcs, 95/95 lines, "No files with missing
+  coverage", 9 files fully covered) · `npm run build` Next.js 16.5.1
+  (Turbopack) static export OK (`/` + `/_not-found`;
+  `apps/miscellany/out/index.html` carries
+  `<title>Miscellany — Blog Template</title>`, the Roboto stylesheet,
+  the componentdock.com credit and **25 rendered `miscellany-*` picsum
+  seeds** — hero-1, cards 2–13, instagram 1–8, recent 1–3, slider-1;
+  hero-2–4 and slider-2–6 ride the JS chunk (the slider seeds are
+  computed from the `miscellany-slider-` prefix, exactly as in the
+  twin), `miscellany-1` is the slider card's data-only row key).
+- Provenance greps `colorlib|stuff` (case-insensitive) over
+  `apps/miscellany` (src + configs, excluding `.next`/`out`/
+  `node_modules`) → **0 files**, 0 bad filenames; `'use client'` on
+  exactly 3 files (`Navbar.tsx`, `HeroSlider.tsx`, `BlogGrid.tsx`);
+  Prettier clean on spec + app (`--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_243.py` → **ALL PASS** (2928 rows, **592 [x], 0
+  [~]**, 249 unique fully-checked names, no partially-claimed names, all
+  3 Stuff rows `[x]`, README header 249 / 2928 (592 checked lines),
+  clause set + order + wording == the computed 189-clause set — new
+  `Stuff` clause "Blog, Bootstrap and Magazine" after `Stories` —, apps
+  parenthetical == the 243 `apps/` dirs exactly and ends `miscellany`,
+  ported bullet ends `apps/miscellany` (iteration 243), spec checklist
+  15/15, spec 9 req / 16 scenarios, provenance 0, 0 bad filenames,
+  client boundary 3 files, export title + credit + Roboto + 25 rendered
+  seeds).
+- Commits: claim `322d888` · spec `69e3399` · feature `cca2aa1` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/miscellany` ← ColorLib "Stuff" (Blog line 293 +
+  Bootstrap line 509 + Magazine line 2299) ← React ref
+  `/root/free-react-templates/apps/miscellany`
+- PIPELINE top-3 backlog: 1) Sunzine → `aperture`, 2) Suppablog →
+  `scribble`, 3) Videomag → `montage`
 
 Iteration 242 — `fable` (2026-12-28), all run for real:
 

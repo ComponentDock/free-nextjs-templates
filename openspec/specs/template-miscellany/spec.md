@@ -368,42 +368,42 @@ Blog Template'`) → `metadata` export in `src/app/layout.tsx` (title
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for
       the app
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/miscellany`,
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/miscellany`,
       static export produces `out/index.html` with the metadata title
       "Miscellany — Blog Template", the Roboto stylesheet, the
       componentdock.com credit and the `miscellany-*` picsum seeds)
-- [ ] Section order matches the React twin 1:1 (skip link → Navbar →
+- [x] Section order matches the React twin 1:1 (skip link → Navbar →
       HeroSlider → BlogGrid → InstagramStrip → Footer)
-- [ ] Design tokens from the twin used in `@theme` (brand #f6490d +
+- [x] Design tokens from the twin used in `@theme` (brand #f6490d +
       primary scale, accent #f7af1d, ink #666666, heading #000000, coal
       #212125, paper #f8f9fa, Roboto sans)
-- [ ] Navbar: "Miscellany" wordmark, six links with Home `aria-current`
+- [x] Navbar: "Miscellany" wordmark, six links with Home `aria-current`
       in orange-red, Blog dropdown with its four children, dark-mode
       toggle (label swap + `<html>` class with unmount cleanup),
       hamburger opening the full-screen "Mobile" menu and closing again
       via X or a link
-- [ ] Hero slider: white article-preview box with meta line + bold h1,
+- [x] Hero slider: white article-preview box with meta line + bold h1,
       labelled prev/next + one dot per slide with `aria-current`, wrap
       at both ends
-- [ ] Blog grid: 13 cards in five mixed rows with overlapping white
+- [x] Blog grid: 13 cards in five mixed rows with overlapping white
       description boxes, the photo slider card cycling six photos with
       wrap-around, the video card with its round play button in a
       col-span-8 column, pagination 1–4 with page 1 active
-- [ ] Instagram strip: h2 "Instagram" + exactly eight labelled tiles
+- [x] Instagram strip: h2 "Instagram" + exactly eight labelled tiles
       with the hover Plus overlay
-- [ ] Footer: four columns (brand, Navigational ×7, Recent Post ×3,
+- [x] Footer: four columns (brand, Navigational ×7, Recent Post ×3,
       Archive ×6) + Tags ×19 + copyright line + Component Dock credit
       link
-- [ ] `'use client'` on exactly 3 files (`Navbar`, `HeroSlider`,
+- [x] `'use client'` on exactly 3 files (`Navbar`, `HeroSlider`,
       `BlogGrid`); `page`/`layout`/`Pagination`/`InstagramStrip`/`Footer`
       are server components
-- [ ] No ColorLib/source-slug strings anywhere under `apps/miscellany/`;
+- [x] No ColorLib/source-slug strings anywhere under `apps/miscellany/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: ALL THREE Stuff rows (Blog line 293, Bootstrap line
+- [x] TEMPLATES.md: ALL THREE Stuff rows (Blog line 293, Bootstrap line
       509, Magazine line 2299) flipped `[~]` early and `[x]` at
       bookkeeping
