@@ -298,7 +298,7 @@ recreation SHALL credit Component Dock
 ## Next.js port deltas (from the React twin)
 
 1. `document.title` effect in `App.tsx` (`documentTitle = 'Miscellany —
-   Blog Template'`) → `metadata` export in `src/app/layout.tsx` (title
+Blog Template'`) → `metadata` export in `src/app/layout.tsx` (title
    "Miscellany — Blog Template", description from the twin's `index.html`
    with "React" → "Next.js"); asserted by `layout.test.tsx` instead of
    `App.test.tsx`'s `document.title`.
@@ -307,7 +307,7 @@ recreation SHALL credit Component Dock
    stylesheet. `next/font` is avoided because its bundler-only loader
    does not run under vitest.
 3. Vite `src/index.css` → `src/app/globals.css` with `@import
-   'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
+'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
    twin's `@theme` tokens 1:1 (primary scale 50–900 with 500 =
    `#f6490d`, brand `#f6490d`, accent `#f7af1d`, ink `#666666`, heading
    `#000000`, coal `#212125`, paper `#f8f9fa`, Roboto `--font-sans`),
