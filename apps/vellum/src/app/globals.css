@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Vellum brand palette — measured from the reference stylesheet:
+   brand gold #FFD369 (nav-link hover, active pagination, selection),
+   hero gradient #F200FF → #FFBA42 (45deg, opacity .8), navbar dark
+   #343A40, footer cocoa #3C312E, ink #000 headings. */
+@theme {
+  --color-brand: #ffd369;
+  --color-flare: #f200ff;
+  --color-ember: #ffba42;
+  --color-ink: #000000;
+  --color-coal: #343a40;
+  --color-cocoa: #3c312e;
+
+  /* Poppins (weights 400/500/700) — Google Fonts via the root layout's
+     <head> (the reference design bundles its own font files; DO NOT copy
+     them). */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+  ::selection {
+    background: #ffd369;
+    color: #000;
+  }
+}
