@@ -40,9 +40,9 @@ export, React 19, Tailwind CSS 4 + TypeScript.
   icon/link hover), headings/text **#111111** (ink), muted **#B7B7B7**,
   secondary **#707070** (dim), footer background **#222222** (coal), heart
   **#B91B1B**; display font **Aldrich** (uppercase headings/menu/filters)
-  + body font **Raleway**, both via a Google Fonts `<link>` in the root
-  layout `<head>` (the original bundles its own font files — DO NOT copy
-  them); smooth scrolling on `html`, `::selection` in brand green.
+  - body font **Raleway**, both via a Google Fonts `<link>` in the root
+    layout `<head>` (the original bundles its own font files — DO NOT copy
+    them); smooth scrolling on `html`, `::selection` in brand green.
 - **Recreation decisions:** photos → seeded picsum placeholders
   (`picsum.photos/seed/aperture-<n>/<w>/<h>`, 20 tiles); icons →
   lucide-react (Camera, ChevronDown, Menu, Search, X) plus inline SVG
@@ -219,32 +219,32 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for
       the app (`npx vitest run apps/aperture --coverage...`)
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/aperture`,
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/aperture`,
       static export produces `out/index.html` with the metadata title
       "Aperture — Photography Template", the Aldrich/Raleway stylesheet,
       the componentdock.com credit and the `aperture-*` picsum seeds)
-- [ ] Section order matches the React twin 1:1 (skip link → Navbar →
+- [x] Section order matches the React twin 1:1 (skip link → Navbar →
       Hero → Gallery → Footer)
-- [ ] Design tokens from the twin used in `@theme` (brand #0ece91, ink
+- [x] Design tokens from the twin used in `@theme` (brand #0ece91, ink
       #111111, muted #b7b7b7, dim #707070, coal #222222, heart #b91b1b,
       Aldrich display + Raleway sans)
-- [ ] Navbar: Camera + "Aperture" wordmark, five links with Home
+- [x] Navbar: Camera + "Aperture" wordmark, five links with Home
       `aria-current` in brand green, About dropdown with its two children,
       search overlay (open/type/submit-clear/close), hamburger opening the
       full-screen "Mobile" menu and closing again via X or a link
-- [ ] Gallery: dot-separated filter bar (All + five categories) over a
+- [x] Gallery: dot-separated filter bar (All + five categories) over a
       20-tile CSS-columns masonry grid with hover captions; filtering
       shows only the active category and All restores everything
-- [ ] Footer: wordmark → `#home`, copyright line, three labelled
+- [x] Footer: wordmark → `#home`, copyright line, three labelled
       inline-SVG social links, Component Dock credit link
-- [ ] `'use client'` on exactly 2 files (`Navbar`, `Gallery`);
+- [x] `'use client'` on exactly 2 files (`Navbar`, `Gallery`);
       `layout`/`page`/`Hero`/`Footer` are server components
-- [ ] No ColorLib/source-slug strings anywhere under `apps/aperture/`;
+- [x] No ColorLib/source-slug strings anywhere under `apps/aperture/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: ALL FOUR Sunzine rows (lines 294, 1890, 2561, 2655)
+- [x] TEMPLATES.md: ALL FOUR Sunzine rows (lines 294, 1890, 2561, 2655)
       flipped `[~]` early and `[x]` at bookkeeping
