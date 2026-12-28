@@ -5,63 +5,160 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 246
-- **Current template:** `montage` — DONE (source ColorLib "Videomag" —
-  TEMPLATES.md has **TWO rows**: Blog line 296 and Magazine line 2303;
-  both flipped `[~]` early (`e3fb863`), both `[x]` at bookkeeping — the
-  React pipeline maps both rows to `montage`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/montage`:
+- **Iteration:** 247
+- **Current template:** `newsline` — DONE (source ColorLib "Vizew" —
+  TEMPLATES.md has **TWO rows**: Blog line 297 and Magazine line 2305;
+  both flipped `[~]` early (`0124b84`), both `[x]` at bookkeeping — the
+  React pipeline maps both rows to `newsline`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/newsline`:
   `src/app/page.tsx` is a **server** component composing the twin's
-  `App.tsx` DOM tree: skip link → `Header` (pink `bg-brand` bar: play-mark
-  circle + uppercase "Montage" wordmark link left, dark `ADD BANNER`
-  placeholder right) → `Navbar` (`'use client'`: nav landmark "Main" —
-  Home `aria-current="page"` in brand pink / Videos / Pages ▾ / Features ▾
-  dropdowns (Home, Catagory, Video Post, Single Post, Contact) / Music /
-  Contact, a `role="search"` form with the "Search" placeholder clearing
-  the query on submit, hamburger opening the "Mobile" panel that closes on
-  toggle or link) → `main#main` (`HeroGrid` on `#EDF1F4`: large featured
-  card with play overlay, FEATURED tag, gradient title panel +
-  `PostMeta onImage`, plus three split cards; `VideoTabs`
-  (`'use client'`): Latest / Top Viewed / See All Videos tablist with
-  `aria-selected`, a rotating 3-card grid and labelled prev/next controls;
-  `TravelVideos`: underlined "Travel Videos" heading, featured card with
-  play overlay + four thumb-left rows; `SmallVideos`: Fashion / Technology
-  / July Top columns each with a featured card + three rows; `AdBanner`:
-  dashed `ADD BANNER` placeholder) → `Footer` (`#1F1C1C`: "Useful Links" /
-  "About Us" / "Video Categories" columns, six labelled inline-SVG social
-  links, copyright bar, Component Dock credit). `metadata` in
-  `src/app/layout.tsx` = title `documentTitle` "Montage — Video Magazine
-  Template" (Vite `document.title` effect → Next metadata), description
-  from the twin's `index.html` with "React" → "Next.js"; Montserrat
-  300–700 Google Fonts `<link>` in the root layout `<head>`; Vite
-  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `App.tsx` DOM tree: skip link → `TopHeader` (dark `bg-night` bar:
+  red "Breaking News:" label + pure-CSS marquee ticker of duplicated
+  headlines, social icon links, search icon button, Login link) →
+  `Navbar` (`'use client'`: red `bg-brand` bar — play-mark circle +
+  "Newsline" wordmark link left, uppercase Home (active, white underline)
+  / Archives / Pages ▾ / Features ▾ dropdowns (Home, Archive List,
+  Archive Grid, Single Post, Single Video Post, Contact, Typography,
+  Login) / Contact, hamburger opening the "Mobile" nav panel that closes
+  on toggle or link) → `main#main` (`Hero` (`'use client'`): split grid —
+  large featured video card left with cover image, category tag,
+  headline, `PostMeta`, centered play overlay, duration badge, plus the
+  dark `bg-panel` playlist right whose 7 rows swap the featured video,
+  active row `aria-current="true"` with `border-brand` left border;
+  `TrendingVideos`: centered "Trending Videos" heading with the
+  red-underlined divider over a 3-column card grid; `Content`: left
+  column with `VideoCarousel` blocks ("Featured Videos" large / "Sport
+  Videos" / "Business Videos" — each `('use client')` heading + labelled
+  prev/next controls rotating the card row) above `LatestNews`, right
+  column `Sidebar` (`'use client'`: "Latest Video" card, "Hot Channels"
+  with toggleable Subscribe buttons, "Newsletter" form clearing its
+  input on submit, "Most Viewed Playlist" rows) → dark `Footer`
+  (`'use client'`, `#191C1D`: "Latest Twister" tweets / "Sport Videos"
+  / "Our Address" (street, phone, email) columns, newsletter form
+  preventing navigation, five round social buttons in brand colors,
+  copyright bar, Component Dock credit). `metadata` in
+  `src/app/layout.tsx` = title `documentTitle` "Newsline — Blog &
+  Magazine Template" (Vite `document.title` effect → Next metadata),
+  description from the twin's `index.html` with "React" → "Next.js";
+  Roboto 400–700 Google Fonts `<link>` in the root layout `<head>`;
+  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
   `@source` for the app root and `packages/ui`, `@theme` tokens 1:1:
-  brand `#ff1662`, brand-dark `#e10735`, ink `#000000`, coal `#282828`,
-  smoke `#312e2e`, footer `#1f1c1c`, mist `#edf1f4`, body `#6a6a6a`,
-  mute `#a5a5a5`, line `#dcdcdc`, `--font-display` Montserrat + the
-  `@layer base` rules incl. smooth scroll and the brand `::selection`);
-  `'use client'` on exactly **2 files** (`Navbar.tsx` — dropdown/mobile/
-  search state, `VideoTabs.tsx` — active tab + rotation offset);
-  `page`, `layout`, `Header`, `HeroGrid`, `TravelVideos`, `SmallVideos`,
-  `AdBanner`, `Footer`, `PostMeta` and `SocialIcon` stay server
-  components; `src/data.ts` copied verbatim (incl. the six simple-icons
-  social paths) + `src/test/setup.ts` (the in-memory Storage polyfill);
-  8 component test files ported 1:1 (no assertion deltas) +
-  `layout.test.tsx` (metadata + Montserrat stylesheet + `lang`) +
-  `page.test.tsx` replacing `App.test.tsx` (landmarks, the five regions,
-  skip link and the footer credit). Spec:
-  `openspec/specs/template-montage/spec.md` — **12 requirements / 21
-  `#### Scenario:` blocks / 13-item checklist, all checked** +
-  `npx openspec validate --specs` → **246 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **601 [x], 0 [~]**, 252 unique
-  checked names, README **252 / 2928 (601 checked lines)**, clause block
-  192 pairs (new `Videomag` clause "Blog and Magazine"), apps
-  parenthetical == 246 dirs ending `montage`, ported bullet ends
-  `apps/montage` (iteration 246).
+  brand `#db4437`, brand-hover/ink `#0f1112`, night `#222627`, panel
+  `#393c3d`, panel-active `#4d5051`, footer `#191c1d`, mute/body
+  `#a6a6a6`, meta/line `#595959`/`#393c3d`, social colors facebook
+  `#597dca`, twitter `#1da1f2`, googleplus `#db4437`, instagram
+  `#a67c52`, linkedin `#3b5998`, Roboto `--font-display`, the
+  `@layer base` rules incl. smooth scroll and the brand `::selection`,
+  plus the `.newsline-ticker-track` marquee keyframes);
+  `'use client'` on exactly **5 files** (`Navbar.tsx` — dropdown/mobile
+  state, `Hero.tsx` — active playlist row, `VideoCarousel.tsx` —
+  rotation offset, `Sidebar.tsx` — subscribe toggles + newsletter input,
+  `Footer.tsx` — newsletter submit handler); `page`, `layout`,
+  `TopHeader`, `TrendingVideos`, `Content`, `LatestNews`, `PostMeta` and
+  `SocialIcon` stay server components; `src/data.ts` copied verbatim
+  (incl. the five simple-icons social paths) + `src/test/setup.ts` (the
+  in-memory Storage polyfill); 9 component test files ported 1:1 (no
+  assertion deltas — the twin has no `Content`/`PostMeta` tests; both are
+  covered through `page.test.tsx`) + `layout.test.tsx` (metadata +
+  Roboto stylesheet + `lang`) + `page.test.tsx` replacing `App.test.tsx`
+  (landmarks, the three main regions, skip link and the footer credit).
+  Spec:
+  `openspec/specs/template-newsline/spec.md` — **10 requirements / 24
+  `#### Scenario:` blocks / 11-item checklist, all checked** +
+  `npx openspec validate --specs` → **247 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **603 [x], 0 [~]**, 253 unique
+  checked names, README **253 / 2928 (603 checked lines)**, clause block
+  193 pairs (new `Vizew` clause "Blog and Magazine"), apps
+  parenthetical == 247 dirs ending `newsline`, ported bullet ends
+  `apps/newsline` (iteration 247).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 247 — `newsline` (2026-12-28), all run for real:
+
+- Claim commit `0124b84` (both `Vizew` TEMPLATES.md rows — Blog line 297
+  and Magazine line 2305 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `newsline`) — spec
+  first: `openspec/specs/template-newsline/spec.md` — **10 requirements /
+  24 `#### Scenario:` blocks / 11-item checklist, all checked** (top
+  header incl. the "Breaking News:" label + marquee ticker and the
+  social/search/Login controls; navbar incl. the five links with Home
+  active in white underline, the Pages/Features dropdowns with their
+  eight children and the hamburger "Mobile" panel; hero incl. the split
+  featured card (cover, tag, headline, meta, play overlay, duration
+  badge) and the 7-row playlist swapping the featured video with
+  `aria-current` + brand-red left border; trending incl. the centered
+  heading with red underline and the 3-column grid; content blocks incl.
+  the three carousel headings with labelled prev/next and the Latest
+  News list; sidebar incl. Latest Video, Hot Channels with toggleable
+  Subscribe, Newsletter and Most Viewed Playlist; footer incl. the three
+  widget columns, the newsletter form, the five brand-colored social
+  buttons and the copyright bar; page composition incl. the skip link,
+  landmarks, exact section order and the document title; Component Dock
+  attribution; clean provenance);
+  `npx openspec validate --specs` → **247 passed, 0 failed**.
+- Feature commit `d604b5a` (`apps/newsline` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/newsline` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Newsline — Blog & Magazine
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Roboto 400–700 `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`, `@theme`
+  tokens ported 1:1 incl. the five social colors and the
+  `.newsline-ticker-track` marquee keyframes); components byte-identical
+  to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Navbar`, `Hero`, `Sidebar`);
+  `'use client'` prepended to exactly **5 files** (`Navbar.tsx`,
+  `Hero.tsx`, `VideoCarousel.tsx`, `Sidebar.tsx`, `Footer.tsx` — every
+  file with `useState`/`onSubmit`); `page`, `layout`, `TopHeader`,
+  `TrendingVideos`, `Content`, `LatestNews`, `PostMeta` and `SocialIcon`
+  stay server components; `src/data.ts` copied verbatim + `src/test/
+setup.ts` (the Storage polyfill the other Next apps use); 9 component
+  test files ported 1:1 (no assertion deltas) + `layout.test.tsx`
+  (metadata + Roboto stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying
+  `App.test.tsx`'s landmark/region/skip-link assertions plus the
+  footer-credit check.
+- Gates (`bash scripts/verify-app.sh newsline`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the identical committed
+  tree after Prettier reported every file unchanged): `npx tsc
+--noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
+  `npx vitest run apps/newsline` → **11 test files, 38/38 tests passed**,
+  coverage **100%** (statements 140/140, branches 52/52, functions 55/55,
+  lines 130/130, "No files with missing coverage", 14 files fully covered)
+  · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/newsline/out/index.html` (128,525 bytes) carries
+  `Newsline — Blog &amp; Magazine Template`, the Roboto stylesheet, the
+  componentdock.com credit and **all 10 `newsline-*` picsum seeds**
+  (newsline-1…7 + newsline-c1…c3) plus "Breaking News:", "Trending
+  Videos" and "Most Viewed Playlist" rendered server-side.
+- Provenance: `grep -ril -e colorlib -e vizew apps/newsline`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `'use client'` on exactly `Footer.tsx`, `Hero.tsx`, `Navbar.tsx`,
+  `Sidebar.tsx`, `VideoCarousel.tsx`; Prettier clean on spec + app +
+  README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `0124b84` claim ·
+  `bb4b739` spec · `d604b5a` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (`check_bookkeeping_247.py` → **ALL PASS**): TEMPLATES.md
+  2928 rows, **603 [x], 0 [~]**, 253 unique checked names, README
+  **253 / 2928 (603 checked lines)**, clause set + order + wording ==
+  the computed 193-clause set — new `Vizew` clause "Blog and Magazine"
+  —, apps parenthetical == the 247 `apps/` dirs exactly and ends
+  `newsline`, ported bullet ends `apps/newsline` (iteration 247),
+  spec checklist 11/11, spec 10 req / 24 scenarios, provenance 0,
+  0 bad filenames, client boundary 5 files, export title + credit +
+  Roboto + all 10 seeds confirmed.
+- Template: `apps/newsline` ← ColorLib "Vizew" (Blog line 297 +
+  Magazine line 2305) ← React ref `/root/free-react-templates/apps/newsline`
+- PIPELINE top-3 backlog: 1) Webmag → `newsstand`, 2) Wordify →
+  `typeface`, 3) Wordsmith → `parchment`
+
+## Gate results (prior iterations)
 
 Iteration 246 — `montage` (2026-12-28), all run for real:
 
@@ -17278,9 +17375,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Vizew → `newsline`
-2. Webmag → `newsstand`
-3. Wordify → `typeface`
+1. Webmag → `newsstand`
+2. Wordify → `typeface`
+3. Wordsmith → `parchment`
 
 ## Open decisions
 

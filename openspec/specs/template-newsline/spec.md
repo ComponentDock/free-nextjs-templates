@@ -344,27 +344,27 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npm run spec:validate` passes for `openspec/specs/template-newsline`
-- [ ] `scripts/verify-app.sh newsline` passes (typecheck + lint + 100%
+- [x] `npm run spec:validate` passes for `openspec/specs/template-newsline`
+- [x] `scripts/verify-app.sh newsline` passes (typecheck + lint + 100%
       coverage tests + build)
-- [ ] Section order matches the reference 1:1: top header → navbar →
+- [x] Section order matches the reference 1:1: top header → navbar →
       hero (featured + playlist) → trending grid → featured/category
       blocks + sidebar → footer
-- [ ] Brand red `#DB4437` in `@theme`; Roboto loaded via Google Fonts
+- [x] Brand red `#DB4437` in `@theme`; Roboto loaded via Google Fonts
       `<link>` in the root layout
-- [ ] Playlist swaps the featured video on activation; active row shows
+- [x] Playlist swaps the featured video on activation; active row shows
       brand red left border and `aria-current`
-- [ ] Placeholder images seeded `picsum.photos/seed/newsline-<n>/...`;
+- [x] Placeholder images seeded `picsum.photos/seed/newsline-<n>/...`;
       no source assets copied
-- [ ] `'use client'` on exactly 5 files (`Navbar`, `Hero`,
+- [x] `'use client'` on exactly 5 files (`Navbar`, `Hero`,
       `VideoCarousel`, `Sidebar`, `Footer`); `page`/`layout`/`TopHeader`/
       `TrendingVideos`/`Content`/`LatestNews`/`PostMeta`/`SocialIcon` are
       server components
-- [ ] Commit text records: source template (Vizew), preview URL, design
+- [x] Commit text records: source template (Vizew), preview URL, design
       tokens, and what differs (new name, placeholder images, state-driven
       playlist, static carousels, styled non-functional forms)
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: BOTH Vizew rows (lines 297, 2305) flipped `[~]` early
+- [x] TEMPLATES.md: BOTH Vizew rows (lines 297, 2305) flipped `[~]` early
       and `[x]` at bookkeeping
