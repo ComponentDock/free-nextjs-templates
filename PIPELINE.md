@@ -5,76 +5,144 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 249
-- **Current template:** `typeface` — DONE (source ColorLib "Wordify", ONE
-  TEMPLATES.md row — Blog line 299, flipped `[~]` early (`f54fc00`), `[x]`
+- **Iteration:** 250
+- **Current template:** `parchment` — DONE (source ColorLib "Wordsmith", ONE
+  TEMPLATES.md row — Blog line 300, flipped `[~]` early (`7bbf443`), `[x]`
   at bookkeeping); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/typeface`: `src/app/page.tsx` is a
-  **client** component (exactly like the twin's `App.tsx`, which owns the
-  `menuOpen` state shared by the Logo hamburger and the Navbar mobile
-  collapse) composing the same DOM tree: skip link → framed white sheet
-  (`min-h-screen bg-page p-5` over the `#ccc` page background, inner
-  `max-w-[1250px]` container with a 1px `#efefef` border and no top
-  border) → `header[role=banner]` (`TopBar` purple `#6610f2` utility bar:
-  four social links at `text-white/50` + `role="search"` form with the
-  "Type keyword to search..." input on the dark-purple `#510bc4` field,
-  `Logo` centered Josefin Sans `h1` "Typeface" (40px/90px) with the
-  mobile hamburger `aria-expanded`/`aria-controls="site-nav"` Menu/X
-  toggle, `Navbar` (`'use client'`) uppercase centered row Home
-  `[aria-current=page]` / Business / Travel ▾ / Categories ▾ / About /
-  Contact with click-toggled dropdowns — `aria-expanded`,
-  `aria-haspopup`, one open at a time, `group-hover` open — plus the
-  `menuOpen` mobile collapse listing every link with indented children)
-  → `main#main` (`HeroSlider` (`'use client'`) 500px region
-  `aria-label="Featured posts"`: `typeface-1…3` picsum backgrounds under
-  a `bg-black/30` → `group-hover:bg-black/40` overlay, purple Food/
-  Travel/Sports badge, white `PostMeta`, headline + excerpt capped at
-  50% width, hover-revealed prev/next round arrows, three-dot indicators
-  at `bottom-[100px]`, 5000ms autoplay with wrap-around; `BlogGrid` h2
-  "Latest Posts" + 8 cards in a `md:grid-cols-2` grid — image +
-  `#efefef`-framed body with no top border that dims/lifts/shadows on
-  hover — + `Pagination` (`'use client'`) ‹ 1 2 3 4 5 › 40px circles,
-  active page filled brand purple, prev/next clamped; `Sidebar` search
-  box "Type a keyword and hit enter", author bio card with the
-  `typeface-4` avatar popping over the top border ("David Craig", "Read
-  my bio", 4 socials), "Popular Posts" 3 thumb rows, "Categories" Food
-  12 / Travel 22 / Lifestyle 37 / Business 42 / Adventure 14 with dotted
-  separators and grey counts, six dotted-underline "Tags") → dark
-  `Footer` (`#262626`, four columns: About Us + `typeface-13` image +
-  "Read More", Latest Post 3 rows `date • 3 comments`, Quick Links 5,
-  Social 5 labeled icon links) with the centered
-  `Copyright © <year> All Rights Reserved | Made with ♥ by Typeface` and
-  the Component Dock credit. `metadata` in `src/app/layout.tsx` = title
-  `documentTitle` "Typeface — Minimal Blog Template" (Vite
-  `document.title` effect → Next metadata), description from the twin's
-  `index.html` with "React" → "Next.js"; Inconsolata 300/400 + Josefin
-  Sans 400/600/700 Google Fonts `<link>` in the root layout;
-  `globals.css` `@theme` 1:1 (brand `#6610f2`, hover `#8540f5`, dark
-  `#510bc4`/`#3d0894`, footer `#262626`, card-border `#efefef`, line
-  `#e6e6e6`, input `#f7f7f7`, ink/body/muted/page, `--font-heading`
-  Josefin Sans + `--font-body` Inconsolata);
-  `'use client'` on exactly **4 files** (`page`, `Navbar`, `HeroSlider`,
-  `Pagination`); `layout`, `TopBar`, `Logo`, `BlogGrid`, `PostMeta`,
-  `Sidebar`, `SocialIcon`, `Footer` carry no directive; `src/data.ts`
-  byte-identical to the twin (its copyright already reads "by Typeface")
-  - `src/test/setup.ts` (the `window.scrollTo` polyfill); 10 component
-    test files ported 1:1 (no assertion deltas) + `layout.test.tsx`
-    (metadata + Josefin Sans/Inconsolata stylesheet + `lang`) +
-    `page.test.tsx` replacing `App.test.tsx` (banner/main/contentinfo
-    landmarks, skip link, footer credit, hamburger toggle).
-    Spec:
-    `openspec/specs/template-typeface/spec.md` — **10 requirements / 21
-    `#### Scenario:` blocks / 11-item checklist, all checked** +
-    `npx openspec validate --specs` → **249 passed, 0 failed**.
-    Bookkeeping: TEMPLATES.md 2928 rows, **606 [x], 0 [~]**, 255 unique
-    checked names, README **255 / 2928 (606 checked lines)**, clause block
-    194 pairs (unchanged — Wordify is single-category "Blog"), apps
-    parenthetical == 249 dirs ending `typeface`, ported bullet ends
-    `apps/typeface` (iteration 249).
+  `/root/free-react-templates/apps/parchment` (no react-router — single
+  hash-linked one-pager): `src/app/page.tsx` is a **server** component (the
+  twin's `App.tsx` owns no state; its `document.title` effect was dropped
+  for the `metadata` export) composing the same DOM tree: skip link →
+  `Header` (`'use client'`, owns `menuOpen` + `searchOpen`) — white 78px
+  absolute bar with the italic Libre Baskerville `parchment.` wordmark
+  left, `Navbar` (`'use client'`) centered uppercase Nunito Sans row Home
+  `[aria-current=page]` / Categories ▾ / Blog ▾ / Styles / About / Contact
+  with click+hover dropdowns on `#151515` and the full-screen mobile panel
+  (current link bold `#111860`, indented children), SEARCH trigger +
+  `SearchOverlay` (`'use client'`, autofocus + Escape) with the giant 6rem
+  underline input and "Press Enter to begin your search." → `main#main`
+  (`FeaturedSlider` (`'use client'`) 600px desktop / 372px mobile region
+  `aria-label="Featured posts"`: `parchment-1…3` picsum under a 40% black
+  overlay, white Libre Baskerville headline + 42px avatar meta, 70px
+  circular prev/next arrows, three 10px dots with a 3px active ring,
+  wrap-around navigation; `EntriesGrid` `#f2f2f2` section with 12 white
+  `EntryCard`s — indigo `#1d28a1` uppercase category, hover-scaled thumb,
+  serif title, date pinned near the card bottom — in a 3/2/1 grid, plus
+  `Pagination` (`'use client'`) prev / 1–5 / … / 8 / next with the current
+  page on `#111860`; `ExtraSection` white s-extra — Popular Posts 2-col ×6,
+  Categories, Site Links — each under a 1px rule + 90px × 2px `#111860`
+  bar) → `Footer` (`'use client'`, no background — the `#111860` page
+  background shows through: About paragraphs + newsletter form with the
+  mail-icon input and black Send swapping to a success message, five
+  inline-SVG socials, `© Copyright All rights reserved | This template is
+made with ♥ by Parchment` + the Component Dock credit). `metadata` in
+  `src/app/layout.tsx` = title `documentTitle` "Parchment — Minimal Blog
+  Template"; Libre Baskerville (400/700/italic) + Nunito Sans (400/600/700/ 800) Google Fonts `<link>` in the root layout; `globals.css` `@theme`
+  1:1 (brand `#111860`, hover `#0d134a`, link `#1d28a1`, ink, paper,
+  section `#f2f2f2`, dropdown `#151515`, hover-gray `#dddddd`,
+  `--font-heading` Libre Baskerville + `--font-body` Nunito Sans) and
+  `@layer base` 1:1 (navy body, rgba(0,0,0,.8) text, 18px/1.8333);
+  `'use client'` on exactly **6 files** (`Header`, `Navbar`,
+  `SearchOverlay`, `FeaturedSlider`, `Pagination`, `Footer`); `layout`,
+  `page`, `Logo`, `EntriesGrid`, `EntryCard`, `ExtraSection`, `SocialIcon`
+  carry no directive; `src/data.ts` byte-identical to the twin; 11
+  component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Libre Baskerville/Nunito Sans stylesheet +
+  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s landmark/region/skip-link/
+  hamburger/search-overlay assertions plus the footer-credit check.
+  Spec: `openspec/specs/template-parchment/spec.md` — **9 requirements /
+  14 `#### Scenario:` blocks / 12-item checklist, all checked** +
+  `npx openspec validate --specs` → **250 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **607 [x], 0 [~]**, 256 unique
+  checked names, README **256 / 2928 (607 checked lines)**, clause block
+  194 pairs (unchanged — Wordsmith is single-category "Blog"), apps
+  parenthetical == 250 dirs ending `parchment`, ported bullet ends
+  `apps/parchment` (iteration 250).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 250 — `parchment` (2026-12-28), all run for real:
+
+- Claim commit `7bbf443` (TEMPLATES.md Wordsmith row — Blog line 300 —
+  flipped `[~]` early, `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-parchment/spec.md` — **9 requirements / 14
+  `#### Scenario:` blocks / 12-item checklist, all checked** (header incl.
+  the italic serif wordmark, the six nav links with Home `aria-current`,
+  the Categories/Blog dropdowns with their children on `#151515`, and the
+  SEARCH trigger; search overlay incl. the giant underline input, the hint
+  and the close/Escape dismissal; mobile menu incl. the full-screen panel
+  with the navy current link; slider incl. the three slides' category/
+  headline/meta over the 40% overlay and the dot + arrow wrap-around
+  navigation; entry cards incl. the 12 cards' category/title/date/thumb;
+  pagination incl. the ellipsis row, the navy current page and the clamped
+  prev/next; s-extra incl. the three accented headings, six popular posts,
+  the categories and site links lists; footer incl. the about column, the
+  newsletter swap-to-success, the five socials and the copyright bar; page
+  composition incl. landmarks and the metadata title; Component Dock
+  attribution; clean provenance);
+  `npx openspec validate --specs` → **250 passed, 0 failed**.
+- Feature commit `d4dffe5` (`apps/parchment` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/parchment` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Parchment — Minimal Blog
+  Template", description written for the Next port), `index.html` Libre
+  Baskerville + Nunito Sans `<link>` → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@theme` tokens ported 1:1 incl.
+  the navy/indigo/dropdown/section/hover-gray palette and both font
+  stacks, plus the `@layer base` navy body); components byte-identical to
+  the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Navbar`, `FeaturedSlider`,
+  `Pagination`; `Button` in `Footer`); `'use client'` prepended to
+  exactly **6 files** (`Header.tsx`, `Navbar.tsx`, `SearchOverlay.tsx`,
+  `FeaturedSlider.tsx`, `Pagination.tsx`, `Footer.tsx` — every file with
+  `useState`/`useEffect`); `layout`, `page`, `Logo`, `EntriesGrid`,
+  `EntryCard`, `ExtraSection` and `SocialIcon` carry no directive;
+  `src/data.ts` byte-identical to the twin (its footer credit already
+  reads "by Parchment") + `src/test/setup.ts`; 11 component test files
+  ported 1:1 (no assertion deltas) + `layout.test.tsx` (metadata +
+  Libre Baskerville/Nunito Sans stylesheet + `lang`) replacing
+  `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+  carrying `App.test.tsx`'s landmark/region/skip-link/hamburger/search
+  assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh parchment`, green run 1 on the first
+  tree — zero code fixes beyond Prettier end-of-file newlines — and green
+  run 2 on the committed feature tree): `npx tsc --noEmit` → exit 0,
+  0 errors · `npx eslint .` → exit 0, 0 errors · `npx vitest run
+apps/parchment` → **13 test files, 35/35 tests passed**, coverage
+  **100%** (statements 128/128, branches 41/41, functions 52/52, lines
+  121/121, "No files with missing coverage", 14 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/parchment/out/index.html` (65,422 bytes) carries
+  `Parchment — Minimal Blog Template`, the Libre Baskerville + Nunito Sans
+  stylesheets, the componentdock.com credit, the `© Copyright All rights
+reserved` line and **19 server-rendered `parchment-*` picsum seeds**
+  (parchment-1 and parchment-4…22; slides 2 and 3 — parchment-2,
+  parchment-3 — mount on first carousel interaction, as in the twin).
+- Provenance: `grep -ril -e colorlib -e wordify apps/parchment` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly `Header.tsx`, `Navbar.tsx`, `SearchOverlay.tsx`,
+  `FeaturedSlider.tsx`, `Pagination.tsx`, `Footer.tsx`; Prettier clean on
+  spec + app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `7bbf443` claim ·
+  `042d674` spec · `d4dffe5` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **607 [x], 0 [~]**, 256 unique checked names, README **256 / 2928
+  (607 checked lines)** + parenthetical `parchment` + ported bullet
+  `apps/parchment` (iteration 250), clause block 194 pairs (unchanged),
+  spec checklist 12/12, spec 9 req / 14 scenarios, provenance 0, 0 bad
+  filenames, client boundary 6 files, export title + credit + both font
+  stacks confirmed.
+- Template: `apps/parchment` ← ColorLib "Wordsmith" (Blog line 300) ←
+  React ref `/root/free-react-templates/apps/parchment`
+- PIPELINE top-3 backlog: 1) World → `atlas`, 2) Yummy → `zesty`, 3) Yummy 2 → `umami`
+
+## Gate results (prior iterations)
 
 Iteration 249 — `typeface` (2026-12-28), all run for real:
 
@@ -17544,9 +17612,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Wordsmith → `parchment`
-2. World → `atlas`
-3. Yummy → `zesty`
+1. World → `atlas`
+2. Yummy → `zesty`
+3. Yummy 2 → `umami`
 
 ## Open decisions
 

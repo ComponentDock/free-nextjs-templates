@@ -357,35 +357,35 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-parchment`
-- [ ] `bash scripts/verify-app.sh parchment` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh parchment` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Section order matches the reference 1:1: white 78px header (wordmark →
+- [x] Section order matches the reference 1:1: white 78px header (wordmark →
       centered uppercase nav with two dropdowns → SEARCH trigger) → full-bleed
       600px featured slider + dots → gray entries grid (12 cards) + pagination
       → white s-extra (Popular Posts / Categories / Site Links) → navy footer
-- [ ] Brand navy `#111860`, hover `#0d134a`, indigo `#1d28a1`, dropdown
+- [x] Brand navy `#111860`, hover `#0d134a`, indigo `#1d28a1`, dropdown
       `#151515`, section `#f2f2f2`, hover gray `#dddddd`, ink/paper +
       rgba(0,0,0,.8/.6/.5) and rgba(255,255,255,.5) in `@theme`; Libre
       Baskerville + Nunito Sans loaded via Google Fonts `<link>` in the root
       layout
-- [ ] Body page background reproduced (#111860 visible behind the footer band
+- [x] Body page background reproduced (#111860 visible behind the footer band
       and page edges; content sections #f2f2f2 / #fff on top)
-- [ ] No source assets copied (picsum seeds `parchment-<n>`, Google Fonts
+- [x] No source assets copied (picsum seeds `parchment-<n>`, Google Fonts
       link, lucide icons + inline SVG brand icons only)
-- [ ] Featured slider implemented with client-side state (dots + prev/next)
-- [ ] `'use client'` on exactly 6 files (`Header`, `Navbar`, `SearchOverlay`,
+- [x] Featured slider implemented with client-side state (dots + prev/next)
+- [x] `'use client'` on exactly 6 files (`Header`, `Navbar`, `SearchOverlay`,
       `FeaturedSlider`, `Pagination`, `Footer`); `layout`, `page`, `Logo`,
       `EntriesGrid`, `EntryCard`, `ExtraSection` and `SocialIcon` carry no
       directive
-- [ ] Commit text records: source template (Wordsmith), preview URL, design
+- [x] Commit text records: source template (Wordsmith), preview URL, design
       tokens, and what differs (new name, placeholder images, metadata title,
       static forms)
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text
-- [ ] TEMPLATES.md Wordsmith row (line 300) flipped `[~]` early and `[x]` at
+- [x] TEMPLATES.md Wordsmith row (line 300) flipped `[~]` early and `[x]` at
       bookkeeping
