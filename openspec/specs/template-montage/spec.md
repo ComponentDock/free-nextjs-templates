@@ -319,34 +319,34 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for this spec
-- [ ] App typechecks (`npx tsc --noEmit`)
-- [ ] Lint clean (`npx eslint .` → 0 errors)
-- [ ] Tests at 100% coverage (lines/functions/branches/statements) for
+- [x] `npx openspec validate --specs` passes for this spec
+- [x] App typechecks (`npx tsc --noEmit`)
+- [x] Lint clean (`npx eslint .` → 0 errors)
+- [x] Tests at 100% coverage (lines/functions/branches/statements) for
       the app (`npx vitest run apps/montage --coverage...`)
-- [ ] Build succeeds (`npm run build -w @free-nextjs-templates/montage`,
+- [x] Build succeeds (`npm run build -w @free-nextjs-templates/montage`,
       static export produces `out/index.html` with the metadata title
       "Montage — Video Magazine Template", the Montserrat stylesheet, the
       componentdock.com credit and the `montage-*` picsum seeds)
-- [ ] Section order matches the React twin 1:1 (skip link → Header →
+- [x] Section order matches the React twin 1:1 (skip link → Header →
       Navbar → HeroGrid → VideoTabs → TravelVideos → SmallVideos →
       AdBanner → Footer)
-- [ ] Design tokens from the twin used in `@theme` (brand #ff1662,
+- [x] Design tokens from the twin used in `@theme` (brand #ff1662,
       brand-dark #e10735, ink #000000, coal #282828, smoke #312e2e,
       footer #1f1c1c, mist #edf1f4, body #6a6a6a, mute #a5a5a5,
       line #dcdcdc, Montserrat display font)
-- [ ] Navbar: six links with Home `aria-current` in brand pink, Pages /
+- [x] Navbar: six links with Home `aria-current` in brand pink, Pages /
       Features dropdowns, non-navigating search form, hamburger opening
       the "Mobile" panel that closes on toggle or link
-- [ ] VideoTabs: three tabs with Latest active, tab switching, rotating
+- [x] VideoTabs: three tabs with Latest active, tab switching, rotating
       card row with labelled prev/next controls
-- [ ] Footer: three widget columns, six labelled inline-SVG social
+- [x] Footer: three widget columns, six labelled inline-SVG social
       links, copyright bar with the current year, Component Dock credit
       link
-- [ ] `'use client'` on exactly 2 files (`Navbar`, `VideoTabs`);
+- [x] `'use client'` on exactly 2 files (`Navbar`, `VideoTabs`);
       `layout`/`page`/`Header`/`HeroGrid`/`TravelVideos`/`SmallVideos`/
       `AdBanner`/`Footer`/`PostMeta`/`SocialIcon` are server components
-- [ ] No ColorLib/source-slug strings anywhere under `apps/montage/`;
+- [x] No ColorLib/source-slug strings anywhere under `apps/montage/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [ ] TEMPLATES.md: BOTH Videomag rows (lines 296, 2303) flipped `[~]`
+- [x] TEMPLATES.md: BOTH Videomag rows (lines 296, 2303) flipped `[~]`
       early and `[x]` at bookkeeping

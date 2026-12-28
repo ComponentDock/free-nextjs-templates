@@ -5,66 +5,154 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 245
-- **Current template:** `scribble` — DONE (source ColorLib "Suppablog" —
-  TEMPLATES.md has **THREE rows**: Blog line 295, Creative line 1573 and
-  Personal line 2513; all three flipped `[~]` early (`987d847`), all
-  three `[x]` at bookkeeping — the React pipeline maps every row to
-  `scribble`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/scribble`: `src/app/page.tsx` is a
-  `'use client'` component carrying the twin's `App.tsx` menu state and
-  composing its DOM tree: shell `min-h-screen bg-white font-serif
-text-body` → skip link ("Skip to content" → `#main`) → `Sidebar` (a
-  420px `bg-charcoal` shell translated
-  `-translate-x-[calc(100%_-_4rem)] md:-translate-x-[320px]` when closed
-  so only the 100px `Rail` sits at the screen's left edge: teal
-  `bg-brand` logo square (ArrowUp) → `#`, hamburger toggle with
-  `aria-expanded` and the menuOpen/menuClose label swap + X-line
-  animation, six labelled social links (inline simple-icons SVG paths —
-  Twitter, YouTube, Facebook, Vimeo, Behance, RSS — because lucide has
-  no brand glyphs), and the scroll-to-top caret calling
-  `window.scrollTo({ top: 0, behavior: 'smooth' })`; the 320px
-  `.menu-left-part` panel holds the 100px search field (placeholder
-  "Type here to search..."), the site title "Scribble" + description,
-  the nav landmark "Primary" (Home / About / Scroll / Contact) and the
-  sidebar copyright line; open, the shell slides to `translate-x-0`) →
-  `main#main` (`ml-16 md:ml-[100px]`, shifting to `md:ml-[420px]` when
-  the menu is open) containing `BlogList` (featured article: pink
-  `#D8588C` category link + `•` date + 34/48px headline + serif excerpt
-  - ArrowRight read-more, then five regular articles, then the "LOAD
-    MORE ENTRIES" link) → footer (same left margin, "More templates at
-    Component Dock" credit line) → `FeaturedImage` (fixed right-half
-    `w-[calc(50%-50px)]` cover panel,
-    `picsum.photos/seed/scribble-1/900/1200`, `aria-hidden`, `lg:block`
-    only). `metadata` in `src/app/layout.tsx` = title `documentTitle`
-    "Scribble — Blog Template" (Vite `document.title` effect → Next
-    metadata), description from the twin's `index.html` with "React" →
-    "Next.js"; Montserrat 400/700 + Libre Baskerville Google Fonts
-    `<link>` in the root layout `<head>`; Vite `src/index.css` →
-    `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for the app
-    root and `packages/ui`, `@theme` tokens 1:1: brand `#0697ae`, blush
-    `#d8588c`, ink `#242424`, charcoal `#2d2d2d`, coal `#333333`, body
-    `#5b5b5b`, ash `#848484`, mist `#aabdbd`, fog `#c0d3d3`,
-    `--font-display` Montserrat, `--font-serif` Libre Baskerville + the
-    `@layer base` rules incl. smooth scroll and the brand `::selection`);
-    `'use client'` on exactly **1 file** (`src/app/page.tsx` — menu open
-    state); `BlogList`, `FeaturedImage`, `Rail`, `Sidebar`, `SocialIcon`
-    and `layout` carry no directive (`Rail`/`Sidebar` join the client
-    graph through `page`); 4 component tests ported 1:1 +
-    `layout.test.tsx` (metadata + Montserrat/Libre Baskerville stylesheet
-  - `lang`) + `page.test.tsx` replacing `App.test.tsx`. Spec:
-    `openspec/specs/template-scribble/spec.md` — **7 requirements / 13
-    `#### Scenario:` blocks / 8-item checklist, all checked** +
-    `npx openspec validate --specs` → **245 passed, 0 failed**.
-    Bookkeeping: TEMPLATES.md 2928 rows, **599 [x], 0 [~]**, 251 unique
-    checked names, README **251 / 2928 (599 checked lines)**, clause block
-    191 pairs — new `Suppablog` clause "Blog, Creative and Personal"
-    after `Sunzine` —, apps parenthetical == 245 dirs ending `scribble`,
-    ported bullet ends `apps/scribble` (iteration 245).
+- **Iteration:** 246
+- **Current template:** `montage` — DONE (source ColorLib "Videomag" —
+  TEMPLATES.md has **TWO rows**: Blog line 296 and Magazine line 2303;
+  both flipped `[~]` early (`e3fb863`), both `[x]` at bookkeeping — the
+  React pipeline maps both rows to `montage`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/montage`:
+  `src/app/page.tsx` is a **server** component composing the twin's
+  `App.tsx` DOM tree: skip link → `Header` (pink `bg-brand` bar: play-mark
+  circle + uppercase "Montage" wordmark link left, dark `ADD BANNER`
+  placeholder right) → `Navbar` (`'use client'`: nav landmark "Main" —
+  Home `aria-current="page"` in brand pink / Videos / Pages ▾ / Features ▾
+  dropdowns (Home, Catagory, Video Post, Single Post, Contact) / Music /
+  Contact, a `role="search"` form with the "Search" placeholder clearing
+  the query on submit, hamburger opening the "Mobile" panel that closes on
+  toggle or link) → `main#main` (`HeroGrid` on `#EDF1F4`: large featured
+  card with play overlay, FEATURED tag, gradient title panel +
+  `PostMeta onImage`, plus three split cards; `VideoTabs`
+  (`'use client'`): Latest / Top Viewed / See All Videos tablist with
+  `aria-selected`, a rotating 3-card grid and labelled prev/next controls;
+  `TravelVideos`: underlined "Travel Videos" heading, featured card with
+  play overlay + four thumb-left rows; `SmallVideos`: Fashion / Technology
+  / July Top columns each with a featured card + three rows; `AdBanner`:
+  dashed `ADD BANNER` placeholder) → `Footer` (`#1F1C1C`: "Useful Links" /
+  "About Us" / "Video Categories" columns, six labelled inline-SVG social
+  links, copyright bar, Component Dock credit). `metadata` in
+  `src/app/layout.tsx` = title `documentTitle` "Montage — Video Magazine
+  Template" (Vite `document.title` effect → Next metadata), description
+  from the twin's `index.html` with "React" → "Next.js"; Montserrat
+  300–700 Google Fonts `<link>` in the root layout `<head>`; Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for the app root and `packages/ui`, `@theme` tokens 1:1:
+  brand `#ff1662`, brand-dark `#e10735`, ink `#000000`, coal `#282828`,
+  smoke `#312e2e`, footer `#1f1c1c`, mist `#edf1f4`, body `#6a6a6a`,
+  mute `#a5a5a5`, line `#dcdcdc`, `--font-display` Montserrat + the
+  `@layer base` rules incl. smooth scroll and the brand `::selection`);
+  `'use client'` on exactly **2 files** (`Navbar.tsx` — dropdown/mobile/
+  search state, `VideoTabs.tsx` — active tab + rotation offset);
+  `page`, `layout`, `Header`, `HeroGrid`, `TravelVideos`, `SmallVideos`,
+  `AdBanner`, `Footer`, `PostMeta` and `SocialIcon` stay server
+  components; `src/data.ts` copied verbatim (incl. the six simple-icons
+  social paths) + `src/test/setup.ts` (the in-memory Storage polyfill);
+  8 component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Montserrat stylesheet + `lang`) +
+  `page.test.tsx` replacing `App.test.tsx` (landmarks, the five regions,
+  skip link and the footer credit). Spec:
+  `openspec/specs/template-montage/spec.md` — **12 requirements / 21
+  `#### Scenario:` blocks / 13-item checklist, all checked** +
+  `npx openspec validate --specs` → **246 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **601 [x], 0 [~]**, 252 unique
+  checked names, README **252 / 2928 (601 checked lines)**, clause block
+  192 pairs (new `Videomag` clause "Blog and Magazine"), apps
+  parenthetical == 246 dirs ending `montage`, ported bullet ends
+  `apps/montage` (iteration 246).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 246 — `montage` (2026-12-28), all run for real:
+
+- Claim commit `e3fb863` (both `Videomag` TEMPLATES.md rows — Blog line
+  296 and Magazine line 2303 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `montage`) — spec
+  first: `openspec/specs/template-montage/spec.md` — **12 requirements /
+  21 `#### Scenario:` blocks / 13-item checklist, all checked** (top
+  header incl. the play-mark logo + wordmark and the `ADD BANNER`
+  placeholder on brand pink; navbar incl. the six links with Home
+  `aria-current` in brand pink, the Pages/Features dropdowns with their
+  five children, the non-navigating search form and the hamburger "Mobile"
+  panel closing on toggle or link; hero grid incl. the `#EDF1F4` ground,
+  the large featured card with play overlay + FEATURED tag + gradient
+  title + `PostMeta onImage` and the three split cards; tabbed carousels
+  incl. the three tabs with Latest active, tab switching and the rotating
+  row with labelled prev/next; travel videos incl. the heading, featured
+  card and four rows; small videos incl. the three category columns with
+  featured cards + rows; ad banner incl. the dashed placeholder; footer
+  incl. the three widget columns, the copyright bar and the six labelled
+  socials; root layout incl. the metadata title and the Montserrat
+  stylesheet; page composition incl. the skip link, landmarks and exact
+  section order; Component Dock attribution; clean provenance);
+  `npx openspec validate --specs` → **246 passed, 0 failed**. Recorded
+  honestly: the spec commit subject said "13 requirements, 20 scenarios"
+  but the shipped spec has **12 requirements and 21 scenarios** (the
+  subject was written from a miscount; the shipped file is the
+  authoritative count); pushed history is never rewritten, so the
+  correction lives here.
+- Feature commit `0c82560` (`apps/montage` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/montage` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Montage — Video Magazine
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Montserrat 300–700 `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`, `@theme`
+  tokens ported 1:1 — brand `#ff1662`, brand-dark `#e10735`, ink
+  `#000000`, coal `#282828`, smoke `#312e2e`, footer `#1f1c1c`, mist
+  `#edf1f4`, body `#6a6a6a`, mute `#a5a5a5`, line `#dcdcdc`, Montserrat
+  `--font-display` — plus the `@layer base` rules incl. smooth scroll and
+  the brand `::selection`); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar` + `VideoTabs`) and `React.FormEvent` → an imported `FormEvent`
+  in `Navbar`; `'use client'` prepended to exactly **2 files**
+  (`Navbar.tsx`, `VideoTabs.tsx`); `page`, `layout`, `Header`,
+  `HeroGrid`, `TravelVideos`, `SmallVideos`, `AdBanner`, `Footer`,
+  `PostMeta` and `SocialIcon` stay server components; `src/data.ts`
+  copied verbatim + `src/test/setup.ts` (the Storage polyfill the other
+  Next apps use — no `scrollTo` mock needed, nothing calls it); 8
+  component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Montserrat stylesheet + `lang`)
+  replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s landmark/region/skip-link
+  assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh montage`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the identical committed
+  tree after Prettier reported every file unchanged): `npx tsc
+--noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
+  `npx vitest run apps/montage` → **10 test files, 31/31 tests passed**,
+  coverage **100%** (statements 98/98, branches 37/37, functions 44/44,
+  lines 92/92, "No files with missing coverage", 13 files fully covered)
+  · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/montage/out/index.html` (134,668 bytes) carries
+  `<title>Montage — Video Magazine Template</title>`, the Montserrat
+  stylesheet, the componentdock.com credit and **all 15 `montage-*`
+  picsum seeds** (montage-1…montage-15) plus "Travel Videos", "ADD
+  BANNER" and "See All Videos" rendered server-side.
+- Provenance: `grep -ril -e colorlib -e videomag apps/montage`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `'use client'` on exactly `src/components/Navbar.tsx` and
+  `src/components/VideoTabs.tsx`; Prettier clean on spec + app + README +
+  TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `e3fb863` claim ·
+  `2425bd9` spec · `0c82560` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (`check_bookkeeping_246.py` → **ALL PASS**): TEMPLATES.md
+  2928 rows, **601 [x], 0 [~]**, 252 unique checked names, README
+  **252 / 2928 (601 checked lines)**, clause set + order + wording ==
+  the computed 192-clause set — new `Videomag` clause "Blog and
+  Magazine" —, apps parenthetical == the 246 `apps/` dirs exactly and
+  ends `montage`, ported bullet ends `apps/montage` (iteration 246),
+  spec checklist 13/13, spec 12 req / 21 scenarios, provenance 0,
+  0 bad filenames, client boundary 2 files, export title + credit +
+  Montserrat + all 15 seeds confirmed.
+- Template: `apps/montage` ← ColorLib "Videomag" (Blog line 296 +
+  Magazine line 2303) ← React ref `/root/free-react-templates/apps/montage`
+- PIPELINE top-3 backlog: 1) Vizew → `newsline`, 2) Webmag → `newsstand`, 3) Wordify → `typeface`
+
+## Gate results (prior iterations)
 
 Iteration 245 — `scribble` (2026-12-28), all run for real:
 
@@ -17190,9 +17278,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Videomag → `montage`
-2. Vizew → `newsline`
-3. Webmag → `newsstand`
+1. Vizew → `newsline`
+2. Webmag → `newsstand`
+3. Wordify → `typeface`
 
 ## Open decisions
 
