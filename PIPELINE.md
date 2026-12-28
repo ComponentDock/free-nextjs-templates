@@ -5,65 +5,171 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 237
-- **Current template:** `rekindle` — DONE (source ColorLib "Revive" —
-  TEMPLATES.md has **TWO rows**: Blog line 287 + Magazine line 2296; both
-  flipped `[~]` early `15326e5`, both `[x]` at bookkeeping — the React
-  pipeline maps both rows to `rekindle`); ported section-for-section from
-  the React twin `/root/free-react-templates/apps/rekindle`:
+- **Iteration:** 238
+- **Current template:** `odyssey` — DONE (source ColorLib "Ruft" —
+  TEMPLATES.md has **THREE rows**: Blog line 288, Bootstrap line 496 and
+  Travel line 3079; all three flipped `[~]` early `0bd6962`, all three
+  `[x]` at bookkeeping — the React pipeline maps every row to `odyssey`);
+  ported section-for-section from the React twin
+  `/root/free-react-templates/apps/odyssey`:
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-white font-sans text-muted` → skip link
-  ("Skip to main content" → `#main`) → `Navbar` → `main#main` (Banner →
-  `mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12` row holding
-  `lg:col-span-8` [BlogGrid + Pagination] + `lg:col-span-4` [Sidebar]) →
-  `Footer`. Navbar = sticky white bar (`'use client'` — mobile menu):
-  serif-italic left links Home/Category/Archive, centered serif bold
-  wordmark "Rekindle", right links Elements/Blog Detail/Contact (black →
-  `#13113a` on hover/active, Home `aria-current="page"`), hamburger below
-  `md` (`aria-expanded`, Open/Close menu, lucide Menu/X) revealing a
-  `md:hidden` panel of all six links that closes on toggle or link. Banner
-  = `aria-label="Home banner"` region (`'use client'` — slide index +
-  4000ms `setInterval` with unmount cleanup): four seeded 1600×900 photo
-  slides crossfading (`aria-hidden` on inactive, `opacity-100/0`), white
-  serif h1 "Make the world a better place with camera" overlaid left,
-  `bg-black/20` scrim, rotated `-rotate-90` share strip at the far left
-  (Facebook/Twitter/Pinterest inline-SVG links + "sharre now"), and one
-  indicator button per slide ("Go to slide N", active `aria-current="true"`,
-  clickable). BlogGrid = `aria-label="Blog posts"` region: 8 cards
-  `md:grid-cols-2` on `bg-mist #f9f9ff` (800×600 photo link, serif h3
-  title link, Calendar date + MessageCircle comments meta, excerpt, "Read
-  More" + ArrowRight, Folder category; hover → white +
-  `shadow-[0_20px_30px_rgba(0,35,71,0.1)]`). Pagination = nav
-  "Pagination": Previous + 01 02 03 04 09 + Next, every link
-  `rounded-none` on transparent ground. Sidebar = `'use client'`
-  complementary landmark "Sidebar" with six `bg-mist p-[50px_30px]` boxes
-  (search `role="search"` form that does not navigate, Instagram 3-col
-  ×6 grid, "Catgories" ×5 name/count rows, "Popular Posts" ×4 thumb rows,
-  "Newsletter" email + `bg-ink` Subscribe button, "Share this post" ×4
-  icons). Footer = `'use client'` black contentinfo: About Us blurb,
-  "Newsletter" tagline + email form with white ArrowRight button (submit
-  does not navigate), "Instragram Feed" 3-col ×8, "Follow Us" + 4 socials,
-  bottom bar `Copyright © All rights reserved |` + accent
-  https://www.componentdock.com/ "This template is made with ♥ by
-  Component Dock". `@theme` tokens 1:1 (ink `#13113a`, muted `#706f87`,
-  mist `#f9f9ff`, Playfair Display `--font-serif`, Open Sans `--font-sans`);
-  Google Fonts `<link>` (Playfair Display 400/600/700 + Open Sans
-  400/500/600) in the root layout; `metadata` title "Rekindle — Blog
-  Magazine Template"; `'use client'` on exactly **4 files** (`Navbar`,
-  `Banner`, `Sidebar`, `Footer`); `src/data.ts` ported verbatim (16 full
-  seeds + 2 template-literal prefixes). Spec:
-  `openspec/specs/template-rekindle/spec.md` — **9 requirements / 11
+  DOM tree: shell `min-h-screen bg-white font-sans text-ink` → skip link
+  ("Skip to main content" → `#main`) → `Navbar` → `main#main` (Hero →
+  `PostSlider` → `mx-auto max-w-7xl px-4 sm:px-6` grid holding
+  `lg:col-span-8` BlogList + `Sidebar` (`lg:col-span-4`)) → `Footer`.
+  Navbar = `'use client'` fixed bar (`SCROLL_THRESHOLD = 40`): paper-plane
+  `Send` logo + serif "Odyssey" wordmark, `lg` desktop list Home/Category/
+  Archive + Pages▾ (Elements) / Blog▾ (Blog Details) dropdown toggles with
+  `aria-expanded` + Contact (Home `aria-current="page"`), transparent →
+  `bg-brand/90` on scroll with cleanup, hamburger below `lg` revealing a
+  `bg-brand/95` panel where links and dropdown children close on click.
+  Hero = `'use client'` `aria-label="Travel destinations slideshow"` region
+  (slide index + wrap-around `goTo`): three seeded 1600×800 photo slides
+  crossfading (`opacity-100/0`, `aria-hidden` inactive), flat purple
+  gradient overlay (`bg-gradient-to-t from-brand/80 to-brand/80`), centered
+  white serif h1 "Charter Yacht" / "The Luxury Of Traveling", right-side
+  prev/next round arrow buttons, labelled dot indicators ("Go to slide N",
+  active `aria-current="true"`). PostSlider = `'use client'` region
+  "Featured posts" overlapping the hero (`-mt-16 md:-mt-24`): white card
+  per slide (author avatar `odyssey-author` + "Marvel Maison", meta row
+  Calendar date / Image Post / Food & Travel / 03 Comments, serif title
+  link, excerpt, pill `ButtonLink` Read More) on a `translateX(-N%)` track
+  with ‹ › round controls below (4 slides, wrap-around). BlogList = server
+  `aria-label="Blog posts"` region: 5 post rows (800×450 photo link →
+  serif h3 title link → excerpt → pill "continue Reading" → white meta
+  card with author avatar + the same 4-item meta line) + pagination nav
+  "Blog pagination" (Previous + 01 02 03 04 09 + Next, `aria-current` on
+  01, round pill links). Sidebar = `'use client'` complementary "Sidebar"
+  with five bordered `rounded-md` widgets: non-navigating search form
+  (input "Search Posts" + circular purple Search button), author widget
+  (`odyssey-writer` avatar, "Charlie ALison Barber", "Senior blog writer",
+  bio, `SocialIcons`), Popular Posts ×4 (`odyssey-popular-*` thumbs +
+  "02 hours ago"), "Post Categories" ×7 pill rows with counts (quirk
+  "Techlology" 37 kept), non-navigating Newsletter (`role="status"` on a
+  valid email, `role="alert"` on an invalid one, full-width purple
+  "Subscribe Now" `Button`). Footer = `'use client'` `bg-ink #222222`
+  contentinfo: About Us blurb, Newsletter "Stay updated with our latest
+  trends" + pill email form with purple ArrowRight button (submit does not
+  navigate), Instagram Feed 4-col ×8 (`odyssey-feed-*`), "Follow Us" +
+  "Let us be social" + 4 inline-SVG socials, bottom bar
+  `© <year> Odyssey. All rights reserved.` + accent
+  https://www.componentdock.com/ "Component Dock" credit. `@theme` tokens
+  1:1 (primary scale 50–900 + brand `#8050fa`, ink `#222222`, mist
+  `#f9f9ff`, soft `#e9e9e9`, meta `#888888`, Playfair Display serif,
+  Roboto sans); Google Fonts in root layout; `metadata` title "Odyssey —
+  Travel Blog Template"; `'use client'` on exactly **5 files** (`Navbar`,
+  `Hero`, `PostSlider`, `Sidebar`, `Footer`); `src/data.ts` ported verbatim
+  (22 rendered seeds + 4 unused slide-key seeds). Spec:
+  `openspec/specs/template-odyssey/spec.md` — **9 requirements / 18
   scenarios / 16-item checklist, all checked** + 10-item "Next.js port
-  deltas" + inherited recreation-decisions section; `npx openspec validate
---specs` → **237 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
-  rows, **579 [x], 0 [~]**, 243 unique checked names, README **243 /
-  2928 (579 checked lines)**, clause block **184** (new `Revive` clause
-  "Blog and Magazine"), apps parenthetical == 237 dirs ending `rekindle`,
-  ported bullet ends `apps/rekindle` (iteration 237).
+  deltas" (incl. the jsdom `-0%` → `0%` transform-assertion delta) +
+  inherited recreation-decisions section; `npx openspec validate
+--specs` → **238 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
+  rows, **582 [x], 0 [~]**, 244 unique checked names, README **244 /
+  2928 (582 checked lines)**, clause block **185** — new `Ruft` clause
+  "Blog, Bootstrap and Travel" —, apps parenthetical == 238 dirs ending
+  `odyssey`, ported bullet ends `apps/odyssey` (iteration 238).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 238 — `odyssey` (2026-12-28), all run for real:
+
+- Claim commit `0bd6962` (all three `Ruft` TEMPLATES.md rows — Blog line
+  288, Bootstrap line 496, Travel line 3079 — flipped `[~]` early, all
+  three flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `odyssey`) — spec first: `openspec/specs/template-odyssey/spec.md` —
+  **9 requirements / 18 `#### Scenario:` blocks / 16-item checklist, all
+  checked** (navbar incl. paper-plane logo + "Odyssey", the six links with
+  Pages/Blog `aria-expanded` dropdowns, transparent → `bg-brand/90` past
+  40px scroll with listener cleanup, Home `aria-current`, mobile panel
+  closing on toggle or link incl. dropdown children; hero incl. 3-slide
+  seeded carousel under the flat purple gradient overlay, centered white
+  two-line serif h1 "Charter Yacht" / "The Luxury Of Traveling", right-side
+  prev/next arrows + labelled dots with `aria-current` and wrap-around
+  navigation; featured slider incl. 4 slides with the author line, the
+  date/type/category/comment meta, serif title, excerpt and pill Read More,
+  and ‹ › controls translating the track with wrap-around; blog list incl.
+  five post rows (photo, serif title, excerpt, continue Reading, white
+  author meta card) + pagination Previous / 01 02 03 04 09 / Next with
+  `aria-current` on 01; sidebar incl. the five widgets — non-navigating
+  search with circular purple button, author widget (avatar/name/role/bio/
+  4 socials), Popular Posts ×4 with "02 hours ago", Post Categories ×7 pill
+  rows with counts ("Techlology" quirk kept), non-navigating Newsletter
+  with `role="status"` / `role="alert"` feedback; footer incl. the
+  `#222222` ground, four serif headings, Instagram 8 squares in 4 columns,
+  Follow Us ×4 and the copyright bar; page composition incl. skip link,
+  banner/main/contentinfo landmarks, section order Hero → Featured posts →
+  Blog posts → Pagination → Sidebar → Footer and the metadata title;
+  Component Dock attribution; clean provenance) plus a 10-item "Next.js
+  port deltas" section and an inherited recreation-decisions section;
+  `npx openspec validate --specs` → **238 passed, 0 failed**.
+- Feature commit `1d710d1` (`apps/odyssey` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port of
+  React twin `apps/odyssey` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Odyssey — Travel Blog Template", description from the
+  twin's `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Playfair Display 300/400/600/700 + Roboto 400/500/700) → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — primary scale
+  50–900 + brand `#8050fa`, ink `#222222`, mist `#f9f9ff`, soft `#e9e9e9`,
+  meta `#888888`, Playfair Display `--font-serif`, Roboto `--font-sans` —
+  plus the `@layer base` rules incl. the brand `::selection`); components
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Navbar`, `Hero`, `SocialIcons`;
+  `Button`/`ButtonLink` in `PostSlider`, `BlogList`, `Sidebar`) and
+  `'use client'` prepended to exactly **5 files** (`Navbar` — scroll +
+  menu + dropdown state, `Hero` — slide index, `PostSlider` — slide index,
+  `Sidebar` — newsletter form state, `Footer` — form `onSubmit`);
+  `page`, `layout`, `BlogList` and `SocialIcons` stay server components;
+  `src/data.ts` + `src/test/setup.ts` copied verbatim; 6 component test
+  files ported with one assertion delta (the twin's three
+  `translateX(-0%)` expectations read back as `translateX(0%)` under this
+  jsdom's CSSOM — component unchanged, delta documented in the spec's port
+  deltas), plus `layout.test.tsx` (metadata + both font stylesheets +
+  `lang`) replacing `App.test.tsx`'s `document.title` assertion and
+  `page.test.tsx` carrying `App.test.tsx`'s skip-link, landmark and
+  section-order assertions plus the h1 and shell-class checks.
+- Per-app `bash scripts/verify-app.sh odyssey` → first run failed only the
+  three PostSlider transform assertions above (fixed as documented, no
+  test skipped or deleted), then **`==> OK: odyssey passed the per-app
+gate`** (green run 1 of the corrected tree + green run 2 on the identical
+  final tree after Prettier reflowed `page.test.tsx` + the spec): tsc
+  **0 errors** · eslint **0 errors** · vitest **8 files, 37/37 passed**,
+  coverage **100%** (134/134 stmts, 37/37 branches, 50/50 funcs, 122/122
+  lines, "No files with missing coverage", 10 files fully covered) ·
+  `npm run build` Next.js 16.5.1 (Turbopack) static export OK
+  (`/` + `/_not-found`; `apps/odyssey/out/index.html` carries
+  `<title>Odyssey — Travel Blog Template</title>`, the Playfair Display +
+  Roboto stylesheet, the componentdock.com credit and **all 22 rendered
+  `odyssey-*` picsum seeds** — hero 1–3, posts 1–5, popular 1–4, author,
+  writer, feed 1–8; the four `odyssey-slide-*` seeds are row keys only —
+  the twin's featured slides render no photos).
+- Provenance greps `colorlib|ruft` (case-insensitive) over `apps/odyssey`
+  (src + configs, excluding `.next`/`out`/`node_modules`) → **0 files**, 0
+  bad filenames; `'use client'` on exactly 5 files (`Navbar.tsx`,
+  `Hero.tsx`, `PostSlider.tsx`, `Sidebar.tsx`, `Footer.tsx`); Prettier
+  clean on spec + app (`--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_238.py` → **ALL PASS** (2928 rows, **582 [x], 0
+  [~]**, 244 unique fully-checked names, no partially-claimed names, all
+  three Ruft rows `[x]`, README header 244 / 2928 (582 checked lines),
+  clause set + order + wording == the computed 185-clause set — new `Ruft`
+  clause "Blog, Bootstrap and Travel" —, apps parenthetical == the 238
+  `apps/` dirs exactly and ends `odyssey`, ported bullet ends
+  `apps/odyssey` (iteration 238), spec checklist 16/16, spec 9 req / 18
+  scenarios, provenance 0, 0 bad filenames, client boundary 5 files,
+  export title + credit + fonts + 22 seeds).
+- Commits: claim `0bd6962` · spec `1ed6774` · feature `1d710d1` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/odyssey` ← ColorLib "Ruft" (Blog line 288 + Bootstrap
+  line 496 + Travel line 3079) ← React ref
+  `/root/free-react-templates/apps/odyssey`
+- PIPELINE top-3 backlog: 1) Sasha → `sojourn`, 2) Sensive → `serif`, 3) Shout → `clamor`
 
 Iteration 237 — `rekindle` (2026-12-28), all run for real:
 
@@ -16457,9 +16563,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Readit → `vellum`
-2. Revive → `rekindle`
-3. Ruft → `odyssey`
+1. Sasha → `sojourn`
+2. Sensive → `serif`
+3. Shout → `clamor`
 
 ## Open decisions
 

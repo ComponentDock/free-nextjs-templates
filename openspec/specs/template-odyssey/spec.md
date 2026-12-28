@@ -18,8 +18,8 @@ Tailwind CSS 4 + TypeScript.
   right sidebar with search, author, popular posts, categories and a
   newsletter), and a dark 4-column footer
   (source: https://colorlib.com/wp/template/ruft/).
-  TEMPLATES.md has **THREE copies** of this item (Blog line 288, Business line
-  496 and Magazine line 3079 — mark all three `[x]` when done).
+  TEMPLATES.md has **THREE copies** of this item (Blog line 288, Bootstrap line
+  496 and Travel line 3079 — mark all three `[x]` when done).
 - **Preview URL:** https://preview.colorlib.com/theme/ruft/ (the live DOM +
   `css/main.css` were analyzed in the React twin's prep; the screenshot
   `ruft-free-template.jpg` matches: purple-accented travel blog, hero photo
@@ -405,5 +405,5 @@ instead.
       server components
 - [x] No ColorLib/source-slug strings anywhere under `apps/odyssey/`;
       provenance lives in this spec, TEMPLATES.md and the commit text
-- [x] TEMPLATES.md: ALL THREE Ruft rows (Blog line 288, Business line 496,
-      Magazine line 3079) marked `[x]`
+- [x] TEMPLATES.md: ALL THREE Ruft rows (Blog line 288, Bootstrap line 496,
+      Travel line 3079) marked `[x]`
