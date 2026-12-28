@@ -46,7 +46,7 @@ Tailwind CSS 4 + TypeScript.
   tiles; Recent Posts ×4 with 100×100 thumbs; dashed Advertisement
   placeholder) → Instagram strip (6 tiles, `grid-cols-3 md:grid-cols-6`, hover
   zoom + dark overlay) → footer (white, "Sojourn" serif logo left, copyright
-  + Component Dock credit center, 4 social icons right).
+  - Component Dock credit center, 4 social icons right).
 - **Design tokens extracted from the twin's `index.css`:**
   - Primary brand **rust `#af7152`** (`--color-brand`, plus a full
     `--color-primary-50…900` scale so shared `Button`/`ButtonLink` `primary`
@@ -281,7 +281,7 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
    `layout.test.tsx` asserts the hoisted stylesheet. `next/font` is avoided
    because its bundler-only loader does not run under vitest.
 3. Vite `src/index.css` → `src/app/globals.css` with `@import
-   'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
+'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
    twin's `@theme` tokens 1:1 (primary scale + brand `#af7152`, ink `#171717`,
    mist `#f7f7f7`, soft `#e1e1e1`, hairline `#eaeaea`, meta `#999999`,
    `--font-serif` Poppins, `--font-sans` Lato, `--font-body` Raleway) and the
@@ -307,8 +307,8 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
    picsum URLs).
 8. `App.test.tsx` splits into `layout.test.tsx` (metadata + font stylesheets
    - `lang`) and `page.test.tsx` (skip link, landmark composition, region
-   order, shell classes); the six component test files port 1:1 with no
-   assertion deltas (no negative-zero transform literals in this app).
+     order, shell classes); the six component test files port 1:1 with no
+     assertion deltas (no negative-zero transform literals in this app).
 9. Provenance scrub: no file under `apps/sojourn/` may name the source design
    or its domain (the twin's neutral "reference content/stylesheet" wording in
    `data.ts`/`globals.css` is kept).
