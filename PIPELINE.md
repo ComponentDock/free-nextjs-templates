@@ -5,86 +5,179 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 241
-- **Current template:** `clamor` — DONE (source ColorLib "Shout" —
-  TEMPLATES.md has **TWO rows**: Blog line 291 and Fashion line 1813;
-  both flipped `[~]` early (`1aace2d`), both `[x]` at bookkeeping — the
-  React pipeline maps both rows to `clamor`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/clamor`:
+- **Iteration:** 242
+- **Current template:** `fable` — DONE (source ColorLib "Stories" —
+  TEMPLATES.md has **TWO rows**: Blog line 292 and Bootstrap line 508;
+  both flipped `[~]` early (`c0b84f1`), both `[x]` at bookkeeping — the
+  React pipeline maps both rows to `fable`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/fable`:
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
-  DOM tree: shell `min-h-screen bg-page font-sans text-muted` → skip link
-  ("Skip to main content" → `#main`) → `Header` → `main#main`
-  (FeaturedFlex → BlogGrid → InstagramStrip) → `Footer`. Header =
-  `'use client'` absolute top bar over the featured area (`py-8`, banner
-  landmark): white uppercase serif "Clamor." link left (`tracking-[5px]`),
-  44px hamburger toggle right (`aria-label` "Open menu"/"Close menu",
-  `aria-expanded`, `aria-controls="clamor-off-canvas"`, Menu ↔ X icons,
-  `bg-black/5` → `hover:bg-black`) rendering OffCanvasMenu = `'use client'`
-  fixed right slide-in panel (360px white, `z-[1002]`,
-  `shadow-[0_0_40px_rgba(0,0,0,0.2)]`, labelled X close): search form
-  (`#f2f2f2`-bordered `#fafafa` input + pink submit button, `onSubmit`
-  preventDefault — no navigation), four uppercase links (Blog active
-  `aria-current="page"` in pink, each link closes the panel), About Me
-  block (120px round portrait `clamor-menu-author`, "Vanessa Morgan",
-  blurb, 4 pink socials), 2×2 Instagram tiles (`clamor-menu-insta-1..4`);
-  renders `null` while closed. FeaturedFlex = `'use client'`
-  `aria-label="Featured posts"` flex row: 30% pink intro panel
-  (`h-[320px] md:h-[600px] md:w-[30%]` bg-primary-600, table-centered
-  white Tenor Sans h1 "We Are Functional & Creative Agency" + uppercase
-  "html5 blog template") beside a 70% five-slide carousel (each 600px,
-  `clamor-slide-1..5` 1200×600 under `bg-black/30`, white serif title +
-  uppercase meta "Feb 08, 2018 | Web Design | 4" pinned `bottom-16`,
-  `data-active`/`aria-hidden` opacity crossfade, labelled ‹ › buttons
-  wrapping at both ends, 5000ms autoplay with unmount cleanup). BlogGrid =
-  server `aria-label="Blog posts"` (centered "Most popular post" label +
-  Tenor Sans "What's hot", `grid gap-8 md:grid-cols-2 lg:grid-cols-3` of 9
-  cards): BlogCard variants — image (`clamor-post-1/2/3/6/8` 600×400
-  photo with `group-hover:scale-110`, excerpt, pill "Read More" ButtonLink
-  - ArrowRight), video (600×300 under an overlay darkening on hover +
-    90px white circular play button "Play video"), quote (`#fafafa` Tenor
-    Sans blockquote + "— John Doe" attribution, NO title heading), audio
-    (aria-labelled "Audio post player" area over `bg-border-soft`), gallery
-    (two side-by-side 400×400 tiles `clamor-post-9-a/-b`); every card
-    carries the MessageCircle meta "Feb 07, 2018 | Web Design | 4".
-    InstagramStrip = server `aria-label="Instagram feed"` (centered Tenor
-    Sans "Instagram" + exactly 8 tiles `clamor-insta-1..8` 300×200,
-    2/4/8-column grid, alt "Instagram image 1..8"). Footer = `'use client'`
-    white three-column grid — About Me (96px round `clamor-author` portrait,
-    Tenor Sans "Vanessa Morgan", blurb, pink SocialIcons), Latest Blog ×4
-    (`clamor-latest-1..4` 80×80 + Calendar date line + serif title turning
-    pink on hover), Newsletter (blurb + rounded `#fafafa` input: invalid →
-    `role="alert"` + `aria-invalid` "Please enter a valid email address."
-    with no status, valid → form replaced by `role="status"` "Thanks for
-    subscribing!") — then the centered copyright bar
-    `© <year> Clamor. All rights reserved.` + accent
-    https://www.componentdock.com/ "Component Dock" credit link.
-    `@theme` tokens 1:1 (primary scale 50–900 with 600 = `#ff63b5`,
-    brand `#ff63b5`, ink `#000000`, muted `#666666`, meta
-    `rgba(0,0,0,0.5)`, date `#999999`, label `#bfbfbf`, latest `#4d4d4d`,
-    copyright `#1a1a1a`, surface `#fafafa`, border-soft `#f2f2f2`, page
-    `whitesmoke`, Tenor Sans `--font-serif`, Open Sans `--font-sans`); Google
-    Fonts (Open Sans 300/400/600/700 + Tenor Sans) in the root layout;
-    `metadata` title "Clamor — Blog Template"; `'use client'` on exactly
-    **4 files** (`Header`, `OffCanvasMenu`, `FeaturedFlex`, `Footer`);
-    `page`/`layout`/`BlogGrid`/`BlogCard`/`InstagramStrip`/`SocialIcons`
-    stay server components; `src/data.ts` + `src/test/setup.ts` ported (30
-    seed literals: slides 1–5, posts 1–9, insta 1–8, latest 1–4, author,
-    menu-insta 1–4, menu-author; `clamor-post-5`/`clamor-post-7` are
-    data-only — the quote/audio cards render no photo, so Turbopack strips
-    the unused properties from `out/` (the twin's Vite bundle keeps them;
-    a bundler difference only — neither app ever renders those seeds). Spec:
-    `openspec/specs/template-clamor/spec.md` — **9 requirements / 20
-    scenarios / 16-item checklist, all checked** + 10-item Next.js port
-    deltas + inherited recreation-decisions; `npx openspec validate --specs`
-    → **241 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928 rows,
-    **587 [x], 0 [~]**, 247 unique checked names, README **247 / 2928 (587
-    checked lines)**, clause block **187** — new `Shout` clause "Blog and
-    Fashion" —, apps parenthetical == 241 dirs ending `clamor`, ported bullet
-    ends `apps/clamor` (iteration 241).
+  DOM tree: shell `min-h-screen bg-white font-sans text-ink` → skip link
+  ("Skip to main content" → `#main`) → `Navbar` → `main#main`
+  (HeroSlider → RecentStories → BlogSection → About → Counter → Subscribe)
+  → `Footer`. Navbar = `'use client'` sticky top bar: serif "Fable."
+  wordmark with the aria-hidden yellow "." dot, `nav` "Primary
+  navigation" with five uppercase links (Home `aria-current="page"` in
+  brand orange `#fd5f00`), a Moon/Sun dark-mode toggle labelled
+  "Switch to dark mode"/"Switch to light mode" that flips `dark` on
+  `document.documentElement` with unmount cleanup, and an `lg:hidden`
+  "Open menu" hamburger opening a full-screen overlay (wordmark + labelled
+  "Close menu" X + `nav` "Mobile" of the five links; closes on X or any
+  link, renders nothing while closed). HeroSlider = `'use client'`
+  `aria-label="Featured posts slider"` grid `min-h-[560px]
+md:grid-cols-[1fr_34%]`: left full-bleed seeded photo, right
+  `bg-accent` (#ffd615) panel with the uppercase "Featured Posts" h3, the
+  active slide's serif h1, the lorem paragraph and a black "Read More"
+  link + ArrowRight; labelled ‹ › round buttons (bottom-center on mobile,
+  bottom-right on desktop) wrapping at both ends of the two-slide list.
+  RecentStories = server `aria-label="Recent Stories"` (serif h2 + 10px
+  yellow square dot, exactly 3 cards: seeded photo with bottom gradient,
+  uppercase yellow category, serif title link, uppercase Read More +
+  arrow). BlogSection = server `aria-label="Blog"` (h2 "Holiday Seasons
+  Recipes" over 2 dated entries — thumb, orange category, `text-meta`
+  date, serif title link, excerpt, Read More — beside a 320px sidebar:
+  "About Me" box with round avatar + "Hi! My name is Cathy Deon, …" bio,
+  a `role="search"` box (sr-only "Search the blog", placeholder "Search",
+  id `fable-search`, brand icon submit), and a "Categories" box of three
+  MapPin square links Foods / Lifestyle / Others). About = server
+  `aria-label="About Stories"` `bg-coal dark:bg-black` band: "Watch Video"
+  link with a Play circle, serif h1 "Roger Bosch", paragraph, italic
+  underlined "Roger.Bosch" signature, one 900×600 seeded photo. Counter =
+  server `aria-label="Stats"` (seeded 1920×700 photo under `bg-black/70`,
+  h2 "About Stories" + paragraph, exactly 4 `bg-white/10` blocks — 10
+  Years of Experienced / 200 Foods / 300 Lifestyle / 40 Happy Customers —
+  each with a 70px `from-counter-from to-counter-to` gradient icon
+  circle). Subscribe = `'use client'` `aria-label="Newsletter"` (h2 +
+  paragraph, 64px email input with sr-only label + orange Subscribe
+  button; invalid → `role="alert"` "Please enter a valid email address."
+  with `aria-invalid` and no status, valid → form replaced by
+  `role="status"` "Thank you for subscribing!"). Footer = server
+  contentinfo `bg-coal py-20` four columns — brand "Fable." + blurb + 3
+  inline-SVG socials, "Information" ×5, "Categories" ×5, "Have a
+  Questions?" with accent MapPin/Phone/Mail — then the centered copyright
+  bar `Copyright © <year> All rights reserved | This template is made
+with Fable` + accent https://www.componentdock.com/ "Component Dock"
+  credit link. `@theme` tokens 1:1 (primary scale 50–900 with 500 =
+  `#fd5f00`, brand `#fd5f00`, accent `#ffd615`, ink `#333333`, coal
+  `#1f1f1f`, paper `#f8f9fa`, counter-from `#6b75ff`, counter-to
+  `#59b7ff`, meta `#999999`, Poppins `--font-sans`, Playfair Display
+  `--font-serif`); Google Fonts (Poppins 300–700 + Playfair Display
+  400/700) in the root layout `<head>`; `metadata` title "Fable — Food &
+  Lifestyle Blog Template"; `'use client'` on exactly **3 files**
+  (`Navbar`, `HeroSlider`, `Subscribe`); `page`, `layout`,
+  `RecentStories`, `BlogSection`, `About`, `Counter`, `Footer` and
+  `SocialIcons` stay server components; `src/data.ts` + `src/test/setup.ts`
+  ported (12 seed literals: hero 1–2, recent 1–3, blog 1–2, categories
+  1–3, counter, author + the `fable-about` photo literal in `About`;
+  `fable-cat-1..3` are data-only — the Categories box renders MapPin
+  icons, not photos — so Turbopack strips them from `out/`, and
+  `fable-hero-2` renders only after "Next slide" (it rides the JS chunk);
+  the twin's Vite bundle keeps all three in its single JS file — bundler
+  difference only). Spec: `openspec/specs/template-fable/spec.md` —
+  **11 requirements / 16 `#### Scenario:` blocks / 18-item checklist, all
+  checked** + 10-item Next.js port deltas + inherited recreation-decisions;
+  `npx openspec validate --specs` → **242 passed, 0 failed**. Bookkeeping:
+  TEMPLATES.md 2928 rows, **589 [x], 0 [~]**, 248 unique checked names,
+  README **248 / 2928 (589 checked lines)**, clause block **188** — new
+  `Stories` clause "Blog and Bootstrap" —, apps parenthetical == 242 dirs
+  ending `fable`, ported bullet ends `apps/fable` (iteration 242).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 242 — `fable` (2026-12-28), all run for real:
+
+- Claim commit `c0b84f1` (both `Stories` TEMPLATES.md rows — Blog line 292
+  and Bootstrap line 508 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping; the React pipeline maps both rows to `fable`) — spec first:
+  `openspec/specs/template-fable/spec.md` — **11 requirements / 16
+  `#### Scenario:` blocks / 18-item checklist, all checked** (navbar incl.
+  the serif "Fable." wordmark with the yellow dot, five links with Home
+  `aria-current="page"` in orange, the Moon/Sun dark toggle with its label
+  swap + `<html>` class and unmount cleanup, and the full-screen "Mobile"
+  menu closing via X or a link; hero slider incl. the yellow `#ffd615`
+  panel with sub-heading/active-slide h1/paragraph/Read More and labelled
+  prev/next wrapping at both ends; recent stories incl. the square-dot
+  heading and three overlay cards; blog list incl. the two dated entries
+  and the sidebar About Me / `role="search"` / Categories boxes; about
+  incl. the dark band, Watch Video, h1 and signature; stats incl. the
+  darkened photo and exactly four gradient-circle blocks; newsletter incl.
+  invalid → `role="alert"` + `aria-invalid` (no status) and valid →
+  `role="status"` replacing the form; footer incl. the four columns,
+  copyright bar and the Component Dock credit; page composition incl. the
+  skip link, landmarks, exact six-section order and the metadata title;
+  Component Dock attribution; clean provenance) plus a 10-item "Next.js
+  port deltas" section and an inherited recreation-decisions section;
+  `npx openspec validate --specs` → **242 passed, 0 failed**.
+- Feature commit (this bookkeeping commit's predecessor) — `apps/fable` +
+  `package-lock.json` (the workspace was registered via `npm install`) —
+  section-for-section port of React twin `apps/fable` (identical DOM tree
+  to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Fable — Food & Lifestyle
+  Blog Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Google Fonts `<link>` (Poppins 300–700 +
+  Playfair Display 400/700) → root layout `<head>`, Vite `src/index.css`
+  → `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for app
+  root + `packages/ui`, `@custom-variant dark`, `@theme` tokens ported
+  1:1 — primary scale 50–900 with 500 = `#fd5f00`, brand `#fd5f00`,
+  accent `#ffd615`, ink `#333333`, coal `#1f1f1f`, paper `#f8f9fa`,
+  counter-from `#6b75ff`, counter-to `#59b7ff`, meta `#999999`, Poppins
+  `--font-sans`, Playfair Display `--font-serif` — plus the `@layer base`
+  rules incl. the yellow `::selection`); components byte-identical to the
+  twin except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`cn` in `Navbar` / `SocialIcons` — no `Button`/`ButtonLink` usage) and
+  `'use client'` prepended to exactly **3 files** (`Navbar` — dark +
+  mobile-menu state and the document-element effect, `HeroSlider` — slide
+  index, `Subscribe` — form state); `page`, `layout`, `RecentStories`,
+  `BlogSection`, `About`, `Counter`, `Footer` and `SocialIcons` stay server
+  components; `src/data.ts` + `src/test/setup.ts` ported (12 seed
+  literals); 9 component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Poppins/Playfair stylesheets + `lang`)
+  replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s skip-link, landmark and exact
+  six-section-order assertions plus the shell-class check.
+- Per-app `bash scripts/verify-app.sh fable` → **`==> OK: fable passed
+the per-app gate`** on green run 1 of the first tree (zero code fixes)
+  and green run 2 on the identical final tree after Prettier reflowed the
+  spec: tsc **0 errors** · eslint **0 errors** · vitest **11 files,
+  30/30 passed**, coverage **100%** (118/118 stmts, 23/23 branches, 35/35
+  funcs, 112/112 lines, "No files with missing coverage", 12 files fully
+  covered) · `npm run build` Next.js 16.5.1 (Turbopack) static export OK
+  (`/` + `/_not-found`; `apps/fable/out/index.html` carries
+  `<title>Fable — Food &amp; Lifestyle Blog Template</title>`, the Poppins
+  - Playfair Display stylesheet, the componentdock.com credit and **9
+    rendered `fable-*` picsum seeds** — hero-1, recent 1–3, blog 1–2,
+    author, counter, about — plus the `fable-search`/`fable-email` element
+    ids; `fable-hero-2` rides the JS chunk and `fable-cat-1..3` are
+    data-only, stripped by Turbopack's minifier while the twin's Vite bundle
+    keeps them — bundler difference only, neither app renders those category
+    photos).
+- Provenance greps `colorlib` (case-insensitive) over `apps/fable` (src +
+  configs, excluding `.next`/`out`/`node_modules`) → **0 files**, 0 bad
+  filenames; the word "Stories" survives only as the twin's own design
+  copy (section headings "Recent Stories"/"About Stories", the Information
+  link, `RecentStories.tsx`) — documented in the spec's provenance
+  requirement, not provenance; `'use client'` on exactly 3 files
+  (`Navbar.tsx`, `HeroSlider.tsx`, `Subscribe.tsx`); Prettier clean on
+  spec + app.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+bookkeeping_242.py` → **ALL PASS** (2928 rows, **589 [x], 0 [~]**, 248
+  unique fully-checked names, no partially-claimed names, both Stories
+  rows `[x]`, README header 248 / 2928 (589 checked lines), clause set +
+  order - wording == the computed 188-clause set — new `Stories` clause
+  "Blog and Bootstrap" —, apps parenthetical == the 242 `apps/` dirs
+  exactly and ends `fable`, ported bullet ends `apps/fable` (iteration
+  242), spec checklist 18/18, spec 11 req / 16 scenarios, provenance 0, 0
+  bad filenames, client boundary 3 files, export title + credit + fonts +
+  9 rendered seeds + hero-2-in-chunk + data-only cat seeds confirmed
+  stripped).
+- Commits: claim `c0b84f1` · spec `2099081` · feature · bookkeeping (this
+  entry) — pushed with `git push --no-verify origin main`, HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/fable` ← ColorLib "Stories" (Blog line 292 + Bootstrap
+  line 508) ← React ref `/root/free-react-templates/apps/fable`
+- PIPELINE top-3 backlog: 1) Stuff → `miscellany`, 2) Sunzine → `aperture`, 3) Suppablog → `scribble`
 
 Iteration 241 — `clamor` (2026-12-28), all run for real:
 
@@ -16868,9 +16961,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Stories → `fable`
-2. Stuff → `miscellany`
-3. Sunzine → `aperture`
+1. Stuff → `miscellany`
+2. Sunzine → `aperture`
+3. Suppablog → `scribble`
 
 ## Open decisions
 

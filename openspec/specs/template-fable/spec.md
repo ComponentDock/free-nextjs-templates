@@ -6,9 +6,10 @@ Fable is a single-page food & lifestyle blog template in the
 free-nextjs-templates monorepo. It is a Next.js App Router recreation of the
 ColorLib "Stories" website template (see TEMPLATES.md), built under a
 different name with the monorepo stack: Next.js App Router with static export
-+ React 19
 
-- Tailwind CSS 4 + TypeScript.
+- React 19
+
+* Tailwind CSS 4 + TypeScript.
 
 ## Design reference (replication findings)
 
@@ -38,29 +39,29 @@ different name with the monorepo stack: Next.js App Router with static export
   with the 10px yellow square dot after the last word, three large photo
   cards each with a bottom black gradient, uppercase yellow category label,
   serif title link and an uppercase "Read More" link with arrow) → blog list
-  + sidebar (`aria-label="Blog"`, h2 "Holiday Seasons Recipes" over a
-  2-column grid of two dated entries — seeded thumb, orange category, grey
-  date meta, serif title link, excerpt, Read More — beside a 320px sidebar:
-  "About Me" box with round avatar and "Hi! My name is Cathy Deon, …" bio,
-  a `role="search"` box with the sr-only "Search the blog" label and an
-  icon submit button, and a "Categories" box of three MapPin square links
-  Foods / Lifestyle / Others) → about (`aria-label="About Stories"`, dark
-  `#1f1f1f` band: "Watch Video" link with a Play circle, serif h1 "Roger
-  Bosch", paragraph, italic underlined serif signature "Roger.Bosch", and a
-  900×600 food photo on the right) → counter (`aria-label="Stats"`, a
-  full-bleed seeded photo under `bg-black/70`, h2 "About Stories" + paragraph
-  and four `bg-white/10` stat blocks — each with a 70px blue-gradient
-  (`#6b75ff → #59b7ff`) icon circle, bold white number and uppercase label)
-  → subscribe (`aria-label="Newsletter"`, centered h2 "Subscribe to our
-  Newsletter" + paragraph + a 64px email input with an orange Subscribe
-  button; invalid input shows `role="alert"` + `aria-invalid` and blocks
-  submission, a valid submit replaces the form with a `role="status"`
-  "Thank you for subscribing!") → footer (`contentinfo`, dark `#1f1f1f`,
-  four columns — brand "Fable." + blurb + three social links, "Information"
-  ×5, "Categories" ×5, "Have a Questions?" with MapPin/Phone/Mail accent
-  icons — then the centered copyright bar "Copyright © <year> All rights
-  reserved | This template is made with Fable" plus the
-  https://www.componentdock.com/ "Component Dock" credit link).
+  - sidebar (`aria-label="Blog"`, h2 "Holiday Seasons Recipes" over a
+    2-column grid of two dated entries — seeded thumb, orange category, grey
+    date meta, serif title link, excerpt, Read More — beside a 320px sidebar:
+    "About Me" box with round avatar and "Hi! My name is Cathy Deon, …" bio,
+    a `role="search"` box with the sr-only "Search the blog" label and an
+    icon submit button, and a "Categories" box of three MapPin square links
+    Foods / Lifestyle / Others) → about (`aria-label="About Stories"`, dark
+    `#1f1f1f` band: "Watch Video" link with a Play circle, serif h1 "Roger
+    Bosch", paragraph, italic underlined serif signature "Roger.Bosch", and a
+    900×600 food photo on the right) → counter (`aria-label="Stats"`, a
+    full-bleed seeded photo under `bg-black/70`, h2 "About Stories" + paragraph
+    and four `bg-white/10` stat blocks — each with a 70px blue-gradient
+    (`#6b75ff → #59b7ff`) icon circle, bold white number and uppercase label)
+    → subscribe (`aria-label="Newsletter"`, centered h2 "Subscribe to our
+    Newsletter" + paragraph + a 64px email input with an orange Subscribe
+    button; invalid input shows `role="alert"` + `aria-invalid` and blocks
+    submission, a valid submit replaces the form with a `role="status"`
+    "Thank you for subscribing!") → footer (`contentinfo`, dark `#1f1f1f`,
+    four columns — brand "Fable." + blurb + three social links, "Information"
+    ×5, "Categories" ×5, "Have a Questions?" with MapPin/Phone/Mail accent
+    icons — then the centered copyright bar "Copyright © <year> All rights
+    reserved | This template is made with Fable" plus the
+    https://www.componentdock.com/ "Component Dock" credit link).
 - **Design tokens extracted from the twin's `index.css`:**
   - Brand **orange `#fd5f00`** (`--color-brand`, plus a full
     `--color-primary-50…900` scale so shared `Button`/`ButtonLink` `primary`
@@ -71,7 +72,7 @@ different name with the monorepo stack: Next.js App Router with static export
     hero text panel, the 10px heading square dot, recent-story category
     labels, Watch Video play icon, footer social hover, `::selection`.
   - Counter gradient `--color-counter-from #6b75ff` → `--color-counter-to
-    #59b7ff`.
+#59b7ff`.
   - Surfaces/text: ink **`#333333`** body, coal **`#1f1f1f`** dark bands
     (about + footer, `dark:bg-black`), paper **`#f8f9fa`** subscribe/sidebar
     boxes, meta **`#999999`** date text.
@@ -331,7 +332,7 @@ provenance.
 ## Next.js port deltas (from the React twin)
 
 1. `document.title` effect in `App.tsx` (`documentTitle = 'Fable — Food &
-   Lifestyle Blog Template'`) → `metadata` export in `src/app/layout.tsx`
+Lifestyle Blog Template'`) → `metadata` export in `src/app/layout.tsx`
    (title "Fable — Food & Lifestyle Blog Template", description from the
    twin's `index.html` with "React" → "Next.js"); asserted by
    `layout.test.tsx` instead of `App.test.tsx`'s `document.title`.
@@ -340,7 +341,7 @@ provenance.
    `layout.test.tsx` asserts the hoisted stylesheet. `next/font` is avoided
    because its bundler-only loader does not run under vitest.
 3. Vite `src/index.css` → `src/app/globals.css` with `@import
-   'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
+'tailwindcss'` + `@source` for the app root and `packages/ui/src`, the
    twin's `@theme` tokens 1:1 (primary scale 50–900 with 500 = `#fd5f00`,
    brand `#fd5f00`, accent `#ffd615`, ink `#333333`, coal `#1f1f1f`, paper
    `#f8f9fa`, counter-from `#6b75ff`, counter-to `#59b7ff`, meta `#999999`,
@@ -367,8 +368,8 @@ provenance.
    picsum URLs).
 8. `App.test.tsx` splits into `layout.test.tsx` (metadata + font stylesheets
    - `lang`) and `page.test.tsx` (skip link, landmark composition, exact
-   six-section order, banner-before-footer order, shell classes); the nine
-   component test files port 1:1 with no assertion deltas.
+     six-section order, banner-before-footer order, shell classes); the nine
+     component test files port 1:1 with no assertion deltas.
 9. Provenance scrub: no file under `apps/fable/` may name the source design
    or its domain (the twin's neutral "reference design" wording is kept; the
    fixed-copy note in `data.ts` is reworded to avoid PR-specific language).
