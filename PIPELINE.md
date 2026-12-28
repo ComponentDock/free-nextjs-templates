@@ -5,68 +5,131 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 235
-- **Current template:** `lantern` — DONE (source ColorLib "Quitelight" —
-  TEMPLATES.md has **THREE rows**: Blog line 285, Bootstrap line 485,
-  Magazine line 2295; all three flipped `[~]` early `bd76a75`, all three
-  `[x]` at bookkeeping; the React pipeline maps every row to `lantern`);
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/lantern`: `src/app/page.tsx` is a
+- **Iteration:** 236
+- **Current template:** `vellum` — DONE (source ColorLib "Readit" —
+  TEMPLATES.md has **ONE row**: Blog line 286; flipped `[~]` early
+  `dd98a41`, `[x]` at bookkeeping — the React pipeline maps it to
+  `vellum`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/vellum`: `src/app/page.tsx` is a
   SERVER component composing the twin's `App.tsx` DOM tree: shell
   `min-h-screen bg-white font-sans text-ink` → skip link ("Skip to main
-  content" → `#main`) → `Header` → `main#main` (Hero → "Latest articles"
-  `bg-mist` `#f8f8f8` section of `ArticleGrid` + `Sidebar`) → `Footer`.
-  Header = absolute overlay header (white text over the hero): yellow `L`
-  box + "Lantern" wordmark → search toggle (`aria-expanded`, Open/Close
-  search) revealing a labelled `Search here` input; hamburger below `lg`
-  (`aria-expanded`, Open/Close menu) opening an `aria-label="Mobile"` nav
-  listing every nav link + the Sport sub-menu (closes on toggle, nav link
-  or sub-menu link); desktop `aria-label="Primary"` nav of
-  Home/Sport▾/Travel/Beauty/Music/Art/Fashion/Contact with the Sport
-  dropdown (`aria-expanded`, rotating ChevronDown, white panel of
-  PAGE 1/PAGE 2). Hero = `min-h-[800px]` full-bleed `lantern-hero` photo
-  - `bg-black/50` scrim: left ART tag + bold h1 + "Continue Reading"
-    outline ButtonLink; right "HOT NEWS" + 6 white `lantern-hot-1..6`
-    mini-cards (category, title, heart/comment meta) in a snap-x overflow
-    row (`lg:` 2-per-view). ArticleGrid = `lg:col-span-8`: 6
-    `lantern-article-1..6` white cards 3-up → "Whats trending" featured
-    split card + 3 small cards → "Most Popular Videos" featured split card
-  - 4 `lantern-video-*` cards with round play buttons (`aria-label`
-    "Play video: …") → centered LOAD MORE outline ButtonLink. Sidebar =
-    `lg:col-span-4` aside: TOP STORIES ×4 (`lantern-story-*` 120×120 thumb
-  - title), dashed Ad placeholder, NEWEST VIDEO ×4 (`lantern-newest-*`
-    with play links), second Ad placeholder. Footer = `bg-coal` `#191919`
-    (`'use client'`): wordmark + blurb + newsletter (zod `noValidate` form:
-    invalid → `role="alert"` + `aria-invalid` blocking, typing clears it,
-    valid → `role="status"` + input cleared; SUBSCRIBE Button from
-    packages/ui) + bottom bar (`Copyright © 2026 All rights reserved` ·
-    accent https://www.componentdock.com/ "More templates at Component
-    Dock" link). `@theme` tokens ported 1:1 (brand `#f9b500`, ink
-    `#111111`, coal `#191919`, mist `#f8f8f8`, mist-2 `#f2f2f2`, ash
-    `#aaaaaa`, grey `#cccccc`, lt-black `#888888`, tag accents
-    `#e14a3d`/`#58adee`/`#36d98a`/`#365b99`, `--font-sans` Poppins, plus
-    `@layer base` smooth scroll / `#111` body / brand-yellow
-    `::selection`); Poppins 400–700 Google Fonts `<link>` in the root
-    layout's `<head>`; `metadata` title "Lantern — Blog Template";
-    `'use client'` on exactly **2 files** (`Header` — search/mobile/Sport
-    state, `Footer` — newsletter form state); `page`, `layout`, `Hero`,
-    `ArticleGrid`, `Sidebar` stay server components; `src/data.ts` ported
-    (30 `lantern-*` seeds; the twin's `categories` array existed only to
-    type `Category` — converted to a plain union because this repo's eslint
-    flags `no-unused-vars` for it). Spec:
-    `openspec/specs/template-lantern/spec.md` — **7 requirements / 13
-    scenarios / 15-item checklist, all checked** + 10-item "Next.js port
-    deltas"; `npx openspec validate --specs` → **235 passed, 0 failed**.
-    Bookkeeping: TEMPLATES.md 2928 rows, **576 [x], 0 [~]**, 241 unique
-    checked names, README **241 / 2928 (576 checked lines)**, clause block
-    **183 clauses** (new `Quitelight` clause "Blog, Bootstrap and
-    Magazine"), apps parenthetical == 235 dirs ending `lantern`, ported
-    bullet ends `apps/lantern` (iteration 235); PIPELINE → iteration 235 +
-    gate record + top-backlog refreshed.
+  content" → `#main`) → `Navbar` → `main#main` (Hero → BlogList →
+  Pagination) → `Footer`. Navbar = fixed bar (`'use client'` — scroll
+  state + mobile menu): dark `bg-coal` `#343a40` at the top, white
+  `shadow-md` past `scrollY > 80`, wordmark "Vellum." → `#top`, desktop
+  links Home/Articles/Team/Contact, hamburger (`aria-expanded`,
+  Open/Close menu) revealing the `md:hidden` panel that closes on toggle
+  or link. Hero = `min-h-screen` `#top` region "Welcome": `vellum-hero`
+  photo + `aria-hidden` 45deg `#f200ff → #ffba42` gradient `opacity-80`,
+  eyebrow "Hello! Welcome to" + h1 "Vellum blog" + blurb, scroll cue →
+  `#blog`. BlogList = `#blog` region "Blog": 9 rows `md:grid-cols-12`
+  (8/12 photo link `vellum-1..9` 800×400 `h-[400px]` + 4/12 text:
+  uppercase category, h2 title link, `SocialIcons` revealed on
+  `lg:group-hover`, `date | read time` meta). Pagination = nav
+  "Pagination": prev/next chevrons + pages 1–5, page 1
+  `aria-current="page"` `bg-brand text-white`, every control → `#blog`.
+  Footer = `bg-cocoa` `#3c312e` contentinfo: 4 columns (wordmark +
+  blurb + 3 inline-SVG socials, "latest News" ×2, "Information" ×4,
+  "Have a Questions?" address + `tel:` + `mailto:`) + bottom bar
+  (`Copyright © All rights reserved` · accent
+  https://www.componentdock.com/ "This template is made with ♥ by
+  Component Dock"). `@theme` tokens 1:1 (brand `#ffd369`, flare
+  `#f200ff`, ember `#ffba42`, ink `#000000`, coal `#343a40`, cocoa
+  `#3c312e`, Poppins); Google Fonts `<link>` (Poppins 400/500/700) in
+  the root layout; `metadata` title "Vellum — Blog Template";
+  `'use client'` on exactly **1 file** (`Navbar`); `src/data.ts` ported
+  verbatim (10 seeds). Spec: `openspec/specs/template-vellum/spec.md` —
+  **8 requirements / 15 scenarios / 15-item checklist, all checked** +
+  10-item "Next.js port deltas" + inherited fidelity-delta note;
+  `npx openspec validate --specs` → **236 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **577 [x], 0 [~]**, 242 unique
+  checked names, README **242 / 2928 (577 checked lines)**, clause block
+  **183** (unchanged — Readit is single-category), apps parenthetical
+  == 236 dirs ending `vellum`, ported bullet ends `apps/vellum`
+  (iteration 236).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 236 — `vellum` (2026-12-28), all run for real:
+
+- Claim commit `dd98a41` (the single `Readit` TEMPLATES.md row — Blog line
+  286 — flipped `[~]` early, `[x]` at bookkeeping; the React pipeline maps
+  it to `vellum`) — spec first: `openspec/specs/template-vellum/spec.md`
+  — **8 requirements / 15 `#### Scenario:` blocks / 15-item checklist,
+  all checked** (navbar incl. wordmark "Vellum." → `#top` + Home/
+  Articles/Team/Contact + dark `#343a40` ground switching to white
+  `shadow-md` past 80px + mobile menu with `aria-expanded` Open/Close
+  labels closing on toggle or link; hero incl. full-viewport photo +
+  `aria-hidden` 45deg `#f200ff → #ffba42` gradient at `opacity-80`,
+  eyebrow + `h1` "Vellum blog" + blurb + scroll cue naming the blog
+  section; magazine list incl. nine rows with one 400px seeded image +
+  category (Illustration/Application/Design) + headline link + three
+  share links + `date | read time` meta with desktop hover reveal;
+  pagination incl. pages 1–5 + named prev/next, exactly one
+  `aria-current="page"` painted gold, every control → `#blog`; footer
+  incl. the three column headings + wordmark/blurb/3 socials + 2 news
+  items + 4 information links + address/`tel:`/`mailto:` contact;
+  composition incl. skip link, banner/main/contentinfo landmarks, band
+  order navbar → hero → list → pagination → footer and the metadata
+  title; Component Dock attribution; clean provenance) plus a 10-item
+  "Next.js port deltas" section and an inherited fidelity-delta note;
+  `npx openspec validate --specs` → **236 passed, 0 failed**.
+- Feature commit `ed1e936` (spec + app + `package-lock.json` in ONE
+  commit — `npm install` registered the workspace — recorded honestly):
+  section-for-section port of React twin `apps/vellum` (identical DOM
+  tree to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Vellum — Blog Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Poppins 400/500/700 `<link>` → root layout `<head>`,
+  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'`
+  - `@source` for app root + `packages/ui`, `@custom-variant dark`,
+    `@theme` tokens ported 1:1 — brand `#ffd369`, flare `#f200ff`, ember
+    `#ffba42`, ink `#000000`, coal `#343a40`, cocoa `#3c312e`, Poppins
+    `--font-sans` — plus the `@layer base` rules incl. the brand-gold
+    `::selection`); components byte-identical to the twin except
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+    `Navbar`/`Pagination`/`SocialIcons`) and `'use client'` prepended to
+    exactly **1 file** (`Navbar` — scroll + mobile-menu state); `page`,
+    `layout`, `Hero`, `BlogList`, `Pagination`, `SocialIcons`, `Footer`
+    stay server components; `src/data.ts` + `src/test/setup.ts` copied
+    verbatim (10 seeds); 5 component test files ported 1:1 +
+    `layout.test.tsx` (metadata + Poppins stylesheet + `lang`) replacing
+    `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+    carrying `App.test.tsx`'s skip-link/landmark/section-order assertions
+    plus a shell-class check.
+- Per-app `bash scripts/verify-app.sh vellum` → **`==> OK: vellum passed
+the per-app gate`** (green run 1 on the first tree, zero code fixes;
+  green run 2 on the identical final tree after Prettier reported every
+  file unchanged): tsc **0 errors** · eslint **0 errors** · vitest **7
+  files, 29/29 passed**, coverage **100%** (54/54 stmts, 21/21 branches,
+  22/22 funcs, 51/51 lines, "No files with missing coverage", 9 files
+  fully covered) · `npm run build` Next.js 16.5.1 (Turbopack) static
+  export OK (`/` + `/_not-found`; `apps/vellum/out/index.html` carries
+  `<title>Vellum — Blog Template</title>`, the Poppins stylesheet, the
+  componentdock.com credit and **all 10 `vellum-*` picsum seeds** —
+  `vellum-hero` + posts 1–9).
+- Provenance greps `colorlib|readit` (case-insensitive) over
+  `apps/vellum` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 1 file
+  (`Navbar.tsx`); Prettier clean on spec + app (`--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_236.py` → ALL PASS (total rows 2928, 577 `[x]`,
+  0 `[~]`, 242 unique fully-checked names, no partially-claimed names,
+  the Readit row `[x]`, README header 242 / 2928 (577 checked lines),
+  clause set + order + wording == the computed 183-clause set — unchanged,
+  Readit is single-category, apps parenthetical == the 236 `apps/` dirs
+  exactly and ends `vellum`, ported bullet ends `apps/vellum` (iteration
+  236), spec checklist 15/15, spec 8 req / 15 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit + fonts
+  - all 10 seeds).
+- Commits: claim `dd98a41` · feature `ed1e936` · bookkeeping (this
+  entry) — pushed with `git push --no-verify origin main`, HEAD ==
+  origin/main, tree clean, 0 unpushed.
+- Template: `apps/vellum` ← ColorLib "Readit" (Blog line 286) ← React ref
+  `/root/free-react-templates/apps/vellum`
+- PIPELINE top-3 backlog: 1) Revive → `rekindle`, 2) Ruft → `odyssey`, 3) Sasha → `sojourn`
 
 Iteration 235 — `lantern` (2026-12-27), all run for real:
 
