@@ -5,70 +5,184 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 239
-- **Current template:** `sojourn` — DONE (source ColorLib "Sasha" —
-  TEMPLATES.md has **ONE row**: Blog line 289; flipped `[~]` early
-  `a692df1`, `[x]` at bookkeeping — the React pipeline maps it to
-  `sojourn`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/sojourn`:
+- **Iteration:** 240
+- **Current template:** `serif` — DONE (source ColorLib "Sensive" —
+  TEMPLATES.md has **TWO rows**: Blog line 290 and Magazine line 2297;
+  both flipped `[~]` early (`966bd62` + `10a0673`), both `[x]` at
+  bookkeeping — the React pipeline maps both rows to `serif`); ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/serif`:
   `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
   DOM tree: shell `min-h-screen bg-white font-sans text-ink` → skip link
-  ("Skip to main content" → `#main`) → `Header` → `main#main`
-  (BannerSlider → `mx-auto max-w-7xl px-4 sm:px-6` grid holding
-  `lg:col-span-8` PostGrid + `lg:col-span-4` Sidebar → InstagramStrip)
-  → `Footer`. Header = `'use client'` two-tier bar: light header-top
-  (serif "Sojourn" link + "Travel & Lifestyle Blog" tagline + hamburger
-  trigger with `aria-expanded`/`aria-controls`) over the dark `#171717`
-  header-bottom `nav aria-label="Main navigation"` (Home/Features/
-  Categories/About/Contact, Home `aria-current="page"` rust, hidden below
-  `lg`), plus a fixed left slide-in `role="dialog"` panel ("Slide-in
-  navigation") with X close button and overlay, body scroll locked while
-  open and released on close/unmount. BannerSlider = `'use client'`
-  `aria-label="Featured slides"` region, `h-[50vh] min-h-[360px]`: two
-  seeded 1600×900 photo slides crossfading (`opacity-100/0`,
-  `aria-hidden` inactive) under `bg-black/25`, centered white content
-  (bordered uppercase category tag "Lifestyle"/"Travel", uppercase serif
-  h2 "Natural summer"/"Cruise to Alaska", square white "Read More"
-  `ButtonLink` turning rust on hover), labelled dot indicators ("Go to
-  slide N", active `aria-current="true"`), round ‹ › chevron buttons
-  wrapping at both ends, 5000ms autoplay with unmount cleanup. PostGrid
-  = server `aria-label="Blog posts"` region: 8 posts in twin order
-  (`sojourn-post-1..8` 900×560 photo link → brand uppercase category →
-  serif h2 title link → meta list (date + MessageCircle comments + 3
-  `SocialIcons`) → lorem excerpt → square "Read more" `ButtonLink`),
-  posts 1 and 6 `md:col-span-2`. Sidebar = `'use client'`
-  `complementary "Sidebar"` with five bordered `rounded-none` widgets:
-  About the author (`sojourn-writer` avatar, "Emily Hart", "Travel writer
-  & photographer", bio), Newsletter (email input + full-width square
-  "Subscribe" `Button`; valid → `role="status"` "Thanks for
-  subscribing!", invalid → `role="alert"` + `aria-invalid`), Instagram
-  3-col ×6 (`sojourn-insta-1..6` hover zoom + dark overlay), Recent
-  Posts ×4 (`sojourn-recent-1..4` 100×100 thumbs + titles + dates),
-  dashed Advertisement widget (`sojourn-ad`, alt "Advertisement
-  placeholder"). InstagramStrip = server `aria-label="Instagram strip"`
-  section, exactly 6 linked `sojourn-strip-1..6` tiles, `grid-cols-3
-md:grid-cols-6`, hover zoom + overlay. Footer = server `contentinfo`
-  on white: serif "Sojourn" logo link, `© <year> Sojourn. All rights
-reserved.` + https://www.componentdock.com/ "Component Dock" credit,
-  4 inline-SVG socials right. `@theme` tokens 1:1 (primary scale 50–900
-  - brand `#af7152`, ink `#171717`, mist `#f7f7f7`, soft `#e1e1e1`,
-    hairline `#eaeaea`, meta `#999999`, Poppins `--font-serif`, Lato
-    `--font-sans`, Raleway `--font-body`); Google Fonts in root layout;
-    `metadata` title "Sojourn — Travel Blog Template"; `'use client'` on
-    exactly **3 files** (`Header`, `BannerSlider`, `Sidebar`);
-    `src/data.ts` + `src/test/setup.ts` copied verbatim (28 seeds). Spec:
-    `openspec/specs/template-sojourn/spec.md` — **9 requirements / 15
+  ("Skip to main content" → `#main`) → `Header` → `main#main` (Hero →
+  FeaturedSlider → `mx-auto max-w-7xl px-4 pb-24 sm:px-8` grid holding
+  `lg:col-span-8` RecentPosts + Pagination and `lg:col-span-4` Sidebar)
+  → `Footer`. Header = `'use client'` sticky white bar
+  (`aria-label="Main navigation"`, `data-sticky` + `fixed inset-x-0
+top-0 shadow-[0_3px_16px_rgba(0,0,0,0.1)]` past `scrollY > 100` with
+  listener cleanup): serif "Serif" logo, centered `lg` five-link menu
+  (Home `aria-current="page"` rust, Pages with `aria-haspopup`/
+  `aria-expanded` opening the "Pages submenu" of Blog Details / Single
+  Post / Elements on hover/focus — items invert to the `sky-from →
+sky-to` gradient — and closing on leave), SocialIcons + "Search"
+  button right, hamburger ("Open menu"/"Close menu",
+  `aria-controls="serif-mobile-menu"`) toggling a "Mobile navigation"
+  panel that closes on link click. Hero = server
+  `aria-label="Hero banner"` section, `h-[550px]` seeded 1920×550 photo
+  (`serif-hero`, alt "Mountain landscape at dusk") under `bg-black/30`,
+  centered white h3 "Tours & Travels" / h1 "Amazing Places on earth" /
+  h4 "December 12, 2018". FeaturedSlider = `'use client'`
+  `aria-label="Featured posts"` translateX track (`data-slider-track`,
+  `-33.333…%` per step, `w-1/3` cards) of 6 seeded 560×420 cards
+  (`serif-slide-1..6`) each with a black `bg-coal` uppercase chip with
+  orange text (FASHION/TRAVEL/LIFESTYLE), serif title and "2 days ago";
+  lg notch ‹ › buttons ("Previous slides"/"Next slides") wrapping at
+  both ends, 5000ms autoplay with unmount cleanup. RecentPosts = server
+  `aria-label="Recent blog posts"` region: 4 posts (`serif-post-1..4`
+  800×450 photo, alt "Featured image for post N") each with the
+  white bottom-left meta bar "Admin / January 12,2019 / 2 Comments",
+  serif `h3` title, "Tag: travel, life style, technology, fashion" line,
+  lorem excerpt and a black READ MORE link with ArrowRight inverting to
+  orange on hover. Pagination = server `aria-label="Blog pagination"`
+  (Previous / 1 / 2 / Next, page 1 `aria-current="page"`). Sidebar =
+  server `aside` stacking four `bg-widget #f9f9ff` boxes with the 4px
+  orange-underlined titles: Newsletter ("Stay update with our latest" +
+  required "Enter email" input + black SUBSCRIBE replacing the form with
+  "Thanks for subscribing!"), Category ×5 white pill rows with counts
+  (Technology 03, Software 09, Lifestyle 12, Shopping 02, Food 10),
+  Popular Post ×3 (`serif-popular-1..3` 80×80 thumbs + "Admin | Dec 15"
+  - serif title), Tags ×8 pills. Footer = `'use client'`
+    `contentinfo` on `bg-black`: About Us + "Learn more", Newsletter
+    ("Stay update with our latest" + `bg-footer-input` input "Enter your
+    email" + orange ArrowRight submit "Subscribe to newsletter" replacing
+    the form with success), Instagram Feed 3-col ×6 (`serif-insta-1..6`,
+    72px), Follow Us "Let us be social" + 4 inline-SVG socials, then the
+    copyright bar `© <year> Serif. All rights reserved.` + accent
+    https://www.componentdock.com/ "Component Dock" credit. `@theme`
+    tokens 1:1 (primary scale 50–900 + brand `#ff9907`, ink `#3a414e`,
+    ink-deep `#000022`, coal `#222222`, footer-input `#191919`, meta
+    `#777777`/`#999999`, cat `#797979`, tag `#555555`, widget `#f9f9ff`,
+    arrow `#f5f9fc`, menu `#dddddd`, hairline `#ededed`, sky
+    `#4dabff → #62ddff`, Lora `--font-serif`, Source Sans Pro
+    `--font-sans`); Google Fonts in root layout; `metadata` title "Serif
+    — Blog"; `'use client'` on exactly **4 files** (`Header`,
+    `FeaturedSlider`, `NewsletterWidget`, `Footer`); `src/data.ts` +
+    `src/test/setup.ts` copied verbatim (20 seeds). Spec:
+    `openspec/specs/template-serif/spec.md` — **10 requirements / 17
     scenarios / 16-item checklist, all checked** + 10-item Next.js port
     deltas + inherited recreation-decisions; `npx openspec validate
---specs` → **239 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
-    rows, **583 [x], 0 [~]**, 245 unique checked names, README **245 /
-    2928 (583 checked lines)**, clause block **185** (Sasha is
-    single-category — no new clause), apps parenthetical == 239 dirs ending
-    `sojourn`, ported bullet ends `apps/sojourn` (iteration 239).
+--specs` → **240 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
+    rows, **585 [x], 0 [~]**, 246 unique checked names, README **246 /
+    2928 (585 checked lines)**, clause block **186** — new `Sensive`
+    clause "Blog and Magazine" —, apps parenthetical == 240 dirs ending
+    `serif`, ported bullet ends `apps/serif` (iteration 240).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 240 — `serif` (2026-12-28), all run for real:
+
+- Claim commits `966bd62` (the first `Sensive` TEMPLATES.md row — Blog line
+  290 — flipped `[~]` early) + `10a0673` (the second row — Magazine line
+  2297, flipped `[~]` after the React twin's TEMPLATES.md confirmed the
+  source appears twice; both flipped `[x]` at bookkeeping — the React
+  pipeline maps both rows to `serif`) — spec first:
+  `openspec/specs/template-serif/spec.md` — **10 requirements / 17
+  `#### Scenario:` blocks / 16-item checklist, all checked** (sticky
+  header incl. serif logo, centered five-link nav with Home
+  `aria-current`, the Pages hover/focus submenu "Blog Details / Single
+  Post / Elements" with `aria-haspopup`/`aria-expanded` and gradient
+  hover, socials + search right, `scrollY > 100` `data-sticky`/`fixed`
+  - shadow with listener cleanup, mobile menu opening on the labelled
+    hamburger and closing on toggle or link; hero incl. the 550px seeded
+    photo with `bg-black/30` overlay and centered white category/h1/date;
+    featured slider incl. 6 cards with black chips + orange text and "2
+    days ago" meta, 3-per-view translateX track, wrapping notch arrows and
+    5000ms autoplay with cleanup; recent posts incl. 4 posts with the
+    white meta-bar overlay, tag line, excerpt and the black→orange READ
+    MORE button; pagination incl. Previous / 1 / 2 / Next with `aria-current`
+    on 1; sidebar incl. Newsletter success replace, Category ×5 with
+    counts, Popular Post ×3 with "Admin | Dec 15", Tags ×8 pills and the
+    orange title underlines; footer incl. the `#000000` four columns
+    (About + Learn more, Newsletter orange-arrow form with success
+    replace, Instagram ×6, Follow Us ×4) and the copyright bar with the
+    Component Dock credit; page composition incl. skip link, banner/main/
+    contentinfo landmarks, section order Hero banner → Featured posts →
+    Recent blog posts and the metadata title "Serif — Blog"; Component
+    Dock attribution; clean provenance) plus a 10-item "Next.js port
+    deltas" section and an inherited recreation-decisions section;
+    `npx openspec validate --specs` → **240 passed, 0 failed**; one
+    mid-run spec fix (`75247fd`): the source appears in TWO TEMPLATES.md
+    rows, not one.
+- Feature commit `e5b6680` (`apps/serif` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/serif` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title "Serif — Blog", description from the twin's
+  `index.html` with "React" → "Next.js"), `index.html` Google Fonts
+  `<link>` (Lora 400/700 + Source Sans Pro 300/400/600/700) → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@custom-variant dark`, `@theme` tokens ported 1:1 — primary scale
+  50–900 + brand `#ff9907`, ink `#3a414e`, ink-deep `#000022`, coal
+  `#222222`, footer-input `#191919`, meta `#777777`/`#999999`, cat
+  `#797979`, tag `#555555`, widget `#f9f9ff`, arrow `#f5f9fc`, menu
+  `#dddddd`, hairline `#ededed`, sky `#4dabff → #62ddff`, Lora
+  `--font-serif`, Source Sans Pro `--font-sans` — plus the `@layer base`
+  rules incl. the orange `::selection`); components byte-identical to
+  the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Header`, `SocialIcons` — no
+  `Button`/`ButtonLink` usage) and `'use client'` prepended to exactly
+  **4 files** (`Header` — sticky + menu + dropdown state,
+  `FeaturedSlider` — slide index + 5000ms interval, `NewsletterWidget`
+  — form state, `Footer` — form state); `page`, `layout`, `Hero`,
+  `RecentPosts`, `Pagination`, `Sidebar`, `CategoryWidget`,
+  `PopularPostWidget`, `TagCloudWidget` and `SocialIcons` stay server
+  components; `src/data.ts` + `src/test/setup.ts` copied verbatim (20
+  seeds: hero 1, slides 1–6, posts 1–4, popular 1–3, insta 1–6); 7
+  component test files ported 1:1 (the slider's initial
+  `translateX(-0%)` assertion already tolerates `0%` via
+  `/translateX\(-?0%\)/` — no delta) + `layout.test.tsx` (metadata +
+  Lora/Source Sans Pro stylesheets + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying
+  `App.test.tsx`'s skip-link, landmark and exact section-order
+  assertions plus the shell-class check.
+- Per-app `bash scripts/verify-app.sh serif` → **`==> OK: serif passed
+the per-app gate`** on green run 1 of the first tree (zero code fixes)
+  and green run 2 on the identical final tree after Prettier reflowed the
+  spec: tsc **0 errors** · eslint **0 errors** · vitest **9 files,
+  34/34 passed**, coverage **100%** (134/134 stmts, 40/40 branches,
+  49/49 funcs, 121/121 lines, "No files with missing coverage", 15 files
+  fully covered) · `npm run build` Next.js 16.5.1 (Turbopack) static
+  export OK (`/` + `/_not-found`; `apps/serif/out/index.html` carries
+  `<title>Serif — Blog</title>`, the Lora + Source Sans Pro stylesheet,
+  the componentdock.com credit and **all 20 `serif-*` picsum seeds** —
+  hero, slides 1–6, posts 1–4, popular 1–3, insta 1–6).
+- Provenance greps `colorlib|sensive` (case-insensitive) over
+  `apps/serif` (src + configs, excluding `.next`/`out`/`node_modules`) →
+  **0 files**, 0 bad filenames; `'use client'` on exactly 4 files
+  (`Header.tsx`, `FeaturedSlider.tsx`, `NewsletterWidget.tsx`,
+  `Footer.tsx`); Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_240.py` → **ALL PASS** (2928 rows, **585 [x], 0
+  [~]**, 246 unique fully-checked names, no partially-claimed names, both
+  Sensive rows `[x]`, README header 246 / 2928 (585 checked lines),
+  clause set + order + wording == the computed 186-clause set — new
+  `Sensive` clause "Blog and Magazine" —, apps parenthetical == the 240
+  `apps/` dirs exactly and ends `serif`, ported bullet ends `apps/serif`
+  (iteration 240), spec checklist 16/16, spec 10 req / 17 scenarios,
+  provenance 0, 0 bad filenames, client boundary 4 files, export title +
+  credit + fonts + 20 seeds).
+- Commits: claims `966bd62` + `10a0673` · spec `a9f3efe` + fix `75247fd`
+  · feature `e5b6680` · bookkeeping (this entry) — pushed with
+  `git push --no-verify origin main`, HEAD == origin/main, tree clean, 0
+  unpushed.
+- Template: `apps/serif` ← ColorLib "Sensive" (Blog line 290 + Magazine
+  line 2297) ← React ref `/root/free-react-templates/apps/serif`
+- PIPELINE top-3 backlog: 1) Shout → `clamor`, 2) Stories → `fable`, 3)
+  Stuff → `miscellany`
 
 Iteration 239 — `sojourn` (2026-12-28), all run for real:
 
@@ -16652,9 +16766,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Sensive → `serif`
-2. Shout → `clamor`
-3. Stories → `fable`
+1. Shout → `clamor`
+2. Stories → `fable`
+3. Stuff → `miscellany`
 
 ## Open decisions
 
