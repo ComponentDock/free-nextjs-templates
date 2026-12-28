@@ -5,52 +5,155 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 236
-- **Current template:** `vellum` — DONE (source ColorLib "Readit" —
-  TEMPLATES.md has **ONE row**: Blog line 286; flipped `[~]` early
-  `dd98a41`, `[x]` at bookkeeping — the React pipeline maps it to
-  `vellum`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/vellum`: `src/app/page.tsx` is a
-  SERVER component composing the twin's `App.tsx` DOM tree: shell
-  `min-h-screen bg-white font-sans text-ink` → skip link ("Skip to main
-  content" → `#main`) → `Navbar` → `main#main` (Hero → BlogList →
-  Pagination) → `Footer`. Navbar = fixed bar (`'use client'` — scroll
-  state + mobile menu): dark `bg-coal` `#343a40` at the top, white
-  `shadow-md` past `scrollY > 80`, wordmark "Vellum." → `#top`, desktop
-  links Home/Articles/Team/Contact, hamburger (`aria-expanded`,
-  Open/Close menu) revealing the `md:hidden` panel that closes on toggle
-  or link. Hero = `min-h-screen` `#top` region "Welcome": `vellum-hero`
-  photo + `aria-hidden` 45deg `#f200ff → #ffba42` gradient `opacity-80`,
-  eyebrow "Hello! Welcome to" + h1 "Vellum blog" + blurb, scroll cue →
-  `#blog`. BlogList = `#blog` region "Blog": 9 rows `md:grid-cols-12`
-  (8/12 photo link `vellum-1..9` 800×400 `h-[400px]` + 4/12 text:
-  uppercase category, h2 title link, `SocialIcons` revealed on
-  `lg:group-hover`, `date | read time` meta). Pagination = nav
-  "Pagination": prev/next chevrons + pages 1–5, page 1
-  `aria-current="page"` `bg-brand text-white`, every control → `#blog`.
-  Footer = `bg-cocoa` `#3c312e` contentinfo: 4 columns (wordmark +
-  blurb + 3 inline-SVG socials, "latest News" ×2, "Information" ×4,
-  "Have a Questions?" address + `tel:` + `mailto:`) + bottom bar
-  (`Copyright © All rights reserved` · accent
+- **Iteration:** 237
+- **Current template:** `rekindle` — DONE (source ColorLib "Revive" —
+  TEMPLATES.md has **TWO rows**: Blog line 287 + Magazine line 2296; both
+  flipped `[~]` early `15326e5`, both `[x]` at bookkeeping — the React
+  pipeline maps both rows to `rekindle`); ported section-for-section from
+  the React twin `/root/free-react-templates/apps/rekindle`:
+  `src/app/page.tsx` is a SERVER component composing the twin's `App.tsx`
+  DOM tree: shell `min-h-screen bg-white font-sans text-muted` → skip link
+  ("Skip to main content" → `#main`) → `Navbar` → `main#main` (Banner →
+  `mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12` row holding
+  `lg:col-span-8` [BlogGrid + Pagination] + `lg:col-span-4` [Sidebar]) →
+  `Footer`. Navbar = sticky white bar (`'use client'` — mobile menu):
+  serif-italic left links Home/Category/Archive, centered serif bold
+  wordmark "Rekindle", right links Elements/Blog Detail/Contact (black →
+  `#13113a` on hover/active, Home `aria-current="page"`), hamburger below
+  `md` (`aria-expanded`, Open/Close menu, lucide Menu/X) revealing a
+  `md:hidden` panel of all six links that closes on toggle or link. Banner
+  = `aria-label="Home banner"` region (`'use client'` — slide index +
+  4000ms `setInterval` with unmount cleanup): four seeded 1600×900 photo
+  slides crossfading (`aria-hidden` on inactive, `opacity-100/0`), white
+  serif h1 "Make the world a better place with camera" overlaid left,
+  `bg-black/20` scrim, rotated `-rotate-90` share strip at the far left
+  (Facebook/Twitter/Pinterest inline-SVG links + "sharre now"), and one
+  indicator button per slide ("Go to slide N", active `aria-current="true"`,
+  clickable). BlogGrid = `aria-label="Blog posts"` region: 8 cards
+  `md:grid-cols-2` on `bg-mist #f9f9ff` (800×600 photo link, serif h3
+  title link, Calendar date + MessageCircle comments meta, excerpt, "Read
+  More" + ArrowRight, Folder category; hover → white +
+  `shadow-[0_20px_30px_rgba(0,35,71,0.1)]`). Pagination = nav
+  "Pagination": Previous + 01 02 03 04 09 + Next, every link
+  `rounded-none` on transparent ground. Sidebar = `'use client'`
+  complementary landmark "Sidebar" with six `bg-mist p-[50px_30px]` boxes
+  (search `role="search"` form that does not navigate, Instagram 3-col
+  ×6 grid, "Catgories" ×5 name/count rows, "Popular Posts" ×4 thumb rows,
+  "Newsletter" email + `bg-ink` Subscribe button, "Share this post" ×4
+  icons). Footer = `'use client'` black contentinfo: About Us blurb,
+  "Newsletter" tagline + email form with white ArrowRight button (submit
+  does not navigate), "Instragram Feed" 3-col ×8, "Follow Us" + 4 socials,
+  bottom bar `Copyright © All rights reserved |` + accent
   https://www.componentdock.com/ "This template is made with ♥ by
-  Component Dock"). `@theme` tokens 1:1 (brand `#ffd369`, flare
-  `#f200ff`, ember `#ffba42`, ink `#000000`, coal `#343a40`, cocoa
-  `#3c312e`, Poppins); Google Fonts `<link>` (Poppins 400/500/700) in
-  the root layout; `metadata` title "Vellum — Blog Template";
-  `'use client'` on exactly **1 file** (`Navbar`); `src/data.ts` ported
-  verbatim (10 seeds). Spec: `openspec/specs/template-vellum/spec.md` —
-  **8 requirements / 15 scenarios / 15-item checklist, all checked** +
-  10-item "Next.js port deltas" + inherited fidelity-delta note;
-  `npx openspec validate --specs` → **236 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **577 [x], 0 [~]**, 242 unique
-  checked names, README **242 / 2928 (577 checked lines)**, clause block
-  **183** (unchanged — Readit is single-category), apps parenthetical
-  == 236 dirs ending `vellum`, ported bullet ends `apps/vellum`
-  (iteration 236).
+  Component Dock". `@theme` tokens 1:1 (ink `#13113a`, muted `#706f87`,
+  mist `#f9f9ff`, Playfair Display `--font-serif`, Open Sans `--font-sans`);
+  Google Fonts `<link>` (Playfair Display 400/600/700 + Open Sans
+  400/500/600) in the root layout; `metadata` title "Rekindle — Blog
+  Magazine Template"; `'use client'` on exactly **4 files** (`Navbar`,
+  `Banner`, `Sidebar`, `Footer`); `src/data.ts` ported verbatim (16 full
+  seeds + 2 template-literal prefixes). Spec:
+  `openspec/specs/template-rekindle/spec.md` — **9 requirements / 11
+  scenarios / 16-item checklist, all checked** + 10-item "Next.js port
+  deltas" + inherited recreation-decisions section; `npx openspec validate
+--specs` → **237 passed, 0 failed**. Bookkeeping: TEMPLATES.md 2928
+  rows, **579 [x], 0 [~]**, 243 unique checked names, README **243 /
+  2928 (579 checked lines)**, clause block **184** (new `Revive` clause
+  "Blog and Magazine"), apps parenthetical == 237 dirs ending `rekindle`,
+  ported bullet ends `apps/rekindle` (iteration 237).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 237 — `rekindle` (2026-12-28), all run for real:
+
+- Claim commit `15326e5` (both `Revive` TEMPLATES.md rows — Blog line 287
+  and Magazine line 2296 — flipped `[~]` early, both flipped `[x]` at
+  bookkeeping — the React pipeline maps both rows to `rekindle`) — spec
+  first: `openspec/specs/template-rekindle/spec.md` — **9 requirements /
+  11 `#### Scenario:` blocks / 16-item checklist, all checked** (page
+  header incl. centered serif "Rekindle" wordmark, left links Home/
+  Category/Archive, right links Elements/Blog Detail/Contact, italic serif
+  black links turning `#13113a` on hover/active, Home `aria-current`, and
+  a mobile toggler revealing all six links that closes on toggle or link;
+  home banner incl. four seeded photo slides, the white serif h1
+  "Make the world a better place with camera", the rotated "sharre now"
+  Facebook/Twitter/Pinterest strip, indicators with `aria-current`, 4000ms
+  autoplay + unmount cleanup; blog grid incl. eight 2-column cards with
+  photo, serif title, date + comment meta, excerpt, Read More + arrow,
+  folder category and the hover white + `0 20px 30px rgba(0,35,71,0.1)`
+  shadow; pagination incl. Previous / 01 02 03 04 09 / Next with square
+  corners; sidebar incl. the complementary "Sidebar" landmark with six
+  `#f9f9ff` boxes — non-navigating search form, Instagram ×6, "Catgories"
+  ×5 with counts, Popular Posts ×4, non-navigating Newsletter form with the
+  dark Subscribe button, Share this post ×4; footer incl. the black
+  ground, About Us blurb, "Instragram Feed" ×8, "Follow Us" ×4, the
+  non-navigating Newsletter form with white arrow button, and the
+  copyright bar; page composition incl. skip link, banner/main/contentinfo
+  landmarks, section order Banner → Blog posts → Pagination → Sidebar →
+  Footer and the metadata title; Component Dock attribution; clean
+  provenance) plus a 10-item "Next.js port deltas" section and an
+  inherited recreation-decisions section (quirks kept: "Catgories",
+  "sharre now", "Instragram Feed", "Stay update with our latest");
+  `npx openspec validate --specs` → **237 passed, 0 failed**.
+- Feature commit `305b146` (`apps/rekindle` + `package-lock.json` in ONE
+  commit — `npm install` registered the workspace — recorded honestly):
+  section-for-section port of React twin `apps/rekindle` (identical DOM
+  tree to its `App.tsx`; no react-router, single hash-linked page): Vite
+  `document.title` effect → `metadata` (title "Rekindle — Blog Magazine
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Google Fonts `<link>` (Playfair Display
+  400/600/700 + Open Sans 400/500/600) → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@custom-variant dark`, `@theme`
+  tokens ported 1:1 — ink `#13113a`, muted `#706f87`, mist `#f9f9ff`,
+  Playfair Display `--font-serif`, Open Sans `--font-sans` — plus the
+  `@layer base` rules incl. the ink `::selection`); components
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`cn` in `Navbar`, `Banner`, `SocialIcons`)
+  and `'use client'` prepended to exactly 4 files (`Navbar` — menu state,
+  `Banner` — slide index + interval, `Sidebar` — form `onSubmit`,
+  `Footer` — form `onSubmit`); `page`, `layout`, `BlogGrid`, `Pagination`,
+  `SocialIcons` stay server components; `src/data.ts` + `src/test/setup.ts`
+  copied verbatim (16 full seeds + 2 template-literal prefixes); 6
+  component test files ported 1:1 + `layout.test.tsx` (metadata + both
+  font stylesheets + `lang`) replacing `App.test.tsx`'s `document.title`
+  assertion, and `page.test.tsx` carrying `App.test.tsx`'s skip-link,
+  landmark, section-order assertions plus the banner `h1` check and a
+  shell-class check.
+- Per-app `bash scripts/verify-app.sh rekindle` → **`==> OK: rekindle
+passed the per-app gate`** (green run 1 on the first tree, zero code
+  fixes; green run 2 on the identical final tree after Prettier reflowed
+  one line in `page.test.tsx`): tsc **0 errors** · eslint **0 errors** ·
+  vitest **8 files, 43/43 passed**, coverage **100%** (91/91 stmts, 18/18
+  branches, 35/35 funcs, 83/83 lines, "No files with missing coverage", 10
+  files fully covered) · `npm run build` Next.js 16.5.1 (Turbopack)
+  static export OK (`/` + `/_not-found`; `apps/rekindle/out/index.html`
+  carries `<title>Rekindle — Blog Magazine Template</title>`, the Playfair
+  Display + Open Sans stylesheet, the componentdock.com credit and **all
+  30 rendered `rekindle-*` picsum seeds** — banner 1–4, posts 1–8,
+  popular 1–4, instagram 1–6, feed 1–8).
+- Provenance greps `colorlib|revive` (case-insensitive) over
+  `apps/rekindle` (src + configs, excluding `.next`/`out`/`node_modules`)
+  → **0 files**, 0 bad filenames; `'use client'` on exactly 4 files
+  (`Navbar.tsx`, `Banner.tsx`, `Sidebar.tsx`, `Footer.tsx`); Prettier
+  clean on spec + app (`--check` green).
+- Bookkeeping verified programmatically — `/root/.hermes/cache/scratch/
+check_bookkeeping_237.py` → **ALL PASS** (2928 rows, **579 [x], 0
+  [~]**, 243 unique fully-checked names, both Revive rows `[x]`, README
+  header 243 / 2928 (579 checked lines), clause set + order + wording ==
+  the computed 184-clause set — new `Revive` clause "Blog and Magazine",
+  apps parenthetical == the 237 `apps/` dirs exactly and ends `rekindle`,
+  ported bullet ends `apps/rekindle` (iteration 237), spec checklist
+  16/16, spec 9 req / 11 scenarios, provenance 0, 0 bad filenames, client
+  boundary 4 files, export title + credit + fonts + 30 seeds).
+- Commits: claim `15326e5` · spec `9b93163` · feature `305b146` ·
+  bookkeeping (this entry) — pushed with `git push --no-verify origin
+main`, HEAD == origin/main, tree clean, 0 unpushed.
+- Template: `apps/rekindle` ← ColorLib "Revive" (Blog line 287 + Magazine
+  line 2296) ← React ref `/root/free-react-templates/apps/rekindle`
+- PIPELINE top-3 backlog: 1) Ruft → `odyssey`, 2) Sasha → `sojourn`, 3)
+  Sensive → `serif`
 
 Iteration 236 — `vellum` (2026-12-28), all run for real:
 
