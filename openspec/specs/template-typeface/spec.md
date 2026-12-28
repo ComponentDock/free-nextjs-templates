@@ -44,7 +44,7 @@ monorepo stack: Next.js App Router with static export, React 19, Tailwind CSS
      search...", `#510bc4` field → `#3d0894` on focus, lucide `Search` icon).
   2. `Logo` — centered `h1` wordmark "Typeface" (`font-heading`, 40px/90px)
      with the mobile hamburger button (`aria-expanded`, `aria-controls=
-     "site-nav"`, lucide Menu/X).
+"site-nav"`, lucide Menu/X).
   3. `Navbar` (`id="site-nav"`) — desktop centered row of uppercase links
      (Home `[aria-current=page]`, Business, Travel ▾, Categories ▾, About,
      Contact); the two dropdowns toggle on click (`aria-expanded`,
@@ -293,7 +293,7 @@ the Component Dock credit.
   links) and "Social" (five labeled icon links: Twitter, Facebook,
   Instagram, Vimeo, YouTube)
 - **AND** the copyright bar SHALL read `Copyright © <year> All Rights
-  Reserved | Made with ♥ by Typeface`
+Reserved | Made with ♥ by Typeface`
 
 #### Scenario: Footer credit
 
