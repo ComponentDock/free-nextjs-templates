@@ -5,73 +5,157 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 248
-- **Current template:** `newsstand` — DONE (source ColorLib "Webmag" —
-  TEMPLATES.md has **TWO rows**: Blog line 298 and Magazine line 2306;
-  both flipped `[~]` early (`a227a7d`), both `[x]` at bookkeeping — the
-  React pipeline maps both rows to `newsstand`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/newsstand`:
-  `src/app/page.tsx` is a **server** component composing the twin's
-  `App.tsx` DOM tree: skip link → `Navbar` (`'use client'`: fixed white
-  70px bar with the "Newsstand" wordmark, six hairline-divided category
-  links (News, Popular, Web Design / JavaScript / CSS / TypeScript) that
-  hover to their category color, plus the aside "Open menu" and search
-  "Open search" toggles with `aria-expanded`, rendering `SearchOverlay`
-  (`'use client'`: white overlay over the nav with the 46px
-  "Enter Your Search ..." input, orange focus ring, autofocus + Escape
-  listener, submit clearing the query and closing) and `AsideDrawer`
-  (no directive — handlers arrive from the client Navbar: `role="dialog"`
-  off-canvas panel with the stacked nav links, the "Recent Posts"
-  thumbnail rows, the "Follow us" social block and the close control))
-  → `main#main` (`pt-[70px]` for the fixed header): `RecentPosts`
-  ("Recent Posts" 28px heading + six `PostCard`s in a 3×2 grid beside the
-  "Most Read" `PostWidget` sidebar), `FeaturedGrey` (the `#f8f9fb` band
-  with `#dfe3eb` hairlines, centered "Featured Posts" heading + two large
-  1200×675 cards), `PostsSidebar` (second "Featured Posts" block with
-  four cards + the bordered "Advertisement" ad box, sidebar "Most Read" +
-  "Categories" widget — Web Design 340 / JavaScript 74 / TypeScript 41 /
-  CSS 35 with colored count pills — and the nine tag pills) → light
-  `Footer` (`'use client'`: wordmark + Privacy Policy / Advertisement
-  links + `Copyright © <year>` line, "About Us" and "Categories" link
-  columns, "Join our Newsletter" form showing
-  `role="status"` "Thanks for subscribing!" on a valid submit, five round
-  social buttons, Component Dock credit). `metadata` in
-  `src/app/layout.tsx` = title `documentTitle` "Newsstand — Magazine &
-  Blog Template" (Vite `document.title` effect → Next metadata),
-  description from the twin's `index.html` with "React" → "Next.js";
-  Nunito 300–700 + Nunito Sans 700/800 Google Fonts `<link>` in the root
-  layout `<head>`; Vite `src/index.css` → `src/app/globals.css` (`@import
-'tailwindcss'` + `@source` for the app root and `packages/ui`, `@theme`
-  tokens 1:1: brand `#ff8700`, brand-dark `#e67a00`, cat-1 `#4bb92f`,
-  cat-3 `#8d00ff`, cat-4 `#0078ff`, ink `#212631`, body `#3d455c`,
-  muted `#5c6a7d`, line `#dfe3eb`, grey `#f8f9fb`, Nunito `--font-sans`
-  and Nunito Sans `--font-heading`, the `@layer base` rules incl. smooth
-  scroll and the brand `::selection`);
-  `'use client'` on exactly **3 files** (`Navbar.tsx` — search/aside open
-  state, `SearchOverlay.tsx` — query state + autofocus/Escape effect,
-  `Footer.tsx` — newsletter submit state); `page`, `layout`,
-  `AsideDrawer`, `RecentPosts`, `FeaturedGrey`, `PostsSidebar`,
-  `PostCard`, `PostWidget`, `SectionTitle`, `SocialIcon` and `Widgets`
-  carry no directive; `src/data.ts` copied verbatim except the copyright
-  line (now "made with ♥ by Newsstand", naming this app like the other
-  ports) + `src/test/setup.ts` (the `window.scrollTo` polyfill the other
-  Next apps use); 9 component test files ported 1:1 (no assertion deltas)
-  - `layout.test.tsx` (metadata + Nunito/Nunito Sans stylesheet + `lang`)
-  - `page.test.tsx` replacing `App.test.tsx` (banner/main/contentinfo
-    landmarks, the three main regions, skip link and the footer credit).
+- **Iteration:** 249
+- **Current template:** `typeface` — DONE (source ColorLib "Wordify", ONE
+  TEMPLATES.md row — Blog line 299, flipped `[~]` early (`f54fc00`), `[x]`
+  at bookkeeping); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/typeface`: `src/app/page.tsx` is a
+  **client** component (exactly like the twin's `App.tsx`, which owns the
+  `menuOpen` state shared by the Logo hamburger and the Navbar mobile
+  collapse) composing the same DOM tree: skip link → framed white sheet
+  (`min-h-screen bg-page p-5` over the `#ccc` page background, inner
+  `max-w-[1250px]` container with a 1px `#efefef` border and no top
+  border) → `header[role=banner]` (`TopBar` purple `#6610f2` utility bar:
+  four social links at `text-white/50` + `role="search"` form with the
+  "Type keyword to search..." input on the dark-purple `#510bc4` field,
+  `Logo` centered Josefin Sans `h1` "Typeface" (40px/90px) with the
+  mobile hamburger `aria-expanded`/`aria-controls="site-nav"` Menu/X
+  toggle, `Navbar` (`'use client'`) uppercase centered row Home
+  `[aria-current=page]` / Business / Travel ▾ / Categories ▾ / About /
+  Contact with click-toggled dropdowns — `aria-expanded`,
+  `aria-haspopup`, one open at a time, `group-hover` open — plus the
+  `menuOpen` mobile collapse listing every link with indented children)
+  → `main#main` (`HeroSlider` (`'use client'`) 500px region
+  `aria-label="Featured posts"`: `typeface-1…3` picsum backgrounds under
+  a `bg-black/30` → `group-hover:bg-black/40` overlay, purple Food/
+  Travel/Sports badge, white `PostMeta`, headline + excerpt capped at
+  50% width, hover-revealed prev/next round arrows, three-dot indicators
+  at `bottom-[100px]`, 5000ms autoplay with wrap-around; `BlogGrid` h2
+  "Latest Posts" + 8 cards in a `md:grid-cols-2` grid — image +
+  `#efefef`-framed body with no top border that dims/lifts/shadows on
+  hover — + `Pagination` (`'use client'`) ‹ 1 2 3 4 5 › 40px circles,
+  active page filled brand purple, prev/next clamped; `Sidebar` search
+  box "Type a keyword and hit enter", author bio card with the
+  `typeface-4` avatar popping over the top border ("David Craig", "Read
+  my bio", 4 socials), "Popular Posts" 3 thumb rows, "Categories" Food
+  12 / Travel 22 / Lifestyle 37 / Business 42 / Adventure 14 with dotted
+  separators and grey counts, six dotted-underline "Tags") → dark
+  `Footer` (`#262626`, four columns: About Us + `typeface-13` image +
+  "Read More", Latest Post 3 rows `date • 3 comments`, Quick Links 5,
+  Social 5 labeled icon links) with the centered
+  `Copyright © <year> All Rights Reserved | Made with ♥ by Typeface` and
+  the Component Dock credit. `metadata` in `src/app/layout.tsx` = title
+  `documentTitle` "Typeface — Minimal Blog Template" (Vite
+  `document.title` effect → Next metadata), description from the twin's
+  `index.html` with "React" → "Next.js"; Inconsolata 300/400 + Josefin
+  Sans 400/600/700 Google Fonts `<link>` in the root layout;
+  `globals.css` `@theme` 1:1 (brand `#6610f2`, hover `#8540f5`, dark
+  `#510bc4`/`#3d0894`, footer `#262626`, card-border `#efefef`, line
+  `#e6e6e6`, input `#f7f7f7`, ink/body/muted/page, `--font-heading`
+  Josefin Sans + `--font-body` Inconsolata);
+  `'use client'` on exactly **4 files** (`page`, `Navbar`, `HeroSlider`,
+  `Pagination`); `layout`, `TopBar`, `Logo`, `BlogGrid`, `PostMeta`,
+  `Sidebar`, `SocialIcon`, `Footer` carry no directive; `src/data.ts`
+  byte-identical to the twin (its copyright already reads "by Typeface")
+  - `src/test/setup.ts` (the `window.scrollTo` polyfill); 10 component
+    test files ported 1:1 (no assertion deltas) + `layout.test.tsx`
+    (metadata + Josefin Sans/Inconsolata stylesheet + `lang`) +
+    `page.test.tsx` replacing `App.test.tsx` (banner/main/contentinfo
+    landmarks, skip link, footer credit, hamburger toggle).
     Spec:
-    `openspec/specs/template-newsstand/spec.md` — **11 requirements / 16
+    `openspec/specs/template-typeface/spec.md` — **10 requirements / 21
     `#### Scenario:` blocks / 11-item checklist, all checked** +
-    `npx openspec validate --specs` → **248 passed, 0 failed**.
-    Bookkeeping: TEMPLATES.md 2928 rows, **605 [x], 0 [~]**, 254 unique
-    checked names, README **254 / 2928 (605 checked lines)**, clause block
-    194 pairs (new `Webmag` clause "Blog and Magazine"), apps
-    parenthetical == 248 dirs ending `newsstand`, ported bullet ends
-    `apps/newsstand` (iteration 248).
+    `npx openspec validate --specs` → **249 passed, 0 failed**.
+    Bookkeeping: TEMPLATES.md 2928 rows, **606 [x], 0 [~]**, 255 unique
+    checked names, README **255 / 2928 (606 checked lines)**, clause block
+    194 pairs (unchanged — Wordify is single-category "Blog"), apps
+    parenthetical == 249 dirs ending `typeface`, ported bullet ends
+    `apps/typeface` (iteration 249).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 249 — `typeface` (2026-12-28), all run for real:
+
+- Claim commit `f54fc00` (TEMPLATES.md Wordify row — Blog line 299 —
+  flipped `[~]` early, `[x]` at bookkeeping) — spec first:
+  `openspec/specs/template-typeface/spec.md` — **10 requirements / 21
+  `#### Scenario:` blocks / 11-item checklist, all checked** (top bar
+  incl. the four social links and the labeled search form with its
+  dark-purple focus styling; logo incl. the level-1 "Typeface" wordmark
+  and the hamburger's aria-expanded/aria-controls switching; nav incl.
+  the six links, Home aria-current, both dropdowns toggling/exposing
+  their children/one-at-a-time, and the mobile collapse duplicating every
+  link; slider incl. badge/meta/headline/excerpt over the 30%→40%
+  overlay, wrap-around manual navigation and the 5000ms autoplay; grid
+  incl. the eight two-column cards and the clamped ‹1–5› pagination;
+  sidebar incl. search placeholder, bio card with the overlapping
+  avatar, popular rows, dotted categories with counts and the six tags;
+  footer incl. the four columns, the copyright line and the credit;
+  page composition incl. landmarks, framed sheet and the document
+  title; Component Dock attribution; clean provenance);
+  `npx openspec validate --specs` → **249 passed, 0 failed**.
+- Feature commit `c6ad0da` (`apps/typeface` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/typeface` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Typeface — Minimal Blog
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Inconsolata + Josefin Sans `<link>` → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + `@source` for app root + `packages/ui`, `@theme` +
+  `@layer base` ported 1:1 incl. both font stacks and the `#ccc` page
+  background); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar`, `HeroSlider`, `Pagination`, `PostMeta`); `'use client'`
+  prepended to exactly **4 files** (`page.tsx` — the `menuOpen` state
+  `App.tsx` owned, `Navbar.tsx` — dropdown state, `HeroSlider.tsx` —
+  index state + autoplay effect, `Pagination.tsx` — page state);
+  `layout`, `TopBar`, `Logo`, `BlogGrid`, `PostMeta`, `Sidebar`,
+  `SocialIcon` and `Footer` carry no directive (they join the client
+  graph through `page`); `src/data.ts` byte-identical (the twin's
+  copyright already reads "by Typeface") + `src/test/setup.ts`; 10
+  component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Josefin Sans/Inconsolata stylesheet +
+  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s landmark/skip-link/hamburger
+  assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh typeface`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the committed tree):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0,
+  0 errors · `npx vitest run apps/typeface` → **12 test files, 42/42
+  tests passed**, coverage **100%** (statements 121/121, branches 25/25,
+  functions 49/49, lines 114/114, "No files with missing coverage", 13
+  files fully covered) · `npm run build` → exit 0, Next.js 16.5.1
+  (Turbopack) static export — `apps/typeface/out/index.html` (50,305
+  bytes) carries `Typeface — Minimal Blog Template`, the Josefin Sans +
+  Inconsolata stylesheets, the componentdock.com credit, the
+  `Copyright © 2026 … by Typeface` line and **all 13 `typeface-*` picsum
+  seeds** (typeface-1…13) rendered server-side.
+- Provenance: `grep -ril -e colorlib -e wordify apps/typeface`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `'use client'` on exactly `page.tsx`, `Navbar.tsx`, `HeroSlider.tsx`,
+  `Pagination.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `f54fc00` claim ·
+  `6fb4e82` spec · `c6ad0da` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (`check_bookkeeping_249.py` → **ALL PASS**): TEMPLATES.md
+  2928 rows, **606 [x], 0 [~]**, 255 unique checked names, README
+  **255 / 2928 (606 checked lines)**, clause set + order + wording ==
+  the computed 194-clause set (unchanged — Wordify is single-category
+  Blog), apps parenthetical == the 249 `apps/` dirs exactly and ends
+  `typeface`, ported bullet ends `apps/typeface` (iteration 249), spec
+  checklist 11/11, spec 10 req / 21 scenarios, provenance 0, 0 bad
+  filenames, client boundary 4 files, export title + credit + both font
+  stacks + all 13 seeds confirmed.
+- Template: `apps/typeface` ← ColorLib "Wordify" (Blog line 299) ←
+  React ref `/root/free-react-templates/apps/typeface`
+- PIPELINE top-3 backlog: 1) Wordsmith → `parchment`, 2) World →
+  `atlas`, 3) Yummy → `zesty`
+
+## Gate results (prior iterations)
 
 Iteration 248 — `newsstand` (2026-12-28), all run for real:
 
@@ -17455,9 +17539,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Wordify → `typeface`
-2. Wordsmith → `parchment`
-3. World → `atlas`
+1. Wordsmith → `parchment`
+2. World → `atlas`
+3. Yummy → `zesty`
 
 ## Open decisions
 

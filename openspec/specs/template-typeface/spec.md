@@ -360,31 +360,31 @@ recreation SHALL credit Component Dock
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-typeface`
-- [ ] `bash scripts/verify-app.sh typeface` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh typeface` passes (typecheck + lint +
       100% coverage tests + build)
-- [ ] Section order matches the reference 1:1: purple top bar → centered
+- [x] Section order matches the reference 1:1: purple top bar → centered
       wordmark + hamburger → uppercase nav with two dropdowns → hero slider
       → Latest Posts grid + pagination → sidebar (search, bio, popular,
       categories, tags) → dark footer
-- [ ] Brand purple `#6610f2` + its hover/dark shades, `#262626` footer,
+- [x] Brand purple `#6610f2` + its hover/dark shades, `#262626` footer,
       `#efefef` frame, `#ccc` page background in `@theme`; Josefin Sans +
       Inconsolata loaded via Google Fonts `<link>` in the root layout
-- [ ] Slider autoplays at 5000ms, wraps in both directions, arrows revealed
+- [x] Slider autoplays at 5000ms, wraps in both directions, arrows revealed
       on hover; pagination clamps at pages 1 and 5
-- [ ] Placeholder images seeded `picsum.photos/seed/typeface-<n>/...`; no
+- [x] Placeholder images seeded `picsum.photos/seed/typeface-<n>/...`; no
       source assets copied
-- [ ] `'use client'` on exactly 4 files (`page`, `Navbar`, `HeroSlider`,
+- [x] `'use client'` on exactly 4 files (`page`, `Navbar`, `HeroSlider`,
       `Pagination`); `layout`, `TopBar`, `Logo`, `BlogGrid`, `PostMeta`,
       `Sidebar`, `SocialIcon` and `Footer` carry no directive
-- [ ] Commit text records: source template (Wordify), preview URL, design
+- [x] Commit text records: source template (Wordify), preview URL, design
       tokens, and what differs (new name, placeholder images, metadata
       title, static forms)
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text
-- [ ] TEMPLATES.md Wordify row (line 299) flipped `[~]` early and `[x]` at
+- [x] TEMPLATES.md Wordify row (line 299) flipped `[~]` early and `[x]` at
       bookkeeping
