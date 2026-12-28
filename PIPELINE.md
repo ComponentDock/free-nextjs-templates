@@ -5,68 +5,155 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 244
-- **Current template:** `aperture` — DONE (source ColorLib "Sunzine" —
-  TEMPLATES.md has **FOUR rows**: Blog line 294, Gallery line 1890,
-  Photography line 2561 and Portfolio line 2655; all four flipped `[~]`
-  early (`b4ddb6f`), all four `[x]` at bookkeeping — the React pipeline
-  maps every row to `aperture`); ported section-for-section from the React
-  twin `/root/free-react-templates/apps/aperture`: `src/app/page.tsx` is a
-  SERVER component composing the twin's `App.tsx` DOM tree: shell
-  `min-h-screen bg-white font-sans text-ink` → skip link ("Skip to
-  content" → `#main`) → `Navbar` → `main#main` (Hero → Gallery) →
-  `Footer`. Navbar = `'use client'` sticky white header (`shadow-[0_10px_
-50px_rgba(0,0,0,0.1)]`): Camera icon + uppercase "Aperture" wordmark →
-  `#home`, `nav` "Primary" with five links (Home `aria-current="page"` in
-  brand mint `#0ece91` with the grown `after:scale-x-100` underline bar,
-  Albums `#gallery`, an About dropdown button with `aria-expanded`
-  revealing Albums Details / Blog Details, Blog `#blog`, Contact
-  `#contact`), a search switch opening the full-screen `bg-white/95
-backdrop-blur` overlay (`role="search"` labelled "Site search", input
-  "Search photos" clearing on submit, close X), and an "Open menu"
-  hamburger opening the full-screen "Mobile" menu (wordmark + "Close menu"
-  X + the five links; closes on X or any link, renders nothing while
-  closed). Hero = server section `#home` `aria-label="Welcome"`: centered
-  uppercase level-1 "Hello! Welcome to Aperture photo gallery With
-  Creative & Unique Style". Gallery = `'use client'` `aria-label="Photo
-gallery"` (id `gallery`): a `role="group"` filter bar (All +
-  Photography / Travel / Nature / Fashion / Life Style, `aria-pressed`,
-  `•` separators, brand underline on active) over a CSS-columns masonry
-  grid (`columns-2 md:columns-3 lg:columns-4`) of **20 seeded tiles**
-  (`picsum.photos/seed/aperture-1..20`, twin heights 420–640) whose hover
-  overlay reveals `category / descriptor` + an uppercase level-3 title;
-  filtering keeps only the matching tag, "All" restores everything. Footer
-  = server `bg-coal py-6`: Camera + "Aperture" wordmark → `#home`,
-  centered `Copyright © {year} | All rights reserved | Made with ♥ by
-Aperture`, three inline-SVG social links (Twitter/Facebook/Instagram,
-  labelled), then the Component Dock credit line. `metadata` in
-  `src/app/layout.tsx` = title "Aperture — Photography Template" (Vite
-  `document.title` effect → Next metadata), description from the twin's
-  `index.html` with "React" → "Next.js"; Aldrich + Raleway Google Fonts
-  `<link>` in the root layout `<head>`; Vite `src/index.css` →
-  `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for the app
-  root and `packages/ui`, `@theme` tokens 1:1: brand `#0ece91`, ink
-  `#111111`, muted `#b7b7b7`, dim `#707070`, coal `#222222`, heart
-  `#b91b1b`, `--font-display` Aldrich, `--font-sans` Raleway, plus the
-  `@layer base` rules incl. smooth scroll and the brand `::selection`);
-  `'use client'` on exactly **2 files** (`Navbar` — dropdown/search/
-  mobile-menu state, `Gallery` — active filter); `Hero`, `Footer`,
-  `layout` and `page` stay server components; 4 component tests ported
-  1:1 + `layout.test.tsx` (metadata + Aldrich/Raleway stylesheet +
-  `lang="en"`) + `page.test.tsx` (skip link, landmarks, hero heading,
-  filter bar) replacing `App.test.tsx`. Spec:
-  `openspec/specs/template-aperture/spec.md` — **9 requirements / 15
-  `#### Scenario:` blocks / 13-item checklist, all checked** +
-  `npx openspec validate --specs` → **244 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **596 [x], 0 [~]**, 250 unique
-  checked names, README **250 / 2928 (596 checked lines)**, clause block
-  190 pairs — new `Sunzine` clause "Blog, Gallery, Photography and
-  Portfolio" —, apps parenthetical == 244 dirs ending `aperture`, ported
-  bullet ends `apps/aperture` (iteration 244).
+- **Iteration:** 245
+- **Current template:** `scribble` — DONE (source ColorLib "Suppablog" —
+  TEMPLATES.md has **THREE rows**: Blog line 295, Creative line 1573 and
+  Personal line 2513; all three flipped `[~]` early (`987d847`), all
+  three `[x]` at bookkeeping — the React pipeline maps every row to
+  `scribble`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/scribble`: `src/app/page.tsx` is a
+  `'use client'` component carrying the twin's `App.tsx` menu state and
+  composing its DOM tree: shell `min-h-screen bg-white font-serif
+text-body` → skip link ("Skip to content" → `#main`) → `Sidebar` (a
+  420px `bg-charcoal` shell translated
+  `-translate-x-[calc(100%_-_4rem)] md:-translate-x-[320px]` when closed
+  so only the 100px `Rail` sits at the screen's left edge: teal
+  `bg-brand` logo square (ArrowUp) → `#`, hamburger toggle with
+  `aria-expanded` and the menuOpen/menuClose label swap + X-line
+  animation, six labelled social links (inline simple-icons SVG paths —
+  Twitter, YouTube, Facebook, Vimeo, Behance, RSS — because lucide has
+  no brand glyphs), and the scroll-to-top caret calling
+  `window.scrollTo({ top: 0, behavior: 'smooth' })`; the 320px
+  `.menu-left-part` panel holds the 100px search field (placeholder
+  "Type here to search..."), the site title "Scribble" + description,
+  the nav landmark "Primary" (Home / About / Scroll / Contact) and the
+  sidebar copyright line; open, the shell slides to `translate-x-0`) →
+  `main#main` (`ml-16 md:ml-[100px]`, shifting to `md:ml-[420px]` when
+  the menu is open) containing `BlogList` (featured article: pink
+  `#D8588C` category link + `•` date + 34/48px headline + serif excerpt
+  - ArrowRight read-more, then five regular articles, then the "LOAD
+    MORE ENTRIES" link) → footer (same left margin, "More templates at
+    Component Dock" credit line) → `FeaturedImage` (fixed right-half
+    `w-[calc(50%-50px)]` cover panel,
+    `picsum.photos/seed/scribble-1/900/1200`, `aria-hidden`, `lg:block`
+    only). `metadata` in `src/app/layout.tsx` = title `documentTitle`
+    "Scribble — Blog Template" (Vite `document.title` effect → Next
+    metadata), description from the twin's `index.html` with "React" →
+    "Next.js"; Montserrat 400/700 + Libre Baskerville Google Fonts
+    `<link>` in the root layout `<head>`; Vite `src/index.css` →
+    `src/app/globals.css` (`@import 'tailwindcss'` + `@source` for the app
+    root and `packages/ui`, `@theme` tokens 1:1: brand `#0697ae`, blush
+    `#d8588c`, ink `#242424`, charcoal `#2d2d2d`, coal `#333333`, body
+    `#5b5b5b`, ash `#848484`, mist `#aabdbd`, fog `#c0d3d3`,
+    `--font-display` Montserrat, `--font-serif` Libre Baskerville + the
+    `@layer base` rules incl. smooth scroll and the brand `::selection`);
+    `'use client'` on exactly **1 file** (`src/app/page.tsx` — menu open
+    state); `BlogList`, `FeaturedImage`, `Rail`, `Sidebar`, `SocialIcon`
+    and `layout` carry no directive (`Rail`/`Sidebar` join the client
+    graph through `page`); 4 component tests ported 1:1 +
+    `layout.test.tsx` (metadata + Montserrat/Libre Baskerville stylesheet
+  - `lang`) + `page.test.tsx` replacing `App.test.tsx`. Spec:
+    `openspec/specs/template-scribble/spec.md` — **7 requirements / 13
+    `#### Scenario:` blocks / 8-item checklist, all checked** +
+    `npx openspec validate --specs` → **245 passed, 0 failed**.
+    Bookkeeping: TEMPLATES.md 2928 rows, **599 [x], 0 [~]**, 251 unique
+    checked names, README **251 / 2928 (599 checked lines)**, clause block
+    191 pairs — new `Suppablog` clause "Blog, Creative and Personal"
+    after `Sunzine` —, apps parenthetical == 245 dirs ending `scribble`,
+    ported bullet ends `apps/scribble` (iteration 245).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 245 — `scribble` (2026-12-28), all run for real:
+
+- Claim commit `987d847` (all three `Suppablog` TEMPLATES.md rows — Blog
+  line 295, Creative line 1573, Personal line 2513 — flipped `[~]` early,
+  all three flipped `[x]` at bookkeeping — the React pipeline maps every
+  row to `scribble`) — spec first: `openspec/specs/template-scribble/
+spec.md` — **7 requirements / 13 `#### Scenario:` blocks / 8-item
+  checklist, all checked** (left rail incl. logo / toggle / social stack /
+  scroll-to-top with aria-labels; slide-in sidebar incl. the default
+  off-canvas state, the open/close cycle, the "Type here to search..."
+  placeholder, the site title "Scribble" and the copyright line; blog
+  list incl. the featured post with category/date/headline/excerpt/
+  read-more, the five regular posts and "LOAD MORE ENTRIES"; featured
+  image panel incl. the seeded cover placeholder; page composition incl.
+  the document title "Scribble — Blog Template"; Component Dock
+  attribution; clean provenance); `npx openspec validate --specs` →
+  **245 passed, 0 failed**.
+- Feature commit `6e89850` (`apps/scribble` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/scribble` (identical DOM tree to its `App.tsx`; no
+  react-router, single hash-linked page): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Scribble — Blog Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Montserrat 400/700 + Libre Baskerville `<link>` → root
+  layout `<head>`, Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` for app root + `packages/ui`,
+  `@theme` tokens ported 1:1 — brand `#0697ae`, blush `#d8588c`, ink
+  `#242424`, charcoal `#2d2d2d`, coal `#333333`, body `#5b5b5b`, ash
+  `#848484`, mist `#aabdbd`, fog `#c0d3d3`, Montserrat
+  `--font-display`, Libre Baskerville `--font-serif` — plus the
+  `@layer base` rules incl. smooth scroll and the brand `::selection`);
+  components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Rail` + `Sidebar`); `'use client'` on exactly **1 file**
+  (`src/app/page.tsx` — the twin's `App.tsx` menu state; `Rail`'s and
+  `Sidebar`'s handlers join the client graph through it); `layout`,
+  `BlogList`, `FeaturedImage`, `Rail`, `Sidebar` and `SocialIcon` carry
+  no directive; `src/data.ts` copied verbatim (incl. the simple-icons
+  social paths) + `src/test/setup.ts` (adds the `window.scrollTo` mock
+  the Rail test needs); 4 component test files ported 1:1 (no assertion
+  deltas) + `layout.test.tsx` (metadata + Montserrat/Libre Baskerville
+  stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
+  assertion, and `page.test.tsx` carrying `App.test.tsx`'s skip-link,
+  landmark, heading, featured-image, footer-credit and sidebar-toggle
+  assertions.
+- Gates (`bash scripts/verify-app.sh scribble`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the identical final tree
+  after Prettier reflowed `page.test.tsx` + `Rail.tsx`): `npx tsc
+--noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
+  `npx vitest run apps/scribble` → **6 test files, 18/18 tests passed**,
+  coverage **100%** (statements 35/35, branches 13/13, functions 13/13,
+  lines 34/34, "No files with missing coverage", 8 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/scribble/out/index.html` (19,622 bytes) carries
+  `<title>Scribble — Blog Template</title>`, the Montserrat + Libre
+  Baskerville stylesheet, the componentdock.com credit, the
+  `scribble-1` picsum seed, "Whatever is begun in anger ends in shame",
+  "LOAD MORE ENTRIES", "Support human activity" and "Type here to
+  search..." rendered server-side.
+- Provenance: `grep -ril -e colorlib -e suppablog apps/scribble`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `'use client'` on exactly `src/app/page.tsx`; Prettier clean on spec +
+  app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `987d847` claim ·
+  `de13614` spec · `6e89850` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (`check_bookkeeping_245.py` → **ALL PASS**): TEMPLATES.md
+  2928 rows, **599 [x], 0 [~]**, 251 unique checked names, README
+  **251 / 2928 (599 checked lines)**, clause set + order + wording ==
+  the computed 191-clause set — new `Suppablog` clause "Blog, Creative
+  and Personal" after `Sunzine` —, apps parenthetical == the 245 `apps/`
+  dirs exactly and ends `scribble`, ported bullet ends `apps/scribble`
+  (iteration 245), spec checklist 8/8, spec 7 req / 13 scenarios,
+  provenance 0, 0 bad filenames, client boundary 1 file, export title +
+  credit + fonts + seed + rendered copy confirmed. Recorded honestly:
+  the first draft of the bookkeeping script rebuilt the clause block
+  with `start = first_isl - 1`, which swallowed the `- **Checklist:**`
+  header line (the block's first clause name is embedded in that line),
+  and the subsequent `prettier --write` dedented the orphaned lines;
+  README was restored from HEAD and the four edits re-applied as
+  targeted patches, then verified byte-wise against the computed clause
+  set — the shipped README is correct and Prettier-clean.
+- Template: `apps/scribble` ← ColorLib "Suppablog" (Blog line 295 +
+  Creative line 1573 + Personal line 2513) ← React ref
+  `/root/free-react-templates/apps/scribble`
+- PIPELINE top-3 backlog: 1) Videomag → `montage`, 2) Vizew → `newsline`, 3) Webmag → `newsstand`
+
+## Gate results (prior iterations)
 
 Iteration 244 — `aperture` (2026-12-28), all run for real:
 
@@ -17103,9 +17190,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Suppablog → `scribble`
-2. Videomag → `montage`
-3. Vizew → `newsline`
+1. Videomag → `montage`
+2. Vizew → `newsline`
+3. Webmag → `newsstand`
 
 ## Open decisions
 

@@ -210,18 +210,18 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for `openspec/specs/template-scribble`
-- [ ] `scripts/verify-app.sh scribble` passes (typecheck + lint + 100%
+- [x] `npx openspec validate --specs` passes for `openspec/specs/template-scribble`
+- [x] `scripts/verify-app.sh scribble` passes (typecheck + lint + 100%
       coverage tests + build)
-- [ ] Section order matches the reference 1:1: left rail → slide-in
+- [x] Section order matches the reference 1:1: left rail → slide-in
       sidebar (search, site info, nav, footer) → blog list (featured +
       posts + load more) → right featured image panel
-- [ ] Brand teal `#0697AE` in `@theme`; fonts Montserrat + Libre
+- [x] Brand teal `#0697AE` in `@theme`; fonts Montserrat + Libre
       Baskerville loaded via Google Fonts `<link>`
-- [ ] Placeholder images seeded `picsum.photos/seed/scribble-<n>/...`;
+- [x] Placeholder images seeded `picsum.photos/seed/scribble-<n>/...`;
       no source assets copied
-- [ ] Bookkeeping records: source template (Suppablog), preview URL,
+- [x] Bookkeeping records: source template (Suppablog), preview URL,
       design tokens, and what differs (new name, placeholder image,
       nav links as anchors)
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the PR
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the PR
