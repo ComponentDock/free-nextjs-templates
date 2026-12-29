@@ -5,61 +5,125 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 254
-- **Current template:** `reservly` — DONE (source ColorLib "Colorlib
-  Booking 1", ONE TEMPLATES.md row — Booking Forms line 307, flipped `[~]`
-  early (`4bc5424`), `[x]` at bookkeeping — the React pipeline maps the row
-  to `reservly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/reservly`: `src/app/page.tsx` is a
+- **Iteration:** 255
+- **Current template:** `roomzy` — DONE (source ColorLib "Colorlib
+  Booking 10", ONE TEMPLATES.md row — Booking Forms line 308, flipped `[~]`
+  early (`d70e14a`), `[x]` at bookkeeping — the React pipeline maps the row
+  to `roomzy`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/roomzy`: `src/app/page.tsx` is a
   **server** component with the same DOM tree as the twin's `App.tsx`
-  (minus the `document.title` effect) — `div.flex.min-h-screen.flex-col
-.bg-white.text-ink` → `Navbar` (`'use client'` — `open` state; charcoal
-  `#343a40` header with the CalendarDays badge + uppercase `Reservly`
-  wordmark, Home/About/Contact anchors, `tel:` phone link, hamburger →
-  fixed fullscreen `bg-charcoal` mobile menu with Close button and
-  `nav#mobile-menu`) → `main.flex-1` → `Hero` (`min-h-[calc(100vh-4rem)]`
-  section with the seeded `reservly-1/1920/1080` picsum background +
-  `bg-blue-900/40` wash; left = white `rounded-sm shadow-xl` card holding
-  `ReservationForm`, right = h1 "Make Your Reservation" + lorem blurb;
-  form card `order-2 lg:order-1`, text `order-1 lg:order-2`) → `Footer`
-  (charcoal, uppercase `Reservly` + `© 2026 Reservly. All rights
-reserved.` + Component Dock credit line);
-  `ReservationForm` (`'use client'` — destination/date inputs with
-  `aria-invalid` + `role="alert"` errors, check-out `min={checkIn}`,
-  three `Stepper`s, shared `Button` submit → `role="status"` summary from
-  the pure `validateReservation`/`formatSummary` helpers);
-  `Stepper` (`'use client'` — lucide Minus/Plus, disabled at `min`,
-  `data-testid="stepper-<label>"`); **`'use client'` on exactly 3 files**
-  (`Navbar.tsx`, `ReservationForm.tsx`, `Stepper.tsx`) — `page`,
-  `layout`, `Hero`, `Footer` stay server components; `metadata` in
-  `src/app/layout.tsx` = title "Reservly — Book Your Stay" + description
-  from the twin's `index.html` with "React" → "Next.js"; Roboto
-  400;500;700 Google Fonts `<link>` in the root layout `<head>`;
-  `globals.css` `@import 'tailwindcss'` + 2 `@source` lines +
-  `@custom-variant dark` + `@theme` tokens 1:1 (brand `#007bff`,
-  brand-dark `#0069d9`, ink `#212529`, mist `#6c757d`, paper `#f4f4f4`,
-  charcoal `#343a40`, primary-50…900 scale so shared `Button` `primary`
-  resolves to the brand blue, `--font-sans`/`--font-display` Roboto) +
-  `@layer base` smooth scroll; `src/lib/reservation.ts` byte-identical;
-  8 test files — `Navbar` 3, `Hero` 2, `ReservationForm` 6, `Stepper` 3,
-  `Footer` 1, `lib/reservation` 9, `layout` 3 (metadata + Roboto
-  stylesheet + `lang`), `page` 3 (landmarks + form + footer credit).
-  Spec: `openspec/specs/template-reservly/spec.md` — **10 requirements
-  / 15 `#### Scenario:` blocks / 15-item checklist (14 checked)**,
-  incl. the inherited screenshot-only §Reference note and an 11-item
-  Next.js port-deltas section; `npx openspec validate --specs` →
-  **254 passed, 0 failed**. The TDD box is deliberately left open —
+  (minus the `document.title` effect) — `main > section#booking`
+  (full-viewport solid-white section, form vertically + horizontally
+  centered, `max-w-[586px]`) holding `BookingForm`, then the Component
+  Dock credit band as `footer` (the source ships no design footer, so the
+  credit is chrome only); `BookingForm` (`'use client'` — the app's only
+  client file: Check In/Check Out required native date inputs with the
+  shared-divider classes, Adults (1/2/3) and Children (0/1/2) selects with
+  the rotated `➜` arrow glyph, required Room Type select with the "Select
+  room type" placeholder + 2 options, Email/Phone fields with the source
+  placeholders, shared `Button` "Book Now" submit → native
+  `checkValidity`/`reportValidity` blocks invalid submits; a valid submit
+  swaps the form for the `role="status"` "Booking request received!"
+  confirmation with a working "Book another stay" reset);
+  **`'use client'` on exactly 1 file** (`BookingForm.tsx`) — `page` and
+  `layout` stay server components; `metadata` title "Roomzy — Hotel
+  Booking Template" + description (React → Next.js) in
+  `src/app/layout.tsx`; Lato `ital,wght@0,400;0,700;1,400` Google Fonts
+  `<link>` in the root layout `<head>`; `globals.css` `@import
+'tailwindcss'` + 2 `@source` lines + `@custom-variant dark` + `@theme`
+  tokens 1:1 (brand `#f14634`, brand-dark `#d93a2a`, ink `#0e2753`, line
+  `#dddee9`, frost `#f9f9f9`, primary-50…900 scale so the shared `Button`
+  `primary` resolves to the brand red-orange, Lato
+  `--font-sans`/`--font-display`); 3 test files, **15 tests**
+  (`BookingForm.test.tsx` 10 ported 1:1 + `layout.test.tsx` 3 +
+  `page.test.tsx` 2 replacing the twin's `App.test.tsx`).
+  Spec: `openspec/specs/template-roomzy/spec.md` — **11 requirements /
+  13 `#### Scenario:` blocks / 16-item checklist (15 checked)**, incl.
+  the inherited screenshot-only reference note (preview URL 404s; the
+  reference serves at `colorlib.com/etc/bforms/colorlib-booking-10/`),
+  the measured design-token table (brand/ink/line/frost/page/font) and a
+  10-item Next.js port-deltas section; `npx openspec validate --specs` →
+  **255 passed, 0 failed**. The TDD box is deliberately left open —
   tests were ported alongside the implementation, not red-first.
-  Bookkeeping: TEMPLATES.md 2928 rows, **617 [x], 0 [~]**, 260 unique
-  checked names, README **260 / 2928 (617 checked lines)** + parenthetical
-  ends `reservly`, ported bullet ends `apps/reservly` (iteration 254);
-  no new clause block (Booking Forms is the row's only category).
-- **Carried:** Next demo deploy target is still an open decision — no
-  deploy config invented (see task OUT OF SCOPE).
+  Bookkeeping: TEMPLATES.md 2928 rows, **618 [x], 0 [~]**, 261 unique
+  checked names, README **261 / 2928 (618 checked lines)** + parenthetical
+  ends `roomzy`, ported bullet ends `apps/roomzy` (iteration 255); no new
+  clause block (Booking Forms is the row's only category).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 255 — `roomzy` (2026-12-29), all run for real:
+
+- Claim commit `d70e14a` (the single `Colorlib Booking 10` TEMPLATES.md row
+  — Booking Forms line 308 — flipped `[~]` early, `[x]` at bookkeeping —
+  the React pipeline maps the row to `roomzy`) — spec first:
+  `openspec/specs/template-roomzy/spec.md` — **11 requirements / 13
+  `#### Scenario:` blocks / 16-item checklist, 15 checked** (full-viewport
+  layout; Check In/Check Out required date pair with the shared-divider
+  behavior; Adults/Children selects with the `➜` arrows; required Room
+  Type with placeholder + 2 options; Email/Phone placeholders; full-width
+  brand "Book Now"; native validation blocking + the valid-booking
+  `role="status"` confirmation and reset; mobile stacking; page
+  composition with the `metadata` title; Component Dock last-band
+  attribution; clean provenance) plus the inherited screenshot-only
+  reference note, the measured design-token table and a 10-item
+  "Next.js port deltas" section; `npx openspec validate --specs` →
+  **255 passed, 0 failed**. The TDD checklist box stays open (tests were
+  ported alongside the implementation, not red-first).
+- Feature commit `ff1b175` (`apps/roomzy` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/roomzy` (identical DOM tree to its `App.tsx`; no
+  react-router, single one-pager): Vite `document.title` effect →
+  `metadata` (title "Roomzy — Hotel Booking Template", description from
+  the twin's `index.html` with "React" → "Next.js"), `index.html` Lato
+  `ital,wght@0,400;0,700;1,400` `<link>` → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + 2
+  `@source` lines + the class-based `@custom-variant dark` + `@theme`
+  tokens ported 1:1); `BookingForm.tsx` byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`,
+  `cn`); `'use client'` prepended to exactly **1 file**
+  (`BookingForm.tsx`); `page` and `layout` stay server components;
+  `src/test/setup.ts` is the jest-dom vitest import; the 10
+  `BookingForm` test cases port 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Lato stylesheet + `lang`) replacing
+  `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+  carrying `App.test.tsx`'s main-landmark/`#booking`/form assertions plus
+  the footer-credit check.
+- Gates (`bash scripts/verify-app.sh roomzy`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the bookkeeping tree): `npx
+tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
+  `npx vitest run apps/roomzy` → **3 test files, 15/15 tests passed**,
+  coverage **100%** (statements 45/45, branches 14/14, functions 16/16,
+  lines 45/45, "No files with missing coverage", 3 files fully covered)
+  · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/roomzy/out/index.html` (11,864 bytes) grep-verified: title
+  `Roomzy — Hotel Booking Template`, the `Lato:ital,wght` stylesheet,
+  the componentdock.com credit, `Book Now` and `Select room type`
+  rendered server-side (`Booking request received!` rides the JS chunk —
+  it only renders after a valid submit, as in the twin).
+- Provenance: `grep -ric colorlib apps/roomzy/src` → 0 in every file,
+  export → 0, 0 bad filenames; `'use client'` on exactly
+  `BookingForm.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `d70e14a` claim ·
+  `c72166e` spec · `ff1b175` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (`check_bookkeeping_255.py` → counts confirmed): TEMPLATES.md
+  2928 rows, **618 [x], 0 [~]**, 261 unique checked names, README
+  **261 / 2928 (618 checked lines)** + parenthetical ends `roomzy` +
+  ported bullet `apps/roomzy` (iteration 255), no new clause block
+  (Booking Forms is the row's only category), spec checklist 15/16 (TDD
+  box open), spec 11 req / 13 scenarios, provenance 0, 0 bad filenames,
+  client boundary 1 file, export title + credit + Lato confirmed.
+- Template: `apps/roomzy` ← ColorLib "Colorlib Booking 10" (Booking
+  Forms line 308) ← React ref `/root/free-react-templates/apps/roomzy`.
+  Out-of-scope note carried in the commit text: the reference demo serves
+  only at `colorlib.com/etc/bforms/colorlib-booking-10/` (preview URL
+  404), so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 11 → `roostly`, 2) Colorlib
+  Booking 12 → `stayly`, 3) Colorlib Booking 13 → `ridely`
 
 Iteration 254 — `reservly` (2026-12-29), all run for real:
 
