@@ -5,52 +5,134 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 263
-- **Current template:** `guestly` — DONE (source ColorLib "Colorlib Booking 18",
-  ONE TEMPLATES.md row — Booking Forms line 316 — flipped `[~]` early
-  (`983f2ed`), `[x]` at bookkeeping — the React pipeline maps the row to
-  `guestly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/guestly`: `src/app/page.tsx` **server
+- **Iteration:** 264
+- **Current template:** `skyly` — DONE (source ColorLib "Colorlib Booking 19",
+  ONE TEMPLATES.md row — Booking Forms line 317 — flipped `[~]` early
+  (`a622f08`), `[x]` at bookkeeping — the React pipeline maps the row to
+  `skyly`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/skyly`: `src/app/page.tsx` **server
   component** (same DOM tree as the twin's `App.tsx`, minus the title effect)
-  → `<>` > `main` > `section#booking` (`flex min-h-screen items-center
-justify-center bg-white px-[15px] py-10` — the WHITE page background) >
-  `BookingForm` + slim `footer` credit band (`border-t border-black/10
-bg-white text-panel/70`, Component Dock link); `BookingForm.tsx` byte-
-  identical to the twin except the ui import swap — near-black
-  `max-w-[642px]` sharp-cornered no-shadow card whose TOP HALF is the
-  full-width photo header (`guestly-1/1280/600` picsum seed under a
-  `bg-scrim` = `rgba(81,81,81,0.8)` overlay, padding 85px 25px 25px) holding
-  the Medula One 58px white capitalized h2 "Reserve your Room" + 18px white
-  Lorem-ipsum subtitle; dark form area (`p-[30px]`): Row 1 Arrival date +
-  Departure date pill inputs (required, NO ⇔ divider, `text-dim` empty →
-  `text-white` filled, focus flips white fill + `text-ink`) · Row 2 Rooms
-  1/2/3 + Adults 1/2/3 + Kids 0/1/2 selects in one `md:grid-cols-3` row, each
-  with the floating dim-white `➜` arrow at right 10px bottom 7px (dims to
-  `rgba(0,0,0,0.3)` on focus, NO tab background) · static uppercase orange
-  `ml-[20px]` 14px labels above every field · full-width pill `bg-brand`
-  "Check availability" button (55px, radius 40px, `hover:bg-brand-dark`) →
-  validation messages or the orange `role="status"` summary; `validateBooking`
-  / `formatSummary` in `src/lib/booking.ts` byte-identical (departure ≥
-  arrival; rooms/adults/kids NOT required); **`'use client'` on exactly 1
-  file** (`BookingForm.tsx`); `metadata` title "Guestly — Room Reservation
-  Widget Template"; Lato 400;700 + Medula One `<link>` in root layout;
-  `globals.css` tokens 1:1 (`@theme`: brand `#ff9000`, brand-dark `#e68200`,
-  panel `#0f0f0f`, ink `#222`, dim rgba(255,255,255,0.15), scrim
-  rgba(81,81,81,0.8), Lato `--font-sans`, Medula One `--font-display`);
-  uses `packages/ui` `Button` + `cn` like the twin; 4 test files, **26 tests**
-  (BookingForm 14 + booking 5 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-guestly/spec.md` — **9 requirements / 11
-  `#### Scenario:` blocks / 16-item checklist (15 checked, TDD box open)**,
-  incl. the inherited live-demo reference note (slug-only preview 404s for the
-  classic Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-18/`
-  authoritative), the measured design-token table (`#ff9000` orange brand /
-  `#e68200` brand-dark / `#0f0f0f` panel / `#222` ink / dim + scrim rgba /
-  Lato + Medula One) and a 10-item port-deltas section;
-  `npx openspec validate --specs` → **263 passed, 0 failed**. TDD box open.
+  → `<>` > `main` > `section#booking` (full-bleed `bg-cover bg-center`
+  inline-style photo `skyly-1/1920/1080` seed, `min-h-screen`, content
+  vertically centered) > 12-col row: LEFT CTA column (`md:col-span-4
+md:pt-[45px]` — h1 "Book your flight today" 52px uppercase `text-brand`
+  - 22px `text-ink` Lorem paragraph) + RIGHT `md:col-span-7 md:col-start-6`
+    column holding `BookingForm`, then the slim Component Dock credit
+    `footer` (`border-t border-black/10 bg-white text-ink`, componentdock.com
+    link); `BookingForm.tsx` byte-identical to the twin except the ui import
+    swap — white `max-w-[642px]` radius-4px soft-shadow card (padding 45/25/25)
+    with the custom circular flight-type radios (Roundtrip default / One way /
+    Multi-City, 20px `#dfe5e9` circles, 10px `#4fa3e3` checked dot, 15px
+    inter-label spacing) · Flying from/Flying to text pair (placeholder "City
+    or airport", source typo "Flyning to" fixed) · Departing/Returning required
+    date pair (NO ⇔ divider, `text-mist` empty → `text-ink` filled) · Adults
+    1/2/3 + Children 0/1/2 + Travel class selects in one `md:grid-cols-3` row
+    with floating `#dfe5e9` `➜` arrows (right 6px bottom 6px, no tab bg) ·
+    floating `text-label` uppercase 12px labels (top 6px left 20px) · full-width
+    `bg-brand` 65px radius-4px "Show flights" button → validation messages or
+    the blue `role="status"` summary; `src/lib/booking.ts` byte-identical
+    (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata` title
+    "Skyly — Airline Flight Booking Template"; Lato 400;700 `<link>` in root
+    layout (no display font); `globals.css` tokens 1:1; `packages/ui`
+    `Button`+`cn`; 4 test files, **28 tests** (BookingForm 15 + booking 5 +
+    layout 3 + page 5)
+- **Spec:** `openspec/specs/template-skyly/spec.md` — **12 requirements / 15
+  `#### Scenario:` blocks / 19-item checklist (18 checked, TDD box open)**;
+  inherited live-demo note (slug-only preview 404s for the classic Booking
+  Forms family; `colorlib.com/etc/bforms/colorlib-booking-19/` authoritative),
+  measured token table (`#4fa3e3` brand / `#3d8fd4` hover / `#98c9ee` label /
+  `#dfe5e9` mist / `#191a1e` ink / `#f9fafb` soft / Lato only) + 10-item
+  port-deltas; `npx openspec validate --specs` → **264 passed, 0 failed**.
+  TDD box open
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 264 — `skyly` (2026-12-29), all run for real:
+
+- Claim commit `a622f08` (the single `Colorlib Booking 19` TEMPLATES.md row —
+  Booking Forms line 317 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `skyly`) — spec first:
+  `openspec/specs/template-skyly/spec.md` — **12 requirements / 15
+  `#### Scenario:` blocks / 19-item checklist, 18 checked** (full-viewport
+  `#booking` section with the full-bleed cover/center photo background
+  (`skyly-1/1920/1080` seed) centering the two-column row; LEFT CTA h1
+  "Book your flight today" 52px uppercase `#4fa3e3` + 22px `#191a1e`
+  paragraph; RIGHT white 642px radius-4px soft-shadow card (padding 45/25/25)
+  with the Roundtrip/One way/Multi-City custom circular radios, the
+  Flying from/Flying to pair (source typo "Flyning to" fixed), the required
+  Departing/Returning date pair with the returning ≥ departing guard, the
+  Adults/Children/Travel class 3-column row with the floating `#dfe5e9`
+  `➜` arrows, the floating `#98c9ee` in-input labels, the full-width 65px
+  `#4fa3e3` "Show flights" button showing validation messages or the blue
+  summary, mobile single-column stacking, Component Dock last-band
+  attribution, clean provenance) plus the inherited live-demo reference note
+  (slug-only preview 404s for the classic family; the source page's LIVE
+  PREVIEW → `colorlib.com/etc/bforms/colorlib-booking-19/` is authoritative),
+  the measured design-token table (`#4fa3e3` / `#3d8fd4` / `#98c9ee` /
+  `#dfe5e9` / `#191a1e` / `#f9fafb` / Lato only) and a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **264 passed, 0
+  failed**. Note: the spec commit subject (`01798c9`) says "14 scenarios" —
+  the shipped spec has **15** (miscount in the subject; the shipped file is
+  authoritative; pushed history is never rewritten, so the correction lives
+  here). The TDD checklist box stays open (tests were ported alongside the
+  implementation, not red-first).
+- Spec commit `01798c9` · feature commit `9e7bee5` (`apps/skyly` +
+  `package-lock.json` — the workspace was registered via `npm install`) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/skyly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Skyly — Airline Flight Booking Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Lato 400;700 `<link>` → root layout `<head>` (no display
+  font), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + 2 `@source` lines + the class-based `@custom-variant dark`
+  - the `@theme` tokens ported 1:1: brand `#4fa3e3`, brand-dark `#3d8fd4`,
+    label `#98c9ee`, mist `#dfe5e9`, ink `#191a1e`, soft `#f9fafb`, Lato
+    `--font-sans`); `BookingForm.tsx` byte-identical to the twin except
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`, `cn`)
+    plus the `'use client'` directive prepended to exactly **1 file**;
+    `page` and `layout` stay server components; `src/lib/booking.ts`
+    byte-identical (`diff`-verified); `src/test/setup.ts` is the jest-dom
+    vitest import; the 15 `BookingForm` + 5 `booking` test cases port 1:1
+    (no assertion deltas) + `layout.test.tsx` (metadata + Lato stylesheet +
+    `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+    `page.test.tsx` carrying `App.test.tsx`'s photo-background, CTA-column,
+    card-centering, no-navbar/single-section and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh skyly`, green run 1 on the uncommitted
+  feature tree and green run 2 on the committed feature tree — zero code
+  fixes): `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0,
+  0 errors · `npx vitest run apps/skyly` → **4 test files, 28/28 tests
+  passed**, coverage **100%** (statements 43/43, branches 32/32, functions
+  16/16, lines 41/41, "No files with missing coverage", 4 files fully
+  covered) · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static
+  export — `apps/skyly/out/index.html` (14,863 bytes) grep-verified: title
+  `Skyly — Airline Flight Booking Template`, the `Lato:wght@400;700`
+  Google Fonts stylesheet, the componentdock.com credit, `Book your flight
+today`, `Show flights`, `City or airport` and the `skyly-1` picsum seed
+  rendered server-side.
+- Provenance: `grep -ril -e colorlib -e sogo apps/skyly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly `components/BookingForm.tsx`; Prettier clean on spec + app +
+  README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `a622f08` claim ·
+  `01798c9` spec · `9e7bee5` feature · bookkeeping commit (this entry) — HEAD
+  == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **629 [x], 0 [~]**, 271 unique checked names, README **271 / 2928 (629
+  checked lines)** + `skyly` appended to the name parenthetical + ported
+  bullet `apps/skyly` (iteration 264); no new clause block (Booking Forms is
+  the row's only category), spec checklist 18/19 (TDD box open), spec 12 req
+  / 15 scenarios, provenance 0, 0 bad filenames, client boundary 1 file,
+  export title + credit + Lato + `skyly-1` seed confirmed.
+- Template: `apps/skyly` ← ColorLib "Colorlib Booking 19" (Booking Forms
+  line 317) ← React ref `/root/free-react-templates/apps/skyly`.
+  Out-of-scope note carried in the commit text: the slug-only preview URL
+  404s for this classic family, so the screenshot + React twin are the
+  governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 2 → `coastly`, 2) Colorlib
+  Booking 20 → `bookly`, 3) Colorlib Booking 3 → `nestly`
 
 Iteration 263 — `guestly` (2026-12-29), all run for real:
 

@@ -490,40 +490,40 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-skyly`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests are
       ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh skyly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh skyly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section with the full-bleed
+- [x] Fidelity: full-viewport `#booking` section with the full-bleed
       cover/center PHOTO background (`skyly-1/1920/1080` seed), content
       vertically centered; LEFT CTA (h1 "Book your flight today", 52px
       uppercase `#4fa3e3` weight 400 + 22px `#191a1e` paragraph) + RIGHT
       white card (max-width 642px, radius 4px, shadow `0 0 10px -5px
-    rgba(0,0,0,0.4)`, padding 45px 25px 25px); fields in source order
+rgba(0,0,0,0.4)`, padding 45px 25px 25px); fields in source order
       (Roundtrip/One way/Multi-City radios → Flying from + Flying to →
       Departing + Returning → Adults + Children + Travel class → Show
       flights); NO navbar, NO design footer; brand tokens from this spec
       (`#4fa3e3` brand, `#3d8fd4` brand-dark, `#98c9ee` label, `#dfe5e9`
       mist, `#191a1e` ink, `#f9fafb` soft, Lato) in `@theme`
-- [ ] Lato 400/700 via Google Fonts `<link>` in the root layout (NO display
+- [x] Lato 400/700 via Google Fonts `<link>` in the root layout (NO display
       font)
-- [ ] Page background = seeded picsum (`skyly-1/1920/1080`) cover/center,
+- [x] Page background = seeded picsum (`skyly-1/1920/1080`) cover/center,
       full-bleed (source `background.jpg` not copied)
 - [x] CTA: h1 "Book your flight today" 52px uppercase `#4fa3e3` weight 400 +
       22px `#191a1e` paragraph
-- [ ] Radios: Roundtrip / One way / Multi-City custom circles (20px, 2px
+- [x] Radios: Roundtrip / One way / Multi-City custom circles (20px, 2px
       `#dfe5e9` border, checked → 10px `#4fa3e3` dot), labels weight 700
       `#191a1e`, 30px left padding, 15px inter-label spacing
-- [ ] Inputs: white fill, height 65px, `padding 0 15px` + `padding-top 24px`,
+- [x] Inputs: white fill, height 65px, `padding 0 15px` + `padding-top 24px`,
       `#191a1e` bold 16px text, 2px `#dfe5e9` border, radius 4px; focus →
       `#f9fafb`; placeholder / empty date `#dfe5e9`
-- [ ] Floating labels: absolute top 6px left 20px, 12px uppercase weight-700
+- [x] Floating labels: absolute top 6px left 20px, 12px uppercase weight-700
       `#98c9ee`, `htmlFor`/`id` associated; "Flying to" (source typo
       "Flyning to" fixed)
-- [ ] Selects: Adults (1/2/3), Children (0/1/2), Travel class
+- [x] Selects: Adults (1/2/3), Children (0/1/2), Travel class
       (Economy/Business/First) side by side in a 3-column row;
       `appearance: none`; floating `#dfe5e9` 32×32 rotated `➜` arrow glyph at
       right 6px bottom 6px
@@ -531,17 +531,17 @@ Component Dock (`https://www.componentdock.com/`) instead.
       18px text, height 65px, radius 4px, border none; validates (dates
       required, returning ≥ departing) and shows summary / validation
       messages
-- [ ] Mobile (≤768px): CTA stacks above card; rows collapse to a single
+- [x] Mobile (≤768px): CTA stacks above card; rows collapse to a single
       column; card centered with max-width 642px
-- [ ] Placeholder images via `picsum.photos/seed/skyly-<n>/<w>/<h>`, no
+- [x] Placeholder images via `picsum.photos/seed/skyly-<n>/<w>/<h>`, no
       copied assets
-- [ ] App imports Button/cn from `packages/ui`
-- [ ] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
+- [x] App imports Button/cn from `packages/ui`
+- [x] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
       `layout` stay server components
-- [ ] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
+- [x] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
       counts + `PIPELINE.md`
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, `TEMPLATES.md` and the commit
       text
