@@ -5,46 +5,143 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 260
-- **Current template:** `innly` — DONE (source ColorLib "Colorlib Booking
-  Form V15", ONE TEMPLATES.md row — Booking Forms line 313, flipped `[~]`
-  early (`58b2861`), `[x]` at bookkeeping — the React pipeline maps the row
-  to `innly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/innly`: `src/app/page.tsx` **server
+- **Iteration:** 261
+- **Current template:** `lodgely` — DONE (source ColorLib "Colorlib Booking
+  16" + "Sogo", THREE TEMPLATES.md rows — Booking Forms line 314, Hotel line
+  2011, Travel line 3082 — all flipped `[~]` early (`39302e1`), all `[x]` at
+  bookkeeping — the React pipeline maps all three rows to `lodgely`); ported
+  section-for-section from the React twin
+  `/root/free-react-templates/apps/lodgely`: `src/app/page.tsx` **server
   component** (same DOM tree as the twin's `App.tsx`, minus the title
-  effect) → `main > section#booking` (full-viewport seeded picsum
-  resort photo `innly-10/1600/900` + `aria-hidden` `bg-black/20` light
-  scrim) → `BookingForm` → Component Dock credit band as `footer`
-  (`border-t border-mist bg-white`, slate text); `BookingForm` `'use
-client'` (768px WHITE `bg-white` card, padding 30px, radius 3px,
-  centered serif h1 "Make your reservation"; STATIC bronze labels above
-  every field; boxed controls: white bg, 50px, 1px `#e1e1e1` border →
-  bronze `#c99552` on focus, 14px `#6b6b6d`; Check In | Check out date
-  pair side by side with the bronze `⇔` divider hidden below md; No of
-  rooms 1/2/3 · Adults 1/2/3 · Children 0/1/2 selects with the grey
-  24px `➜` arrow tab (bronze + white glyph on focus-within); shared
-  `Button` "Check availability" solid `bg-brand text-white` → pure
-  `validateBooking`/`formatSummary`; invalid submit = 5 errors / no
-  summary, valid reveals `role="status"` summary on `bg-brand/10`);
-  **`'use client'` on exactly 1 file**; `metadata` title "Innly — Resort
-  Reservation Form Template"; Cardo 700 + Josefin Sans 400;700 `<link>`
-  in root layout; `globals.css` 1:1 (`@theme`: brand `#c99552`, ink
-  `#0c0c09`, mist `#e1e1e1`, slate `#6b6b6d`, primary 50–900 bronze
-  scale, Josefin Sans / Cardo stacks); `src/lib/booking.ts`
-  byte-identical; 4 test files, **25 tests** (BookingForm 10 + booking 8
-  - layout 3 + page 4)
-- **Spec:** `openspec/specs/template-innly/spec.md` — **8 requirements /
-  10 `#### Scenario:` blocks / 15-item checklist (14 checked)**, incl. the
-  inherited live-demo reference note (preview URL 404s; reference serves
-  at `colorlib.com/etc/bforms/colorlib-booking-15/`), the measured
-  design-token table (`#c99552` bronze / `#0c0c09` ink / `#e1e1e1` mist /
-  `#6b6b6d` slate / Josefin Sans + Cardo) and a 10-item Next.js
-  port-deltas section; `npx openspec validate --specs` → **260 passed, 0
-  failed**. TDD box left open.
+  effect) → `div.flex.min-h-screen.flex-col` > `Navbar` + `main` (Hero,
+  BookingForm, Welcome, Rooms, Photos, RestaurantMenu, Testimonials, Events,
+  CtaBanner) + `Footer`; sticky translucent navbar (`bg-white/95
+backdrop-blur`) with the hamburger "Mobile navigation" panel; hero with
+  the `lodgely-hero/1600/900` photo at `opacity-45`, the "Welcome To 5 Star
+  Hotel" eyebrow, the "A Best Place To Stay" h1, the Book Now pill and the
+  Scroll Down link; light `bg-light-bg` booking row (Check In/Check Out date
+  inputs + Adults/Children selects 1/2/3/4+ with golden lucide
+  Calendar/Users/Baby icons on the bold labels, pill "Check Availability"
+  with a `preventDefault` submit — no navigation); split Welcome with the
+  overlapping `lodgely-about/800/600` + `lodgely-food/400/400` photos and
+  the "Learn More"/"or See video" row; 3 room cards (Single $90 / Family
+  $120 / Presidential $250, `lodgely-room-1/2/3` under the `from-ink/80`
+  gradient with "More Details"); 6-image Photos gallery
+  (`lodgely-photo1…6`); RestaurantMenu over `lodgely-restaurant` at
+  `opacity-30` with pill tabs Mains/Desserts/Drinks (Mains active by
+  default, 4 white `shadow-sm` item cards per tab); Testimonials (3 cards,
+  `lodgely-avatar1/2/3`, Sarah Johnson / Michael Chen / Emily Davis); Events
+  on `bg-paper` (3 cards, `lodgely-event1/2/3`, dates August 15 /
+  September 20 / December 31, 2026); CtaBanner over `lodgely-cta/1600/500`
+  - `bg-black/45` scrim ("A Best Place To Stay. Reserve Now!" + white
+    outline pill); dark `bg-ink` 4-column Footer (Quick Links, More Links,
+    Contact with MapPin/Phone/Mail lucide icons, Newsletter form that clears
+    the email input on submit) + `border-t border-gray-800` copyright bar
+    with the Component Dock `target="_blank"` link and four labelled inline-
+    SVG socials; **`'use client'` on exactly 4 files** (`Navbar.tsx`,
+    `BookingForm.tsx`, `RestaurantMenu.tsx`, `Footer.tsx`); `metadata` title
+    "Lodgely — Luxury Hotel Template"; Playfair Display 400;500;600;700 +
+    Roboto 300;400;500;700 `<link>` in root layout; `globals.css` 1:1
+    (`@theme`: brand `#ffba5a`, brand-dark `#e5a44e`, ink `#6c757d`,
+    ink-dark `#495057`, paper `#f2f4fb`, mist `#adb5bd`, dark `#000000`,
+    primary 50–900 amber scale, Roboto `--font-sans`, Playfair Display
+    `--font-display`); NO `packages/ui` import (the twin uses none — only
+    `lucide-react` icons, added as an app dependency); 13 test files,
+    **52 tests** (11 component files = 48 tests + layout 3 + page 1)
+- **Spec:** `openspec/specs/template-lodgely/spec.md` — **13 requirements /
+  18 `#### Scenario:` blocks / 11-item checklist (10 checked)**, incl. the
+  inherited three-row mapping note (Booking 16 + both Sogo rows; the
+  slug-only preview URL 404s for this classic family, the source page's
+  LIVE PREVIEW button is authoritative), the measured design-token table
+  (`#ffba5a` golden amber / `#6c757d` ink / `#f2f4fb` paper / `#adb5bd`
+  mist / Playfair Display + Roboto) and a 10-item Next.js port-deltas
+  section; `npx openspec validate --specs` → **261 passed, 0 failed**. TDD
+  box left open.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 261 — `lodgely` (2026-12-29), all run for real:
+
+- Claim commit `39302e1` (THREE TEMPLATES.md rows — `Colorlib Booking 16`
+  Booking Forms line 314, `Sogo` Hotel line 2011, `Sogo` Travel line 3082 —
+  all flipped `[~]` early, all `[x]` at bookkeeping — the React pipeline
+  maps all three rows to `lodgely`) — spec first:
+  `openspec/specs/template-lodgely/spec.md` — **13 requirements / 18
+  `#### Scenario:` blocks / 11-item checklist, 10 checked** (sticky
+  translucent navbar with brand + 5 links + Booking Now pill + hamburger
+  mobile panel; hero photo at 45% opacity with eyebrow/h1/CTA/scroll link;
+  booking row with date inputs + Adults/Children 1/2/3/4+ selects and the
+  preventDefault submit; split Welcome with overlapping inset photos; 3
+  room cards $90/$120/$250; 6-image gallery; restaurant pill tabs with
+  Mains default + tab switching; 3 testimonials; 3 dated event cards; CTA
+  banner with the Reserve Now outline pill; footer link/contact columns,
+  the newsletter clear-on-submit and the Component Dock attribution; page
+  composition + metadata title; clean provenance) plus the inherited
+  three-row mapping note, the measured design-token table and a 10-item
+  "Next.js port deltas" section; `npx openspec validate --specs` →
+  **261 passed, 0 failed**. The TDD checklist box stays open (tests were
+  ported alongside the implementation, not red-first).
+- Spec commit `b88e351` · feature commit `99294b1` (`apps/lodgely` +
+  `package-lock.json` — the workspace was registered via `npm install`,
+  adding the `lucide-react` app dependency) — section-for-section port of
+  React twin `/root/free-react-templates/apps/lodgely` (identical DOM tree
+  to its `App.tsx`; no react-router, single one-pager): Vite
+  `document.title` effect → `metadata` (title "Lodgely — Luxury Hotel
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Playfair Display 400–700 + Roboto 300–700
+  `<link>` → root layout `<head>`, Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + 2 `@source` lines + the
+  class-based `@custom-variant dark` + the `@theme` tokens ported 1:1); all
+  11 components byte-identical to the twin (this app imports no
+  `packages/ui` components — only `lucide-react` icons + hooks) with `'use
+client'` prepended to exactly **4 files** (`Navbar.tsx`,
+  `BookingForm.tsx`, `RestaurantMenu.tsx`, `Footer.tsx`); `page` and
+  `layout` stay server components; `src/test/setup.ts` is the jest-dom
+  vitest import; the 48 component test cases port 1:1 (no assertion deltas)
+  - `layout.test.tsx` (metadata + both font stylesheets + `lang`) replacing
+    `App.test.tsx`'s `document.title` assertion, and `page.test.tsx` carrying
+    `App.test.tsx`'s "renders all major sections" assertions (title
+    assertion moved to layout).
+- Gates (`bash scripts/verify-app.sh lodgely`, green run 1 on the feature
+  tree and green run 2 on the committed feature tree — zero code fixes):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0
+  errors · `npx vitest run apps/lodgely` → **13 test files, 52/52 tests
+  passed**, coverage **100%** (statements 55/55, branches 8/8, functions
+  35/35, lines 55/55, "No files with missing coverage", 13 files fully
+  covered) · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static
+  export — `apps/lodgely/out/index.html` (49,710 bytes) grep-verified:
+  title `Lodgely — Luxury Hotel Template`, the `Playfair+Display`/`Roboto`
+  Google Fonts stylesheet, the componentdock.com credit,
+  `A Best Place To Stay`, `Check Availability`, `Our Restaurant Menu`,
+  `Reserve Now!` and **all 20 `lodgely-*` picsum seeds** (hero, about,
+  food, room-1/2/3, photo1…6, restaurant, avatar1…3, event1…3, cta)
+  rendered server-side.
+- Provenance: `grep -ril -e colorlib -e sogo apps/lodgely` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly `BookingForm.tsx`, `Footer.tsx`, `Navbar.tsx`,
+  `RestaurantMenu.tsx`; Prettier clean on spec + app + README + TEMPLATES.
+- Commits pushed (`git push --no-verify origin main`): `39302e1` claim ·
+  `b88e351` spec · `99294b1` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **626 [x], 0 [~]**, 268 unique checked names, README **268 / 2928 (626
+  checked lines)** + new clause block entry `Sogo` "Hotel and Travel" (198
+  clauses; slots between `Flatter` and `Villa` per the
+  category-group/alphabetical order) + parenthetical ends `lodgely` +
+  ported bullet `apps/lodgely` (iteration 261), spec checklist 10/11 (TDD
+  box open), spec 13 req / 18 scenarios, provenance 0, 0 bad filenames,
+  client boundary 4 files, export title + credit + both fonts + all 20
+  seeds confirmed. Note: `apps/lodgely/next-env.d.ts` is committed —
+  matches the repo-wide convention (261 tracked `next-env.d.ts` files).
+- Template: `apps/lodgely` ← ColorLib "Colorlib Booking 16" (Booking Forms
+  line 314) + "Sogo" (Hotel line 2011 + Travel line 3082) ← React ref
+  `/root/free-react-templates/apps/lodgely`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 17 → `hostly`, 2) Colorlib
+  Booking 18 → `guestly`, 3) Colorlib Booking 19 → `skyly`
 
 Iteration 260 — `innly` (2026-12-29), all run for real:
 
