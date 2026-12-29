@@ -96,14 +96,14 @@ Reservly lives in `apps/reservly` and uses shared components from
 
 ## Design tokens
 
-| Token | Value | Evidence in the reference |
-| --- | --- | --- |
-| Brand (screenshot) | `#007bff` | "Check availability" button, focus borders — Bootstrap primary blue |
-| Brand hover | `#0069d9` | Bootstrap's 7.5% darken of the primary |
-| Ink | `#212529` | Bootstrap body color (form text) |
-| Mist | `#6c757d` | uppercase field labels |
-| Paper | `#f4f4f4` | input backgrounds |
-| Charcoal | `#343a40` | navbar + footer (Bootstrap `bg-dark`) |
+| Token              | Value     | Evidence in the reference                                                                                                                                                                                     |
+| ------------------ | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Brand (screenshot) | `#007bff` | "Check availability" button, focus borders — Bootstrap primary blue                                                                                                                                           |
+| Brand hover        | `#0069d9` | Bootstrap's 7.5% darken of the primary                                                                                                                                                                        |
+| Ink                | `#212529` | Bootstrap body color (form text)                                                                                                                                                                              |
+| Mist               | `#6c757d` | uppercase field labels                                                                                                                                                                                        |
+| Paper              | `#f4f4f4` | input backgrounds                                                                                                                                                                                             |
+| Charcoal           | `#343a40` | navbar + footer (Bootstrap `bg-dark`)                                                                                                                                                                         |
 | Surface (measured) | `#1e62d8` | paints `.booking-form .submit-btn` in the reference stylesheet (`colorlib.com/etc/bforms/colorlib-booking-1/css/style.css`, 10,735 B) — recorded as evidence, not a brand claim; the brand axis above governs |
 
 ## Requirements
@@ -300,9 +300,9 @@ instead.
    `out/index.html`; `next/font` avoided because its bundler-only loader
    does not run under vitest).
 3. Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'`
-   + `@source` for the app root and `packages/ui` + the class-based
-   `@custom-variant dark` + `@theme` tokens ported 1:1 + `@layer base`
-   unchanged).
+   - `@source` for the app root and `packages/ui` + the class-based
+     `@custom-variant dark` + `@theme` tokens ported 1:1 + `@layer base`
+     unchanged).
 4. `App.tsx` body → `src/app/page.tsx` (server component, same DOM tree —
    Navbar → main(Hero) → Footer); `main.tsx` is dropped (the root layout
    replaces it).
