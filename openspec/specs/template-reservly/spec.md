@@ -335,7 +335,7 @@ instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       were ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh reservly` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh reservly` passes (typecheck + lint +
       100% coverage tests + static-export build)
 - [x] Fidelity: section order 1:1 with the reference above (header →
       hero (form card + headline) → footer); brand tokens from this spec

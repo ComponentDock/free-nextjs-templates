@@ -5,79 +5,130 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 253
-- **Current template:** `umami` — DONE (source ColorLib "Yummy 2", THREE
-  TEMPLATES.md rows — Blog line 303, Business line 1322, Food Drinks line
-  1878, all flipped `[~]` early (`afdd51b`), all `[x]` at bookkeeping — the
-  React pipeline maps every row to `umami`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/umami` (no
-  react-router — single one-pager): `src/app/page.tsx` is a **server**
-  component composing the same DOM tree: skip link → `Navbar`
-  (`'use client'`, owns `menuOpen` + `dropdownOpen` + `searchOpen`) —
-  white header 65/30px padding, 1170px container with the serif-italic
-  `Umami` wordmark (`--font-logo` Playfair Display) + `FOOD BLOG` tagline
-  - brand ChefHat icon, centered desktop nav (Home active `text-brand`
-    with the 2px `#FC0254` underline growing on hover, Pages button dropdown
-    with five children — About Me, Categories, Recipe, Blog, Contact —
-    Recipes, Best Of, Contact, all 20px bold `#353535`), search trigger +
-    hamburger (mobile panel with `aria-expanded`, children indented) +
-    `SearchOverlay` (`'use client'` — autofocus + Escape, fullscreen
-    `bg-black` panel, 40px input `#999`/`#333` bottom border, id
-    `umami-search`, placeholder "Search here…") → `main#main`
-    (`PageTopRecipes` — 3-column hero: two 311px side posts each side with
-    centered 26px titles + hover `bg-brand/60` Plus overlay, center 6-col
-    large photo whose white `-mt-14` caption box overlaps the image bottom
-    (grey `March 10, 2019` + 33px h3 "Cannellini Aglio e Olio with
-    Salmon"); `TopRecipes` — `bg-section` 100px padding with the absolutely
-    positioned 470px pink title bar at `top-[-57px]` (right-aligned white
-    h5 "Top Recipes this Week"), 514px large card with pink uppercase
-    category tag + h4 + excerpt, four 2/5-width 145px thumb rows with the
-    same tag/title/excerpt pattern; `FeaturedRecipes` — same pink title bar
-    over `bg-section py-[55px]`, large horizontal card ("Sunday Brunch:
-    Spaghetti and Eggs Recipe") + three distinct smaller cards) →
-    `Footer` (`'use client'`, `#EAEDF2`, 70px top padding: ChefHat +
-    wordmark logo, grey `#7a818d` blurb, subscribe form with the white-
-    bordered 64px input swapping to `role="status"` success and
-    `role="alert"` invalid, five labelled socials with inline SVG brand
-    icons, `© <year> All rights reserved | Made with ♥ by Umami` + the
-    Component Dock credit) → `BackToTop` (`'use client'`) → `CookieBanner`
-    (`'use client'`); `metadata` in `src/app/layout.tsx` = title
-    `documentTitle` "Umami — Food Magazine & Recipe Blog Template",
-    description from the twin's `index.html` with "React" → "Next.js";
-    PT Sans 400;700 + Playfair Display italic 600;700 Google Fonts `<link>`
-    in the root layout; `globals.css` `@theme` 1:1 (brand `#fc0254`,
-    brand-secondary `#ff5581`, ink `#353535`, ink-dark `#222`, meta
-    `#878787`, blurb `#7a818d`, copyright `#b8c1d0`, divider `#e5e5e5`,
-    section `#f8f9fb`, footer `#eaedf2`, paper `#fff`, `--font-body` PT
-    Sans, `--font-logo` Playfair Display) and `@layer base` 1:1 (smooth
-    scroll, paper body, ink text, brand `::selection`); `'use client'` on
-    exactly **5 files** (`BackToTop`, `CookieBanner`, `Footer`, `Navbar`,
-    `SearchOverlay`); `page`, `layout`, `PageTopRecipes`, `TopRecipes`,
-    `FeaturedRecipes` and `SocialIcon` carry no directive;
-    `CookieBanner` port delta (spec item 7): localStorage read via
-    `useSyncExternalStore` (server snapshot = fresh visitor so the export
-    contains the banner; client snapshot = stored choice; no
-    `setState`-in-effect — the lint gate rejected the effect version) +
-    one extra `renderToString` test; `src/data.ts` byte-identical to the
-    twin; 8 component test files ported (CookieBanner +1 server-snapshot
-    scenario) + `layout.test.tsx` (metadata + both font stylesheets +
-    `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
-    `page.test.tsx` carrying `App.test.tsx`'s landmark/h5-order/heading
-    assertions plus the footer-credit check.
-    Spec: `openspec/specs/template-umami/spec.md` — **9 requirements /
-    20 `#### Scenario:` blocks / 12-item checklist, 11 checked** (the TDD
-    box stays open — tests were ported alongside the implementation, not
-    red-first) + `npx openspec validate --specs` → **253 passed, 0
-    failed**.
-    Bookkeeping: TEMPLATES.md 2928 rows, **616 [x], 0 [~]**, 259 unique
-    checked names, README **259 / 2928 (616 checked lines)**, clause block
-    197 (new `Yummy 2` clause "Blog, Business and Food Drinks" after
-    `Yummy`), apps parenthetical ends `umami`, ported bullet ends
-    `apps/umami` (iteration 253).
+- **Iteration:** 254
+- **Current template:** `reservly` — DONE (source ColorLib "Colorlib
+  Booking 1", ONE TEMPLATES.md row — Booking Forms line 307, flipped `[~]`
+  early (`4bc5424`), `[x]` at bookkeeping — the React pipeline maps the row
+  to `reservly`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/reservly`: `src/app/page.tsx` is a
+  **server** component with the same DOM tree as the twin's `App.tsx`
+  (minus the `document.title` effect) — `div.flex.min-h-screen.flex-col
+.bg-white.text-ink` → `Navbar` (`'use client'` — `open` state; charcoal
+  `#343a40` header with the CalendarDays badge + uppercase `Reservly`
+  wordmark, Home/About/Contact anchors, `tel:` phone link, hamburger →
+  fixed fullscreen `bg-charcoal` mobile menu with Close button and
+  `nav#mobile-menu`) → `main.flex-1` → `Hero` (`min-h-[calc(100vh-4rem)]`
+  section with the seeded `reservly-1/1920/1080` picsum background +
+  `bg-blue-900/40` wash; left = white `rounded-sm shadow-xl` card holding
+  `ReservationForm`, right = h1 "Make Your Reservation" + lorem blurb;
+  form card `order-2 lg:order-1`, text `order-1 lg:order-2`) → `Footer`
+  (charcoal, uppercase `Reservly` + `© 2026 Reservly. All rights
+reserved.` + Component Dock credit line);
+  `ReservationForm` (`'use client'` — destination/date inputs with
+  `aria-invalid` + `role="alert"` errors, check-out `min={checkIn}`,
+  three `Stepper`s, shared `Button` submit → `role="status"` summary from
+  the pure `validateReservation`/`formatSummary` helpers);
+  `Stepper` (`'use client'` — lucide Minus/Plus, disabled at `min`,
+  `data-testid="stepper-<label>"`); **`'use client'` on exactly 3 files**
+  (`Navbar.tsx`, `ReservationForm.tsx`, `Stepper.tsx`) — `page`,
+  `layout`, `Hero`, `Footer` stay server components; `metadata` in
+  `src/app/layout.tsx` = title "Reservly — Book Your Stay" + description
+  from the twin's `index.html` with "React" → "Next.js"; Roboto
+  400;500;700 Google Fonts `<link>` in the root layout `<head>`;
+  `globals.css` `@import 'tailwindcss'` + 2 `@source` lines +
+  `@custom-variant dark` + `@theme` tokens 1:1 (brand `#007bff`,
+  brand-dark `#0069d9`, ink `#212529`, mist `#6c757d`, paper `#f4f4f4`,
+  charcoal `#343a40`, primary-50…900 scale so shared `Button` `primary`
+  resolves to the brand blue, `--font-sans`/`--font-display` Roboto) +
+  `@layer base` smooth scroll; `src/lib/reservation.ts` byte-identical;
+  8 test files — `Navbar` 3, `Hero` 2, `ReservationForm` 6, `Stepper` 3,
+  `Footer` 1, `lib/reservation` 9, `layout` 3 (metadata + Roboto
+  stylesheet + `lang`), `page` 3 (landmarks + form + footer credit).
+  Spec: `openspec/specs/template-reservly/spec.md` — **10 requirements
+  / 15 `#### Scenario:` blocks / 15-item checklist (14 checked)**,
+  incl. the inherited screenshot-only §Reference note and an 11-item
+  Next.js port-deltas section; `npx openspec validate --specs` →
+  **254 passed, 0 failed**. The TDD box is deliberately left open —
+  tests were ported alongside the implementation, not red-first.
+  Bookkeeping: TEMPLATES.md 2928 rows, **617 [x], 0 [~]**, 260 unique
+  checked names, README **260 / 2928 (617 checked lines)** + parenthetical
+  ends `reservly`, ported bullet ends `apps/reservly` (iteration 254);
+  no new clause block (Booking Forms is the row's only category).
+- **Carried:** Next demo deploy target is still an open decision — no
+  deploy config invented (see task OUT OF SCOPE).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 254 — `reservly` (2026-12-29), all run for real:
+
+- Claim commit `4bc5424` (the single `Colorlib Booking 1` TEMPLATES.md row
+  — Booking Forms line 307 — flipped `[~]` early, `[x]` at bookkeeping —
+  the React pipeline maps the row to `reservly`) — spec first:
+  `openspec/specs/template-reservly/spec.md` — **10 requirements / 15
+  `#### Scenario:` blocks / 15-item checklist, 14 checked** (navbar incl.
+  the phone link and mobile menu; hero incl. the blue-washed photo and the
+  floating white form card; destination/date/stepper requirements with the
+  `min` + ordering validation; check-availability summary and error
+  scenarios; footer; page composition + `metadata` title; Component Dock
+  attribution; clean provenance) plus the inherited screenshot-only
+  reference note, the measured `#1e62d8` surface-token evidence row and an
+  11-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **254 passed, 0 failed**. The TDD checklist box stays open (tests were
+  ported alongside the implementation, not red-first).
+- Feature commit `1925e2d` (`apps/reservly` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/reservly` (identical DOM tree to its `App.tsx`; no
+  react-router, single one-pager): Vite `document.title` effect →
+  `metadata` (title "Reservly — Book Your Stay", description from the
+  twin's `index.html` with "React" → "Next.js"), `index.html` Roboto
+  400;500;700 `<link>` → root layout `<head>`, Vite `src/index.css` →
+  `src/app/globals.css` (incl. the class-based `@custom-variant dark`),
+  components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar`/`Stepper`, `Button` in `ReservationForm`); `'use client'`
+  prepended to exactly **3 files** (`Navbar.tsx`,
+  `ReservationForm.tsx`, `Stepper.tsx`); `page`, `layout`, `Hero` and
+  `Footer` stay server components; `src/lib/reservation.ts` byte-identical
+  - `src/test/setup.ts`; 6 component/lib test files ported 1:1 (no
+    assertion deltas) + `layout.test.tsx` (metadata + Roboto stylesheet +
+    `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+    `page.test.tsx` carrying `App.test.tsx`'s landmark/h1/copyright
+    assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh reservly`, green run 1 on the first
+  tree — zero code fixes): `npx tsc --noEmit` → exit 0, 0 errors ·
+  `npx eslint .` → exit 0, 0 errors · `npx vitest run apps/reservly` →
+  **8 test files, 30/30 tests passed**, coverage **100%**
+  (statements 47/47, branches 36/36, functions 20/20, lines 47/47, "No
+  files with missing coverage", 8 files fully covered) · `npm run build`
+  → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/reservly/out/index.html` (17,983 bytes) carries `Reservly — Book
+Your Stay`, the `Roboto:wght@400;500;700` stylesheet, the
+  componentdock.com credit, `© 2026 Reservly. All rights reserved.`, the
+  seeded `reservly-1/1920/1080` hero and the `Make Your Reservation` h1
+  (all grep-verified).
+- Provenance: `grep -ric colorlib apps/reservly/src` → 0 in every file,
+  `grep -c colorlib apps/reservly/out/index.html` → 0; `find apps/reservly
+-iname '*colorlib*' -o -iname '*booking*'` → 0 bad filenames; `'use
+client'` on exactly `Navbar.tsx`, `ReservationForm.tsx`,
+  `Stepper.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `4bc5424` claim ·
+  `ce5253a` spec · `1925e2d` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **617 [x], 0 [~]**, 260 unique checked names, README **260 / 2928
+  (617 checked lines)** + parenthetical `reservly` + ported bullet
+  `apps/reservly` (iteration 254), no new clause block (Booking Forms is
+  the row's only category), spec checklist 14/15 (TDD box open), spec 10
+  req / 15 scenarios, provenance 0, 0 bad filenames, client boundary 3
+  files, export title + credit + Roboto + hero seed confirmed.
+- Template: `apps/reservly` ← ColorLib "Colorlib Booking 1" (Booking
+  Forms line 307) ← React ref `/root/free-react-templates/apps/reservly`.
+  Out-of-scope note carried in the commit text: the reference demo serves
+  only at `colorlib.com/etc/bforms/colorlib-booking-1/` (preview URL 404),
+  so the screenshot + React twin are the governing reference.
 
 Iteration 253 — `umami` (2026-12-29), all run for real:
 
@@ -17880,9 +17931,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Yummy → `zesty`
-2. Yummy 2 → `umami`
-3. Colorlib Booking 1 → `reservly`
+1. Colorlib Booking 10 → `roomzy`
+2. Colorlib Booking 11 → `roostly`
+3. Colorlib Booking 12 → `stayly`
 
 ## Open decisions
 

@@ -304,7 +304,7 @@
 
 ## Booking Forms (22)
 
-- [~] **Colorlib Booking 1** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-1/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-1.jpg) · [react demo](https://componentdock-demo-reservly.surge.sh)
+- [x] **Colorlib Booking 1** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-1/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-1.jpg) · [react demo](https://componentdock-demo-reservly.surge.sh)
 - [ ] **Colorlib Booking 10** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-10/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-10.jpg) · [react demo](https://componentdock-demo-roomzy.surge.sh)
 - [ ] **Colorlib Booking 11** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-11/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-11.jpg) · [react demo](https://componentdock-demo-roostly.surge.sh)
 - [ ] **Colorlib Booking 12** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-12/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-12.jpg) · [react demo](https://componentdock-demo-stayly.surge.sh)
