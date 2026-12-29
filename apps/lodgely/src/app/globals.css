@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+/* Class-based dark mode (toggled on <html>) — Tailwind v4 default is
+   prefers-color-scheme; kept for parity with the shared ui package. Lodgely
+   itself is a light-only page. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Lodgely brand palette — measured from the reference design:
+     golden amber #ffba5a is the primary accent (CTA buttons, price text,
+     hover states). Body text #6c757d, headings #000, light bg #f2f4fb. */
+  --color-brand: #ffba5a;
+  --color-brand-dark: #e5a44e;
+
+  /* Ink — dark body text (#6c757d muted gray). */
+  --color-ink: #6c757d;
+  --color-ink-dark: #495057;
+
+  /* Paper — light section background (#f2f4fb). */
+  --color-paper: #f2f4fb;
+
+  /* Mist — muted text (#adb5bd). */
+  --color-mist: #adb5bd;
+
+  /* Dark — dark headings (#000000). */
+  --color-dark: #000000;
+
+  /* Primary scale so shared ui Button/ButtonLink `primary` variants
+     resolve to the golden amber CTA color. */
+  --color-primary-50: #fff9eb;
+  --color-primary-100: #ffefc6;
+  --color-primary-200: #ffdd88;
+  --color-primary-300: #ffcc4a;
+  --color-primary-400: #ffba5a;
+  --color-primary-500: #ffba5a;
+  --color-primary-600: #e5a44e;
+  --color-primary-700: #cc8e42;
+  --color-primary-800: #b37836;
+  --color-primary-900: #99622a;
+
+  /* Fonts: Playfair Display (serif) for headings, Roboto (sans-serif) for
+     body — both via Google Fonts. */
+  --font-sans: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
