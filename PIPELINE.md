@@ -5,49 +5,133 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 264
-- **Current template:** `skyly` — DONE (source ColorLib "Colorlib Booking 19",
-  ONE TEMPLATES.md row — Booking Forms line 317 — flipped `[~]` early
-  (`a622f08`), `[x]` at bookkeeping — the React pipeline maps the row to
-  `skyly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/skyly`: `src/app/page.tsx` **server
-  component** (same DOM tree as the twin's `App.tsx`, minus the title effect)
+- **Iteration:** 265
+- **Current template:** `coastly` — DONE (source ColorLib "Colorlib Booking
+  Form V2" / "Colorlib Booking 2", ONE TEMPLATES.md row — Booking Forms line
+  318 — flipped `[~]` early (`ab9da5c`), `[x]` at bookkeeping — the React
+  pipeline maps the row to `coastly`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/coastly`: `src/app/page.tsx`
+  **server component** (same tree as twin's `App.tsx` minus the title effect)
   → `<>` > `main` > `section#booking` (full-bleed `bg-cover bg-center`
-  inline-style photo `skyly-1/1920/1080` seed, `min-h-screen`, content
-  vertically centered) > 12-col row: LEFT CTA column (`md:col-span-4
-md:pt-[45px]` — h1 "Book your flight today" 52px uppercase `text-brand`
-  - 22px `text-ink` Lorem paragraph) + RIGHT `md:col-span-7 md:col-start-6`
-    column holding `BookingForm`, then the slim Component Dock credit
-    `footer` (`border-t border-black/10 bg-white text-ink`, componentdock.com
-    link); `BookingForm.tsx` byte-identical to the twin except the ui import
-    swap — white `max-w-[642px]` radius-4px soft-shadow card (padding 45/25/25)
-    with the custom circular flight-type radios (Roundtrip default / One way /
-    Multi-City, 20px `#dfe5e9` circles, 10px `#4fa3e3` checked dot, 15px
-    inter-label spacing) · Flying from/Flying to text pair (placeholder "City
-    or airport", source typo "Flyning to" fixed) · Departing/Returning required
-    date pair (NO ⇔ divider, `text-mist` empty → `text-ink` filled) · Adults
-    1/2/3 + Children 0/1/2 + Travel class selects in one `md:grid-cols-3` row
-    with floating `#dfe5e9` `➜` arrows (right 6px bottom 6px, no tab bg) ·
-    floating `text-label` uppercase 12px labels (top 6px left 20px) · full-width
-    `bg-brand` 65px radius-4px "Show flights" button → validation messages or
-    the blue `role="status"` summary; `src/lib/booking.ts` byte-identical
+  inline-style photo `coastly-1/1920/1080` seed, `min-h-screen`, `bg-wash`
+  85% white `aria-hidden` overlay) > 12-col row: RIGHT CTA (`lg:col-span-7
+lg:col-start-6` — h1 "Book Now!" 58px uppercase ink + 16px ink paragraph)
+  - LEFT dark form block (`lg:col-span-4 lg:col-start-1 lg:row-start-1` >
+    `BookingForm`) > slim Component Dock credit `footer` (`border-t
+border-separator/50 bg-white`); `BookingForm.tsx` byte-identical except ui
+    import swap — dark `#1a1e24` flush slab (100px sharp fields, 2px
+    `rgba(243,239,245,0.33)` bottom border, white `capitalize` in-field labels
+    at left/top 10px) with full-width "Your Destination" input, the
+    `md:grid-cols-3` Check In / Check out / Guests row (1px `border-l
+border-separator` on columns 2–3, `⇌` U+21CC `#f3eff5` 28px 40×40 glyph
+    floating `-left-5` hidden below md, dim `rgba(255,255,255,0.4)` empty-date
+    text turning white when filled), the Guests select 1/2/3 with the
+    `rgba(243,239,245,0.33)` 24×100 `➜` arrow strip, and the full-width 100px
+    `bg-brand` (#72b01d) "Check availability" button → validation messages or
+    the green `role="status"` summary; `src/lib/booking.ts` byte-identical
     (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata` title
-    "Skyly — Airline Flight Booking Template"; Lato 400;700 `<link>` in root
-    layout (no display font); `globals.css` tokens 1:1; `packages/ui`
-    `Button`+`cn`; 4 test files, **28 tests** (BookingForm 15 + booking 5 +
-    layout 3 + page 5)
-- **Spec:** `openspec/specs/template-skyly/spec.md` — **12 requirements / 15
-  `#### Scenario:` blocks / 19-item checklist (18 checked, TDD box open)**;
-  inherited live-demo note (slug-only preview 404s for the classic Booking
-  Forms family; `colorlib.com/etc/bforms/colorlib-booking-19/` authoritative),
-  measured token table (`#4fa3e3` brand / `#3d8fd4` hover / `#98c9ee` label /
-  `#dfe5e9` mist / `#191a1e` ink / `#f9fafb` soft / Lato only) + 10-item
-  port-deltas; `npx openspec validate --specs` → **264 passed, 0 failed**.
-  TDD box open
+    "Coastly — Hotel Booking Form Template"; Montserrat 400;700 `<link>` in
+    root layout; `globals.css` tokens 1:1; 4 test files, **28 tests**
+    (BookingForm 13 + booking 7 + layout 3 + page 5)
+- **Spec:** `openspec/specs/template-coastly/spec.md` — **11 requirements /
+  14 `#### Scenario:` blocks / 20-item checklist (19 checked, TDD box
+  open)**; inherited live-demo note (slug-only preview 404s for the classic
+  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-2/`
+  authoritative, verified by the React prep), measured token table
+  (`#72b01d` brand / `#1a1e24` slab+ink / `rgba(243,239,245,0.33)` separator
+  / `#f3eff5` glyph / `rgba(255,255,255,0.4)` dim / `rgba(255,255,255,0.85)`
+  wash / Montserrat only) + 10-item port-deltas; `npx openspec validate
+--specs` → **265 passed, 0 failed**.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 265 — `coastly` (2026-12-29), all run for real:
+
+- Claim commit `ab9da5c` (the single `Colorlib Booking 2` TEMPLATES.md row —
+  Booking Forms line 318 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `coastly`) — spec first:
+  `openspec/specs/template-coastly/spec.md` — **11 requirements / 14
+  `#### Scenario:` blocks / 20-item checklist, 19 checked** (full-viewport
+  `#booking` section with the full-bleed cover/center photo background
+  (`coastly-1/1920/1080` seed) + the 85% white `bg-wash` overlay centering
+  the two-column row; RIGHT CTA h1 "Book Now!" 58px uppercase `#1a1e24`
+  weight 400 + 16px `#1a1e24` paragraph; LEFT dark `#1a1e24` flush form slab
+  — "Your Destination" input (placeholder "Enter a destination or hotel
+  name"), the `md:grid-cols-3` Check In / Check out / Guests row with the
+  `⇌` U+21CC swap glyph (hidden <768px) and the 1px `rgba(243,239,245,0.33)`
+  column separators, the Guests select 1/2/3 with the `➜` arrow strip, the
+  full-width 100px lime-green `#72b01d` "Check availability" button showing
+  validation messages or the green summary; mobile single-column stacking;
+  Component Dock last-band attribution; clean provenance) plus the inherited
+  live-demo reference note (slug-only preview 404s for the classic family;
+  the source page's LIVE PREVIEW →
+  `colorlib.com/etc/bforms/colorlib-booking-2/` is authoritative), the
+  measured design-token table (`#72b01d` / `#1a1e24` /
+  `rgba(243,239,245,0.33)` / `#f3eff5` / `rgba(255,255,255,0.4)` /
+  `rgba(255,255,255,0.85)` / Montserrat only) and a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **265 passed, 0
+  failed**. The TDD checklist box stays open (tests were ported alongside
+  the implementation, not red-first).
+- Spec commit `6a46c20` · feature commit `d14a88a` (`apps/coastly` +
+  `package-lock.json` — the workspace was registered via `npm install`) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/coastly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Coastly — Hotel Booking Form Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Montserrat 400;700 `<link>` → root layout `<head>` (no
+  display font), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + 2 `@source` lines + the class-based `@custom-variant dark`
+  - the `@theme` tokens ported 1:1: brand `#72b01d`, slab `#1a1e24`, ink
+    `#1a1e24`, separator `rgba(243,239,245,0.33)`, glyph `#f3eff5`, dim
+    `rgba(255,255,255,0.4)`, wash `rgba(255,255,255,0.85)`, Montserrat
+    `--font-sans`); `BookingForm.tsx` byte-identical to the twin except
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`,
+    `cn`) with the `'use client'` directive prepended to exactly **1 file**;
+    `page` and `layout` stay server components; `src/lib/booking.ts`
+    byte-identical (`diff`-verified); `src/test/setup.ts` is the jest-dom
+    vitest import; the 13 `BookingForm` + 7 `booking` test cases port 1:1
+    (no assertion deltas) + `layout.test.tsx` (metadata + Montserrat
+    stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
+    assertion, and `page.test.tsx` carrying `App.test.tsx`'s photo/wash,
+    CTA-column, form-column, no-navbar/single-section and footer-credit
+    assertions.
+- Gates (`bash scripts/verify-app.sh coastly`, run 1 on the feature tree —
+  one code fix: an unused `container` binding in `page.test.tsx` removed to
+  satisfy `tsc`'s `noUnusedLocals`; no test assertion changed): `npx tsc
+--noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors · `npx
+vitest run apps/coastly` → **4 test files, 28/28 tests passed**, coverage
+  **100%** (statements 44/44, branches 35/35, functions 14/14, lines 42/42,
+  "No files with missing coverage", 4 files fully covered) · `npm run build`
+  → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/coastly/out/index.html` (12,004 bytes) grep-verified: title
+  `Coastly — Hotel Booking Form Template`, the `Montserrat:wght@400;700`
+  Google Fonts stylesheet, the componentdock.com credit, `Book Now!`,
+  `Check availability`, `Enter a destination or hotel name` and the
+  `coastly-1` picsum seed rendered server-side.
+- Provenance: `grep -ril -e colorlib -e sogo apps/coastly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'` on
+  exactly 1 file (`components/BookingForm.tsx`); Prettier clean on spec +
+  app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `ab9da5c` claim ·
+  `6a46c20` spec · `d14a88a` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **630 [x], 0 [~]**, 272 unique checked names, README **272 / 2928 (630
+  checked lines)** + `coastly` appended to the name parenthetical + ported
+  bullet `apps/coastly` (iteration 265); no new clause block (Booking Forms
+  is the row's only category), spec checklist 19/20 (TDD box open), spec 11
+  req / 14 scenarios, provenance 0, 0 bad filenames, client boundary 1 file,
+  export title + credit + Montserrat + `coastly-1` seed confirmed.
+- Template: `apps/coastly` ← ColorLib "Colorlib Booking Form V2" /
+  "Colorlib Booking 2" (Booking Forms line 318) ← React ref
+  `/root/free-react-templates/apps/coastly`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 20 → `bookly`, 2) Colorlib
+  Booking 3 → `nestly`, 3) Colorlib Booking 4 → `drivly`
 
 Iteration 264 — `skyly` (2026-12-29), all run for real:
 
