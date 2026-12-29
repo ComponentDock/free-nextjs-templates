@@ -449,39 +449,39 @@ documented decision, not an accident.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-umami`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios
-- [ ] `bash scripts/verify-app.sh umami` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh umami` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: section order 1:1 with the reference above (header → hero
+- [x] Fidelity: section order 1:1 with the reference above (header → hero
       page-top-recipe → Top Recipes this Week → Featured Recipes → footer);
       brand tokens from this spec (`#FC0254` primary pink, `#FF5581`
       secondary, `#353535` text, `#878787` meta, `#F8F9FB` section,
       `#EAEDF2` footer, PT Sans + Playfair Display italic logo) in
       `@theme`; fonts loaded via Google Fonts `<link>` in the root layout
-- [ ] No source assets copied (picsum seeds `umami-<n>`, Google Fonts
+- [x] No source assets copied (picsum seeds `umami-<n>`, Google Fonts
       link, lucide icons + inline SVG brand icons only; logo recreated as
       text + chef-hat icon)
-- [ ] Search overlay opens/closes (Escape + close button); subscribe form
+- [x] Search overlay opens/closes (Escape + close button); subscribe form
       validates + swaps to success; back-to-top scrolls; cookie banner
       dismisses and persists the choice
-- [ ] `'use client'` on exactly 5 files (`BackToTop`, `CookieBanner`,
+- [x] `'use client'` on exactly 5 files (`BackToTop`, `CookieBanner`,
       `Footer`, `Navbar`, `SearchOverlay`); `page`, `layout`,
       `PageTopRecipes`, `TopRecipes`, `FeaturedRecipes`, `SocialIcon` stay
       server components
-- [ ] Multi-page nav items (About Me, Categories, Recipe, Blog, Contact)
+- [x] Multi-page nav items (About Me, Categories, Recipe, Blog, Contact)
       are dropdown/anchor links, no separate routes; contact form + Google
       Maps (source contact.html only) are out of scope — noted in the
       commit text
-- [ ] PR/commit text states: source template (ColorLib "Yummy 2", slug
+- [x] PR/commit text states: source template (ColorLib "Yummy 2", slug
       `yummy-2`), preview URL, design tokens used, renames (Umami,
       placeholder images), and the shared-directory reference-identity note
-- [ ] After merge: `[~]` → `[x]` on all three TEMPLATES.md rows + README
+- [x] After merge: `[~]` → `[x]` on all three TEMPLATES.md rows + README
       status counts + `PIPELINE.md`
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text

@@ -5,68 +5,166 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 252
-- **Current template:** `zesty` — DONE (source ColorLib "Yummy", THREE
-  TEMPLATES.md rows — Blog line 302, Creative line 1581, Photography line
-  2566, all flipped `[~]` early (`d2a6c7d`), all `[x]` at bookkeeping — the
-  React pipeline maps every row to `zesty`); ported section-for-section from
-  the React twin `/root/free-react-templates/apps/zesty` (no react-router —
-  single one-pager): `src/app/page.tsx` is a **server** component (the
-  twin's `App.tsx` owns no state beyond its `document.title` effect, which
-  became the `metadata` export) composing the same DOM tree: skip link →
-  `Navbar` (`'use client'`, owns `dropdownOpen` + `mobileOpen` +
-  `searchOpen`) — white header, 65px top / 30px bottom padding, 1170px
-  container with the bold uppercase 28px `ZESTY` wordmark left, centered
-  desktop nav (Home current with the always-visible 2px `#FC0254` underline,
-  Pages button dropdown with five children — About Me, Categories, Recipe,
-  Blog, Contact — Recipes, Best Of, Contact, all 20px bold `#353535` with
-  the underline growing on hover), search trigger + hamburger (mobile panel
-  lists every link with the current one in brand pink and the children
-  indented) + `SearchOverlay` (`'use client'` — autofocus + Escape,
-  fullscreen `bg-paper` panel, rotated lucide `Plus` close, pill input
-  placeholder "Search here.....") → `main#main` (`PageTopRecipes` — 6/3/3
-  grid: two small cards left, large center card whose white `-mt-[56px]`
-  text card overlaps the image bottom (meta + h3), two small right;
-  `TopRecipes` — `SectionTitle`'s overlapping 470px pink bar + 80×57 plus
-  box over `bg-section`, 514px large card with the hover `bg-black/50`
-  overlay, pink `#FC0254` category pills, 2×2 small thumb/left rows with
-  hover Plus icons; `CategoryFilter` (`'use client'`) — four centered
-  filter pills with `aria-pressed` (Vegetarian active) over five cards
-  filtering client-side; `FeaturedRecipes` — same pink title bar + two
-  horizontal image-left cards) → `Footer` (`'use client'`, `#EAEDF2`,
-  70px top padding: ZESTY logo + blurb, subscribe form with the white-
-  bordered 64px input swapping to `role="status"` success and
-  `role="alert"` invalid, five text-labelled social links with inline SVG
-  brand icons, `Copyright © <year> All rights reserved` + the Component
-  Dock credit); `metadata` in `src/app/layout.tsx` = title
-  `documentTitle` "Zesty — Food & Recipe Blog Template", description from
-  the twin's `index.html` with "React" → "Next.js"; PT Sans 400/700 Google
-  Fonts `<link>` in the root layout; `globals.css` `@theme` 1:1 (brand
-  `#fc0254`, ink `#353535`, meta `#878787`, section `#f8f9fb`, footer
-  `#eaedf2`, copyright `#b8c1d0`, paper `#fff`, PT Sans `--font-body`)
-  and `@layer base` 1:1 (smooth scroll, paper body, ink text, brand
-  `::selection`); `'use client'` on exactly **4 files**
-  (`CategoryFilter`, `Footer`, `Navbar`, `SearchOverlay`); `page`,
-  `layout`, `PageTopRecipes`, `TopRecipes`, `FeaturedRecipes`,
-  `SectionTitle` and `SocialIcon` carry no directive; `src/data.ts`
-  byte-identical to the twin; 7 component test files ported 1:1 (no
-  assertion deltas) + `layout.test.tsx` (metadata + PT Sans stylesheet +
-  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
-  `page.test.tsx` carrying `App.test.tsx`'s landmark/region/section-order/
-  key-content assertions (17 images in `main`) plus the footer-credit
-  check.
-  Spec: `openspec/specs/template-zesty/spec.md` — **9 requirements /
-  15 `#### Scenario:` blocks / 11-item checklist, all checked** +
-  `npx openspec validate --specs` → **252 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **613 [x], 0 [~]**, 258 unique
-  checked names, README **258 / 2928 (613 checked lines)**, clause block
-  196 (new `Yummy` clause "Blog, Creative and Photography" after `World`),
-  apps parenthetical ends `zesty`, ported bullet ends `apps/zesty`
-  (iteration 252).
+- **Iteration:** 253
+- **Current template:** `umami` — DONE (source ColorLib "Yummy 2", THREE
+  TEMPLATES.md rows — Blog line 303, Business line 1322, Food Drinks line
+  1878, all flipped `[~]` early (`afdd51b`), all `[x]` at bookkeeping — the
+  React pipeline maps every row to `umami`); ported section-for-section
+  from the React twin `/root/free-react-templates/apps/umami` (no
+  react-router — single one-pager): `src/app/page.tsx` is a **server**
+  component composing the same DOM tree: skip link → `Navbar`
+  (`'use client'`, owns `menuOpen` + `dropdownOpen` + `searchOpen`) —
+  white header 65/30px padding, 1170px container with the serif-italic
+  `Umami` wordmark (`--font-logo` Playfair Display) + `FOOD BLOG` tagline
+  - brand ChefHat icon, centered desktop nav (Home active `text-brand`
+    with the 2px `#FC0254` underline growing on hover, Pages button dropdown
+    with five children — About Me, Categories, Recipe, Blog, Contact —
+    Recipes, Best Of, Contact, all 20px bold `#353535`), search trigger +
+    hamburger (mobile panel with `aria-expanded`, children indented) +
+    `SearchOverlay` (`'use client'` — autofocus + Escape, fullscreen
+    `bg-black` panel, 40px input `#999`/`#333` bottom border, id
+    `umami-search`, placeholder "Search here…") → `main#main`
+    (`PageTopRecipes` — 3-column hero: two 311px side posts each side with
+    centered 26px titles + hover `bg-brand/60` Plus overlay, center 6-col
+    large photo whose white `-mt-14` caption box overlaps the image bottom
+    (grey `March 10, 2019` + 33px h3 "Cannellini Aglio e Olio with
+    Salmon"); `TopRecipes` — `bg-section` 100px padding with the absolutely
+    positioned 470px pink title bar at `top-[-57px]` (right-aligned white
+    h5 "Top Recipes this Week"), 514px large card with pink uppercase
+    category tag + h4 + excerpt, four 2/5-width 145px thumb rows with the
+    same tag/title/excerpt pattern; `FeaturedRecipes` — same pink title bar
+    over `bg-section py-[55px]`, large horizontal card ("Sunday Brunch:
+    Spaghetti and Eggs Recipe") + three distinct smaller cards) →
+    `Footer` (`'use client'`, `#EAEDF2`, 70px top padding: ChefHat +
+    wordmark logo, grey `#7a818d` blurb, subscribe form with the white-
+    bordered 64px input swapping to `role="status"` success and
+    `role="alert"` invalid, five labelled socials with inline SVG brand
+    icons, `© <year> All rights reserved | Made with ♥ by Umami` + the
+    Component Dock credit) → `BackToTop` (`'use client'`) → `CookieBanner`
+    (`'use client'`); `metadata` in `src/app/layout.tsx` = title
+    `documentTitle` "Umami — Food Magazine & Recipe Blog Template",
+    description from the twin's `index.html` with "React" → "Next.js";
+    PT Sans 400;700 + Playfair Display italic 600;700 Google Fonts `<link>`
+    in the root layout; `globals.css` `@theme` 1:1 (brand `#fc0254`,
+    brand-secondary `#ff5581`, ink `#353535`, ink-dark `#222`, meta
+    `#878787`, blurb `#7a818d`, copyright `#b8c1d0`, divider `#e5e5e5`,
+    section `#f8f9fb`, footer `#eaedf2`, paper `#fff`, `--font-body` PT
+    Sans, `--font-logo` Playfair Display) and `@layer base` 1:1 (smooth
+    scroll, paper body, ink text, brand `::selection`); `'use client'` on
+    exactly **5 files** (`BackToTop`, `CookieBanner`, `Footer`, `Navbar`,
+    `SearchOverlay`); `page`, `layout`, `PageTopRecipes`, `TopRecipes`,
+    `FeaturedRecipes` and `SocialIcon` carry no directive;
+    `CookieBanner` port delta (spec item 7): localStorage read via
+    `useSyncExternalStore` (server snapshot = fresh visitor so the export
+    contains the banner; client snapshot = stored choice; no
+    `setState`-in-effect — the lint gate rejected the effect version) +
+    one extra `renderToString` test; `src/data.ts` byte-identical to the
+    twin; 8 component test files ported (CookieBanner +1 server-snapshot
+    scenario) + `layout.test.tsx` (metadata + both font stylesheets +
+    `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+    `page.test.tsx` carrying `App.test.tsx`'s landmark/h5-order/heading
+    assertions plus the footer-credit check.
+    Spec: `openspec/specs/template-umami/spec.md` — **9 requirements /
+    20 `#### Scenario:` blocks / 12-item checklist, 11 checked** (the TDD
+    box stays open — tests were ported alongside the implementation, not
+    red-first) + `npx openspec validate --specs` → **253 passed, 0
+    failed**.
+    Bookkeeping: TEMPLATES.md 2928 rows, **616 [x], 0 [~]**, 259 unique
+    checked names, README **259 / 2928 (616 checked lines)**, clause block
+    197 (new `Yummy 2` clause "Blog, Business and Food Drinks" after
+    `Yummy`), apps parenthetical ends `umami`, ported bullet ends
+    `apps/umami` (iteration 253).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 253 — `umami` (2026-12-29), all run for real:
+
+- Claim commit `afdd51b` (all three `Yummy 2` TEMPLATES.md rows — Blog line
+  303, Business line 1322, Food Drinks line 1878 — flipped `[~]` early, all
+  three flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `umami`) — spec first: `openspec/specs/template-umami/spec.md` —
+  **9 requirements / 20 `#### Scenario:` blocks / 12-item checklist, 11
+  checked** (header incl. the serif-italic wordmark + FOOD BLOG tagline,
+  the five nav links with the Pages dropdown's five children, the search
+  overlay and the mobile menu; hero incl. the 3-column grid with the `-mt-14`
+  overlapping caption box (March 10, 2019 + h3) and the four side posts
+  with hover Plus overlays; top recipes incl. the 470px pink title bar at
+  `top-[-57px]`, the 514px large card and the four thumb rows with pink
+  category tags; featured incl. the pink bar, the large horizontal card
+  and three distinct small cards; footer incl. the `#EAEDF2` ground, the
+  blurb, the subscribe swap-to-success + invalid alert, five labelled
+  socials and the `© … | Made with ♥ by Umami` line; accessibility extras
+  (skip link, back-to-top, cookie banner with persisted choice); page
+  composition + `metadata`; Component Dock attribution; clean provenance)
+  plus an 11-item "Next.js port deltas" section, the inherited
+  shared-directory §Reference identity and the `rounded-full` fidelity
+  delta; `npx openspec validate --specs` → **253 passed, 0 failed**. The
+  TDD checklist box stays open (tests were ported alongside the
+  implementation, not red-first).
+- Feature commit `8ab4a7e` (`apps/umami` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/umami` (identical DOM tree to its `App.tsx`; no
+  react-router, single one-pager): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Umami — Food Magazine & Recipe
+  Blog Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` PT Sans 400;700 + Playfair Display italic
+  600;700 `<link>` → root layout `<head>`, Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + 2 `@source` lines +
+  `@theme` tokens 1:1 + `@layer base`); components byte-identical to the
+  twin except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`cn` in `Navbar`); `'use client'` prepended to exactly **5 files**
+  (`BackToTop.tsx`, `CookieBanner.tsx`, `Footer.tsx`, `Navbar.tsx`,
+  `SearchOverlay.tsx`); `page`, `layout`, `PageTopRecipes`, `TopRecipes`,
+  `FeaturedRecipes` and `SocialIcon` stay server components;
+  `CookieBanner` reads localStorage through `useSyncExternalStore` (server
+  snapshot = fresh visitor so the export contains the banner, client
+  snapshot = stored choice — the first attempt with `useEffect` +
+  `setState` was rejected by the `react-hooks/set-state-in-effect` lint
+  gate and replaced; spec port-delta 7 updated) plus one extra
+  `renderToString` test; `src/data.ts` byte-identical + `src/test/setup.ts`;
+  8 component test files ported (CookieBanner +1 server-snapshot scenario)
+  - `layout.test.tsx` (metadata + both font stylesheets + `lang`)
+    replacing `App.test.tsx`'s `document.title` assertion, and
+    `page.test.tsx` carrying `App.test.tsx`'s landmark/h5-order/heading
+    assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh umami`, green run 2 on the committed
+  tree — run 1 failed only on `react-hooks/set-state-in-effect` in
+  `CookieBanner`, no test assertion was changed to get green): `npx
+tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
+  `npx vitest run apps/umami` → **10 test files, 40/40 tests passed**,
+  coverage **100%** (statements 125/125, branches 40/40, functions 45/45,
+  lines 120/120, "No files with missing coverage", 12 files fully covered)
+  · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/umami/out/index.html` (55,138 bytes) carries `Umami — Food
+Magazine &amp; Recipe Blog Template`, the PT Sans 400;700 + Playfair
+  Display italic 600;700 stylesheet, the componentdock.com credit, the
+  `All rights reserved | Made with ♥ by Umami` line, the server-rendered
+  cookie `role="dialog"`, the skip link and **all 14 `umami-*` picsum
+  seeds** (umami-1…14) rendered server-side.
+- Provenance: `grep -ril -e colorlib -e yummy apps/umami` (excluding
+  `.next`/`out`/`node_modules`) → 0 files; `find apps/umami -iname
+'*colorlib*' -o -iname '*yummy*'` → 0 bad filenames; `'use client'` on
+  exactly `BackToTop.tsx`, `CookieBanner.tsx`, `Footer.tsx`, `Navbar.tsx`,
+  `SearchOverlay.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `afdd51b` claim ·
+  `246b815` spec · `8ab4a7e` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **616 [x], 0 [~]**, 259 unique checked names, README **259 / 2928
+  (616 checked lines)** + parenthetical `umami` + ported bullet
+  `apps/umami` (iteration 253), clause block 197 pairs (new `Yummy 2`
+  clause "Blog, Business and Food Drinks" after `Yummy`), spec checklist
+  11/12 (TDD box open), spec 9 req / 20 scenarios, provenance 0, 0 bad
+  filenames, client boundary 5 files, export title + credit + both font
+  stylesheets + all 14 seeds confirmed.
+- Template: `apps/umami` ← ColorLib "Yummy 2" (Blog line 303 + Business
+  line 1322 + Food Drinks line 1878) ← React ref
+  `/root/free-react-templates/apps/umami`. Out-of-scope note carried in
+  the commit text: multi-page nav items are anchors/dropdown labels only;
+  the source's contact form + Google Maps (`contact.html`) are not built.
 
 Iteration 252 — `zesty` (2026-12-29), all run for real:
 

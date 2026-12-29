@@ -300,7 +300,7 @@
 - [x] **Wordsmith** — [colorlib](https://colorlib.com/wp/template/wordsmith/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wordsmith-free-template.jpg) · [react demo](https://componentdock-demo-parchment.surge.sh)
 - [x] **World** — [colorlib](https://colorlib.com/wp/template/world/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/world-free-template-1.jpg) · [react demo](https://componentdock-demo-atlas.surge.sh)
 - [x] **Yummy** — [colorlib](https://colorlib.com/wp/template/yummy/) · [react demo](https://componentdock-demo-zesty.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-minimal-food-blog-website-template.jpg)
-- [~] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
+- [x] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
 
 ## Booking Forms (22)
 
@@ -1319,7 +1319,7 @@
 - [ ] **Yogafun** — [colorlib](https://colorlib.com/wp/template/yogafun/) · [react demo](https://componentdock-demo-namastay.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yogafun-free-template.jpg)
 - [ ] **Youragent** — [colorlib](https://colorlib.com/wp/template/youragent/) · [react demo](https://componentdock-demo-proxy.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youragent-free-template.jpg)
 - [x] **Youthconnect** — [colorlib](https://colorlib.com/wp/template/youthconnect/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/youthconnect-template-1770211452999.jpg) · [react demo](https://componentdock-demo-ignite.surge.sh)
-- [~] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
+- [x] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
 - [ ] **Zeta** — [colorlib](https://colorlib.com/wp/template/zeta/) · [react demo](https://componentdock-demo-talon.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/zeta-free-template.jpg)
 - [ ] **Zephyr** — [colorlib](https://colorlib.com/wp/template/zephyr/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/zephyr-template.jpg) · [react demo](https://componentdock-demo-airshed.surge.sh)
 
@@ -1875,7 +1875,7 @@
 - [ ] **Thevenue** — [colorlib](https://colorlib.com/wp/template/thevenue/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/thevenue-free-template.jpg) · [react demo](https://componentdock-demo-venuepoint.surge.sh)
 - [ ] **Wines** — [colorlib](https://colorlib.com/wp/template/wines/) · [react demo](https://componentdock-demo-vintner.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/wines-free-template.jpg)
 - [ ] **Wordpress Restaurant Themes** — [colorlib](https://colorlib.com/wp/template/wordpress-restaurant-themes/) · [react demo](https://componentdock-demo-dining-deck.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/jevelin-restaurant-website-template.jpg)
-- [~] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
+- [x] **Yummy 2** — [colorlib](https://colorlib.com/wp/template/yummy-2/) · [react demo](https://componentdock-demo-umami.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/yummy-free-template.jpg)
 
 ## Gallery (11)
 
