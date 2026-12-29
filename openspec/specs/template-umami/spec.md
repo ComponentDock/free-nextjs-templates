@@ -414,10 +414,12 @@ instead.
 7. `CookieBanner` localStorage delta (hydration-correct port): the twin
    initialises `dismissed` from `window.localStorage` in the
    `useState` initializer, but the static-export prerender runs in Node
-   where `window` is undefined. The Next port initialises `false` (fresh
-   visitor — matches the server HTML) and reads the stored choice in a
-   `useEffect`, so the banner is server-rendered, hydration matches, and a
-   stored choice dismisses it immediately after mount. Assertions are
+   where `window` is undefined. The Next port reads the stored choice with
+   `useSyncExternalStore` — the server snapshot assumes a fresh visitor
+   (the exported HTML contains the banner), the client snapshot reads
+   `localStorage`, and React re-renders silently after hydration when they
+   differ; an additional `dismissed` state handles the Accept/Decline
+   click. No `setState`-in-effect, no hydration mismatch, assertions
    unchanged.
 8. `src/data.ts` byte-identical to the twin; `src/test/setup.ts` is the
    jest-dom vitest import.
@@ -425,7 +427,9 @@ instead.
    to `layout.test.tsx` (metadata + both Google Fonts stylesheets + `lang`);
    the landmark, section-order and heading assertions move to
    `page.test.tsx` (plus the footer-credit check). The 8 component test
-   files port 1:1 with no assertion deltas.
+   files port 1:1; `CookieBanner.test.tsx` gains one extra scenario — a
+   `renderToString` assertion that the server snapshot (fresh visitor)
+   renders the banner, covering the static-export prerender path.
 10. `lucide-react` icons (ChefHat, ChevronDown, Menu, Search, X, ArrowUp,
     Plus) and the inline SVG brand icons are kept — no source assets copied
     (picsum seeds `umami-<n>`, Google Fonts link, text wordmark instead of
