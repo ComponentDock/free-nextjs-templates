@@ -450,9 +450,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh nestly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh nestly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section with the full-bleed
+- [x] Fidelity: full-viewport `#booking` section with the full-bleed
       cover/center PHOTO background (`nestly-paradise/1920/1080` seed, NO
       overlay), content vertically centered; WHITE HORIZONTAL BAR with the
       3-zone row (LEFT header "Book Now" 3/12 Alegreya 52px `#9a8067` →
@@ -465,30 +465,30 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [x] Page background = seeded picsum (`nestly-paradise/1920/1080`)
       cover/center full-bleed, NO overlay (source `background.jpg` not
       copied)
-- [ ] Bar: white, horizontal, full container width, sharp corners; zones
+- [x] Bar: white, horizontal, full container width, sharp corners; zones
       header 3/12 · fields 7/12 · button 2/12; header + field groups 110px
       tall with 15px 10px padding
-- [ ] Labels: STATIC real `<label htmlFor>` grey `#818390` 14px weight 400
+- [x] Labels: STATIC real `<label htmlFor>` grey `#818390` 14px weight 400
       30px line above the field — MUST NOT float on focus/value (differs
       from Bookly)
-- [ ] Fields: transparent bg, sharp 0-radius, NO borders, 50px input area,
+- [x] Fields: transparent bg, sharp 0-radius, NO borders, 50px input area,
       28px Alegreya weight-700 `#3c404a` values
-- [ ] Selects: Guests 1/2/3 + Kids 0/1/2, `appearance: none`, arrow glyph
+- [x] Selects: Guests 1/2/3 + Kids 0/1/2, `appearance: none`, arrow glyph
       (rotated `➜` U+279C, `#818390` 12px 32×32) at right 0 bottom 20px
-- [ ] "Check availability" button: solid `#9a8067` bg, white uppercase 14px
+- [x] "Check availability" button: solid `#9a8067` bg, white uppercase 14px
       weight-400 text, height 80px, full column width; validates (dates,
       check-out ≥ check-in) and shows summary / validation messages
-- [ ] Mobile (<lg): header → fields → button stack vertically; inner field
+- [x] Mobile (<lg): header → fields → button stack vertically; inner field
       row wraps; button full width
 - [x] Placeholder images via `picsum.photos/seed/nestly-<n>/<w>/<h>`, no
       copied assets
 - [x] App imports Button/cn from `packages/ui`
-- [ ] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
+- [x] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
       `layout` stay server components
-- [ ] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
+- [x] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
       counts + `PIPELINE.md`
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, `TEMPLATES.md` and the
       commit text

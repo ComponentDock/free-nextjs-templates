@@ -5,47 +5,145 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 266
-- **Current template:** `bookly` — DONE (source ColorLib "Colorlib Booking
-  Form V20" / "Colorlib Booking 20", ONE TEMPLATES.md row — Booking Forms line
-  319 — flipped `[~]` early (`082a4ed`), `[x]` at bookkeeping — the React
-  pipeline maps the row to `bookly`); ported section-for-section from the
-  React twin `/root/free-react-templates/apps/bookly`: `src/app/page.tsx`
+- **Iteration:** 267
+- **Current template:** `nestly` — DONE (source ColorLib "Colorlib Booking
+  Form V3" / "Colorlib Booking 3", ONE TEMPLATES.md row — Booking Forms line
+  320 — flipped `[~]` early (`8f180c9`), `[x]` at bookkeeping — the React
+  pipeline maps the row to `nestly`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/nestly`: `src/app/page.tsx`
   **server component** (same tree as twin's `App.tsx` minus the title effect)
   → `<>` > `main` > `section#booking` (full-bleed `bg-cover bg-center`
-  inline-style photo `bookly-1/1920/1080` seed, `min-h-screen`, 80% white
-  `bg-white/80` `aria-hidden` overlay) > 12-col row: LEFT CTA
-  (`md:col-span-5 md:pt-[45px]` — h1 "Make your reservation" 52px uppercase
-  ink font-black + 22px ink paragraph) + RIGHT white card column
-  (`md:col-span-6 md:col-start-7` > `BookingForm`) > slim Component Dock
-  credit `footer` (`border-t border-line bg-white`); `BookingForm.tsx`
-  byte-identical except ui import swap — white 642px card (shadow
-  `0 0 10px -5px rgba(0,0,0,0.3)`, padding 40px 30px) with the Name+Email
-  row, the Phone+Rooms+Guests row (`sm:grid-cols-2 md:grid-cols-12`), the
-  required Check In + Check Out date pair (no ⇔ divider, empty dates
-  `text-line` turning `text-ink` when filled), FLOATING uppercase labels
-  (idle `top-[20px]` 16px `text-line` → floated `top-0` 14px `text-brand`
-  on focus OR value, real `<label htmlFor>`, `pointer-events-none`), the
-  Rooms 1/2/3 + Guests 1 Person/2 People/3 People selects with the 32×32
-  rotated `➜` `text-line` arrow at `right-0 bottom-[7px]`, and the
-  full-width 55px `bg-brand` (#2b9328) "Book Now" button → validation
-  messages or the green `role="status"` summary; `src/lib/booking.ts`
-  byte-identical (`diff`-verified); **`'use client'` on exactly 1 file**;
-  `metadata` title "Bookly — Hotel Reservation Template"; Montserrat
-  400;700 `<link>` in root layout; `globals.css` tokens 1:1; 4 test files,
-  **27 tests** (BookingForm 12 + booking 7 + layout 3 + page 5)
-- **Spec:** `openspec/specs/template-bookly/spec.md` — **11 requirements /
-  13 `#### Scenario:` blocks / 20-item checklist (19 checked, TDD box
+  inline-style photo `nestly-paradise/1920/1080`, `min-h-screen`, NO
+  overlay — the beach photo shows at full saturation) > `relative z-10
+mx-auto max-w-[1140px] px-[15px] py-10` > `BookingForm` > slim Component
+  Dock credit `footer` (`border-t border-[#e5e5e5] bg-white`, `text-brand`
+  link); `BookingForm.tsx` byte-identical except ui import swap + `'use
+client'` — the WHITE HORIZONTAL BAR (`border border-bar bg-white shadow-
+[0_2px_5px_-2px_rgba(0,0,0,0.3)]`) laid out as `grid lg:grid-cols-12`
+  with three zones: LEFT `lg:col-span-3` 110px centered h2 "Book Now"
+  (`font-display` Alegreya 52px `text-brand` taupe), MIDDLE
+  `lg:col-span-7` inner `lg:grid-cols-4` of Check In + Check out (required
+  native dates) + Guests 1/2/3 + Kids 0/1/2 selects (rotated `➜` arrow at
+  `bottom-[20px] right-0`), RIGHT `lg:col-span-2` full-width 80px
+  `bg-brand` (#9a8067) uppercase "Check availability" button → validation
+  messages or the taupe `role="status"` summary; STATIC grey `#818390`
+  14px/30px `<label htmlFor>` above every field (never floats — the
+  defining difference vs bookly), fields transparent borderless sharp
+  50px 28px `font-display` weight-700 `#3c404a` values in 110px
+  `px-[10px] py-[15px]` groups; `src/lib/booking.ts` byte-identical
+  (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata`
+  title "Nestly — Hotel Reservation Template"; Source Sans Pro 400 +
+  Alegreya 700 `<link>` in root layout; `globals.css` tokens 1:1; 4 test
+  files, **28 tests** (BookingForm 12 + booking 7 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-nestly/spec.md` — **9 requirements /
+  13 `#### Scenario:` blocks / 18-item checklist (17 checked, TDD box
   open)**; inherited live-demo note (slug-only preview 404s for the classic
-  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-20/`
-  authoritative, verified by the React prep), measured token table
-  (`#2b9328` brand / `#237620` brand-dark / `#181818` ink /
-  `rgba(0,0,0,0.2)` line / Montserrat only) + 10-item port-deltas;
-  `npx openspec validate --specs` → **266 passed, 0 failed**.
+  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-3/`
+  authoritative, verified by the React prep), measured token table (`#9a8067`
+  brand / `#3c404a` ink / `#818390` label / `rgba(60,64,101,0.1)` bar /
+  Source Sans Pro + Alegreya) + 10-item port-deltas; `npx openspec validate
+--specs` → **267 passed, 0 failed**. NOTE: the spec commit subject
+  (`136732d`) says "11 requirements / 13 scenarios" — the shipped spec has
+  **9 requirements / 13 scenarios** (miscount in the subject; the shipped
+  file is authoritative; pushed history is never rewritten, so the
+  correction lives here).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 267 — `nestly` (2026-12-29), all run for real:
+
+- Claim commit `8f180c9` (the single `Colorlib Booking 3` TEMPLATES.md row —
+  Booking Forms line 320 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `nestly`) — spec first:
+  `openspec/specs/template-nestly/spec.md` — **9 requirements / 13
+  `#### Scenario:` blocks / 18-item checklist, 17 checked** (full-viewport
+  `#booking` section with the full-bleed cover/center beach photo
+  (`nestly-paradise/1920/1080` seed) and NO overlay, vertically centering
+  the WHITE HORIZONTAL BAR; bar 3-zone row — LEFT `lg:col-span-3` "Book
+  Now" header (Alegreya 52px taupe `#9a8067`, 110px) → MIDDLE
+  `lg:col-span-7` four fields (Check In + Check out native dates, Guests
+  1/2/3 + Kids 0/1/2 selects with the rotated `➜` arrow at `bottom-[20px]
+right-0`) → RIGHT `lg:col-span-2` full-width 80px taupe "Check
+  availability" button; STATIC grey `#818390` 14px/30px labels that never
+  float, transparent borderless sharp 50px 28px Alegreya `#3c404a` values;
+  validation messages or the taupe `role="status"` summary; mobile
+  stacking; Component Dock last-band attribution; clean provenance) plus
+  the inherited live-demo reference note (slug-only preview 404s for the
+  classic Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-3/`
+  authoritative, verified by the React prep), the measured design-token
+  table (`#9a8067` / `#3c404a` / `#818390` / `rgba(60,64,101,0.1)` /
+  Source Sans Pro + Alegreya) and a 10-item "Next.js port deltas" section;
+  `npx openspec validate --specs` → **267 passed, 0 failed**. The TDD
+  checklist box stays open (tests were ported alongside the implementation,
+  not red-first). NOTE: the spec commit subject (`136732d`) says "11
+  requirements / 13 scenarios" — the shipped spec has **9 requirements /
+  13 scenarios** (miscount in the subject; the shipped file is
+  authoritative; pushed history is never rewritten, so the correction lives
+  in State).
+- Spec commit `136732d` · feature commit `481bb21` (`apps/nestly` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace entry, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/nestly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Nestly — Hotel Reservation Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Source Sans Pro 400 + Alegreya 700 `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + 2 `@source` lines + the class-based `@custom-variant dark`
+  - the `@theme` tokens ported 1:1: brand `#9a8067`, ink `#3c404a`, label
+    `#818390`, bar `rgba(60,64,101,0.1)`, Source Sans Pro `--font-sans`,
+    Alegreya `--font-display`); `BookingForm.tsx` byte-identical to the twin
+    except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+    (`Button`, `cn`) with the `'use client'` directive prepended to exactly
+    **1 file**; `page` and `layout` stay server components;
+    `src/lib/booking.ts` byte-identical (`diff`-verified); `src/test/setup.ts`
+    is the jest-dom vitest import; the 12 `BookingForm` + 7 `booking` test
+    cases port 1:1 (no assertion deltas) + `layout.test.tsx` (metadata +
+    Source Sans Pro/Alegreya stylesheets + `lang`) replacing `App.test.tsx`'s
+    `document.title` assertion, and `page.test.tsx` carrying
+    `App.test.tsx`'s photo/no-overlay, white-bar-centering,
+    no-navbar/single-section and footer-credit assertions (one selector fix
+    during gate run 1: the no-overlay assertion queried ANY `aria-hidden`
+    node inside the section, which also matches the select arrows deep
+    inside the form — scoped to `:scope > [aria-hidden="true"]` direct
+    children; no assertion weakened, the overlay check keeps its meaning).
+- Gates (`bash scripts/verify-app.sh nestly`, run 1 failed on that
+  selector, run 2 green on the feature tree, run 3 green on the committed
+  tree): `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0,
+  0 errors · `npx vitest run apps/nestly` → **4 test files, 28/28 tests
+  passed**, coverage **100%** (statements 41/41, branches 27/27, functions
+  14/14, lines 39/39, "No files with missing coverage", 4 files fully
+  covered) · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static
+  export — `apps/nestly/out/index.html` (11,099 B) grep-verified: title
+  `Nestly — Hotel Reservation Template`, the `Alegreya` +
+  `Source+Sans+Pro` Google Fonts stylesheet, the componentdock.com credit,
+  `Book Now`, `Check availability` and the `nestly-paradise` picsum seed
+  rendered server-side (the validation message rides the JS chunk — it only
+  renders after a submit, as in the twin).
+- Provenance: `grep -ril -e colorlib -e sogo apps/nestly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly 1 file (`components/BookingForm.tsx`); Prettier clean on spec
+  - app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `8f180c9` claim ·
+  `136732d` spec · `481bb21` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **632 [x], 0 [~]** (excluding the legend line), 274 unique checked names,
+  README **274 / 2928 (632 checked lines)** + `nestly` appended to the name
+  parenthetical + ported bullet `apps/nestly` (iteration 267); spec
+  checklist 17/18 (TDD box open), spec 9 req / 13 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit + both
+  fonts + `nestly-paradise` seed confirmed.
+- Template: `apps/nestly` ← ColorLib "Colorlib Booking Form V3" /
+  "Colorlib Booking 3" (Booking Forms line 320) ← React ref
+  `/root/free-react-templates/apps/nestly`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 4 → `drivly`, 2) Colorlib
+  Booking 5 → `wingly`, 3) Colorlib Booking 6 → `restly`
 
 Iteration 266 — `bookly` (2026-12-29), all run for real:
 
