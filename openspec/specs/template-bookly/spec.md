@@ -487,14 +487,14 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-bookly`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh bookly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh bookly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section with the full-bleed
+- [x] Fidelity: full-viewport `#booking` section with the full-bleed
       cover/center PHOTO background (`bookly-1/1920/1080` seed) + 80% white
       overlay, content vertically centered; LEFT CTA (h1 "Make your
       reservation", 52px uppercase `#181818` weight 900 + 22px `#181818`
@@ -504,42 +504,42 @@ Component Dock (`https://www.componentdock.com/`) instead.
       design footer; brand tokens from this spec (`#2b9328` brand,
       `#237620` brand-dark, `#181818` ink, `rgba(0,0,0,0.2)` line,
       Montserrat) in `@theme`
-- [ ] Montserrat 400/700 via Google Fonts `<link>` in the root layout (NO
+- [x] Montserrat 400/700 via Google Fonts `<link>` in the root layout (NO
       display font)
-- [ ] Page background = seeded picsum (`bookly-1/1920/1080`) cover/center,
+- [x] Page background = seeded picsum (`bookly-1/1920/1080`) cover/center,
       full-bleed + `rgba(255,255,255,0.8)` overlay (source `background.jpg`
       not copied)
-- [ ] CTA: h1 "Make your reservation" 52px uppercase `#181818` weight 900 +
+- [x] CTA: h1 "Make your reservation" 52px uppercase `#181818` weight 900 +
       22px `#181818` paragraph, column ~5/12 (md:col-span-5), margin-top 45px
-- [ ] Card: white, max-width 642px, padding 40px 30px, shadow
+- [x] Card: white, max-width 642px, padding 40px 30px, shadow
       `0 0 10px -5px rgba(0,0,0,0.3)`, field rhythm (mb-5 ≈ 20px)
-- [ ] Fields: white bg, `#181818` 16px weight-700 text, 55px height, sharp
+- [x] Fields: white bg, `#181818` 16px weight-700 text, 55px height, sharp
       0-radius, only a 2px `rgba(0,0,0,0.2)` bottom border, 15px top padding;
       placeholder/empty-date `rgba(0,0,0,0.2)`
-- [ ] Floating labels: real `<label htmlFor>` uppercase weight-700; idle at
+- [x] Floating labels: real `<label htmlFor>` uppercase weight-700; idle at
       `top: 20px` 16px `rgba(0,0,0,0.2)`, floated to `top: 0` 14px green
       `#2b9328` on focus OR non-empty (React state equivalent of the source
       jQuery `floatedLabel()`); `pointer-events: none`
-- [ ] Selects: Rooms 1/2/3 + Guests "1 Person"/"2 People"/"3 People",
+- [x] Selects: Rooms 1/2/3 + Guests "1 Person"/"2 People"/"3 People",
       `appearance: none`, arrow glyph (rotated `➜` U+279C,
       `rgba(0,0,0,0.2)` 32×32 14px) at right 0 bottom 7px
-- [ ] Dates: Check In + Check Out (required), native date inputs, empty
+- [x] Dates: Check In + Check Out (required), native date inputs, empty
       dates `rgba(0,0,0,0.2)`, check-out ≥ check-in guard
-- [ ] "Book Now" button: full width, solid `#2b9328` bg, white weight-700
+- [x] "Book Now" button: full width, solid `#2b9328` bg, white weight-700
       capitalize 18px text, height 55px, border none; validates (name,
       valid email, phone, dates, check-out ≥ check-in) and shows summary /
       validation messages
-- [ ] Mobile (<768px): Rooms/Guests stack; CTA stacks above card; <992px:
+- [x] Mobile (<768px): Rooms/Guests stack; CTA stacks above card; <992px:
       CTA/card columns stack
-- [ ] Placeholder images via `picsum.photos/seed/bookly-<n>/<w>/<h>`, no
+- [x] Placeholder images via `picsum.photos/seed/bookly-<n>/<w>/<h>`, no
       copied assets
-- [ ] App imports Button/cn from `packages/ui`
-- [ ] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
+- [x] App imports Button/cn from `packages/ui`
+- [x] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
       `layout` stay server components
-- [ ] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
+- [x] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
       counts + `PIPELINE.md`
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, `TEMPLATES.md` and the
       commit text
