@@ -5,50 +5,125 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 259
-- **Current template:** `triply` — DONE (source ColorLib "Colorlib Booking
-  Form V14", ONE TEMPLATES.md row — Booking Forms line 312, flipped `[~]`
-  early (`03d1866`), `[x]` at bookkeeping — the React pipeline maps the row
-  to `triply`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/triply`: `src/app/page.tsx` is a
-  **server** component with the same DOM tree as the twin's `App.tsx`
-  (minus the `document.title` effect) — `main > section#booking`
-  (full-viewport, seeded picsum night-city photo `triply-1/1600/900`
-  `bg-cover bg-center` + `aria-hidden` `bg-black/70` scrim) → centered
-  `BookingForm` → Component Dock credit band as `footer` (`bg-coal
-text-white/70`); `BookingForm` `'use client'` (768px near-black `bg-coal`
-  solid card, padding 30px, NO heading — form starts with Name; BOXED
-  controls: transparent bg, 65px, 2px `border-ash` `#4d4d4d` full box →
-  `border-white pb-5` when filled; bottom-edge tab labels — hidden
-  (`opacity-0`) until filled for Name/Phone/Pickup/Destination, always-grey
-  `bg-ash` bar for Passenger Numbers/date/time, `bg-white opacity-100` when
-  filled with dark `text-coal` uppercase 14px 700 text; Passenger select
-  1/2/3 + hidden "Select Passenger Numbers" option with rotated `➜` arrow
-  at `bottom-[26px]`, date|time side by side grey-when-empty; shared
-  `Button` "Book Now" solid `bg-brand text-coal` → pure `isValidPhone` +
-  `validateBooking` + `formatSummary`; invalid submit = 7 errors / no
-  summary, valid submit reveals the `role="status"` summary on
-  `bg-brand/10`); **`'use client'` on exactly 1 file**; `metadata` title
-  "Triply — Taxi Booking Form Template"; Raleway `wght@400;700` `<link>` in
-  root layout; `globals.css` 1:1 (`@custom-variant dark`, brand `#ffc600`,
-  coal `#1a1b1d`, ash `#4d4d4d`, smoke `rgba(255,255,255,0.3)`,
-  primary-50…900 yellow scale, Raleway stacks); `src/lib/booking.ts`
-  byte-identical (diff-verified); 4 test files, **27 tests**
-  (BookingForm 12 + booking 8 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-triply/spec.md` — **9 requirements /
-  13 `#### Scenario:` blocks / 15-item checklist (14 checked)**, incl. the
-  inherited live-demo reference note (preview URL 404s; reference serves at
-  `colorlib.com/etc/bforms/colorlib-booking-14/`), the measured
-  design-token table (`#ffc600` taxi yellow / `#1a1b1d` coal / `#4d4d4d`
-  ash / `rgba(255,255,255,0.3)` smoke / Raleway) and a 10-item Next.js
-  port-deltas section; `npx openspec validate --specs` → **259 passed, 0
-  failed**. TDD box left open (tests ported alongside, not red-first).
-  Note: the spec commit subject says "11 requirements" (miscount); the file
-  itself and all bookkeeping say 9
+- **Iteration:** 260
+- **Current template:** `innly` — DONE (source ColorLib "Colorlib Booking
+  Form V15", ONE TEMPLATES.md row — Booking Forms line 313, flipped `[~]`
+  early (`58b2861`), `[x]` at bookkeeping — the React pipeline maps the row
+  to `innly`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/innly`: `src/app/page.tsx` **server
+  component** (same DOM tree as the twin's `App.tsx`, minus the title
+  effect) → `main > section#booking` (full-viewport seeded picsum
+  resort photo `innly-10/1600/900` + `aria-hidden` `bg-black/20` light
+  scrim) → `BookingForm` → Component Dock credit band as `footer`
+  (`border-t border-mist bg-white`, slate text); `BookingForm` `'use
+client'` (768px WHITE `bg-white` card, padding 30px, radius 3px,
+  centered serif h1 "Make your reservation"; STATIC bronze labels above
+  every field; boxed controls: white bg, 50px, 1px `#e1e1e1` border →
+  bronze `#c99552` on focus, 14px `#6b6b6d`; Check In | Check out date
+  pair side by side with the bronze `⇔` divider hidden below md; No of
+  rooms 1/2/3 · Adults 1/2/3 · Children 0/1/2 selects with the grey
+  24px `➜` arrow tab (bronze + white glyph on focus-within); shared
+  `Button` "Check availability" solid `bg-brand text-white` → pure
+  `validateBooking`/`formatSummary`; invalid submit = 5 errors / no
+  summary, valid reveals `role="status"` summary on `bg-brand/10`);
+  **`'use client'` on exactly 1 file**; `metadata` title "Innly — Resort
+  Reservation Form Template"; Cardo 700 + Josefin Sans 400;700 `<link>`
+  in root layout; `globals.css` 1:1 (`@theme`: brand `#c99552`, ink
+  `#0c0c09`, mist `#e1e1e1`, slate `#6b6b6d`, primary 50–900 bronze
+  scale, Josefin Sans / Cardo stacks); `src/lib/booking.ts`
+  byte-identical; 4 test files, **25 tests** (BookingForm 10 + booking 8
+  - layout 3 + page 4)
+- **Spec:** `openspec/specs/template-innly/spec.md` — **8 requirements /
+  10 `#### Scenario:` blocks / 15-item checklist (14 checked)**, incl. the
+  inherited live-demo reference note (preview URL 404s; reference serves
+  at `colorlib.com/etc/bforms/colorlib-booking-15/`), the measured
+  design-token table (`#c99552` bronze / `#0c0c09` ink / `#e1e1e1` mist /
+  `#6b6b6d` slate / Josefin Sans + Cardo) and a 10-item Next.js
+  port-deltas section; `npx openspec validate --specs` → **260 passed, 0
+  failed**. TDD box left open.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 260 — `innly` (2026-12-29), all run for real:
+
+- Claim commit `58b2861` (the single `Colorlib Booking 15` TEMPLATES.md row
+  — Booking Forms line 313 — flipped `[~]` early, `[x]` at bookkeeping —
+  the React pipeline maps the row to `innly`) — spec first:
+  `openspec/specs/template-innly/spec.md` — **8 requirements / 10
+  `#### Scenario:` blocks / 15-item checklist, 14 checked** (full-viewport
+  section with the light 20% black scrim; centered WHITE 768px card, radius
+  3px, with the centered serif h1 "Make your reservation"; static bronze
+  labels above every field; Check In ⇔ Check out date pair side by side
+  with the bronze `⇔` divider hidden below md and check-out ≥ check-in
+  validation; No of rooms 1/2/3 · Adults 1/2/3 · Children 0/1/2 selects
+  with the grey 24px `➜` arrow tab turning bronze on focus; full-width
+  "Check availability" revealing the `formatSummary` summary or the five
+  validation messages; page composition with the `metadata` title;
+  Component Dock last-band attribution; clean provenance) plus the
+  inherited live-demo reference note, the measured design-token table
+  (`#c99552`/`#0c0c09`/`#e1e1e1`/`#6b6b6d`/Josefin Sans + Cardo) and a
+  10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **260 passed, 0 failed**. The TDD checklist box stays open (tests
+  were ported alongside the implementation, not red-first).
+- Spec commit `abf5346` (`openspec/specs/template-innly/spec.md`) ·
+  feature commit `484154d` (`apps/innly` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `/root/free-react-templates/apps/innly` (identical DOM
+  tree to its `App.tsx`; no react-router, single one-pager): Vite
+  `document.title` effect → `metadata` (title "Innly — Resort Reservation
+  Form Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` Cardo 700 + Josefin Sans 400;700 `<link>` →
+  root layout `<head>`, Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + 2 `@source` lines + the class-based
+  `@custom-variant dark` + `@theme` tokens ported 1:1); `BookingForm.tsx`
+  copied from the twin with only `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`Button`, `cn`) plus the `'use client'`
+  directive prepended to exactly **1 file**; `page` and `layout` stay
+  server components; `src/lib/booking.ts` byte-identical; `src/test/setup.ts`
+  is the jest-dom vitest import; the 18 `BookingForm`/`booking` test cases
+  (10 form + 8 lib) port 1:1 (no assertion deltas) + `layout.test.tsx`
+  (metadata + Cardo/Josefin Sans stylesheets + `lang`) replacing
+  `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+  carrying `App.test.tsx`'s section/photo/scrim, no-navbar, single-section
+  and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh innly`, green run 1 on the feature
+  tree and green run 2 on the committed feature tree — zero code fixes):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0
+  errors · `npx vitest run apps/innly` → **4 test files, 25/25 tests
+  passed**, coverage **100%** (statements 46/46, branches 42/42, functions
+  14/14, lines 44/44, "No files with missing coverage", 4 files fully
+  covered) · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static
+  export — `apps/innly/out/index.html` (12,527 bytes) grep-verified: title
+  `Innly — Resort Reservation Form Template`, the
+  `Cardo:wght@700` + `Josefin+Sans:wght@400;700` stylesheets, the
+  componentdock.com credit, `Check availability`, `Make your reservation`
+  and the `innly-10` seed rendered server-side.
+- Provenance: `grep -ril colorlib apps/innly` (excluding `.next`/`out`/
+  `node_modules`) → 0 files, 0 bad filenames; `'use client'` on exactly
+  `BookingForm.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `58b2861` claim ·
+  `abf5346` spec · `484154d` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **623 [x], 0 [~]**, 266 unique checked names, README **266 / 2928 (623
+  checked lines)** + parenthetical `innly` + `apps/innly` (iteration 260);
+  no new clause block (Booking Forms is the row's only category), spec
+  checklist 14/15 (TDD box open), spec 8 req / 10 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit + both
+  fonts + seed confirmed. Note: this run also RESTORED the
+  `(iteration 257), `apps/ridely`` bullet in README — the previous run's
+  (iteration 259) edit had clobbered it; the parenthetical at README line
+  455 always carried `ridely`.
+- Template: `apps/innly` ← ColorLib "Colorlib Booking Form V15" (Booking
+  Forms line 313) ← React ref `/root/free-react-templates/apps/innly`.
+  Out-of-scope note carried in the commit text: the reference demo serves
+  only at `colorlib.com/etc/bforms/colorlib-booking-15/` (preview URL
+  404), so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 16 → `lodgely`, 2) Colorlib
+  Booking 17 → `hostly`, 3) Colorlib Booking 18 → `guestly`
 
 Iteration 259 — `triply` (2026-12-29), all run for real:
 
