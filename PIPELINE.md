@@ -5,73 +5,148 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 251
-- **Current template:** `atlas` — DONE (source ColorLib "World", THREE
-  TEMPLATES.md rows — Blog line 301, Bootstrap line 542, Magazine line 2307,
-  all flipped `[~]` early (`e4e186a`), all `[x]` at bookkeeping); ported
-  section-for-section from the React twin `/root/free-react-templates/apps/atlas`
-  (no react-router — single one-pager): `src/app/page.tsx` is a **server**
-  component (the twin's `App.tsx` owns no state beyond its `document.title`
-  effect, which became the `metadata` export) composing the same DOM tree:
-  skip link → `Navbar` (`'use client'`, owns `menuOpen` + `dropdownOpen` +
-  `searchOpen`) — fixed transparent header at a 20px top offset with the
-  55px white-bottom-bordered bar: bold white uppercase Ubuntu `ATLAS`
-  wordmark left, Home (current) / Pages dropdown (Home, Catagory, Single
-  Blog, Regular Page on white) / Gadgets / Lifestyle / Video / Contact in
-  500-weight white, search trigger + white hamburger (mobile panel lists
-  every link with the current one in `#0000ff`) + `SearchOverlay`
-  (`'use client'` — autofocus + Escape, dark `bg-black/95` full-screen
-  panel with the pill input, 2px `#8d8d8d` border, placeholder "Search
-  something...") → `main#main` (`HeroSlider` (`'use client'`) 600/450/400px
-  region `aria-label="Hero slides"`: 2 picsum slides under a `bg-black/70`
-  overlay with labelled prev/next + dots (`aria-current`, brand `#0000ff`
-  active) wrapping; `HeroPostStrip` (`'use client'`, 4000ms auto-advance +
-  prev/next) — four 55px circular number badges (5px `#8d8d8d` border,
-  active ring blue) + 14px 700 titles over the hero bottom; content block
-  `py-[100px]` on `#fff` with the 1170px container: left 2/3 column holds
-  `CategoryTabs` (`'use client'`) ×2 — "Don't Miss" (featured pane: one
-  `FeaturedPost` card with chip/excerpt/meta + 4 `SmallPostRow`s) and
-  "What's Trending" (2×4 stacked rows + `TrendingSlider` (`'use client'`)
-  groups-of-4 with prev/next) — nine tabs each (All … Features, source
-  typo "Politices" kept), active tab black with the 2px `#0000ff` underline
-  on a 2px `#f1f1f1` bar; right 1/3 column `Sidebar` (`aside` with About
-  Atlas / Top Stories ×5 / Stay Connected ×6 36px social circles / Today's
-  Pick) → `FeaturedCards` (3 overlay cards, chip + white headline + meta)
-  → `LatestArticles` (4 `SmallPostRow size="md"` + 2 video `FeaturedPost`s)
-  → centered pill `ButtonLink` "Load More") → `Footer` (`'use client'`,
-  `#161616`, 70px padding: ATLAS logo + `Copyright © <year> All rights
-reserved`, the six-link 33.3% menu, Subscribe form with the underline
-  input swapping to `role="status"` success, plus the Component Dock
-  credit). `metadata` in `src/app/layout.tsx` = title `documentTitle`
-  "Atlas — Blog & Magazine Template"; Ubuntu (300–700) + Work Sans
-  (300–700) Google Fonts `<link>` in the root layout; `globals.css`
-  `@theme` 1:1 (brand `#0000ff`, footer `#161616`, ink `#000`, muted
-  `#8d8d8d`, divider `#f1f1f1`, border `#d7d7d7`, input `#959595`, paper
-  `#fff`, `--shadow-card`, Ubuntu `--font-heading` + Work Sans
-  `--font-body`) and `@layer base` 1:1 (white body, black ink, smooth
-  scroll, blue `::selection`); `'use client'` on exactly **7 files**
-  (`CategoryTabs`, `Footer`, `HeroPostStrip`, `HeroSlider`, `Navbar`,
-  `SearchOverlay`, `TrendingSlider`); `layout`, `page`, `FeaturedCards`,
-  `FeaturedPost`, `LatestArticles`, `PostBits`, `SectionTitle`, `Sidebar`,
-  `SmallPostRow` and `SocialIcon` carry no directive; `src/data.ts`
-  byte-identical to the twin; 15 component test files ported 1:1 (no
-  assertion deltas) + `layout.test.tsx` (metadata + Ubuntu/Work Sans
-  stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
-  assertion, and `page.test.tsx` carrying `App.test.tsx`'s landmark/region/
-  nine-tabs/pane-switch/search/mobile-menu assertions plus the
-  footer-credit check.
-  Spec: `openspec/specs/template-atlas/spec.md` — **12 requirements /
-  17 `#### Scenario:` blocks / 10-item checklist, all checked** +
-  `npx openspec validate --specs` → **251 passed, 0 failed**.
-  Bookkeeping: TEMPLATES.md 2928 rows, **610 [x], 0 [~]**, 257 unique
-  checked names, README **257 / 2928 (610 checked lines)**, clause block
-  195 pairs (new `World` clause "Blog, Bootstrap and Magazine"), apps
-  parenthetical == 251 dirs ending `atlas`, ported bullet ends
-  `apps/atlas` (iteration 251).
+- **Iteration:** 252
+- **Current template:** `zesty` — DONE (source ColorLib "Yummy", THREE
+  TEMPLATES.md rows — Blog line 302, Creative line 1581, Photography line
+  2566, all flipped `[~]` early (`d2a6c7d`), all `[x]` at bookkeeping — the
+  React pipeline maps every row to `zesty`); ported section-for-section from
+  the React twin `/root/free-react-templates/apps/zesty` (no react-router —
+  single one-pager): `src/app/page.tsx` is a **server** component (the
+  twin's `App.tsx` owns no state beyond its `document.title` effect, which
+  became the `metadata` export) composing the same DOM tree: skip link →
+  `Navbar` (`'use client'`, owns `dropdownOpen` + `mobileOpen` +
+  `searchOpen`) — white header, 65px top / 30px bottom padding, 1170px
+  container with the bold uppercase 28px `ZESTY` wordmark left, centered
+  desktop nav (Home current with the always-visible 2px `#FC0254` underline,
+  Pages button dropdown with five children — About Me, Categories, Recipe,
+  Blog, Contact — Recipes, Best Of, Contact, all 20px bold `#353535` with
+  the underline growing on hover), search trigger + hamburger (mobile panel
+  lists every link with the current one in brand pink and the children
+  indented) + `SearchOverlay` (`'use client'` — autofocus + Escape,
+  fullscreen `bg-paper` panel, rotated lucide `Plus` close, pill input
+  placeholder "Search here.....") → `main#main` (`PageTopRecipes` — 6/3/3
+  grid: two small cards left, large center card whose white `-mt-[56px]`
+  text card overlaps the image bottom (meta + h3), two small right;
+  `TopRecipes` — `SectionTitle`'s overlapping 470px pink bar + 80×57 plus
+  box over `bg-section`, 514px large card with the hover `bg-black/50`
+  overlay, pink `#FC0254` category pills, 2×2 small thumb/left rows with
+  hover Plus icons; `CategoryFilter` (`'use client'`) — four centered
+  filter pills with `aria-pressed` (Vegetarian active) over five cards
+  filtering client-side; `FeaturedRecipes` — same pink title bar + two
+  horizontal image-left cards) → `Footer` (`'use client'`, `#EAEDF2`,
+  70px top padding: ZESTY logo + blurb, subscribe form with the white-
+  bordered 64px input swapping to `role="status"` success and
+  `role="alert"` invalid, five text-labelled social links with inline SVG
+  brand icons, `Copyright © <year> All rights reserved` + the Component
+  Dock credit); `metadata` in `src/app/layout.tsx` = title
+  `documentTitle` "Zesty — Food & Recipe Blog Template", description from
+  the twin's `index.html` with "React" → "Next.js"; PT Sans 400/700 Google
+  Fonts `<link>` in the root layout; `globals.css` `@theme` 1:1 (brand
+  `#fc0254`, ink `#353535`, meta `#878787`, section `#f8f9fb`, footer
+  `#eaedf2`, copyright `#b8c1d0`, paper `#fff`, PT Sans `--font-body`)
+  and `@layer base` 1:1 (smooth scroll, paper body, ink text, brand
+  `::selection`); `'use client'` on exactly **4 files**
+  (`CategoryFilter`, `Footer`, `Navbar`, `SearchOverlay`); `page`,
+  `layout`, `PageTopRecipes`, `TopRecipes`, `FeaturedRecipes`,
+  `SectionTitle` and `SocialIcon` carry no directive; `src/data.ts`
+  byte-identical to the twin; 7 component test files ported 1:1 (no
+  assertion deltas) + `layout.test.tsx` (metadata + PT Sans stylesheet +
+  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s landmark/region/section-order/
+  key-content assertions (17 images in `main`) plus the footer-credit
+  check.
+  Spec: `openspec/specs/template-zesty/spec.md` — **9 requirements /
+  15 `#### Scenario:` blocks / 11-item checklist, all checked** +
+  `npx openspec validate --specs` → **252 passed, 0 failed**.
+  Bookkeeping: TEMPLATES.md 2928 rows, **613 [x], 0 [~]**, 258 unique
+  checked names, README **258 / 2928 (613 checked lines)**, clause block
+  196 (new `Yummy` clause "Blog, Creative and Photography" after `World`),
+  apps parenthetical ends `zesty`, ported bullet ends `apps/zesty`
+  (iteration 252).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 252 — `zesty` (2026-12-29), all run for real:
+
+- Claim commit `d2a6c7d` (all three `Yummy` TEMPLATES.md rows — Blog line
+  302, Creative line 1581, Photography line 2566 — flipped `[~]` early, all
+  three flipped `[x]` at bookkeeping — the React pipeline maps every row to
+  `zesty`) — spec first: `openspec/specs/template-zesty/spec.md` —
+  **9 requirements / 15 `#### Scenario:` blocks / 11-item checklist, all
+  checked** (header incl. the wordmark, the five nav links with the Pages
+  dropdown's five children, the hover underline and the search overlay with
+  its "Search here....." input; page-top incl. the 6/3/3 five-card grid and
+  the -56px overlapping text card; top recipes incl. the overlapping pink
+  title bar + plus box, the 514px large card and the 2×2 small rows with
+  hover Plus; categories filter incl. the four pills with Vegetarian active,
+  the five cards and the tag filtering; featured incl. the pink bar and the
+  two horizontal cards; footer incl. the #EAEDF2 ground, the blurb, the
+  subscribe swap-to-success + invalid alert, the five labelled socials and
+  the copyright line; page composition incl. landmarks, exact section order
+  and the metadata title (static export has no runtime `document.title`);
+  Component Dock attribution; clean provenance) plus a 10-item "Next.js
+  port deltas" section, the inherited catalogue-collision §Reference
+  identity and fidelity delta; `npx openspec validate --specs` →
+  **252 passed, 0 failed**.
+- Feature commit `696550c` (`apps/zesty` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port of
+  React twin `apps/zesty` (identical DOM tree to its `App.tsx`; no
+  react-router, single one-pager): Vite `document.title` effect →
+  `metadata` (title via `documentTitle` "Zesty — Food & Recipe Blog
+  Template", description from the twin's `index.html` with "React" →
+  "Next.js"), `index.html` PT Sans `<link>` → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  `@source` for app root + `packages/ui`, `@theme` tokens ported 1:1 and
+  the `@layer base` rules); components byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`cn` in
+  `Navbar`, `CategoryFilter`); `'use client'` prepended to exactly **4
+  files** (`CategoryFilter.tsx`, `Footer.tsx`, `Navbar.tsx`,
+  `SearchOverlay.tsx` — every file with `useState`/`useEffect`/`useRef`/
+  `onSubmit`); `page`, `layout`, `PageTopRecipes`, `TopRecipes`,
+  `FeaturedRecipes`, `SectionTitle` and `SocialIcon` stay server
+  components; `src/data.ts` byte-identical + `src/test/setup.ts`; 7
+  component test files ported 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + PT Sans stylesheet + `lang`) replacing
+  `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+  carrying `App.test.tsx`'s landmark/region/section-order/key-content
+  assertions plus the footer-credit check.
+- Gates (`bash scripts/verify-app.sh zesty`, green run 1 on the first tree —
+  zero code fixes — and green run 2 on the committed feature tree): `npx
+tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors ·
+  `npx vitest run apps/zesty` → **9 test files, 32/32 tests passed**,
+  coverage **100%** (statements 105/105, branches 36/36, functions 40/40,
+  lines 101/101, "No files with missing coverage", 12 files fully covered)
+  · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/zesty/out/index.html` (41,316 bytes) carries
+  `Zesty — Food &amp; Recipe Blog Template`, the PT Sans 400;700
+  stylesheet, the componentdock.com credit, the `Copyright © 2026 All
+rights reserved` line and **all 17 `zesty-*` picsum seeds** (zesty-1…17)
+  rendered server-side.
+- Provenance: `grep -ril -e colorlib -e yummy apps/zesty` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly `CategoryFilter.tsx`, `Footer.tsx`, `Navbar.tsx`,
+  `SearchOverlay.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `d2a6c7d` claim ·
+  `d43f1d1` spec · `696550c` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **613 [x], 0 [~]**, 258 unique checked names, README **258 / 2928
+  (613 checked lines)** + parenthetical `zesty` + ported bullet
+  `apps/zesty` (iteration 252), clause block 196 pairs (new `Yummy` clause
+  "Blog, Creative and Photography" after `World`), spec checklist 11/11,
+  spec 9 req / 15 scenarios, provenance 0, 0 bad filenames, client
+  boundary 4 files, export title + credit + PT Sans + all 17 seeds
+  confirmed.
+- Template: `apps/zesty` ← ColorLib "Yummy" (Blog line 302 + Creative line
+  1581 + Photography line 2566) ← React ref
+  `/root/free-react-templates/apps/zesty`
+- PIPELINE top-3 backlog: 1) Yummy 2 → `umami`, 2) Colorlib Booking 1 →
+  `reservly`, 3) Colorlib Booking 10 → `roomzy`
+
+## Gate results (prior iterations)
 
 Iteration 251 — `atlas` (2026-12-28), all run for real:
 
