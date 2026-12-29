@@ -484,7 +484,7 @@ Dock (`https://www.componentdock.com/`) instead.
       14px text; placeholders `rgba(16,17,19,0.3)`; labels `#fff` 12px
       uppercase STATIC (never float)
 - [ ] Selects: Hour 1–12, Min 05–55 (step 5), AM/PM AM|PM — `appearance:
-  none` + arrow glyph (rotated `➜`, `#101113`, 14px, 32×32) at
+none` + arrow glyph (rotated `➜`, `#101113`, 14px, 32×32) at
       `right 0 bottom 6px`
 - [ ] "Book Now" button: solid `#ffc001` bg, dark `#101113` uppercase 700
       text, height 50px, full width, radius 3px; validates required fields
