@@ -5,62 +5,133 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 261
-- **Current template:** `lodgely` — DONE (source ColorLib "Colorlib Booking
-  16" + "Sogo", THREE TEMPLATES.md rows — Booking Forms line 314, Hotel line
-  2011, Travel line 3082 — all flipped `[~]` early (`39302e1`), all `[x]` at
-  bookkeeping — the React pipeline maps all three rows to `lodgely`); ported
-  section-for-section from the React twin
-  `/root/free-react-templates/apps/lodgely`: `src/app/page.tsx` **server
-  component** (same DOM tree as the twin's `App.tsx`, minus the title
-  effect) → `div.flex.min-h-screen.flex-col` > `Navbar` + `main` (Hero,
-  BookingForm, Welcome, Rooms, Photos, RestaurantMenu, Testimonials, Events,
-  CtaBanner) + `Footer`; sticky translucent navbar (`bg-white/95
-backdrop-blur`) with the hamburger "Mobile navigation" panel; hero with
-  the `lodgely-hero/1600/900` photo at `opacity-45`, the "Welcome To 5 Star
-  Hotel" eyebrow, the "A Best Place To Stay" h1, the Book Now pill and the
-  Scroll Down link; light `bg-light-bg` booking row (Check In/Check Out date
-  inputs + Adults/Children selects 1/2/3/4+ with golden lucide
-  Calendar/Users/Baby icons on the bold labels, pill "Check Availability"
-  with a `preventDefault` submit — no navigation); split Welcome with the
-  overlapping `lodgely-about/800/600` + `lodgely-food/400/400` photos and
-  the "Learn More"/"or See video" row; 3 room cards (Single $90 / Family
-  $120 / Presidential $250, `lodgely-room-1/2/3` under the `from-ink/80`
-  gradient with "More Details"); 6-image Photos gallery
-  (`lodgely-photo1…6`); RestaurantMenu over `lodgely-restaurant` at
-  `opacity-30` with pill tabs Mains/Desserts/Drinks (Mains active by
-  default, 4 white `shadow-sm` item cards per tab); Testimonials (3 cards,
-  `lodgely-avatar1/2/3`, Sarah Johnson / Michael Chen / Emily Davis); Events
-  on `bg-paper` (3 cards, `lodgely-event1/2/3`, dates August 15 /
-  September 20 / December 31, 2026); CtaBanner over `lodgely-cta/1600/500`
-  - `bg-black/45` scrim ("A Best Place To Stay. Reserve Now!" + white
-    outline pill); dark `bg-ink` 4-column Footer (Quick Links, More Links,
-    Contact with MapPin/Phone/Mail lucide icons, Newsletter form that clears
-    the email input on submit) + `border-t border-gray-800` copyright bar
-    with the Component Dock `target="_blank"` link and four labelled inline-
-    SVG socials; **`'use client'` on exactly 4 files** (`Navbar.tsx`,
-    `BookingForm.tsx`, `RestaurantMenu.tsx`, `Footer.tsx`); `metadata` title
-    "Lodgely — Luxury Hotel Template"; Playfair Display 400;500;600;700 +
-    Roboto 300;400;500;700 `<link>` in root layout; `globals.css` 1:1
-    (`@theme`: brand `#ffba5a`, brand-dark `#e5a44e`, ink `#6c757d`,
-    ink-dark `#495057`, paper `#f2f4fb`, mist `#adb5bd`, dark `#000000`,
-    primary 50–900 amber scale, Roboto `--font-sans`, Playfair Display
-    `--font-display`); NO `packages/ui` import (the twin uses none — only
-    `lucide-react` icons, added as an app dependency); 13 test files,
-    **52 tests** (11 component files = 48 tests + layout 3 + page 1)
-- **Spec:** `openspec/specs/template-lodgely/spec.md` — **13 requirements /
-  18 `#### Scenario:` blocks / 11-item checklist (10 checked)**, incl. the
-  inherited three-row mapping note (Booking 16 + both Sogo rows; the
-  slug-only preview URL 404s for this classic family, the source page's
-  LIVE PREVIEW button is authoritative), the measured design-token table
-  (`#ffba5a` golden amber / `#6c757d` ink / `#f2f4fb` paper / `#adb5bd`
-  mist / Playfair Display + Roboto) and a 10-item Next.js port-deltas
-  section; `npx openspec validate --specs` → **261 passed, 0 failed**. TDD
-  box left open.
+- **Iteration:** 262
+- **Current template:** `hostly` — DONE (source ColorLib "Colorlib Booking 17",
+  ONE TEMPLATES.md row — Booking Forms line 315 — flipped `[~]` early
+  (`a5030ac`), `[x]` at bookkeeping — the React pipeline maps the row to
+  `hostly`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/hostly`: `src/app/page.tsx` **server
+  component** (same DOM tree as the twin's `App.tsx`, minus the title effect)
+  → `<>` > `main` > `section#booking` (`flex min-h-screen items-center
+justify-center bg-brand/33 px-[15px] py-10` — the light warm-taupe
+  `rgba(133,104,73,0.33)` wash) > `BookingForm` + slim `footer` credit band
+  (`border-t border-mist`, Component Dock link); `BookingForm.tsx` byte-
+  identical to the twin except the ui import swap — white `max-w-[912px]`
+  radius-6px card, LEFT photo panel (`hostly-1/500/700` picsum seed under a
+  `bg-brand/78` scrim, md:absolute left/top/bottom 25px, 400px wide, stacking
+  above the form on mobile) holding the Playfair Display 900 42px white h2
+  "Make your reservation" + 18px white Lorem-ipsum subtitle; form cleared by
+  the panel (`md:ml-[425px]`); pill controls (45px, radius 40px, 1px
+  `#e5e5e5` border, `#151515` bold text, `focus:bg-soft`): Row 1 Check In +
+  Check Out date inputs (required, NO ⇔ divider, `text-mist` empty →
+  `text-ink` filled) · Row 2 Adults 1/2/3 + Children 0/1/2 selects ·
+  full-width required Room Type select (hidden "Select room type" placeholder,
+  Private/Family Room options) · all three selects with the floating
+  light-grey `➜` arrow at right 3px bottom 5px, NO tab background · static
+  uppercase taupe `ml-[20px]` 14px labels above every field · full-width pill
+  `bg-brand/90` "Check availability" button (55px, radius 40px) → validation
+  messages or the taupe `role="status"` summary line; `validateBooking` /
+  `formatSummary` in `src/lib/booking.ts` byte-identical (check-out ≥ check-in,
+  room type required; adults/children NOT required); **`'use client'` on
+  exactly 1 file** (`BookingForm.tsx`); `metadata` title "Hostly — Travel
+  Booking Widget Template"; Alice 400;700 + Playfair Display 900 `<link>` in
+  root layout; `globals.css` 1:1 (`@theme`: brand `#856849`, ink `#151515`,
+  mist `#e5e5e5`, soft `#f8f8f8`, Alice `--font-sans`, Playfair Display
+  `--font-display`); uses `packages/ui` `Button` + `cn` like the twin; 4 test
+  files, **27 tests** (BookingForm 15 + booking 5 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-hostly/spec.md` — **9 requirements / 12
+  `#### Scenario:` blocks / 16-item checklist (15 checked, TDD box open)**,
+  incl. the inherited live-demo reference note (slug-only preview 404s for the
+  classic Booking Forms family; the source page's LIVE PREVIEW button →
+  `colorlib.com/etc/bforms/colorlib-booking-17/` is authoritative), the
+  measured design-token table (`#856849` taupe brand / `#151515` ink /
+  `#e5e5e5` mist / `#f8f8f8` soft / Alice + Playfair Display 900) and a
+  10-item Next.js port-deltas section; `npx openspec validate --specs` →
+  **262 passed, 0 failed**. TDD box left open.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 262 — `hostly` (2026-12-29), all run for real:
+
+- Claim commit `a5030ac` (the single `Colorlib Booking 17` TEMPLATES.md row —
+  Booking Forms line 315 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `hostly`) — spec first:
+  `openspec/specs/template-hostly/spec.md` — **9 requirements / 12
+  `#### Scenario:` blocks / 16-item checklist, 15 checked** (full-viewport
+  section on the light warm-taupe `rgba(133,104,73,0.33)` wash centering the
+  white 912px radius-6px card; LEFT photo panel 400px at left/top/bottom 25px
+  with the `hostly-1/500/700` seed + `rgba(133,104,73,0.78)` scrim holding
+  the Playfair Display 900 42px white h2 "Make your reservation" + 18px white
+  subtitle; Check In + Check Out date pair with NO ⇔ divider and the
+  check-out ≥ check-in guard; Adults 1/2/3 + Children 0/1/2 selects with the
+  floating light-grey `➜` arrow (no tab background); full-width required Room
+  Type select with hidden "Select room type" placeholder + Private/Family
+  Room options; full-width pill `rgba(133,104,73,0.9)` "Check availability"
+  showing validation messages or the taupe summary; static uppercase taupe
+  14px labels indented 20px; mobile stacking of the panel; Component Dock
+  last-band attribution; clean provenance) plus the inherited live-demo
+  reference note (slug-only preview 404s for the classic family; the source
+  page's LIVE PREVIEW → `colorlib.com/etc/bforms/colorlib-booking-17/` is
+  authoritative), the measured design-token table (`#856849` taupe /
+  `#151515` ink / `#e5e5e5` mist / `#f8f8f8` soft / Alice + Playfair Display 900) and a 10-item "Next.js port deltas" section;
+  `npx openspec validate --specs` → **262 passed, 0 failed**. The TDD
+  checklist box stays open (tests were ported alongside the implementation,
+  not red-first).
+- Spec commit `b68839d` (reformatted by Prettier with the feature commit) ·
+  feature commit `4007160` (`apps/hostly` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port of
+  React twin `/root/free-react-templates/apps/hostly` (identical DOM tree to
+  its `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Hostly — Travel Booking Widget Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Alice 400;700 + Playfair Display 900 `<link>` → root layout
+  `<head>`, Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + 2 `@source` lines + the class-based `@custom-variant dark`
+  - the `@theme` tokens ported 1:1: brand `#856849`, ink `#151515`, mist
+    `#e5e5e5`, soft `#f8f8f8`, Alice `--font-sans`, Playfair Display
+    `--font-display`); `BookingForm.tsx` copied from the twin with only
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`, `cn`)
+    plus the `'use client'` directive prepended to exactly **1 file**;
+    `page` and `layout` stay server components; `src/lib/booking.ts`
+    byte-identical; `src/test/setup.ts` is the jest-dom vitest import; the 15
+    `BookingForm` + 5 `booking` test cases port 1:1 (no assertion deltas) +
+    `layout.test.tsx` (metadata + Alice/Playfair Display stylesheets + `lang`)
+    replacing `App.test.tsx`'s `document.title` assertion, and `page.test.tsx`
+    carrying `App.test.tsx`'s taupe-wash/card, no-navbar/single-section and
+    footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh hostly`, green run 1 on the feature tree
+  and green run 2 on the committed feature tree — zero code fixes):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0 errors
+  · `npx vitest run apps/hostly` → **4 test files, 27/27 tests passed**,
+  coverage **100%** (statements 41/41, branches 39/39, functions 14/14, lines
+  39/39, "No files with missing coverage", 4 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/hostly/out/index.html` (12,201 bytes) grep-verified: title `Hostly —
+Travel Booking Widget Template`, the `Alice`/`Playfair+Display` Google
+  Fonts stylesheet, the componentdock.com credit, `Make your reservation`,
+  `Check availability`, `Select room type` and the `hostly-1` picsum seed
+  rendered server-side.
+- Provenance: `grep -ril -e colorlib -e sogo apps/hostly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'` on
+  exactly `components/BookingForm.tsx`; Prettier clean on spec + app + README
+  - TEMPLATES + PIPELINE. Note: `apps/hostly/next-env.d.ts` is committed —
+    matches the repo-wide convention.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **627 [x], 0 [~]**, 269 unique checked names, README **269 / 2928 (627
+  checked lines)** + `hostly` appended to the name parenthetical (after
+  `lodgely`) + ported bullet `apps/hostly` (iteration 262), spec checklist
+  15/16 (TDD box open), spec 9 req / 12 scenarios, provenance 0, 0 bad
+  filenames, client boundary 1 file, export title + credit + both fonts +
+  `hostly-1` seed confirmed.
+- Template: `apps/hostly` ← ColorLib "Colorlib Booking 17" (Booking Forms
+  line 315) ← React ref `/root/free-react-templates/apps/hostly`.
+  Out-of-scope note carried in the commit text: the slug-only preview URL
+  404s for this classic family, so the screenshot + React twin are the
+  governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 18 → `guestly`, 2) Colorlib
+  Booking 19 → `skyly`, 3) Colorlib Booking 2 → `coastly`
 
 Iteration 261 — `lodgely` (2026-12-29), all run for real:
 
@@ -18468,9 +18539,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Booking 14 → `triply`
-2. Colorlib Booking 15 → `innly`
-3. Colorlib Booking 16 → `lodgely`
+1. Colorlib Booking 18 → `guestly`
+2. Colorlib Booking 19 → `skyly`
+3. Colorlib Booking 2 → `coastly`
 
 ## Open decisions
 

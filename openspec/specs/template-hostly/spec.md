@@ -446,9 +446,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests are
       ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh hostly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh hostly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section on the `bg-brand/33` taupe
+- [x] Fidelity: full-viewport `#booking` section on the `bg-brand/33` taupe
       wash, centered white card max-width 912px bg `#fff` radius 6px shadow;
       left photo panel (400px, top/bottom -25px, left 25px, `hostly-1/500/700`
       seed + `bg-brand/78` scrim) holding h2 "Make your reservation" (Playfair
@@ -457,29 +457,29 @@ Component Dock (`https://www.componentdock.com/`) instead.
       Adults + Children · Room Type · Check availability); NO navbar, NO design
       footer; brand tokens from this spec (`#856849` brand, `#151515` ink,
       `#e5e5e5` mist, `#f8f8f8` soft, Alice + Playfair Display) in `@theme`
-- [ ] Both fonts via Google Fonts `<link>` in the root layout
-- [ ] Inputs: white fill, height 45px, padding 0 15px, near-black `#151515`
+- [x] Both fonts via Google Fonts `<link>` in the root layout
+- [x] Inputs: white fill, height 45px, padding 0 15px, near-black `#151515`
       bold 16px text, 1px `#e5e5e5` border, radius 40px (PILL), focus bg
       `#f8f8f8`, `#e5e5e5` placeholder / dim empty date & select state
-- [ ] Selects: Adults (1/2/3), Children (0/1/2) side by side, then full-width
+- [x] Selects: Adults (1/2/3), Children (0/1/2) side by side, then full-width
       Room Type (placeholder "Select room type", options "Private Room (1 to 2
       People)" / "Family Room (1 to 4 People)", required); `appearance: none`;
       floating `#e5e5e5` 32×32 rotated `➜` arrow at right 3px bottom 5px, NO
       tab background
-- [ ] Labels: static, uppercase, 14px weight-400 taupe `#856849`, 20px left
+- [x] Labels: static, uppercase, 14px weight-400 taupe `#856849`, 20px left
       indent, `htmlFor`/`id` associated
-- [ ] "Check availability" button: full width, `bg-brand/90` (solid brand on
+- [x] "Check availability" button: full width, `bg-brand/90` (solid brand on
       hover/focus), white bold 18px text, height 55px, radius 40px (pill),
       border none; validates (dates required, check-out ≥ check-in, room type
       required) and shows summary / validation messages
-- [ ] Mobile (≤768px): photo panel stacks above the form (relative, width
+- [x] Mobile (≤768px): photo panel stacks above the form (relative, width
       95%, top -15px, margin auto) and the form's left margin collapses to 0
-- [ ] Placeholder images via `picsum.photos/seed/hostly-<n>/<w>/<h>`, no copied
+- [x] Placeholder images via `picsum.photos/seed/hostly-<n>/<w>/<h>`, no copied
       assets
 - [x] App imports Button/cn from `packages/ui`
 - [x] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
       `layout` stay server components
-- [ ] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
+- [x] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
       counts + `PIPELINE.md`
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
