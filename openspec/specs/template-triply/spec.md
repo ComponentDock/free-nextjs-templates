@@ -47,7 +47,7 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/triply`
     background-size: cover, background-position: center** (unlike
     Booking 13/Ridely, the SECTION carries the photo, not a left panel), plus
     `#booking::before` — an absolute full-bleed overlay `background:
-    rgba(0, 0, 0, 0.7)` (70% black scrim over the photo).
+rgba(0, 0, 0, 0.7)` (70% black scrim over the photo).
   - `.booking-form` — `max-width: 768px`, `width: 100%`, `margin: auto`,
     **`background: #1a1b1d`** (near-black solid card), **`padding: 30px`** —
     NO split-screen image panel (unlike Ridely), the card is the whole form.
@@ -132,16 +132,16 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/triply`
   - Tab labels (`.form-label`): `color: #000`, `font-weight: 700`,
     `text-transform: uppercase`, 14px, line-height/height 24px, absolute
     `left: 0`, `bottom: 0`, `opacity: 0` (hidden until filled), `display:
-    block`, `width: 100%`, **`background: #4d4d4d`**, `padding: 0 15px`,
+block`, `width: 100%`, **`background: #4d4d4d`**, `padding: 0 15px`,
     `pointer-events: none`, `transition: 0.2s all`. When filled
     (`.input-not-empty`): `opacity: 1`, `color: #1a1b1d`,
     **`background: #fff`** (white bar, dark text). Date/time/select labels
     always visible (`opacity: 1`, `color: #1a1b1d` on the grey bar).
   - Font: **Raleway**, sans-serif (`#booking { font-family: 'Raleway',
-    sans-serif; }` — Google Fonts, weights 400 + 700; recommend
+sans-serif; }` — Google Fonts, weights 400 + 700; recommend
     `family=Raleway:wght@400;700`).
   - Inputs (`.form-control`): `background-color: transparent`, `height:
-    65px`, `padding: 0 15px`, `border-radius: 0`, `color: #fff`,
+65px`, `padding: 0 15px`, `border-radius: 0`, `color: #fff`,
     `font-size: 16px`, `font-weight: 700`, `box-shadow: none`,
     `transition: 0.2s`, **`border: 2px solid #4d4d4d`**. Date/time/select
     get `padding-bottom: 20px` (room for the label bar).
@@ -150,7 +150,7 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/triply`
     `right: 0`, `bottom: 26px`, 32×32, content `'\279C'` (➜) rotated 90°,
     14px, `pointer-events: none`.
   - Button (`.submit-btn`): **`color: #1a1b1d`, `background-color:
-    #ffc600`**, `font-weight: 700`, `height: 55px`, `font-size: 18px`,
+#ffc600`**, `font-weight: 700`, `height: 55px`, `font-size: 18px`,
     `border-radius: 0`, `width: 100%`, `border: none` — text **"Book Now"**.
   - `.form-btn` wrapper: `margin-top: 10px`.
 - **Recreation decisions:** Tailwind re-implementation of the Bootstrap-era
@@ -390,7 +390,7 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 4. `App.tsx` body → `src/app/page.tsx` (server component, same DOM tree —
    `main > section#booking` with the photo background + `bg-black/70` scrim
    > `BookingForm` + the credit band as `footer`); `main.tsx` is dropped
-   (the root layout replaces it).
+   > (the root layout replaces it).
 5. `BookingForm.tsx` byte-identical to the twin except
    `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`,
    `cn`).
