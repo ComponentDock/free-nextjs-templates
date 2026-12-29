@@ -50,20 +50,20 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/hostly`
     scrim), `font-family: 'Alice', serif`.
   - `.booking-form` — **`max-width: 912px`, `width: 100%`, `margin: auto`,
     `background: #fff`, `border-radius: 6px`, `box-shadow: 0px 5px 10px -5px
-    rgba(0, 0, 0, 0.1)`** (WHITE card, wider than Lodgely's 586px dark panel;
+rgba(0, 0, 0, 0.1)`** (WHITE card, wider than Lodgely's 586px dark panel;
     radius 6px).
   - `.booking-bg` — **an ABSOLUTE photo panel overlapping the card's LEFT
     edge**: `position: absolute; left: 25px; top: -25px; bottom: -25px;
-    width: 400px; background-image: url('../img/background.jpg');
-    background-size: cover; background-position: center; padding: 25px;
-    border-radius: 6px; box-shadow: 0px 5px 10px -5px rgba(0,0,0,0.1);
-    overflow: hidden` PLUS `::before` — full-bleed overlay **`background:
-    rgba(133, 104, 73, 0.78)`** (a HEAVY warm-taupe sepia scrim — the photo
+width: 400px; background-image: url('../img/background.jpg');
+background-size: cover; background-position: center; padding: 25px;
+border-radius: 6px; box-shadow: 0px 5px 10px -5px rgba(0,0,0,0.1);
+overflow: hidden` PLUS `::before` — full-bleed overlay **`background:
+rgba(133, 104, 73, 0.78)`** (a HEAVY warm-taupe sepia scrim — the photo
     is a landmark building / Taj Mahal shot, tinted sepia).
   - `.form-header` — inside the photo panel, `position: relative; z-index: 20;
-    margin-bottom: 30px; margin-top: 60px`:
+margin-bottom: 30px; margin-top: 60px`:
     - **h2 "Make your reservation"** — `font-family: 'Playfair Display',
-      serif`, `font-weight: 900`, `color: #fff`, `font-size: 42px`,
+serif`, `font-weight: 900`, `color: #fff`, `font-size: 42px`,
       `text-transform: capitalize`, `margin: 0 0 15px`. NOTE: h2 (not h1),
       Playfair Display 900, WITH a subtitle paragraph below.
     - **p** — `color: #fff`, `font-size: 18px` (Lorem ipsum copy: "Lorem
@@ -87,8 +87,8 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/hostly`
     availability"** button.
   - NO navbar, NO hero copy, NO footer, NO other sections — a one-section form
     demo. One media query at ≤768px: `.booking-bg` becomes `position:
-    relative`, `left/right/bottom: 0`, `top: -15px`, `width: 95%`, `margin:
-    auto`; `form { margin-left: 0 }` (photo panel stacks above the form on
+relative`, `left/right/bottom: 0`, `top: -15px`, `width: 95%`, `margin:
+auto`; `form { margin-left: 0 }` (photo panel stacks above the form on
     mobile).
 - **Visual design (TEMPLATES.md screenshot `colorlib-booking-17.jpg`,
   1200×972 + live render):** minimal, elegant light design on a solid neutral
@@ -140,7 +140,7 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/hostly`
   - Section background: **`rgba(133, 104, 73, 0.33)`** solid wash (light
     taupe/beige) — NOT a photo, NOT dark.
   - Card: `#fff`, max-width 912px, `border-radius: 6px`, `box-shadow: 0px 5px
-    10px -5px rgba(0, 0, 0, 0.1)`.
+10px -5px rgba(0, 0, 0, 0.1)`.
   - Photo panel: 400px wide, `left: 25px; top: -25px; bottom: -25px`,
     `background-size: cover; background-position: center`, radius 6px, scrim
     **`rgba(133, 104, 73, 0.78)`** (sepia tint over the photo).
@@ -156,33 +156,33 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/hostly`
     uppercase taupe labels ABOVE the input (NOT floating, NOT bottom tab bars).
   - Inputs (`.form-control`): `background-color: #fff`, `height: 45px`,
     `padding: 0px 15px`, `color: #151515` (near-black text), `border: 1px
-    solid #e5e5e5`, `font-size: 16px`, `font-weight: 700`,
+solid #e5e5e5`, `font-size: 16px`, `font-weight: 700`,
     **`border-radius: 40px`** (PILL — the signature shape of this variant),
     focus → `background: #f8f8f8`; placeholder `#e5e5e5`. Empty date inputs
     render `#e5e5e5`; empty selects too.
   - `.form-group`: `position: relative`, `margin-bottom: 20px`.
   - Select: `appearance: none`; custom `.select-arrow` — absolute, `right:
-    3px`, `bottom: 5px`, 32×32px, `pointer-events: none`, **`color: #e5e5e5`**,
+3px`, `bottom: 5px`, 32×32px, `pointer-events: none`, **`color: #e5e5e5`**,
     `font-size: 14px`; `::after` content `'\279C'` (➜) rotated 90°. The arrow
     is a floating LIGHT-GREY glyph matching the border color — no tab
     background, no focus color change.
   - Button (`.submit-btn`): **`color: #fff`, `background-color: rgba(133,
-    104, 73, 0.9)`**, `font-weight: 700`, `font-size: 18px`, `border: none`,
+104, 73, 0.9)`**, `font-weight: 700`, `font-size: 18px`, `border: none`,
     **`border-radius: 40px`** (pill), `height: 55px`, `width: 100%`; hover →
     `rgba(133, 104, 73, 1)` (solid brand). `.form-btn` wrapper: `margin-top:
-    30px`.
+30px`.
   - Mobile (≤768px): photo panel stacks above the form — `position: relative`,
     `top: -15px`, `width: 95%`, `margin: auto`; `form { margin-left: 0 }`.
 - **KEY DIFFERENCES vs Lodgely (Booking 16) — do NOT copy the Lodgely dark
   design:** WHITE card `#fff` + radius 6px, max-width 912px vs near-black
   `#1e1e1e` radius 0, max-width 586px · LIGHT taupe section wash vs dark photo
-  + 60% black scrim · photo lives in an ABSOLUTE LEFT photo panel (400px, sepia
-  taupe scrim 0.78) holding the header vs a full-bleed section photo · headline
-  in **Playfair Display serif 900** 42px + 18px white subtitle vs Hind sans 700
-  with NO subtitle · field set differs (NO "No of rooms"; ADDED full-width
-  **Room Type** select) · PILL inputs (radius 40px) vs borderless dark inputs ·
-  uppercase TAUPE labels weight 400 margin-left 20px vs white non-uppercase
-  labels · pill taupe button vs sharp olive button · h2 (not h1) for the header.
+  - 60% black scrim · photo lives in an ABSOLUTE LEFT photo panel (400px, sepia
+    taupe scrim 0.78) holding the header vs a full-bleed section photo · headline
+    in **Playfair Display serif 900** 42px + 18px white subtitle vs Hind sans 700
+    with NO subtitle · field set differs (NO "No of rooms"; ADDED full-width
+    **Room Type** select) · PILL inputs (radius 40px) vs borderless dark inputs ·
+    uppercase TAUPE labels weight 400 margin-left 20px vs white non-uppercase
+    labels · pill taupe button vs sharp olive button · h2 (not h1) for the header.
 - **KEY DIFFERENCES vs Innly (Booking 15) — also light, do NOT merge the
   two:** Innly is a white card with a full-bleed resort photo + light 20% black
   scrim behind it, Cardo serif headline, bronze `#c99552` labels/divider, sharp
