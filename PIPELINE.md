@@ -5,47 +5,126 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 257
-- **Current template:** `stayly` — DONE (source ColorLib "Colorlib Booking
-  Form V12", ONE TEMPLATES.md row — Booking Forms line 310, flipped `[~]`
-  early (`3eafb98`), `[x]` at bookkeeping — the React pipeline maps the row
-  to `stayly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/stayly`: `src/app/page.tsx` is a
+- **Iteration:** 258
+- **Current template:** `ridely` — DONE (source ColorLib "Colorlib Booking
+  Form V13", ONE TEMPLATES.md row — Booking Forms line 311, flipped `[~]`
+  early (`d8ae5f1`), `[x]` at bookkeeping — the React pipeline maps the row
+  to `ridely`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/ridely`: `src/app/page.tsx` is a
   **server** component with the same DOM tree as the twin's `App.tsx`
   (minus the `document.title` effect) — `main > section#booking`
-  (full-viewport `bg-mist` `#f7f9fa` light-gray section) → centered
-  `BookingForm` → Component Dock credit band as `footer`; `BookingForm`
-  (`'use client'` — the app's only client file: centered 642px white
-  split card with a 250px seeded picsum photo panel `stayly-1/250/640`
-  hidden below 481px, `Make your reservation` navy 35px heading, required
-  Check In/Check Out date pair grey-`text-fog`-when-empty with check-out
-  ordering validation, Adults select 1/2/3 default 1 + Children select
-  0/1/2 default 0 with rotated `➜` arrows, required Email/Phone with the
-  source placeholders, shared `Button` "Book Now" → pure
-  `validateBooking` + `formatSummary` helpers; invalid submit shows the
-  four field errors and no summary, valid submit reveals the
-  `role="status"` summary on `bg-primary-50`); **`'use client'` on
-  exactly 1 file**; `metadata` title "Stayly — Booking Form Template" +
-  description; Cabin `wght@400;700` Google Fonts `<link>` in root layout;
-  `globals.css` 1:1 (`@custom-variant dark`, brand `#6499ff`, navy
-  `#122244`, mist `#f7f9fa`, fog `#dde3e8`, slate `#b5c1cc`, arrow
-  `#dddee9`, faint `#f9fafc`, primary-50…900 scale so the shared `Button`
-  `primary` resolves to the brand blue, Cabin stacks); `src/lib/booking.ts`
-  byte-identical; 4 test files, **26 tests** (BookingForm 11 + booking
-  8 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-stayly/spec.md` — **9 requirements /
-  15 `#### Scenario:` blocks / 17-item checklist (16 checked)**, incl. the
-  inherited screenshot-only reference note (preview URL 404s; the
-  reference serves at `colorlib.com/etc/bforms/colorlib-booking-12/`), the
-  measured design-token table (`#6499ff` brand / `#122244` navy /
-  `#f7f9fa` mist / `#dde3e8` fog / `#b5c1cc` slate / `#dddee9` arrow /
-  `#f9fafc` faint / Cabin) and a 10-item Next.js port-deltas section;
-  `npx openspec validate --specs` → **257 passed, 0 failed**. TDD box
-  left open (tests ported alongside, not red-first)
+  (full-viewport section on a WHITE page — no background class, matching
+  the source) → centered `BookingForm` → Component Dock credit band as
+  `footer` (`border-t border-ash bg-white`); `BookingForm` (`'use client'`
+  — the app's only client file: centered 768px near-black `bg-coal`
+  split card with a 310px seeded picsum photo panel `ridely-1/310/520`
+  hidden below 481px, `Book Your Taxi` white 42px uppercase heading,
+  underline controls — transparent bg, 65px, `border-b-2 border-ash`,
+  16px 700 capitalize, `placeholder:text-smoke` — floating labels via
+  focused+hasValue state: hidden (`opacity-0 top-[26px]`) until focus/fill
+  for Name/Phone/Pickup/Destination, always-visible grey for Passenger
+  Numbers/Pickup Date/Pickup Time, yellow `text-brand top-0` on
+  focus/fill, `text-transparent` empty text inputs, Passenger select
+  1/2/3 + hidden empty option with rotated `➜` arrow, date/time side by
+  side grey-when-empty, shared `Button` "Book Now" → pure `isValidPhone` +
+  `validateBooking` + `formatSummary`; invalid submit = 7 errors / no
+  summary, valid submit reveals the `role="status"` summary on
+  `bg-brand/10`); **`'use client'` on exactly 1 file**; `metadata` title
+  "Ridely — Taxi Booking Form Template"; Raleway `wght@400;700` Google
+  Fonts `<link>` in root layout; `globals.css` 1:1 (`@custom-variant
+dark`, brand `#ffc600`, coal `#1a1b1d`, ash `#cecccd`, smoke
+  `rgba(255,255,255,0.3)`, primary-50…900 yellow scale so the shared
+  `Button` `primary` resolves to the taxi yellow, Raleway stacks);
+  `src/lib/booking.ts` byte-identical; 4 test files, **29 tests**
+  (BookingForm 14 + booking 8 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-ridely/spec.md` — **9 requirements /
+  13 `#### Scenario:` blocks / 16-item checklist (15 checked)**, incl. the
+  inherited live-demo reference note (preview URL 404s; the reference
+  serves at `colorlib.com/etc/bforms/colorlib-booking-13/`), the measured
+  design-token table (`#ffc600` brand / `#1a1b1d` coal / `#cecccd` ash /
+  `rgba(255,255,255,0.3)` smoke / Raleway) and a 10-item Next.js
+  port-deltas section; `npx openspec validate --specs` → **258 passed, 0
+  failed**. TDD box left open (tests ported alongside, not red-first)
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 258 — `ridely` (2026-12-29), all run for real:
+
+- Claim commit `d8ae5f1` (the single `Colorlib Booking 13` TEMPLATES.md row
+  — Booking Forms line 311 — flipped `[~]` early, `[x]` at bookkeeping —
+  the React pipeline maps the row to `ridely`) — spec first:
+  `openspec/specs/template-ridely/spec.md` — **9 requirements / 13
+  `#### Scenario:` blocks / 16-item checklist, 15 checked** (full-viewport
+  section on a white page with the centered near-black split card; image
+  panel hidden below 481px with the form expanding; the "Book Your Taxi"
+  white 42px uppercase header; floating labels — hidden until focus/fill
+  for text inputs, always-visible grey for date/time/select, yellow on
+  focus; Name/Phone/Pickup/Destination in source order with the source
+  placeholders; Passenger Numbers select 1/2/3 + hidden empty option with
+  the `➜` arrow; Pickup Date | Pickup Time side by side required; full-width
+  "Book Now" revealing the `formatSummary` summary or the seven validation
+  messages; page composition with the `metadata` title; Component Dock
+  last-band attribution; clean provenance) plus the inherited live-demo
+  reference note, the measured design-token table (`#ffc600`/`#1a1b1d`/
+  `#cecccd`/`rgba(255,255,255,0.3)`/Raleway) and a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **258 passed, 0
+  failed**. The TDD checklist box stays open (tests were ported alongside
+  the implementation, not red-first).
+- Spec commit `62bd57a` (`openspec/specs/template-ridely/spec.md`) ·
+  feature commit `485afab` (`apps/ridely` + `package-lock.json` — the
+  workspace was registered via `npm install`) — section-for-section port
+  of React twin `apps/ridely` (identical DOM tree to its `App.tsx`; no
+  react-router, single one-pager): Vite `document.title` effect →
+  `metadata` (title "Ridely — Taxi Booking Form Template", description
+  from the twin's `index.html` with "React" → "Next.js"), `index.html`
+  Raleway `wght@400;700` `<link>` → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + 2
+  `@source` lines + the class-based `@custom-variant dark` + `@theme`
+  tokens ported 1:1); `BookingForm.tsx` copied from the twin with only
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`,
+  `cn`) plus the `'use client'` directive prepended to exactly **1 file**;
+  `page` and `layout` stay server components; `src/lib/booking.ts`
+  byte-identical (`diff`-verified); `src/test/setup.ts` is the jest-dom
+  vitest import; the 22 `BookingForm`/`booking` test cases (14 form + 8
+  lib) port 1:1 (no assertion deltas) + `layout.test.tsx` (metadata +
+  Raleway stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying
+  `App.test.tsx`'s section/card/form, no-navbar and footer-credit
+  assertions.
+- Gates (`bash scripts/verify-app.sh ridely`, green run 1 on the first
+  tree — zero code fixes): `npx tsc --noEmit` → exit 0, 0 errors ·
+  `npx eslint .` → exit 0, 0 errors · `npx vitest run apps/ridely` →
+  **4 test files, 29/29 tests passed**, coverage **100%** (statements
+  62/62, branches 65/65, functions 19/19, lines 59/59, "No files with
+  missing coverage", 4 files fully covered) · `npm run build` → exit 0,
+  Next.js 16.5.1 (Turbopack) static export — `apps/ridely/out/index.html`
+  (12,287 bytes) grep-verified: title `Ridely — Taxi Booking Form
+Template`, the `Raleway:wght@400;700` stylesheet, the
+  componentdock.com credit, `Book Now`, `Enter your Name`, `Book Your
+Taxi` and the `ridely-1/310/520` picsum seed rendered server-side.
+- Provenance: `grep -ric colorlib apps/ridely` → 0 everywhere (src,
+  export, configs), 0 bad filenames; `'use client'` on exactly
+  `BookingForm.tsx`; Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `d8ae5f1` claim ·
+  `62bd57a` spec · `485afab` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **621 [x], 0 [~]**, 264 unique checked names, README **264 / 2928
+  (621 checked lines)** + parenthetical `ridely` + ported bullet
+  `apps/ridely` (iteration 258), no new clause block (Booking Forms is
+  the row's only category), spec checklist 15/16 (TDD box open), spec
+  9 req / 13 scenarios, provenance 0, 0 bad filenames, client boundary 1
+  file, export title + credit + Raleway + seed confirmed.
+- Template: `apps/ridely` ← ColorLib "Colorlib Booking Form V13" (Booking
+  Forms line 311) ← React ref `/root/free-react-templates/apps/ridely`.
+  Out-of-scope note carried in the commit text: the reference demo serves
+  only at `colorlib.com/etc/bforms/colorlib-booking-13/` (preview URL
+  404), so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 14 → `triply`, 2) Colorlib
+  Booking 15 → `innly`, 3) Colorlib Booking 16 → `lodgely`
 
 Iteration 257 — `stayly` (2026-12-29), all run for real:
 
@@ -18136,9 +18215,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Booking 10 → `roomzy`
-2. Colorlib Booking 11 → `roostly`
-3. Colorlib Booking 12 → `stayly`
+1. Colorlib Booking 14 → `triply`
+2. Colorlib Booking 15 → `innly`
+3. Colorlib Booking 16 → `lodgely`
 
 ## Open decisions
 

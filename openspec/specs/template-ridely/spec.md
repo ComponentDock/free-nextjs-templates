@@ -388,21 +388,21 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
    to `layout.test.tsx` (metadata + Raleway stylesheet + `lang`); the
    landmark/composition + footer-credit assertions move to
    `page.test.tsx`. The `BookingForm.test.tsx` file (14 tests) and
-   `booking.test.ts` (6 tests) port 1:1 (no assertion deltas).
+   `booking.test.ts` (8 tests) port 1:1 (no assertion deltas).
 10. Static export (`output: 'export'`) — no server-only APIs, no dynamic
     routes; the form state, floating labels, validation and summary reveal
     stay client-side exactly as in the twin.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-ridely`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh ridely` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh ridely` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: single `#booking` full-viewport section on a WHITE page
+- [x] Fidelity: single `#booking` full-viewport section on a WHITE page
       (section sets no background), near-black card max-width 768px bg
       `#1a1b1d` no shadow centered both axes, split 310px image panel
       (left) / form (right); fields in source order (Name → Phone → Pickup
@@ -411,32 +411,32 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
       brand, `#1a1b1d` coal, `#cecccd` ash, `rgba(255,255,255,0.3)` smoke,
       Raleway) in `@theme`; Raleway 400/700 via Google Fonts `<link>` in
       the root layout
-- [ ] Image panel = seeded picsum (`ridely-1/310/520`) `cover`/`center`,
+- [x] Image panel = seeded picsum (`ridely-1/310/520`) `cover`/`center`,
       hidden below 481px (form full-width then); form `ml-[310px]` above
       that breakpoint, `ml-0` below
-- [ ] Inputs: transparent bg, 65px tall, padding-top 15px, radius 0,
+- [x] Inputs: transparent bg, 65px tall, padding-top 15px, radius 0,
       border-bottom 2px solid `#cecccd`, 16px weight 700 white,
       capitalized; placeholder `rgba(255,255,255,0.3)`; typed text
       transparent until focused/filled
-- [ ] Floating labels: `#ffc600`, 14px weight 700, hidden until focus/fill
+- [x] Floating labels: `#ffc600`, 14px weight 700, hidden until focus/fill
       for text inputs; always-visible grey `rgba(255,255,255,0.3)` (yellow
       on focus) for date/time/select; associated via `htmlFor`/`id`
-- [ ] Passenger select options 1/2/3 + hidden empty placeholder option,
+- [x] Passenger select options 1/2/3 + hidden empty placeholder option,
       required, custom arrow (rotated `➜`) `#cecccd`
-- [ ] Pickup Date (date) + Pickup Time (time) side by side, required, grey
+- [x] Pickup Date (date) + Pickup Time (time) side by side, required, grey
       empty state
-- [ ] "Book Now" button: full width, `#1a1b1d` bg, `#ffc600` weight-700
+- [x] "Book Now" button: full width, `#1a1b1d` bg, `#ffc600` weight-700
       18px text, 2px `#ffc600` border, height 55px, radius 0; shows
       summary / validation messages
-- [ ] Placeholder images via `picsum.photos/seed/ridely-<n>/<w>/<h>`, no
+- [x] Placeholder images via `picsum.photos/seed/ridely-<n>/<w>/<h>`, no
       copied assets
-- [ ] App imports Button/cn from `packages/ui`
-- [ ] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
+- [x] App imports Button/cn from `packages/ui`
+- [x] `'use client'` on exactly 1 file (`BookingForm.tsx`); `page` and
       `layout` stay server components
-- [ ] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
+- [x] After merge: `[~]` → `[x]` on the TEMPLATES.md row + README status
       counts + `PIPELINE.md`
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text
