@@ -5,53 +5,132 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 262
-- **Current template:** `hostly` — DONE (source ColorLib "Colorlib Booking 17",
-  ONE TEMPLATES.md row — Booking Forms line 315 — flipped `[~]` early
-  (`a5030ac`), `[x]` at bookkeeping — the React pipeline maps the row to
-  `hostly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/hostly`: `src/app/page.tsx` **server
+- **Iteration:** 263
+- **Current template:** `guestly` — DONE (source ColorLib "Colorlib Booking 18",
+  ONE TEMPLATES.md row — Booking Forms line 316 — flipped `[~]` early
+  (`983f2ed`), `[x]` at bookkeeping — the React pipeline maps the row to
+  `guestly`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/guestly`: `src/app/page.tsx` **server
   component** (same DOM tree as the twin's `App.tsx`, minus the title effect)
   → `<>` > `main` > `section#booking` (`flex min-h-screen items-center
-justify-center bg-brand/33 px-[15px] py-10` — the light warm-taupe
-  `rgba(133,104,73,0.33)` wash) > `BookingForm` + slim `footer` credit band
-  (`border-t border-mist`, Component Dock link); `BookingForm.tsx` byte-
-  identical to the twin except the ui import swap — white `max-w-[912px]`
-  radius-6px card, LEFT photo panel (`hostly-1/500/700` picsum seed under a
-  `bg-brand/78` scrim, md:absolute left/top/bottom 25px, 400px wide, stacking
-  above the form on mobile) holding the Playfair Display 900 42px white h2
-  "Make your reservation" + 18px white Lorem-ipsum subtitle; form cleared by
-  the panel (`md:ml-[425px]`); pill controls (45px, radius 40px, 1px
-  `#e5e5e5` border, `#151515` bold text, `focus:bg-soft`): Row 1 Check In +
-  Check Out date inputs (required, NO ⇔ divider, `text-mist` empty →
-  `text-ink` filled) · Row 2 Adults 1/2/3 + Children 0/1/2 selects ·
-  full-width required Room Type select (hidden "Select room type" placeholder,
-  Private/Family Room options) · all three selects with the floating
-  light-grey `➜` arrow at right 3px bottom 5px, NO tab background · static
-  uppercase taupe `ml-[20px]` 14px labels above every field · full-width pill
-  `bg-brand/90` "Check availability" button (55px, radius 40px) → validation
-  messages or the taupe `role="status"` summary line; `validateBooking` /
-  `formatSummary` in `src/lib/booking.ts` byte-identical (check-out ≥ check-in,
-  room type required; adults/children NOT required); **`'use client'` on
-  exactly 1 file** (`BookingForm.tsx`); `metadata` title "Hostly — Travel
-  Booking Widget Template"; Alice 400;700 + Playfair Display 900 `<link>` in
-  root layout; `globals.css` 1:1 (`@theme`: brand `#856849`, ink `#151515`,
-  mist `#e5e5e5`, soft `#f8f8f8`, Alice `--font-sans`, Playfair Display
-  `--font-display`); uses `packages/ui` `Button` + `cn` like the twin; 4 test
-  files, **27 tests** (BookingForm 15 + booking 5 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-hostly/spec.md` — **9 requirements / 12
+justify-center bg-white px-[15px] py-10` — the WHITE page background) >
+  `BookingForm` + slim `footer` credit band (`border-t border-black/10
+bg-white text-panel/70`, Component Dock link); `BookingForm.tsx` byte-
+  identical to the twin except the ui import swap — near-black
+  `max-w-[642px]` sharp-cornered no-shadow card whose TOP HALF is the
+  full-width photo header (`guestly-1/1280/600` picsum seed under a
+  `bg-scrim` = `rgba(81,81,81,0.8)` overlay, padding 85px 25px 25px) holding
+  the Medula One 58px white capitalized h2 "Reserve your Room" + 18px white
+  Lorem-ipsum subtitle; dark form area (`p-[30px]`): Row 1 Arrival date +
+  Departure date pill inputs (required, NO ⇔ divider, `text-dim` empty →
+  `text-white` filled, focus flips white fill + `text-ink`) · Row 2 Rooms
+  1/2/3 + Adults 1/2/3 + Kids 0/1/2 selects in one `md:grid-cols-3` row, each
+  with the floating dim-white `➜` arrow at right 10px bottom 7px (dims to
+  `rgba(0,0,0,0.3)` on focus, NO tab background) · static uppercase orange
+  `ml-[20px]` 14px labels above every field · full-width pill `bg-brand`
+  "Check availability" button (55px, radius 40px, `hover:bg-brand-dark`) →
+  validation messages or the orange `role="status"` summary; `validateBooking`
+  / `formatSummary` in `src/lib/booking.ts` byte-identical (departure ≥
+  arrival; rooms/adults/kids NOT required); **`'use client'` on exactly 1
+  file** (`BookingForm.tsx`); `metadata` title "Guestly — Room Reservation
+  Widget Template"; Lato 400;700 + Medula One `<link>` in root layout;
+  `globals.css` tokens 1:1 (`@theme`: brand `#ff9000`, brand-dark `#e68200`,
+  panel `#0f0f0f`, ink `#222`, dim rgba(255,255,255,0.15), scrim
+  rgba(81,81,81,0.8), Lato `--font-sans`, Medula One `--font-display`);
+  uses `packages/ui` `Button` + `cn` like the twin; 4 test files, **26 tests**
+  (BookingForm 14 + booking 5 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-guestly/spec.md` — **9 requirements / 11
   `#### Scenario:` blocks / 16-item checklist (15 checked, TDD box open)**,
   incl. the inherited live-demo reference note (slug-only preview 404s for the
-  classic Booking Forms family; the source page's LIVE PREVIEW button →
-  `colorlib.com/etc/bforms/colorlib-booking-17/` is authoritative), the
-  measured design-token table (`#856849` taupe brand / `#151515` ink /
-  `#e5e5e5` mist / `#f8f8f8` soft / Alice + Playfair Display 900) and a
-  10-item Next.js port-deltas section; `npx openspec validate --specs` →
-  **262 passed, 0 failed**. TDD box left open.
+  classic Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-18/`
+  authoritative), the measured design-token table (`#ff9000` orange brand /
+  `#e68200` brand-dark / `#0f0f0f` panel / `#222` ink / dim + scrim rgba /
+  Lato + Medula One) and a 10-item port-deltas section;
+  `npx openspec validate --specs` → **263 passed, 0 failed**. TDD box open.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 263 — `guestly` (2026-12-29), all run for real:
+
+- Claim commit `983f2ed` (the single `Colorlib Booking 18` TEMPLATES.md row —
+  Booking Forms line 316 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `guestly`) — spec first:
+  `openspec/specs/template-guestly/spec.md` — **9 requirements / 11
+  `#### Scenario:` blocks / 16-item checklist, 15 checked** (full-viewport
+  `#booking` section on the WHITE page centering the near-black 642px
+  sharp-corner no-shadow card; full-width photo header (cover `guestly-1/
+1280/600` seed + `rgba(81,81,81,0.8)` scrim, padding 85px 25px 25px) with
+  the Medula One 58px white capitalized h2 "Reserve your Room" + 18px white
+  subtitle; Arrival + Departure date pair (required, NO ⇔ divider, dim-white
+  empty state, white-fill focus) with the departure ≥ arrival guard; Rooms
+  1/2/3 + Adults 1/2/3 + Kids 0/1/2 in one 3-column row with the floating
+  dim-white `➜` arrow at right 10px bottom 7px (no tab background); full-width
+  pill `#ff9000` "Check availability" showing validation messages or the
+  orange summary; static uppercase orange 14px labels indented 20px; mobile
+  single-column stacking; Component Dock last-band attribution; clean
+  provenance) plus the inherited live-demo reference note (slug-only preview
+  404s for the classic family; the source page's LIVE PREVIEW →
+  `colorlib.com/etc/bforms/colorlib-booking-18/` is authoritative), the
+  measured design-token table (`#ff9000` / `#e68200` / `#0f0f0f` / `#222` /
+  dim + scrim rgba / Lato + Medula One) and a 10-item "Next.js port deltas"
+  section; `npx openspec validate --specs` → **263 passed, 0 failed**. The
+  TDD checklist box stays open (tests were ported alongside the
+  implementation, not red-first).
+- Spec + feature commit `4a87d51` (note: this run's `git add -A` swept
+  `apps/guestly` + `package-lock.json` into the spec commit, so there is no
+  separate feature SHA — the workspace was registered via `npm install`) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/guestly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Guestly — Room Reservation Widget Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Lato 400;700 + Medula One `<link>` → root layout `<head>`,
+  Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + 2
+  `@source` lines + the class-based `@custom-variant dark` + the `@theme`
+  tokens ported 1:1: brand `#ff9000`, brand-dark `#e68200`, panel `#0f0f0f`,
+  ink `#222`, dim rgba(255,255,255,0.15), scrim rgba(81,81,81,0.8), Lato
+  `--font-sans`, Medula One `--font-display`); `BookingForm.tsx`
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`Button`, `cn`) plus the `'use client'`
+  directive prepended to exactly **1 file**; `page` and `layout` stay server
+  components; `src/lib/booking.ts` byte-identical (`diff`-verified);
+  `src/test/setup.ts` is the jest-dom vitest import; the 14 `BookingForm` +
+  5 `booking` test cases copied 1:1 (no assertion deltas) +
+  `layout.test.tsx` (metadata + Lato/Medula One stylesheets + `lang`)
+  replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s white-section/card,
+  no-navbar/single-section and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh guestly`, green run 1 on the committed
+  tree — zero code fixes): `npx tsc --noEmit` → exit 0, 0 errors · `npx
+eslint .` → exit 0, 0 errors · `npx vitest run apps/guestly` → **4 test
+  files, 26/26 tests passed**, coverage **100%** (statements 39/39,
+  branches 30/30, functions 14/14, lines 37/37, "No files with missing
+  coverage", 4 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/guestly/out/index.html` (11,853
+  bytes) grep-verified: title `Guestly — Room Reservation Widget Template`,
+  the `Lato`/`Medula+One` Google Fonts stylesheet, the componentdock.com
+  credit, `Reserve your Room`, `Check availability` and the `guestly-1`
+  picsum seed rendered server-side.
+- Provenance: `grep -ril -e colorlib -e sogo apps/guestly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'` on
+  exactly `components/BookingForm.tsx`; Prettier clean on spec + app + README
+  - TEMPLATES + PIPELINE.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **628 [x], 0 [~]**, 270 unique checked names, README **270 / 2928 (628
+  checked lines)** + `guestly` appended to the name parenthetical + ported
+  bullet `apps/guestly` (iteration 263), spec checklist 15/16 (TDD box
+  open), spec 9 req / 11 scenarios, provenance 0, 0 bad filenames, client
+  boundary 1 file, export title + credit + both fonts + `guestly-1` seed
+  confirmed.
+- Template: `apps/guestly` ← ColorLib "Colorlib Booking 18" (Booking Forms
+  line 316) ← React ref `/root/free-react-templates/apps/guestly`.
+  Out-of-scope note carried in the commit text: the slug-only preview URL
+  404s for this classic family, so the screenshot + React twin are the
+  governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 19 → `skyly`, 2) Colorlib
+  Booking 2 → `coastly`, 3) Colorlib Booking 20 → `bookly`
 
 Iteration 262 — `hostly` (2026-12-29), all run for real:
 
