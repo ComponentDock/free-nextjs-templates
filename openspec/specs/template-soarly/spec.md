@@ -514,9 +514,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh soarly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh soarly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section on a plain WHITE page (NO
+- [x] Fidelity: full-viewport `#booking` section on a plain WHITE page (NO
       photo anywhere), content vertically centered → centered SOLID-CHARCOAL
       card (max-width 642px, no radius, no shadow, padding 0 40px 40px,
       background `#2d343b`) with full-bleed darker header band (`#1a1f24`,
@@ -528,43 +528,43 @@ Component Dock (`https://www.componentdock.com/`) instead.
       NO design footer; brand tokens from this spec (`#f7c411` brand,
       `#1c2126` ink, `#2d343b` card, `#1a1f24` band, Montserrat) in
       `@theme`
-- [ ] Montserrat (400 + 700) via Google Fonts `<link>` in the root layout
+- [x] Montserrat (400 + 700) via Google Fonts `<link>` in the root layout
       (`family=Montserrat:wght@400;700`)
-- [ ] Card: page background WHITE (no page-level photo), card background
+- [x] Card: page background WHITE (no page-level photo), card background
       SOLID `#2d343b` (NO photo, NO picsum needed for this variant)
-- [ ] Fields: `#1c2126` bg, 50px height, borderless, SHARP (0 radius),
+- [x] Fields: `#1c2126` bg, 50px height, borderless, SHARP (0 radius),
       white value text; empty unfocused → label shown as placeholder (no
       value text)
-- [ ] Labels: real `<label htmlFor>` — at rest inside the field (`top 15px
-    / left 20px`, `#2d343b`, uppercase 16px weight 700); floats ABOVE
+- [x] Labels: real `<label htmlFor>` — at rest inside the field (`top 15px
+/ left 20px`, `#2d343b`, uppercase 16px weight 700); floats ABOVE
       the field (`top -10px`, white, 14px) when the control has a value or
       is focused; same rule for date fields
-- [ ] Radios: visually hidden native inputs + custom 20×20px circles
+- [x] Radios: visually hidden native inputs + custom 20×20px circles
       (`#1c2126` fill), checked → `#f7c411` border + 10px `#f7c411` dot;
       labels uppercase white 700; 15px gap between options
-- [ ] Selects: Travel class (Economy/Business/First), Adults 1–3, Children
+- [x] Selects: Travel class (Economy/Business/First), Adults 1–3, Children
       0–2 — `appearance: none`, 24px-wide FULL-HEIGHT arrow strip at the
       right edge (`#2d343b`, pointer-events-none — NOT Dozely's floating
       32×32 glyph)
-- [ ] "Check availability" button: LEFT-aligned, NOT full width, `#f7c411`
+- [x] "Check availability" button: LEFT-aligned, NOT full width, `#f7c411`
       bg, `#1c2126` weight-700 text, 50px height, padding 0 50px, NO hover
       rule; validates required fields (flying-from/flying-to, dates) and
       shows a summary line / validation messages
-- [ ] Source copy kept verbatim: "Book Your Flight", "Roundtrip", "One way",
+- [x] Source copy kept verbatim: "Book Your Flight", "Roundtrip", "One way",
       "Multi-City", "Flying from", "Flying to", "Check In", "Check Out",
       "Travel class", "Economy class" / "Business class" / "First class",
       "Adults", "Children", "Check availability"
-- [ ] Mobile (<768px): all multi-column rows stack full width; button keeps
+- [x] Mobile (<768px): all multi-column rows stack full width; button keeps
       intrinsic width
-- [ ] Grid rhythm: fields 50px tall, 30px vertical gap between form groups,
+- [x] Grid rhythm: fields 50px tall, 30px vertical gap between form groups,
       card side padding 40px, header band 40px padding + 30px bottom
       margin, rows 6/6 → 4/4/4
-- [ ] Placeholder images: NONE needed for this variant (solid card, no
+- [x] Placeholder images: NONE needed for this variant (solid card, no
       imagery); no copied assets
-- [ ] App imports Button/cn from `packages/ui` (knip gate)
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] App imports Button/cn from `packages/ui` (knip gate)
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR

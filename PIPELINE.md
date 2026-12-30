@@ -5,49 +5,136 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 272
-- **Current template:** `dozely` — DONE (source ColorLib "Colorlib Booking
-  Form V8" / "Colorlib Booking 8", ONE TEMPLATES.md row — Booking Forms line
-  325 — flipped `[~]` early (`c3da72d`), `[x]` at bookkeeping — the React
-  pipeline maps the row to `dozely`); ported section-for-section from the
-  React twin `/root/free-react-templates/apps/dozely`: `src/app/page.tsx`
+- **Iteration:** 273
+- **Current template:** `soarly` — DONE (source ColorLib "Colorlib Booking
+  Form V9" / "Colorlib Booking 9", ONE TEMPLATES.md row — Booking Forms line
+  326 — flipped `[~]` early (`528f36b`), `[x]` at bookkeeping — the React
+  pipeline maps the row to `soarly`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/soarly`: `src/app/page.tsx`
   **server component** (twin's `App.tsx` minus the title effect) → `<>` >
-  `main` > `section#booking` (full-viewport `bg-white` — the page is plain
-  WHITE, the resort-dusk photo lives INSIDE the card) > `ReservationForm` >
-  Component Dock credit `footer` (`border-t border-brand/20 bg-white py-6 …
-text-neutral-600`, `text-deep` link); `ReservationForm.tsx`
-  byte-identical to the twin except the ui import swap + `'use client'` —
-  the DARK PHOTO CARD (`max-w-[642px] overflow-hidden rounded-[5px] p-10`,
-  inline `picsum.photos/seed/dozely-1/900/675` cover/center background +
-  `bg-black/70` overlay) with the white 42px Raleway 700 capitalize h1
-  "Make your reservation" INSIDE the card → Destination 12/12 → Check In +
-  Check out 6/6 required native dates → Rooms/Adults/Children 4/4/4 hidden-
-  placeholder selects (1/2/3, 1/2/3, 0/1/2) with floating 32×32 `➜` arrow
-  zones → Email + Phone 6/6 → full-width `bg-deep` `#e35e0a` 60px pill "Book
-  Now" (`hover:opacity-90`); translucent-white `bg-fill`
-  `rgba(255,255,255,0.2)` 60px `rounded-[40px]` borderless pill controls
-  with 2px `#ff8846` focus ring; ORANGE FLOATING labels (`text-brand`
-  `#ff8846` 11px uppercase tracking 1.3px — hidden `opacity-0 -top-[10px]`
-  until the control has a value, `top-2.5 opacity-100` once filled; DATE
-  labels always visible); Raleway `wght@400;700` `<link>` in root layout;
-  `src/lib/reservation.ts` byte-identical (`diff`-verified); **`'use
-client'` on exactly 1 file**; `metadata` title "Dozely — Hotel Booking
-  Template"; globals.css tokens 1:1 (brand `#ff8846`, deep `#e35e0a`, fill
-  `rgba(255,255,255,0.2)`, faded `rgba(255,255,255,0.5)`, Raleway
-  `--font-sans`); 4 test files, **30 tests** (ReservationForm 15 +
-  reservation 8 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-dozely/spec.md` — **13 requirements /
-  16 `#### Scenario:` blocks / 18-item checklist (17 checked, TDD box
+  `main` > `section#booking` (full-viewport `bg-white` — plain WHITE page,
+  this variant has NO photo anywhere) > `BookingForm` > Component Dock credit
+  `footer` (`border-t border-black/10 bg-white py-6 … text-ink`,
+  `text-brand` link); `BookingForm.tsx` byte-identical to the twin except the
+  ui import swap + `'use client'` — the SOLID-CHARCOAL card
+  (`max-w-[642px] bg-card px-10 pb-10`, NO radius/shadow/photo) with the
+  full-bleed darker `bg-band` `#1a1f24` header band (`-mx-10 p-10`) holding
+  the LEFT-aligned white 38px Montserrat 700 capitalize h1 "Book Your
+  Flight" → flight-type radios (Roundtrip / One way / Multi-City, custom
+  20×20 `#1c2126` circles, checked `border-brand` + 10px `#f7c411` dot,
+  `sr-only` native inputs) → Flying from + Flying to 12/12 → Check In +
+  Check Out 6/6 native dates → Travel class / Adults / Children 4/4/4
+  selects (Economy/Business/First, 1/2/3, 0/1/2) with the 24px full-height
+  `#2d343b` `➜` arrow strips → left-aligned non-full-width `bg-brand`
+  `#f7c411` 50px "Check availability" (`px-[50px]`, `text-ink`, NO hover
+  rule); sharp `bg-ink` `#1c2126` 50px borderless fields with the FLOATING
+  labels (at rest `top-[15px] left-5` `text-card` `#2d343b` 16px uppercase
+  inside the field with the control text `text-transparent`; filled/focused
+  → `-top-[10px] text-white text-[14px]`); Montserrat `wght@400;700`
+  `<link>` in root layout; `src/lib/booking.ts` byte-identical
+  (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata` title
+  "Soarly — Flight Booking Template"; globals.css tokens 1:1 (brand
+  `#f7c411`, ink `#1c2126`, card `#2d343b`, band `#1a1f24`, Montserrat
+  `--font-sans`); 4 test files, **29 tests** (BookingForm 15 + booking 8 +
+  layout 3 + page 3)
+- **Spec:** `openspec/specs/template-soarly/spec.md` — **13 requirements /
+  15 `#### Scenario:` blocks / 19-item checklist (18 checked, TDD box
   open)**; inherited live-demo note (slug-only preview 404s for the classic
-  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-8/`
+  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-9/`
   authoritative, verified by the React prep), measured token table
-  (`#ff8846` brand / `#e35e0a` deep / `rgba(255,255,255,0.2)` fill /
-  `rgba(255,255,255,0.5)` faded / Raleway 400+700) + 10-item port-deltas;
-  `npx openspec validate --specs` → **272 passed, 0 failed**.
+  (`#f7c411` brand / `#1c2126` ink / `#2d343b` card / `#1a1f24` band /
+  Montserrat 400+700) + 10-item port-deltas; `npx openspec validate --specs`
+  → **273 passed, 0 failed**.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 273 — `soarly` (2026-12-30), all run for real:
+
+- Claim commit `528f36b` (the single `Colorlib Booking 9` TEMPLATES.md row —
+  Booking Forms line 326 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `soarly`) — spec first:
+  `openspec/specs/template-soarly/spec.md` — **13 requirements / 15
+  `#### Scenario:` blocks / 19-item checklist, 18 checked** (full-viewport
+  `#booking` section on a plain WHITE page — NO photo anywhere — vertically
+  centering the SOLID-CHARCOAL `#2d343b` card (`max-w-[642px]`, padding 0
+  40px 40px, no radius/shadow) with the full-bleed darker `#1a1f24` header
+  band (`-mx-10 p-10 mb-[30px]`) + LEFT-aligned white 38px Montserrat 700
+  capitalize h1 "Book Your Flight" → flight-type radios (Roundtrip / One
+  way / Multi-City) → Flying from 12/12 → Flying to 12/12 → Check In +
+  Check Out 6/6 native dates → Travel class / Adults / Children 4/4/4 →
+  left-aligned NON-full-width `#f7c411` 50px "Check availability" button
+  (padding 0 50px, NO hover rule); sharp `#1c2126` 50px borderless fields
+  with the FLOATING labels (mid-gray `#2d343b` uppercase 16px inside at
+  rest with transparent control text → white 14px caps ABOVE the field when
+  filled or focused, same rule for dates); custom 20×20px radio circles
+  (checked → `#f7c411` border + 10px dot, `sr-only` native inputs); 24px
+  full-height `#2d343b` select arrow strips; mobile <768px stacking;
+  Component Dock last-band attribution; clean provenance) plus the
+  inherited live-demo reference note (slug-only preview 404s for the classic
+  family; `colorlib.com/etc/bforms/colorlib-booking-9/` authoritative,
+  verified by the React prep), the measured design-token table (`#f7c411` /
+  `#1c2126` / `#2d343b` / `#1a1f24` / Montserrat 400+700) and a 10-item
+  "Next.js port deltas" section; `npx openspec validate --specs` → **273
+  passed, 0 failed**. The TDD checklist box stays open (tests were ported
+  alongside the implementation, not red-first).
+- Spec commit `b4b42ab` · feature commit `181a5ee` (`apps/soarly` +
+  `package-lock.json` — the workspace was registered via `npm install`; the
+  lock diff adds only the workspace entry, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/soarly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Soarly — Flight Booking Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` Montserrat 400;700 `<link>` → root layout `<head>` (no
+  display font), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the class-based `@custom-variant dark` + the `@theme`
+  tokens ported 1:1: brand `#f7c411`, ink `#1c2126`, card `#2d343b`, band
+  `#1a1f24`, Montserrat `--font-sans`); `BookingForm.tsx` byte-identical
+  to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`Button`, `cn`) with the `'use client'`
+  directive prepended to exactly **1 file** (verified by `diff` after
+  swapping the import path back and stripping the directive); `page` and
+  `layout` stay server components; `src/lib/booking.ts` byte-identical
+  (`diff`-verified); `src/test/setup.ts` is the jest-dom vitest import; the
+  15 `BookingForm` + 8 `booking` test cases port 1:1 (both test files
+  `diff`-verified byte-identical) + `layout.test.tsx` (metadata +
+  Montserrat stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  white-section, no-navbar/single-section and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh soarly`, green run 1 on the first tree
+  — zero code fixes — and green run 2 on the committed tree):
+  `npx tsc --noEmit` exit 0/0 errors · `npx eslint .` exit 0/0 errors ·
+  `npx vitest run apps/soarly` → **4 test files, 29/29 tests passed**,
+  coverage **100%** (statements 60/60, branches 60/60, functions 27/27,
+  lines 57/57, "No files with missing coverage", 4 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/soarly/out/index.html` (13,576 B) grep-verified: title `Soarly —
+Flight Booking Template`, the `Montserrat:wght@400;700` Google Fonts
+  stylesheet, the componentdock.com credit, `Book Your Flight`, `Check
+availability`, `Roundtrip` rendered server-side, 0 `colorlib` matches.
+- Provenance: `grep -ril -e colorlib -e sogo apps/soarly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly 1 file (`components/BookingForm.tsx`); Prettier clean on spec
+  - app.
+- Commits pushed (`git push --no-verify origin main`): `528f36b` claim ·
+  `b4b42ab` spec · `181a5ee` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **638 [x], 0 [~]** (excluding the legend line), 280 unique checked names,
+  README **280 / 2928 (638 checked lines)** + `soarly` appended to the name
+  parenthetical + ported bullet `apps/soarly` (iteration 273); spec
+  checklist 18/19 (TDD box open), spec 13 req / 15 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit +
+  Montserrat confirmed.
+- Template: `apps/soarly` ← ColorLib "Colorlib Booking Form V9" /
+  "Colorlib Booking 9" (Booking Forms line 326) ← React ref
+  `/root/free-react-templates/apps/soarly`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Regform 11 → `voyagely`, 2) Colorlib
+  Regform 25 → `innkeep`, 3) Academy → `campus`
 
 Iteration 272 — `dozely` (2026-12-30), all run for real:
 
