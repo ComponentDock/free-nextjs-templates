@@ -350,21 +350,21 @@ Router conventions and nothing else:
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh atelier` passes (typecheck + lint + 100% coverage + build)
-- [ ] `npx tsc --noEmit` exit 0, 0 errors
-- [ ] `npx eslint .` exit 0, 0 errors
-- [ ] `npx vitest run apps/atelier` all pass, coverage 100% lines/functions/branches/statements
-- [ ] `npm run build` static export produces `apps/atelier/out/index.html` (title, Cookie + Montserrat stylesheet, componentdock.com credit, 0 provenance strings, all picsum seeds)
-- [ ] TEMPLATES.md rows 346, 1646, 1781 marked `[x]` at bookkeeping; README status counts regenerated
-- [ ] `'use client'` on exactly 5 non-test files (Navbar, Banner, Trend, Discount, Footer)
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] Navigation bar — the navbar shows the site name "Atelier" and a "Home" link, section links, and a dark-mode toggle
-- [ ] Category tiles — a large "Women's fashion" tile + four small tiles, each with a SHOP NOW link
-- [ ] New product section — the heading "NEW PRODUCT" + 8 product cards with NEW/SALE/OUT OF STOCK badges
-- [ ] Banner carousel — a level-1 headline slide ("The Project Jacket") with an EXPLORE button and dots/prev-next
-- [ ] Trend section — tabs HOT TREND / BEST SELLER / FEATURE, three product cards per tab
-- [ ] Discount band — "Summer 2030", "SALE 50%", countdown timer and a SHOP NOW link
-- [ ] Services row — Free Shipping, Money Back Guarantee, Online Support 24/7, Payment Secure with icons
-- [ ] Footer — "Atelier" + about, Quick Links/Account columns, newsletter form validation, payment badges, social links, copyright
-- [ ] Page composition — Navbar in banner, all sections in main, Footer in contentinfo; title "Atelier — Fashion E-commerce Template"
+- [x] `bash scripts/verify-app.sh atelier` passes (typecheck + lint + 100% coverage + build)
+- [x] `npx tsc --noEmit` exit 0, 0 errors
+- [x] `npx eslint .` exit 0, 0 errors
+- [x] `npx vitest run apps/atelier` all pass, coverage 100% lines/functions/branches/statements
+- [x] `npm run build` static export produces `apps/atelier/out/index.html` (title, Cookie + Montserrat stylesheet, componentdock.com credit, 0 provenance strings, all picsum seeds)
+- [x] TEMPLATES.md rows 346, 1646, 1781 marked `[x]` at bookkeeping; README status counts regenerated
+- [x] `'use client'` on exactly 5 non-test files (Navbar, Banner, Trend, Discount, Footer)
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
+- [x] Navigation bar — the navbar shows the site name "Atelier" and a "Home" link, section links, and a dark-mode toggle
+- [x] Category tiles — a large "Women's fashion" tile + four small tiles, each with a SHOP NOW link
+- [x] New product section — the heading "NEW PRODUCT" + 8 product cards with NEW/SALE/OUT OF STOCK badges
+- [x] Banner carousel — a level-1 headline slide ("The Project Jacket") with an EXPLORE button and dots/prev-next
+- [x] Trend section — tabs HOT TREND / BEST SELLER / FEATURE, three product cards per tab
+- [x] Discount band — "Summer 2030", "SALE 50%", countdown timer and a SHOP NOW link
+- [x] Services row — Free Shipping, Money Back Guarantee, Online Support 24/7, Payment Secure with icons
+- [x] Footer — "Atelier" + about, Quick Links/Account columns, newsletter form validation, payment badges, social links, copyright
+- [x] Page composition — Navbar in banner, all sections in main, Footer in contentinfo; title "Atelier — Fashion E-commerce Template"

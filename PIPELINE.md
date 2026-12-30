@@ -3,59 +3,180 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 284
-- **Current template:** `ascendly` — DONE (source ColorLib "Arcwork" — THREE
-  duplicate checklist rows: **Bootstrap line 345** flipped `[~]` early
-  (`11473b3`); **Business line 954** and **Portfolio line 2580** stayed
-  `[ ]` until bookkeeping and all three are now `[x]` — same
-  duplicate-row pattern as `canvas`/`settle`; the React pipeline maps all
-  three rows to `ascendly`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/ascendly`: `src/app/page.tsx` **server
-  component** (twin's `App.tsx`) = `Navbar` + `main` (`Hero` → `Features`
-  → `Solutions` → `Testimonial` → `Blog` → `CtaBand`) + `Footer`;
-  **`'use client'` on exactly 2 files** (`Navbar.tsx` — dark-mode state +
-  document-root effect, `Hero.tsx` — typed-word `setInterval` cycle); the
-  other 7 components (Features, Solutions, Testimonial, Blog, CtaBand,
-  CtaLink, BrandIcon), `page` and `layout` stay server components; 10
-  components + 10 component test files + `data.ts` + `test/setup.ts`
-  ported **byte-identical** to the twin after the ui-import swap
-  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
-  `Features`) + `'use client'` directive normalization (strict
-  `diff`-verified: **20/22 files identical after the import swap; the 2
-  client files identical after stripping the directive — 22/22**);
-  **NO copy deltas** (the twin already rebrands everything to "Ascendly"
-  — "© Ascendly. All rights reserved.", Component Dock credit already in
-  the twin's footer); `App.test.tsx` → `page.test.tsx` (all sections in
-  order + banner/main/contentinfo landmark assertions) +
-  `layout.test.tsx` (title/Roboto stylesheet/lang); `@theme` tokens 1:1
-  (brand `#3b4eda`, cream `#fff6da`, muted `#6c7b95`, ink `#212529`,
-  tint `#f8f9fa`, primary-400..800 indigo scale, Roboto `--font-sans`);
-  `globals.css` with the conventions-required `@source` lines; Roboto
-  400–900 Google Fonts `<link>` in the root layout; placeholder photos =
-  7 seeded picsum URLs (`ascendly-1..7` — solutions reuse seeds 1–3
-  twice, as in the twin; testimonial uses seed 4, blog 5–7); lucide icons
-  (Moon, Sun, BarChart3, TrendingUp, Briefcase) + 5 inline-SVG brand
-  glyphs (Facebook, X, LinkedIn, Instagram, Skype); 12 test files,
-  **23 tests** (page 1 + layout 3 + Navbar 2 + Hero 2 + Features 2 +
-  CtaLink 2 + BrandIcon 5-it.each + Blog 1 + CtaBand 1 + Solutions 1 +
-  Testimonial 1)
-- **Spec:** `openspec/specs/template-ascendly/spec.md` — **11 requirements
-  / 14 `#### Scenario:` blocks / 18-item verification checklist + 10-item
-  "Next.js port deltas" section (all 28 boxes checked at ship)**;
-  `npx openspec validate --specs` → **284 passed, 0 failed**; inherits the
-  React prep's live-preview findings (preview
-  `preview.colorlib.com/theme/arcwork/` HTTP 200 + style.css token sweep,
-  screenshot `arcwork-free-template.jpg`), the measured token table
-  (`#3b4eda` / `#fff6da` / `#6c7b95` / `#212529` / `#f8f9fa` / Roboto
-  400–900) and the 10-item "Next.js port deltas" section (metadata title,
-  layout-head font link, `globals.css` + `@source`, 2-file client
-  boundary, ui-import swap, page/layout test split, vitest `oxc` jsx
-  override, plain `<img>` + hash anchors, no react-router/Vite APIs, no
-  deploy config).
+- **Iteration:** 285
+- **Current template:** `atelier` — DONE (source ColorLib "Ashion" — THREE
+  duplicate checklist rows: **Bootstrap line 346** flipped `[~]` early
+  (`1a9f2e1`); **Ecommerce line 1646** and **Fashion line 1781** stayed
+  `[ ]` until bookkeeping; all three now checked — same duplicate-row
+  pattern as `canvas`/`settle`; the React pipeline maps all three rows to
+  `atelier`).
+  **REFERENCE-IDENTITY DECISION (the important thing about this run):** the
+  React twin `/root/free-react-templates/apps/atelier` was ORIGINALLY this
+  template — React commit `1ac733d78` "feat: Atelier — Fashion E-commerce
+  Storefront template (ColorLib Ashion) (#304)" — but PR `f27b1d07e`
+  (#1316) later OVERWROTE `App`/`Navbar`/`Footer`/`Services`/`index.css`/
+  `index.html` with a DIFFERENT ColorLib design ("Design" — creative
+  agency), leaving the Ashion fashion components (`Banner`, `Categories`,
+  `Discount`, `Instagram`, `NewProduct`, `ProductCard`, `Trend`,
+  `BrandIcon` + `data.ts`) in the tree as unrendered leftovers (only
+  `data.ts` got the later provenance fix `75681d328`). This port therefore
+  sources the six overwritten files from React HISTORY
+  (`git show 1ac733d78:apps/atelier/...`) and the rest from the current
+  tree — the faithful Ashion implementation, NOT the agency rewrite: the
+  row's screenshot (`ashion-free-template.jpg`) and the live preview
+  `preview.colorlib.com/theme/ashion/` (HTTP 200, title "Ashion | Women's,
+  Men's and Kids' Fashion Store", re-verified 2026-12-30) are the fashion
+  store, so shipping the agency page under the Ashion rows would
+  contradict both references (the twin's demo at
+  `componentdock-demo-atelier.surge.sh` currently shows the agency rewrite
+  — stale for these rows). Ported section-for-section: sticky white
+  navbar (Atelier wordmark + Home / Categories / New Products / Trend /
+  Contact + dark-mode toggle + mobile burger) → category tiles (large
+  "Women's fashion" + Men's / Kid's / Cosmetics / Accessories 2×2 with
+  SHOP NOW) → "NEW PRODUCT" 8-card grid (NEW / SALE / OUT OF STOCK badges,
+  star ratings, strikethrough prices, hover action icons) → 3-slide
+  banner carousel ("The Project Jacket" h1 in Cookie script + EXPLORE,
+  prev/next + dots, wrap-around) → "Trending Now" tabbed products (HOT
+  TREND / BEST SELLER / FEATURE, 3 cards each) → discount band ("Summer
+  2030" Cookie h2 + "SALE 50%" + live countdown + SHOP NOW) → 4 services
+  with lucide icons → Instagram strip (6 tiles) → dark footer (about +
+  payment badges + Quick Links / Account / Newsletter form with inline
+  validation + 5 BrandIcon socials + © line + Component Dock credit band
+  ADDED — the twin's Ashion-era footer predates the repo-wide credit fix,
+  AGENTS.md rule 5 is binding); **`'use client'` on exactly 5 files**
+  (Navbar — dark-mode state + document-root effect + mobile menu, Banner —
+  slide index, Trend — tab state, Discount — countdown state + interval,
+  Footer — newsletter form state); the other 6 components (Categories,
+  NewProduct, ProductCard, Services, Instagram, BrandIcon), `page` and
+  `layout` stay server components; 11 components + 10 component tests +
+  `data.ts` (the provenance-fixed current twin version) +
+  `test/setup.ts` ported with the ui-import swap (`cn` in Categories /
+  Trend / ProductCard, `ButtonLink` + `cn` in Banner) + `'use client'`
+  directive normalization; `App.tsx`'s `document.title` effect →
+  `metadata`; `App.test.tsx` → `page.test.tsx` (landmark + section +
+  24-image assertions, title assertion moved out) + `layout.test.tsx`
+  (title / Cookie + Montserrat stylesheet / `lang`); `@theme` tokens 1:1
+  (brand `#ca1515`, ink `#111111`, muted `#666666`, tint `#f4f4f4`, sale
+  `#36a300`, star `#e3c01c`, faded `#b1b0b0`, primary-400..800 red scale,
+  Montserrat `--font-sans` + Cookie `--font-script`); `globals.css` with
+  the conventions-required `@source` lines; 12 test files, **21 tests**
+- **Spec:** `openspec/specs/template-atelier/spec.md` — **11 requirements
+  / 14 `#### Scenario:` blocks / 18-item verification checklist + 11-item
+  "Next.js port deltas" (all 29 boxes checked at ship)**; `npx openspec
+validate --specs` → **285 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/ashion/`
+  HTTP 200 + style.css token sweep, screenshot `ashion-free-template.jpg`),
+  the measured token table (`#ca1515` / `#111111` / `#666666` / `#f4f4f4`
+  / `#36a300` / `#e3c01c` / `#b1b0b0` / Montserrat 400–700 + Cookie), the
+  reference-identity note (twin rewritten by PR #1316; six files recovered
+  from React history `1ac733d78`) and an 11-item "Next.js port deltas"
+  section (metadata title, layout-head font link, `globals.css` +
+  `@source`, 5-file client boundary, ui-import swap, page/layout test
+  split, footer credit band addition, app-level vitest `oxc` jsx override,
+  plain `<img>` + hash anchors, no react-router/Vite APIs, no deploy
+  config).
 - **Carried:** Next demo deploy target is still an open decision — no
-  deploy config invented (see task OUT OF SCOPE).
+  deploy config invented (see task OUT OF SCOPE). ALSO OPEN: the `Design`
+  TEMPLATES.md row (line 2118) points at the SAME `react demo`
+  (`componentdock-demo-atelier`) as the three `Ashion` rows — React
+  resolved that clash by overwriting `apps/atelier`; in this repo
+  `apps/atelier` now holds Ashion, so the `Design` row needs a NEW app-name
+  decision when it is claimed (React's `template-designera` prep note
+  "shipped-as atelier, do not scaffold apps/designera" is React-repo
+  specific).
 
 ## Gate results
+
+Iteration 285 — `atelier` (2026-12-30), all run for real:
+
+- Claim commit `1a9f2e1` (the `Ashion` TEMPLATES.md **Bootstrap** row, line
+  346, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Ecommerce line 1646 and Fashion line 1781** which
+  stayed `[ ]` until bookkeeping (the claim flipped only the first row; all
+  three flipped together at ship — same duplicate-row pattern as
+  `canvas`/`settle`); ALSO NOTE the reference-identity decision recorded in
+  State: the React twin was rewritten from Ashion to ColorLib "Design" by
+  PR #1316, so this port sources the six overwritten files from React
+  history `1ac733d78` — spec first: `openspec/specs/template-atelier/spec.md`
+  — **11 requirements / 14 `#### Scenario:` blocks / 18-item verification
+  checklist + 11-item "Next.js port deltas" (all 29 boxes checked at
+  ship)**; `npx openspec validate --specs` → **285 passed, 0 failed**;
+  inherits the React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/ashion/` HTTP 200 + style.css token sweep,
+  screenshot `ashion-free-template.jpg`), the measured token table
+  (`#ca1515` / `#111111` / `#666666` / `#f4f4f4` / `#36a300` / `#e3c01c`
+  / `#b1b0b0` / Montserrat + Cookie) and the 11-item "Next.js port deltas"
+  section.
+- Spec commit `cadb77e` · feature commit `d11e64f` (`apps/atelier` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, +28 lines, no
+  version churn) — section-for-section port of the React twin's Ashion
+  implementation (see State for the history split): `index.html` title +
+  description → `metadata` ("Atelier — Fashion E-commerce Template",
+  description with "React" → "Next.js"), `index.html` Cookie +
+  Montserrat `400;500;600;700` `<link>` → root layout `<head>`
+  (preconnect ×2 + stylesheet), Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + the conventions-required
+  `@source` lines + the class-based `@custom-variant dark` + the `@theme`
+  tokens ported 1:1 — the twin's provenance comment reworded, no source
+  name in the tree), **`'use client'` on exactly 5 files** (Navbar,
+  Banner, Trend, Discount, Footer); Categories, NewProduct, ProductCard,
+  Services, Instagram, BrandIcon, `page` and `layout` stay server
+  components; 11 components + 10 component tests + `data.ts` +
+  `test/setup.ts` ported with the ui-import swap (`cn` in
+  Categories/Trend/ProductCard, `ButtonLink` + `cn` in Banner) +
+  `'use client'` directive normalization; ONE addition vs the twin
+  (AGENTS.md rule 5 — the twin's Ashion-era footer predates the repo-wide
+  credit fix): the standard Component Dock credit band appended after the
+  copyright line; `App.test.tsx` → `page.test.tsx` (landmark + section +
+  24-image assertions; title assertion moved out) + `layout.test.tsx`
+  (title / Cookie + Montserrat stylesheet / `lang`).
+- Gates (`bash scripts/verify-app.sh atelier`, green run 1 on the first
+  tree with zero code fixes, green run 2 on the committed tree, `set -e`
+  script with tsc+eslint inside): `npx tsc --noEmit` → exit 0, 0 errors
+  (also run standalone, exit 0) · `npx eslint .` → exit 0, 0 errors (also
+  run standalone, exit 0) · `npx vitest run apps/atelier` → **12 test
+  files, 21/21 tests passed**, coverage **100%** (statements 100/100,
+  branches 32/32, functions 48/48, lines 92/92, "No files with missing
+  coverage", 14 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/atelier/out/index.html`
+  157,983 B, grep-verified: title `Atelier — Fashion E-commerce Template`,
+  the `family=Cookie&family=Montserrat:wght@400;500;600;700&display=swap`
+  Google Fonts stylesheet, the componentdock.com credit, "Summer 2030",
+  "The Project Jacket", "New Product", "Trending Now", "Free Shipping",
+  "Quick Links", "All rights reserved", 0 `colorlib`, all **26 picsum
+  seeds** present across the export (`atelier-cat-1..5`, `-p-1..8`,
+  `-b-1` server-side + `-b-2`/`-b-3` in the JS chunk — only the active
+  slide renders statically, as in the twin, `-t-1..3`, `-discount`,
+  `-i-1..6`).
+- Provenance: `grep -ril colorlib apps/atelier` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; standalone
+  `Ashion` (`grep -rnow`) → 0; `colorlib` in `out/index.html` → 0; `'use
+client'` on exactly 5 non-test files (`Navbar.tsx`, `Banner.tsx`,
+  `Trend.tsx`, `Discount.tsx`, `Footer.tsx`); no react-router/Vite APIs
+  (`import.meta.env` → 0); Prettier clean on spec + app + README +
+  TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `1a9f2e1` claim ·
+  `cadb77e` spec · `d11e64f` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **666 [x], 0 [~]** (excluding the legend line), 292 unique checked
+  names, README **292 / 2928 (666 checked lines)** + `Ashion`
+  duplicate-category note (Bootstrap, Ecommerce, Fashion) + `atelier` in
+  the shipped-name list + ported bullet `apps/atelier` (iteration 285),
+  spec checklist 29/29 (18 verification + 11 port deltas), spec 11 req /
+  14 scenarios, provenance 0, 0 bad filenames, client boundary 5 files,
+  export title + credit + both fonts + all 26 seeds confirmed.
+- Template: `apps/atelier` ← ColorLib "Ashion" (Bootstrap line 346 +
+  Ecommerce line 1646 + Fashion line 1781) ← React ref
+  `/root/free-react-templates/apps/atelier` (Ashion-era files from React
+  history commit `1ac733d78`, current tree for the survivors).
+- PIPELINE top-3 backlog: 1) Aspiration → `kindred`, 2) Basketball → `swish`, 3) Beko → `arena`
+- Blockers: none. Open decisions carried: Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE) + the `Design` row (line 2118)
+  mapping clash with `atelier` (see State/Carried).
+
+## Gate results (prior iterations)
 
 Iteration 284 — `ascendly` (2026-12-30), all run for real:
 
