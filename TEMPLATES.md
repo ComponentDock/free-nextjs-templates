@@ -329,7 +329,7 @@
 
 ## Bootstrap (216)
 
-- [ ] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
+- [~] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
 - [ ] **Aid** — [colorlib](https://colorlib.com/wp/template/aid/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aid-free-template.jpg) · [react demo](https://componentdock-demo-succor.surge.sh)
 - [ ] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
 - [ ] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
@@ -1702,7 +1702,7 @@
 - [ ] **Academica** — [colorlib](https://colorlib.com/wp/template/academica/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academica-free-template.jpg) · [react demo](https://componentdock-demo-lectio.surge.sh)
 - [ ] **Academics** — [colorlib](https://colorlib.com/wp/template/academics/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academics-free-template.jpeg) · [react demo](https://componentdock-demo-learnly.surge.sh)
 - [x] **Academix** — [colorlib](https://colorlib.com/wp/template/academix/) · [react demo](https://componentdock-demo-schola.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academix-template-1770211029932.jpg)
-- [ ] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
+- [~] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
 - [ ] **Cairn** — [colorlib](https://colorlib.com/wp/template/cairn/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/cairn-template.jpg) · [react demo](https://componentdock-demo-chalkline.surge.sh)
 - [ ] **Clever** — [colorlib](https://colorlib.com/wp/template/clever/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/clever-free-template.jpg) · [react demo](https://componentdock-demo-learnwise.surge.sh)
 - [ ] **Course** — [colorlib](https://colorlib.com/wp/template/course/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/course-free-template.jpg) · [react demo](https://componentdock-demo-syllabus.surge.sh)
