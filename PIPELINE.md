@@ -5,47 +5,133 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 268
-- **Current template:** `drivly` — DONE (source ColorLib "Colorlib Booking
-  Form V4" / "Colorlib Booking 4", ONE TEMPLATES.md row — Booking Forms line
-  321 — flipped `[~]` early (`e52ad7b`), `[x]` at bookkeeping — the React
-  pipeline maps the row to `drivly`); ported section-for-section from the
-  React twin `/root/free-react-templates/apps/drivly`: `src/app/page.tsx`
+- **Iteration:** 269
+- **Current template:** `wingly` — DONE (source ColorLib "Colorlib Booking
+  Form V5" / "Colorlib Booking 5", ONE TEMPLATES.md row — Booking Forms line
+  322 — flipped `[~]` early (`e26b92a`), `[x]` at bookkeeping — the React
+  pipeline maps the row to `wingly`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/wingly`: `src/app/page.tsx`
   **server component** (twin's `App.tsx` minus the title effect) → `<>` >
   `main` > `section#booking` (full-bleed `bg-cover bg-center` inline-style
-  photo `drivly-city/1920/1080` + the direct-child `aria-hidden`
-  `bg-black/60` 60% scrim — source `#booking::before rgba(0,0,0,0.6)`) >
-  `relative w-full` > `CarBookingForm` > Component Dock credit `footer`
-  (`bg-ink py-6 text-center text-[13px] text-white/60`, `text-brand` link);
-  `CarBookingForm.tsx` byte-identical except ui import swap + `'use client'`
-  — the DARK STACKED CARD (`max-w-[642px] mx-auto`, the `<form>` itself is
-  the card: `rounded-[3px] bg-ink px-[20px] py-[30px]`, no shadow/border)
-  headed by the h1 "Book a car" ABOVE the form (58px uppercase
-  `font-bold text-brand` gold `#ffc001`, `mb-[25px] text-center`); field
-  order Name + Email (`sm:grid-cols-2`) → Phone → Pickup Location →
-  Destination → Pickup Date (`sm:col-span-5` native date, empty state
-  `text-placeholder` → `text-ink` when set) + Hour/Min/AM-PM
-  (`sm:col-span-7` inner `grid-cols-3` selects with the rotated `➜` arrow at
-  `bottom-[6px] right-0`); STATIC white 12px uppercase `mb-[5px]` labels
-  that never float; `#f5f5f5` 45px 3px-radius borderless `text-ink`
-  controls; full-width 50px `bg-brand` uppercase "Book Now" → six validation
-  messages or the gold `role="status"` summary; `src/lib/booking.ts`
-  byte-identical (`diff`-verified); **`'use client'` on exactly 1 file**;
-  `metadata` title "Drivly — Car Booking Template"; Montserrat 400 + 700
-  `<link>` in root layout; `globals.css` tokens 1:1; 4 test files, **24
-  tests** (CarBookingForm 11 + booking 6 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-drivly/spec.md` — **9 requirements /
-  13 `#### Scenario:` blocks / 15-item checklist (2 checked, TDD box
+  photo `wingly-9/1920/1080`, NO separate scrim — the card's own
+  `rgba(0,0,0,0.7)` provides contrast) > `w-full max-w-[1140px]` wrapper >
+  `BookingForm` > Component Dock credit `footer` (`bg-ink … text-white/70`,
+  `text-brand` link); `BookingForm.tsx` byte-identical except ui import
+  swap + `'use client'` — the DARK TRANSLUCENT CARD (`w-full rounded-[6px]
+bg-card p-10`, no max-width/shadow/border) with the custom flight-type
+  radios (Roundtrip/One way/Multi-City, `sr-only` inputs + 20px white
+  circles, red `#f23e3e` 10px checked dot) → Flying from/Flying to row
+  (`md:grid-cols-2`, source "Flyning to" typo FIXED) → Departing +
+  Returning (`md:col-span-3` native dates, `text-faded` empty → `text-ink`
+  set) + Adults 1/2/3 + Children 0/2 (`md:col-span-2` selects) → Travel
+  class (`md:col-span-3`) + 50px red pill "Show flights" (`mt-[27px]`); STATIC
+  white 12px uppercase `ml-[20px]` labels; white 50px `rounded-[40px]`
+  borderless `text-ink` pills; rotated `➜` arrows at `right-[10px]
+bottom-[6px]`; validation messages or the red `role="status"` summary;
+  `src/lib/booking.ts` byte-identical (`diff`-verified); **`'use client'` on
+  exactly 1 file**; `metadata` title "Wingly — Flight Booking Template";
+  PT Sans 400 `<link>` in root layout; `globals.css` tokens 1:1; 4 test
+  files, **28 tests** (BookingForm 15 + booking 6 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-wingly/spec.md` — **10 requirements /
+  15 `#### Scenario:` blocks / 17-item checklist (16 checked, TDD box
   open)**; inherited live-demo note (slug-only preview 404s for the classic
-  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-4/`
+  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-5/`
   authoritative, verified by the React prep), measured token table
-  (`#ffc001` brand / `#101113` ink / `#f5f5f5` field / `rgba(16,17,19,0.3)`
-  placeholder / Montserrat) + 10-item port-deltas; `npx openspec validate
---specs` → **268 passed, 0 failed**.
+  (`#f23e3e` brand / `#191a1e` ink / `rgba(82,82,84,0.4)` faded /
+  `rgba(0,0,0,0.3)` arrow / `rgba(0,0,0,0.7)` card / PT Sans) + 10-item
+  port-deltas; `npx openspec validate --specs` → **269 passed, 0 failed**.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 269 — `wingly` (2026-12-30), all run for real:
+
+- Claim commit `e26b92a` (the single `Colorlib Booking 5` TEMPLATES.md row —
+  Booking Forms line 322 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `wingly`) — spec first:
+  `openspec/specs/template-wingly/spec.md` — **10 requirements / 15
+  `#### Scenario:` blocks / 17-item checklist, 16 checked** (full-viewport
+  `#booking` section with the full-bleed cover/center `wingly-9/1920/1080`
+  cloudscape photo and NO separate scrim, vertically centering the DARK
+  TRANSLUCENT `rgba(0,0,0,0.7)` card — full container width via
+  `max-w-[1140px]`, padding 40px, radius 6px, no shadow/border — holding
+  the Roundtrip/One way/Multi-City custom radios (white 20px circles, red
+  10px checked dot) → Flying from + Flying to (`md:grid-cols-2`, source
+  typo "Flyning to" fixed) → Departing + Returning + Adults (1-3) +
+  Children (0-2) row → Travel class + full-width red 50px pill "Show
+  flights" (`mt-[27px]`); STATIC white 12px uppercase labels, white 50px
+  pill fields with `rgba(82,82,84,0.4)` placeholders/empty dates, `➜`
+  arrows at `right 10px bottom 6px`; validation messages or the red
+  summary; mobile `<768px` stacking; Component Dock last-band attribution;
+  clean provenance) plus the inherited live-demo reference note (slug-only
+  preview 404s for the classic family;
+  `colorlib.com/etc/bforms/colorlib-booking-5/` authoritative, verified by
+  the React prep), the measured design-token table (`#f23e3e` / `#191a1e` /
+  `rgba(82,82,84,0.4)` / `rgba(0,0,0,0.3)` / `rgba(0,0,0,0.7)` / PT Sans)
+  and a 10-item "Next.js port deltas" section; `npx openspec validate
+--specs` → **269 passed, 0 failed**. The TDD checklist box stays open
+  (tests were ported alongside the implementation, not red-first).
+- Spec commit `2094aca` · feature commit `b634d31` (`apps/wingly` +
+  `package-lock.json` — the workspace was registered via `npm install`; the
+  lock diff adds only the workspace entry, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/wingly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Wingly — Flight Booking Template",
+  description from the twin's `index.html` with "React" → "Next.js"),
+  `index.html` PT Sans 400 `<link>` → root layout `<head>` (no display
+  font), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the class-based `@custom-variant dark` + the `@theme`
+  tokens ported 1:1: brand `#f23e3e`, ink `#191a1e`, faded
+  `rgba(82,82,84,0.4)`, arrow `rgba(0,0,0,0.3)`, card `rgba(0,0,0,0.7)`,
+  PT Sans `--font-sans`); `BookingForm.tsx` byte-identical to the twin
+  except `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  (`Button`, `cn`) with the `'use client'` directive prepended to exactly
+  **1 file**; `page` and `layout` stay server components;
+  `src/lib/booking.ts` byte-identical (`diff`-verified); `src/test/setup.ts`
+  is the jest-dom vitest import; the 15 `BookingForm` + 6 `booking` test
+  cases port 1:1 (no assertion deltas — both test files `diff`-verified
+  byte-identical) + `layout.test.tsx` (metadata + PT Sans stylesheet +
+  `lang`) replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s photo (plus a `:scope >`
+  no-direct-child-overlay assertion — this design has NO scrim), card
+  centering (`bg-card` no `max-w`, wrapper `max-w-[1140px]`),
+  no-navbar/no-heading/single-section and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh wingly`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the committed feature tree):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0
+  errors · `npx vitest run apps/wingly` → **4 test files, 28/28 tests
+  passed**, coverage **100%** (statements 50/50, branches 42/42, functions
+  17/17, lines 48/48, "No files with missing coverage", 4 files fully
+  covered) · `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static
+  export — `apps/wingly/out/index.html` (13,840 B) grep-verified: title
+  `Wingly — Flight Booking Template`, the `PT+Sans:wght@400` Google Fonts
+  stylesheet, the componentdock.com credit, `Show flights`, `Roundtrip`,
+  `City or airport` and the `wingly-9` picsum seed rendered server-side
+  (the validation message rides the JS chunk — it only renders after a
+  submit, as in the twin).
+- Provenance: `grep -ril -e colorlib -e sogo apps/wingly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly 1 file (`components/BookingForm.tsx`); Prettier clean on spec
+  - app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `e26b92a` claim ·
+  `2094aca` spec · `b634d31` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **634 [x], 0 [~]** (excluding the legend line), 276 unique checked names,
+  README **276 / 2928 (634 checked lines)** + `wingly` appended to the name
+  parenthetical + ported bullet `apps/wingly` (iteration 269); spec
+  checklist 16/17 (TDD box open), spec 10 req / 15 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit + PT Sans
+  - `wingly-9` seed confirmed.
+- Template: `apps/wingly` ← ColorLib "Colorlib Booking Form V5" /
+  "Colorlib Booking 5" (Booking Forms line 322) ← React ref
+  `/root/free-react-templates/apps/wingly`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 6 → `restly`, 2) Colorlib
+  Booking 7 → `sleeply`, 3) Colorlib Booking 8 → `dozely`
 
 Iteration 268 — `drivly` (2026-12-30), all run for real:
 

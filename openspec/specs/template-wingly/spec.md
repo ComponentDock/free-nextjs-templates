@@ -458,14 +458,14 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-wingly`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh wingly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh wingly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section with the full-bleed
+- [x] Fidelity: full-viewport `#booking` section with the full-bleed
       cover/center PHOTO background (`wingly-9/1920/1080` seed, NO separate
       scrim — the card's own `rgba(0,0,0,0.7)` provides contrast), content
       vertically centered; DARK TRANSLUCENT `rgba(0,0,0,0.7)` card (FULL
@@ -476,31 +476,31 @@ Component Dock (`https://www.componentdock.com/`) instead.
       NO headline/CTA; brand tokens from this spec (`#f23e3e` brand,
       `#191a1e` ink, `rgba(82,82,84,0.4)` faded, `rgba(0,0,0,0.3)` arrow,
       `rgba(0,0,0,0.7)` card, PT Sans) in `@theme`
-- [ ] PT Sans 400 via Google Fonts `<link>` in the root layout
-- [ ] Page background = seeded picsum (`wingly-9/1920/1080`) cover/center
+- [x] PT Sans 400 via Google Fonts `<link>` in the root layout
+- [x] Page background = seeded picsum (`wingly-9/1920/1080`) cover/center
       full-bleed WITHOUT a separate overlay scrim (source `background.jpg`
       not copied)
-- [ ] Radios: visually-hidden native inputs + custom white 20px circles,
+- [x] Radios: visually-hidden native inputs + custom white 20px circles,
       red `#f23e3e` 10px checked dot; labels Roundtrip / One way /
       Multi-City, white, 30px left padding, 15px spacing
-- [ ] Card `rgba(0,0,0,0.7)`; inputs white 50px PILL (radius 40px)
+- [x] Card `rgba(0,0,0,0.7)`; inputs white 50px PILL (radius 40px)
       borderless with dark `#191a1e` text; placeholders
       `rgba(82,82,84,0.4)`; labels `#fff` 12px uppercase STATIC (never
       float)
-- [ ] Selects: Adults 1–3, Children 0–2, Travel class
+- [x] Selects: Adults 1–3, Children 0–2, Travel class
       Economy/Business/First — `appearance: none` + arrow glyph (rotated
       `➜`, `rgba(0,0,0,0.3)`, 14px, 32×32) at `right 10px bottom 6px`
-- [ ] "Show flights" button: solid `#f23e3e` bg, white uppercase 14px
+- [x] "Show flights" button: solid `#f23e3e` bg, white uppercase 14px
       text, height 50px, full width, radius 40px, hover opacity 0.9;
       validates required fields and shows a summary line / validation
       messages
-- [ ] Source typo "Flyning to" corrected to "Flying to"
-- [ ] Mobile (<768px): route row stacks; date/passenger row wraps full
+- [x] Source typo "Flyning to" corrected to "Flying to"
+- [x] Mobile (<768px): route row stacks; date/passenger row wraps full
       width; travel class + button stack; button stays full width
-- [ ] Placeholder images via `picsum.photos/seed/wingly-<n>/<w>/<h>`, no
+- [x] Placeholder images via `picsum.photos/seed/wingly-<n>/<w>/<h>`, no
       copied assets
-- [ ] App imports Button/cn from `packages/ui`
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] App imports Button/cn from `packages/ui`
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
