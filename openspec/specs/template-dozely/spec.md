@@ -522,9 +522,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh dozely` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh dozely` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section on a plain WHITE page
+- [x] Fidelity: full-viewport `#booking` section on a plain WHITE page
       (photo lives INSIDE the card), content vertically centered → dark
       photo CARD (max-width 642px, padding 40px, radius 5px,
       `rgba(0,0,0,0.7)` overlay) with h1 "Make your reservation" (Raleway
@@ -535,44 +535,44 @@ Component Dock (`https://www.componentdock.com/`) instead.
       tokens from this spec (`#ff8846` brand, `#e35e0a` deep,
       `rgba(255,255,255,0.2)` fill, `rgba(255,255,255,0.5)` faded, Raleway)
       in `@theme`
-- [ ] Raleway (400 + 700) via Google Fonts `<link>` in the root layout
+- [x] Raleway (400 + 700) via Google Fonts `<link>` in the root layout
       (`family=Raleway:wght@400;700`)
-- [ ] Card background = seeded picsum (`seed/dozely-1/900/675`)
+- [x] Card background = seeded picsum (`seed/dozely-1/900/675`)
       cover/center + `rgba(0,0,0,0.7)` overlay covering the whole card
       (source `background.jpg` resort-dusk photo not copied); page
       background white
-- [ ] Fields: `rgba(255,255,255,0.2)` bg, 60px height, 40px pill radius,
+- [x] Fields: `rgba(255,255,255,0.2)` bg, 60px height, 40px pill radius,
       borderless, white text, placeholder/empty-date
       `rgba(255,255,255,0.5)`, focus ring 2px `#ff8846`
-- [ ] Labels: real `<label htmlFor>` FLOATING inside each field — hidden
+- [x] Labels: real `<label htmlFor>` FLOATING inside each field — hidden
       (opacity 0, above top edge) until the control has a value, then
       visible at top; `#ff8846`, 11px, weight 700, uppercase,
       letter-spacing 1.3px; DATE labels always visible; never invent
       icons/glyphs inside fields
-- [ ] Selects: Rooms 1–3, Adults 1–3, Children 0–2 — hidden placeholder
+- [x] Selects: Rooms 1–3, Adults 1–3, Children 0–2 — hidden placeholder
       options ("no of rooms"/"no of adults"/"no of children"),
       `appearance: none`, FLOATING 32×32 arrow glyph at the right edge
       (`rgba(255,255,255,0.5)`, 14px, pointer-events-none — NOT Restly's
       full-height strip)
-- [ ] "Book Now" button: solid `#e35e0a` bg, white uppercase 16px
+- [x] "Book Now" button: solid `#e35e0a` bg, white uppercase 16px
       weight-700 text, 1.3px letter-spacing, 60px height, full width, pill
       radius, hover/focus opacity 0.9; validates required fields
       (destination/check-in/check-out) and shows a summary line / validation
       messages
-- [ ] Source copy kept verbatim: "Make your reservation", "Country, ZIP,
+- [x] Source copy kept verbatim: "Make your reservation", "Country, ZIP,
       city...", "Check In", "Check out", "no of rooms" / "no of adults" /
       "no of children", "Enter your Email", "Enter you Phone" (source
       typo), "Book Now"
-- [ ] Mobile (<768px): all multi-column rows stack full width; button stays
+- [x] Mobile (<768px): all multi-column rows stack full width; button stays
       full width
-- [ ] Grid rhythm: fields 60px tall, 30px vertical gap between form groups,
+- [x] Grid rhythm: fields 60px tall, 30px vertical gap between form groups,
       card padding 40px, rows 6/6 → 4/4/4 → 6/6
-- [ ] Placeholder images via `picsum.photos/seed/dozely-<n>/<w>/<h>`, no
+- [x] Placeholder images via `picsum.photos/seed/dozely-<n>/<w>/<h>`, no
       copied assets
-- [ ] App imports Button/cn from `packages/ui` (knip gate)
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] App imports Button/cn from `packages/ui` (knip gate)
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR

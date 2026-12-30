@@ -5,52 +5,137 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 271
-- **Current template:** `sleeply` — DONE (source ColorLib "Colorlib Booking
-  Form V7" / "Colorlib Booking 7", ONE TEMPLATES.md row — Booking Forms line
-  324 — flipped `[~]` early (`c9b32fa`), `[x]` at bookkeeping — the React
-  pipeline maps the row to `sleeply`); ported section-for-section from the
-  React twin `/root/free-react-templates/apps/sleeply`: `src/app/page.tsx`
+- **Iteration:** 272
+- **Current template:** `dozely` — DONE (source ColorLib "Colorlib Booking
+  Form V8" / "Colorlib Booking 8", ONE TEMPLATES.md row — Booking Forms line
+  325 — flipped `[~]` early (`c3da72d`), `[x]` at bookkeeping — the React
+  pipeline maps the row to `dozely`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/dozely`: `src/app/page.tsx`
   **server component** (twin's `App.tsx` minus the title effect) → `<>` >
-  `main` > `section#booking` (full-bleed `bg-cover bg-center` inline-style
-  photo `picsum.photos/id/1029/1920/1080` — the twin's daytime NYC skyline
-  seed — NO scrim, the solid WHITE card provides its own contrast) > `w-full
-max-w-[1140px]` wrapper > `BookingForm` (**NO headline** — this design has
-  none) > Component Dock credit `footer` (`border-t border-black/10 bg-white
-py-6 … text-ink`, `text-brand` link); `BookingForm.tsx` byte-identical to
-  the twin except the ui import swap + `'use client'` — the solid WHITE card
-  form (`overflow-auto rounded-[4px] bg-white px-[15px] pt-[30px]`) with row
-  1 (Destination `md:col-span-8`, placeholder "Enter Address, zip, city or
-  airport" + Guests 1/2/3 + Children 0/1/2 `md:col-span-2` selects) → row 2
-  (Check In + Check out `md:col-span-4` native required dates,
-  `text-faded` empty → `text-ink` set + "Check availability"
-  `md:col-span-4` navy `#184c8f` 90px `rounded-[4px]` uppercase button,
-  `hover:bg-brand` neutralizing the base hover — source has NO hover rule);
-  navy `text-brand` labels BELOW each control (block flow, `mt-[10px]
-h-[25px] leading-[25px]`, with the `border-t-field` 10px connector
-  triangle at `left-[10px] top-[-10px]`); light-gray `rounded-[4px]
-bg-field` 65px controls (24px `font-light text-ink`,
-  `placeholder:text-faded`, `focus:ring-2 focus:ring-brand/40`); plain 24px
-  `#b1b6bd` `➜` arrow zones on both selects (`pointer-events-none right-0
-top-0 h-[65px] w-6`, NO background strip); validation messages or the
-  navy `role="status"` summary; `src/lib/reservation.ts` byte-identical
-  (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata` title
-  "Sleeply — Hotel Booking Template"; Montserrat `wght@300;600` `<link>` in
-  root layout; `globals.css` tokens 1:1 (brand `#184c8f`, ink `#090a0b`,
-  faded `#b1b6bd`, field `#f2f1f1`, Montserrat `--font-sans`); 4 test
-  files, **27 tests** (BookingForm 15 + reservation 6 + layout 3 + page 3)
-- **Spec:** `openspec/specs/template-sleeply/spec.md` — **12 requirements /
+  `main` > `section#booking` (full-viewport `bg-white` — the page is plain
+  WHITE, the resort-dusk photo lives INSIDE the card) > `ReservationForm` >
+  Component Dock credit `footer` (`border-t border-brand/20 bg-white py-6 …
+text-neutral-600`, `text-deep` link); `ReservationForm.tsx`
+  byte-identical to the twin except the ui import swap + `'use client'` —
+  the DARK PHOTO CARD (`max-w-[642px] overflow-hidden rounded-[5px] p-10`,
+  inline `picsum.photos/seed/dozely-1/900/675` cover/center background +
+  `bg-black/70` overlay) with the white 42px Raleway 700 capitalize h1
+  "Make your reservation" INSIDE the card → Destination 12/12 → Check In +
+  Check out 6/6 required native dates → Rooms/Adults/Children 4/4/4 hidden-
+  placeholder selects (1/2/3, 1/2/3, 0/1/2) with floating 32×32 `➜` arrow
+  zones → Email + Phone 6/6 → full-width `bg-deep` `#e35e0a` 60px pill "Book
+  Now" (`hover:opacity-90`); translucent-white `bg-fill`
+  `rgba(255,255,255,0.2)` 60px `rounded-[40px]` borderless pill controls
+  with 2px `#ff8846` focus ring; ORANGE FLOATING labels (`text-brand`
+  `#ff8846` 11px uppercase tracking 1.3px — hidden `opacity-0 -top-[10px]`
+  until the control has a value, `top-2.5 opacity-100` once filled; DATE
+  labels always visible); Raleway `wght@400;700` `<link>` in root layout;
+  `src/lib/reservation.ts` byte-identical (`diff`-verified); **`'use
+client'` on exactly 1 file**; `metadata` title "Dozely — Hotel Booking
+  Template"; globals.css tokens 1:1 (brand `#ff8846`, deep `#e35e0a`, fill
+  `rgba(255,255,255,0.2)`, faded `rgba(255,255,255,0.5)`, Raleway
+  `--font-sans`); 4 test files, **30 tests** (ReservationForm 15 +
+  reservation 8 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-dozely/spec.md` — **13 requirements /
   16 `#### Scenario:` blocks / 18-item checklist (17 checked, TDD box
   open)**; inherited live-demo note (slug-only preview 404s for the classic
-  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-7/`
+  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-8/`
   authoritative, verified by the React prep), measured token table
-  (`#184c8f` brand / `#090a0b` ink / `#b1b6bd` faded / `#f2f1f1` field /
-  Montserrat 300+600) + 10-item port-deltas; `npx openspec validate
---specs` → **271 passed, 0 failed**.
+  (`#ff8846` brand / `#e35e0a` deep / `rgba(255,255,255,0.2)` fill /
+  `rgba(255,255,255,0.5)` faded / Raleway 400+700) + 10-item port-deltas;
+  `npx openspec validate --specs` → **272 passed, 0 failed**.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 272 — `dozely` (2026-12-30), all run for real:
+
+- Claim commit `c3da72d` (the single `Colorlib Booking 8` TEMPLATES.md row —
+  Booking Forms line 325 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `dozely`) — spec first:
+  `openspec/specs/template-dozely/spec.md` — **13 requirements / 16
+  `#### Scenario:` blocks / 18-item checklist, 17 checked** (full-viewport
+  `#booking` section on a plain WHITE page — the resort-dusk photo lives
+  INSIDE the card — vertically centering the dark photo CARD: `max-w-[642px]`,
+  padding 40px, radius 5px, `rgba(0,0,0,0.7)` overlay over the seeded
+  `dozely-1/900/675` picsum background → centered white 42px Raleway 700
+  capitalize h1 "Make your reservation" (30px bottom margin) → Destination
+  12/12 ("Country, ZIP, city...") → Check In + Check out 6/6 required dates →
+  Rooms 4/12 + Adults 4/12 + Children 4/12 hidden-placeholder selects →
+  Email + Phone 6/6 → full-width `#e35e0a` pill "Book Now" (opacity-0.9
+  hover); translucent-white 60px `rounded-[40px]` borderless pill fields with
+  white text, 50%-white placeholder and the 2px `#ff8846` focus ring;
+  orange FLOATING 11px uppercase labels hidden until the control has a value
+  (DATE labels always visible); floating 32×32 `rgba(255,255,255,0.5)`
+  `➜` select arrows at right 15px; mobile <768px stacking; Component Dock
+  last-band attribution; clean provenance) plus the inherited live-demo
+  reference note (slug-only preview 404s for the classic family;
+  `colorlib.com/etc/bforms/colorlib-booking-8/` authoritative, verified by
+  the React prep), the measured design-token table (`#ff8846` / `#e35e0a` /
+  `rgba(255,255,255,0.2)` / `rgba(255,255,255,0.5)` / Raleway 400+700) and
+  a 10-item "Next.js port deltas" section; `npx openspec validate --specs`
+  → **272 passed, 0 failed**. The TDD checklist box stays open (tests were
+  ported alongside the implementation, not red-first).
+- Spec commit `97f6d4d` · feature commit `a480617` (`apps/dozely` +
+  `package-lock.json` — the workspace was registered via `npm install`; the
+  lock diff adds only the workspace entry, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/dozely` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Dozely — Hotel Booking Template", description
+  from the twin's `index.html` with "React" → "Next.js"), `index.html`
+  Raleway 400;700 `<link>` → root layout `<head>` (no display font), Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the
+  class-based `@custom-variant dark` + the `@theme` tokens ported 1:1: brand
+  `#ff8846`, deep `#e35e0a`, fill `rgba(255,255,255,0.2)`, faded
+  `rgba(255,255,255,0.5)`, Raleway `--font-sans`);
+  `ReservationForm.tsx` byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`, `cn`)
+  with the `'use client'` directive prepended to exactly **1 file**
+  (verified by `diff` after swapping the import path back and stripping the
+  directive); `page` and `layout` stay server components;
+  `src/lib/reservation.ts` byte-identical (`diff`-verified);
+  `src/test/setup.ts` is the jest-dom vitest import; the 15
+  `ReservationForm` + 8 `reservation` test cases port 1:1 (both test files
+  `diff`-verified byte-identical) + `layout.test.tsx` (metadata + Raleway
+  stylesheet + `lang`) replacing `App.test.tsx`'s `document.title`
+  assertion, and `page.test.tsx` carrying `App.test.tsx`'s white-section,
+  card-photo, no-navbar/single-section and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh dozely`, green run 1 on the first tree
+  — zero code fixes — and green run 2 on the committed tree):
+  `npx tsc --noEmit` exit 0/0 errors · `npx eslint .` exit 0/0 errors ·
+  `npx vitest run apps/dozely` → **4 test files, 30/30 tests passed**,
+  coverage **100%** (statements 49/49, branches 50/50, functions 16/16,
+  lines 46/46, "No files with missing coverage", 4 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/dozely/out/index.html` (13,872 B) grep-verified: title `Dozely —
+Hotel Booking Template`, the `Raleway:wght@400;700` Google Fonts
+  stylesheet, the componentdock.com credit, the `dozely-1/900/675` card
+  seed, `Make your reservation`, `Country, ZIP, city...` rendered
+  server-side, 0 `colorlib` matches (the validation message rides the JS
+  chunk — it only renders after a submit, as in the twin).
+- Provenance: `grep -ril -e colorlib -e sogo apps/dozely` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly 1 file (`components/ReservationForm.tsx`); Prettier clean on
+  spec + app.
+- Commits pushed (`git push --no-verify origin main`): `c3da72d` claim ·
+  `97f6d4d` spec · `a480617` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **637 [x], 0 [~]** (excluding the legend line), 279 unique checked names,
+  README **279 / 2928 (637 checked lines)** + `dozely` appended to the name
+  parenthetical + ported bullet `apps/dozely` (iteration 272); spec
+  checklist 17/18 (TDD box open), spec 13 req / 16 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit +
+  Raleway + `dozely-1` seed confirmed.
+- Template: `apps/dozely` ← ColorLib "Colorlib Booking Form V8" /
+  "Colorlib Booking 8" (Booking Forms line 325) ← React ref
+  `/root/free-react-templates/apps/dozely`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 9 → `soarly`, 2) Colorlib
+  Regform 11 → `voyagely`, 3) Colorlib Regform 25 → `innkeep`
 
 Iteration 271 — `sleeply` (2026-12-30), all run for real:
 
