@@ -91,7 +91,7 @@ Iteration 278 — `bistro` (2026-12-30), all run for real:
   tree — zero code fixes — and green run 2 on the committed tree,
   `set -e` script with tsc+eslint inside): `npx tsc --noEmit` → exit 0,
   0 errors · `npx eslint .` → exit 0, 0 errors · `npx vitest run
-  apps/bistro` → **12 test files, 50/50 tests passed**, coverage
+apps/bistro` → **12 test files, 50/50 tests passed**, coverage
   **100%** (statements 118/118, branches 64/64, functions 48/48, lines
   106/106, "No files with missing coverage", 13 files fully covered) ·
   `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
@@ -121,8 +121,7 @@ Iteration 278 — `bistro` (2026-12-30), all run for real:
   fonts + all 26 seeds confirmed.
 - Template: `apps/bistro` ← ColorLib "Allfood" (Bootstrap line 334 +
   Restaurant line 2751) ← React ref `/root/free-react-templates/apps/bistro`.
-- PIPELINE top-3 backlog: 1) Amor → `caritas`, 2) Apart → `dwell`,
-  3) Appetizer → `palate`
+- PIPELINE top-3 backlog: 1) Amor → `caritas`, 2) Apart → `dwell`, 3) Appetizer → `palate`
 - Blockers: none. Next-demo deploy target remains an open decision (no
   deploy config invented, per OUT OF SCOPE).
 
