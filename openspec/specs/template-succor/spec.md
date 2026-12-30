@@ -433,14 +433,14 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-succor`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh succor` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh succor` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Sections in order (1:1 with source): transparent navbar (brand
+- [x] Sections in order (1:1 with source): transparent navbar (brand
       "Succor." + Home/Who we are/Causes/Stories/Contact, hover `#ffb400`)
       → 800px photo hero (white 10% overlay, h1 "We can help to save the
       world" uppercase ls 5px, black "How Can I Help" btn, vertical "Play
@@ -451,35 +451,35 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
       causes carousel (5 circular 200px items, hover lift) → purple
       testimonials (`#6b76ff` + `#232931` overlay, "Success Stories",
       avatar + name + position) → footer `#1e1e1e` (4 widgets + © bar)
-- [ ] Brand colors in `@theme`, used via Tailwind classes: `#ffb400`
+- [x] Brand colors in `@theme`, used via Tailwind classes: `#ffb400`
       (brand), `#000000`, `#1e1e1e` (donation panel + footer), `#6b76ff`
       (testimonials bg), `#232931` (testimonial overlay), `#f8f9fa`
       (services bg); radii 3px buttons / 50% circles
-- [ ] Font: Nunito Sans 200–900 via Google Fonts `<link>` in the root
+- [x] Font: Nunito Sans 200–900 via Google Fonts `<link>` in the root
       layout `<head>`; title "Succor — Charity & Nonprofit Template" from
       the `metadata` export
-- [ ] All imagery via picsum seeds (succor-hero / -nature / -cause-1..5 /
+- [x] All imagery via picsum seeds (succor-hero / -nature / -cause-1..5 /
       -story / -person) — NEVER copy source images; icons from
       `lucide-react` (brand social icons as inline SVG)
-- [ ] Interactions: mobile nav toggle (`aria-expanded`), animated
+- [x] Interactions: mobile nav toggle (`aria-expanded`), animated
       donation counter (0 → 380,000, scroll-triggered), testimonial
       carousel (prev/next + dots), "Play video" opens external link;
       `aria-label`s on icon-only controls
-- [ ] Mobile (≤768px): navbar black + static, hero h1 40px, all sections
+- [x] Mobile (≤768px): navbar black + static, hero h1 40px, all sections
       stack 1-col, section padding 6em
-- [ ] Copy kinds kept: "We can help to save the world", "How Can I Help",
+- [x] Copy kinds kept: "We can help to save the world", "How Can I Help",
       "Play video", "We need volunteers in Africa", "Join now", "Donation
       so far $380,000", "Donate now", "Help & Support", "Adoption",
       "Volunteering", "Education", "Let's build the world without child
       abuse and neglect", "Success Stories", "Jeff Nucci — Businessman",
       footer widgets (Information/Links/Have a Questions?) + reworded
       credit
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] `'use client'` on exactly 3 files (`Navbar.tsx`,
+- [x] `'use client'` on exactly 3 files (`Navbar.tsx`,
       `Testimonials.tsx`, `DonationCounter.tsx`); page, layout and the
       four other presentational sections are server components
-- [ ] TEMPLATES.md: both "Aid" rows (Bootstrap line 333 + Charity line 1329) marked `[x]` at ship
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] TEMPLATES.md: both "Aid" rows (Bootstrap line 333 + Charity line 1329) marked `[x]` at ship
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the
       commit
