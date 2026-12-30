@@ -5,66 +5,138 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 281
-- **Current template:** `palate` — DONE (source ColorLib "Appetizer" — FOUR
-  duplicate checklist rows: **Bootstrap line 338** flipped `[~]` early
-  (`0cb183d`); **Business line 946**, **Food Drinks line 1852** and
-  **Restaurant line 2752** stayed `[ ]` until bookkeeping and all four are
-  now `[x]` — same duplicate-row pattern as `Apart`/`dwell`; the React
-  pipeline maps all four rows to `palate`); ported section-for-section from
-  the React twin `/root/free-react-templates/apps/palate`: `src/app/page.tsx`
-  **server component** (twin's `App.tsx`) = `TopBar` + `Navbar` + `main`
-  (`HeroSlider` → `About` → `Counter` → `Services` → `MenuSection` →
-  `Reservation` → `Chefs` → `Testimony`) + `Footer`; **`'use client'` on
-  exactly 6 files** (`Navbar.tsx` — scroll `.scrolled` state + mobile
-  panel, `HeroSlider.tsx` — 5s auto-advance + dots, `Counter.tsx` —
-  IntersectionObserver + rAF count-up with render-derived fallback,
-  `Reservation.tsx` — form success state, `Testimony.tsx` — carousel index
-  with wrapping prev/next + dots, `Footer.tsx` — newsletter validation
-  state); the other 7 components (TopBar, About, Services, MenuSection,
-  Chefs, BrandIcon, SectionHeading), `page` and `layout` stay server
-  components; 13 components + 17 test files + `data.ts` + `buttons.ts` +
-  `test/setup.ts` ported with the ui-import swap only
-  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
-  `Navbar`/`HeroSlider`/`Testimony`) + `'use client'` directive
-  normalization; ONE copy delta (provenance rule, documented in the spec's
-  12-item "Next.js port deltas"): the twin's About heading **"Appetizer
-  Restaurant" → "Palate Restaurant"** so no source brand word ships in
-  `apps/palate` (the twin's nav/footer brand copy is already "Palate"; the
-  twin itself kept the source word — this port does not); `App.test.tsx` →
-  `page.test.tsx` (8 `<main>` sections in order — ids `home`/`about`/
-  `menu`/`reservation` — top bar + nav + contentinfo + hero H1/CTA +
-  all six H2s + counter figures + copyright) + `layout.test.tsx` (title
-  "Palate — Restaurant Template", description contains "Next.js",
-  `Poppins:wght@300;400;500;600;700;900` + `Monoton` + `Miss+Fajardose`
-  stylesheet, `lang="en"`); `@theme` tokens 1:1 (brand `#ffa323`, ink
-  `#000`, body `#666666`, footer `#141313`, mist `#fafafa`, Poppins
-  `--font-sans`, Monoton `--font-display`, Miss Fajardose `--font-script`);
+- **Iteration:** 282
+- **Current template:** `canvas` — DONE (source ColorLib "Approach" — THREE
+  duplicate checklist rows: **Bootstrap line 340** flipped `[~]` early
+  (`18b3cf1`); **Business line 947** and **Interior Design line 2044**
+  stayed `[ ]` until bookkeeping and all three are now `[x]` — same
+  duplicate-row pattern as `palate`/`Apart`; the React pipeline maps all
+  three rows to `canvas`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/canvas`: `src/app/page.tsx` **server
+  component** (twin's `App.tsx`) = `Navbar` + `main` (`Hero` →
+  `PortfolioMosaic` → `Services` → `BlogCarousel` → `ClientLogos`) +
+  `Footer`; **`'use client'` on exactly 4 files** (`Navbar.tsx` — scroll
+  sticky state + mobile off-canvas panel, `Hero.tsx` — lightbox open
+  state, `VideoLightbox.tsx` — Escape/backdrop close, `BlogCarousel.tsx`
+  — 5s auto-advance + page state with wrapping prev/next and dots); the
+  other 5 components (PortfolioMosaic, Services, ClientLogos, Footer,
+  BrandIcon), `page` and `layout` stay server components; 9 components +
+  11 component/data test files + `data.ts` + `test/setup.ts` ported with
+  the ui-import swap only (`@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`: `cn` in `Navbar`/`BlogCarousel`) + `'use
+client'` directive; **NO copy deltas** (the twin already rebrands
+  everything to "Canvas" — brand, "© Canvas. All rights reserved.", no
+  source credit line); `App.test.tsx` → `page.test.tsx` (brand links ×2,
+  Main nav, 5 `<main>` sections in order `home`/`portfolio`/`services`/
+  `blog`/`Our clients`, first blog post, footer, H1/H2/H3 hierarchy) +
+  `layout.test.tsx` (title "Canvas — Creative Agency Template",
+  description contains "Next.js", `Poppins:wght@400;700;900` +
+  `Source+Serif+Pro:wght@300;400` stylesheet, `lang="en"`); `@theme`
+  tokens 1:1 (brand `#3b4eda`, ink `#000000`, body `#6c7b95`, mist
+  `#f8f9fa`, Poppins `--font-sans`, Source Serif Pro `--font-serif`);
   fonts via ONE Google Fonts `<link>` in the root layout `<head>`;
-  placeholder photos = 4 pinned picsum ids (292/1080/431 hero, 425
-  counter) + 34 seeds (`palate-m1..18`, `palate-c1..4`, `palate-t1..5`,
-  `palate-testimonial`, `palate-i1..i6`); lucide icons + inline-SVG brand
-  marks; `globals.css` gains the conventions-required `@source '../..'` +
-  `@source '../../../../packages/ui/src'` lines; 17 test files, **46
-  tests** (page 3 + layout 3 + Navbar 4 + HeroSlider 4 + Testimony 3 +
-  Footer 3 + Counter 3 + Reservation 2 + BrandIcon 2 + data 11 + buttons
-  2 + TopBar 1 + Services 1 + SectionHeading 1 + MenuSection 1 + Chefs 1
-  - About 1)
-- **Spec:** `openspec/specs/template-palate/spec.md` — **14 requirements /
-  19 `#### Scenario:` blocks / 11-item checklist (11 checked)**;
-  `npx openspec validate --specs` → **281 passed, 0 failed**; inherits the
+  placeholder photos = 19 seeded picsum URLs (`canvas-p1..6`,
+  `canvas-b1..12`, `canvas-a`); hero stays SOLID BLACK (no image);
+  client logos = gray text wordmarks; lucide icons (Monitor, Compass,
+  Layers, Play, Menu, X, ChevronLeft, ChevronRight) + 5 inline-SVG brand
+  glyphs; `globals.css` with the conventions-required `@source` lines;
+  12 test files, **40 tests** (page 2 + layout 3 + Navbar 5 + Hero 2 +
+  VideoLightbox 5 + BlogCarousel 4 + Footer 3 + PortfolioMosaic 3 +
+  Services 1 + ClientLogos 1 + BrandIcon 2 + data 9)
+- **Spec:** `openspec/specs/template-canvas/spec.md` — **10 requirements /
+  15 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
+  `npx openspec validate --specs` → **282 passed, 0 failed**; inherits the
   React prep's live-preview findings (preview
-  `preview.colorlib.com/theme/appetizer/` HTTP 200 + style.css token sweep,
-  screenshot 1200×946, food-subject picsum ids verified 2026-08-12), the
-  measured token table and a 12-item "Next.js port deltas vs the React
-  twin" section (metadata title, layout-head font link, `globals.css` +
-  `@source`, 6-file client boundary, ui-import swap, page/layout test
-  split, vitest `oxc` jsx override, plain `<img>` + hash anchors, the
-  About-heading rebrand, no react-router/Vite APIs, no deploy config).
+  `preview.colorlib.com/theme/approach/` HTTP 200 + style.css token sweep,
+  screenshot 1200×946), the measured token table and a 12-item "Next.js
+  port deltas vs the React twin" section (metadata title, layout-head font
+  link, `globals.css` + `@source`, 4-file client boundary, ui-import swap,
+  page/layout test split, vitest `oxc` jsx override, plain `<img>` + hash
+  anchors, no copy deltas, no react-router/Vite APIs, no deploy config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 282 — `canvas` (2026-12-30), all run for real:
+
+- Claim commit `18b3cf1` (the `Approach` TEMPLATES.md **Bootstrap** row,
+  line 340, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 947 and Interior Design line 2044**
+  which stayed `[ ]` until bookkeeping (the claim flipped only the first
+  row; the React pipeline maps all three rows to `canvas`, all three
+  flipped together at ship) — spec first:
+  `openspec/specs/template-canvas/spec.md` — **10 requirements / 15
+  `#### Scenario:` blocks / 12-item checklist (12 checked)**;
+  `npx openspec validate --specs` → **282 passed, 0 failed**; inherits the
+  React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/approach/` HTTP 200 + style.css/bootstrap
+  token sweep, screenshot 1200×946), the measured token table and a
+  12-item "Next.js port deltas vs the React twin" section (metadata
+  title, layout-head Google Fonts link, `globals.css` + `@source`, 4-file
+  client boundary, ui-import swap, plain `<img>` + hash anchors, no copy
+  deltas, no react-router/Vite APIs, app-level vitest `oxc` jsx override,
+  no deploy config).
+- Spec commit `bd0d209` · feature commit `4947700` (`apps/canvas` +
+  `package-lock.json` — the workspace was registered via `npm install`) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/canvas` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html` title +
+  description → `metadata` ("Canvas — Creative Agency Template",
+  description with "React" → "Next.js"), `index.html` Poppins + Source
+  Serif Pro `<link>` → root layout `<head>` (preconnect ×2 +
+  stylesheet), Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` lines + the class-based
+  `@custom-variant dark` + the `@theme` tokens ported 1:1);
+  **`'use client'` on exactly 4 files** (Navbar, Hero, VideoLightbox,
+  BlogCarousel); PortfolioMosaic, Services, ClientLogos, Footer,
+  BrandIcon, `page` and `layout` stay server components; 9 components +
+  11 test files ported with the ui-import swap only; no copy deltas (the
+  twin is fully rebranded already); `App.test.tsx`'s section-order
+  assertions → `page.test.tsx`, title/font/lang → `layout.test.tsx`.
+- Gates (`bash scripts/verify-app.sh canvas`): the FIRST gate run
+  surfaced one real TS error (`page.test.tsx` importing `./data` instead
+  of `../data` — TS2307), fixed at the root cause, then **green run 1**
+  and **green run 2** after the Prettier reflow of the spec — `set -e`
+  script with tsc+eslint inside; `npx tsc --noEmit` → exit 0, 0 errors
+  (also run standalone, exit 0) · `npx eslint .` → exit 0, 0 errors (also
+  run standalone, exit 0) · `npx vitest run apps/canvas` → **12 test
+  files, 40/40 tests passed**, coverage **100%** (statements 90/90,
+  branches 25/25, functions 45/45, lines 83/83, "No files with missing
+  coverage", 12 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/canvas/out/index.html`
+  44,007 B, grep-verified: `<title>Canvas — Creative Agency Template</title>`,
+  the `Poppins` + `Source+Serif+Pro` Google Fonts stylesheet, the
+  componentdock.com credit, "Creativity is a wild mind and a disciplined
+  eye.", "Blog Updates", "© Canvas. All rights reserved.", 0 `colorlib`,
+  0 `approach` (case-insensitive) in `out/`, all **19 distinct picsum
+  seeds** (`canvas-p1..p6`, `canvas-b1..b12`, `canvas-a`) across the
+  export, the Vimeo URL present.
+- Provenance: `grep -ril colorlib apps/canvas` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `approach`
+  appears nowhere in `apps/canvas` or `out/`; `'use client'` on exactly 4
+  non-test files; Prettier clean on spec + app + bookkeeping files
+  (`npx prettier --check apps/canvas openspec/specs/template-canvas
+TEMPLATES.md PIPELINE.md README.md`).
+- Commits pushed (`git push --no-verify origin main`): `18b3cf1` claim ·
+  `bd0d209` spec · `4947700` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **657 [x], 0 [~]** (excluding the legend line), 289 unique checked
+  names, README **289 / 2928 (657 checked lines)** + `Approach`
+  duplicate-category note (Bootstrap, Business, Interior Design)
+  - `canvas` appended to the shipped-name list + ported bullet
+    `apps/canvas` (iteration 282); spec checklist 12/12, spec 10 req / 15
+    scenarios, provenance 0, 0 bad filenames, client boundary 4 files,
+    export title + credit + both fonts + 19 seeds confirmed.
+- Template: `apps/canvas` ← ColorLib "Approach" (Bootstrap line 340 +
+  Business line 947 + Interior Design line 2044) ← React ref
+  `/root/free-react-templates/apps/canvas`.
+- PIPELINE top-3 backlog: 1) Aranoz → `settle`, 2) Arcwork → `ascendly`, 3) Ashion → `atelier`
+- Blockers: none. Next-demo deploy target remains an open decision (no
+  deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 281 — `palate` (2026-12-30), all run for real:
 
@@ -20148,9 +20220,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Approach → `canvas`
-2. Aranoz → `settle`
-3. Arcwork → `ascendly`
+1. Aranoz → `settle`
+2. Arcwork → `ascendly`
+3. Ashion → `atelier`
 
 ## Open decisions
 

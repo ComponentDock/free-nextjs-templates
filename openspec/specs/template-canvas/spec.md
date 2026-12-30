@@ -31,7 +31,7 @@ content types (no ColorLib assets copied).
 
 - **Original:** ColorLib "Approach" — creative agency / studio website
   template. Category in TEMPLATES.md: **Bootstrap (216)**. THREE checklist
-  rows are `- [ ] **Approach**` duplicates — lines **340** (Bootstrap),
+  rows are `- [x] **Approach**` duplicates — lines **340** (Bootstrap),
   **947** (Business) and **2044** (Interior Design) — all point to
   https://colorlib.com/wp/template/approach/. The recreation brands itself
   **Canvas** but keeps the same section structure and copy kinds.
@@ -373,10 +373,10 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for `template-canvas`
-- [ ] `bash scripts/verify-app.sh canvas` passes (typecheck + lint + vitest
+- [x] `npx openspec validate --specs` passes for `template-canvas`
+- [x] `bash scripts/verify-app.sh canvas` passes (typecheck + lint + vitest
       100% coverage + static-export build)
-- [ ] Sections in order (1:1 with the reference): transparent navbar
+- [x] Sections in order (1:1 with the reference): transparent navbar
       (uppercase white brand, white links, active white; sticky = white bar,
       indigo brand/active) → solid-black hero (Poppins 900 4rem headline +
       lead + 50px white play circle) → portfolio mosaic (margin-top -5rem
@@ -385,27 +385,27 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
       carousel, dots) → client logos (`#f8f9fa`, 4 wordmarks) → white
       footer (indigo brand + 3 link columns) → social band (5 centered
       glyphs) + copyright
-- [ ] Brand colors in `@theme`, used via Tailwind classes: `#3b4eda` (brand
+- [x] Brand colors in `@theme`, used via Tailwind classes: `#3b4eda` (brand
       indigo: active nav, sticky logo, service icons, blog band, footer
       logo), `#000000` (hero, headings), `#6c7b95` body, `#f8f9fa`
       bg-light, `#ffffff`
-- [ ] Fonts via Google Fonts `<link>` in the root layout: Poppins
+- [x] Fonts via Google Fonts `<link>` in the root layout: Poppins
       400/700/900 (headings, logo, vcard) + Source Serif Pro 300/400
       (body); title "Canvas — Creative Agency Template" via `metadata`
-- [ ] Sticky navbar on scroll (white + shadow, indigo brand); blog carousel
+- [x] Sticky navbar on scroll (white + shadow, indigo brand); blog carousel
       auto-advances with dots + arrows; mobile off-canvas menu; video
       lightbox on play click
-- [ ] Placeholder images = seeded picsum (`canvas-p1..6`, `canvas-b1..12`,
+- [x] Placeholder images = seeded picsum (`canvas-p1..6`, `canvas-b1..12`,
       `canvas-a`); hero stays SOLID BLACK (no image); client logos = gray
       text wordmarks; icons from lucide-react (`Monitor`, `Compass`,
       `Layers`, `Play`, `Menu`, `X`, `ChevronLeft`, `ChevronRight`) +
       inline-SVG brand glyphs for Facebook/Twitter/LinkedIn/Instagram/Skype
       — no copied assets
-- [ ] Source quirks kept: the blog band's 12 posts are distinct titles
+- [x] Source quirks kept: the blog band's 12 posts are distinct titles
       (reference repeats one card 12×); footer columns 2 and 3 duplicate the
       same links; the typed.js `.typed-words` effect is inert — skipped
-- [ ] Apps MUST import `cn` from `packages/ui` (Navbar, BlogCarousel)
-- [ ] TEMPLATES.md ALL THREE "Approach" rows `[~]`/`[ ]` → `[x]` at
+- [x] Apps MUST import `cn` from `packages/ui` (Navbar, BlogCarousel)
+- [x] TEMPLATES.md ALL THREE "Approach" rows `[~]`/`[ ]` → `[x]` at
       bookkeeping (claim row line 340 Bootstrap early; rows 947 Business and
       2044 Interior Design flip at ship); README status counts regenerated
 - [x] Footer credits Component Dock with a link to https://www.componentdock.com/
