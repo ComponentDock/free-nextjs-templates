@@ -331,7 +331,7 @@
 
 - [x] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
 - [x] **Aid** — [colorlib](https://colorlib.com/wp/template/aid/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aid-free-template.jpg) · [react demo](https://componentdock-demo-succor.surge.sh)
-- [ ] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
+- [~] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
 - [ ] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
 - [x] **Andrea** — [colorlib](https://colorlib.com/wp/template/andrea/) · [react demo](https://componentdock-demo-memoir.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/andrea-free-template.jpg)
 - [ ] **Apart** — [colorlib](https://colorlib.com/wp/template/apart/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/apart-free-template.jpg) · [react demo](https://componentdock-demo-dwell.surge.sh)
@@ -2748,7 +2748,7 @@
 
 ## Restaurant (41)
 
-- [ ] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
+- [~] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
 - [ ] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
 - [ ] **Bakery2** — [colorlib](https://colorlib.com/wp/template/bakery2/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/bakery2-free-template.jpg) · [react demo](https://componentdock-demo-crustly.surge.sh)
 - [ ] **Burger** — [colorlib](https://colorlib.com/wp/template/burger/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/burger-free-template.jpg) · [react demo](https://componentdock-demo-griddle.surge.sh)
