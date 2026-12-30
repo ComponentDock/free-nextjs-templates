@@ -408,13 +408,13 @@ colors and tests. The Next.js deltas are:
 
 ## Verification checklist
 
-- [ ] Spec validation passes (`npx openspec validate --specs`)
-- [ ] Per-app checks pass (`scripts/verify-app.sh bistro`)
-- [ ] 100% test coverage maintained (lines / functions / branches /
+- [x] Spec validation passes (`npx openspec validate --specs`)
+- [x] Per-app checks pass (`scripts/verify-app.sh bistro`)
+- [x] 100% test coverage maintained (lines / functions / branches /
       statements)
-- [ ] Section order matches the inventory above, header → hero → about →
+- [x] Section order matches the inventory above, header → hero → about →
       menu → about 2 → booking → services → subscribe → blog → footer
-- [ ] Palette and typefaces read back as `#ff5600` / `#e74d00` / `#212025` /
+- [x] Palette and typefaces read back as `#ff5600` / `#e74d00` / `#212025` /
       `#10285d` and `Josefin Sans` / `Poppins`
-- [ ] Footer links `https://www.componentdock.com/`
-- [ ] No source-site provenance inside `apps/bistro/`
+- [x] Footer links `https://www.componentdock.com/`
+- [x] No source-site provenance inside `apps/bistro/`
