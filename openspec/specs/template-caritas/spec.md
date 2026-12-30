@@ -61,9 +61,9 @@ copied), ported section-for-section from the finished React twin
      below, a video thumbnail with a centered play button that hangs 245px
      under the hero's bottom edge on desktop.
   3. **Services** — left H2 "We are CharityPress Funding Network Worldwide."
-     + caption; right 2×2 grid of 4 icon boxes (Donation / Adopt A Child /
-     Become A Volunteer / Donation), each lucide icon + H3 + blurb + colored
-     text link; top padding 268px clears the hanging video block.
+     - caption; right 2×2 grid of 4 icon boxes (Donation / Adopt A Child /
+       Become A Volunteer / Donation), each lucide icon + H3 + blurb + colored
+       text link; top padding 268px clears the hanging video block.
   4. **About** — split: left photo block with a gradient "2000 Since" badge;
      right H2 "About Our Mission" + paragraph + 3 counters rendered at final
      values (**50k** Total Volunteer / **25k** Successful Mission / **100k**
@@ -411,8 +411,7 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
       100% coverage + static-export build)
 - [ ] Sections in order (1:1 with the twin): header (logo + nav + Learn
       More) → hero (photo + purple overlay, H1 + Start Donation + video play
-      block) → services (H2 + 4 icon boxes) → about (since badge + counters
-      + Learn More) → causes (3 progress-bar cards) → CTA band (photo +
+      block) → services (H2 + 4 icon boxes) → about (since badge + counters + Learn More) → causes (3 progress-bar cards) → CTA band (photo +
       overlay + Become a Volunteer) → events (4 rows) → blog (3 cards) →
       clients (logo strip) → footer (4 cols + copyright + Component Dock)
 - [ ] Brand tokens in `@theme`, used via Tailwind classes: `#8d00ff` solid
@@ -430,8 +429,7 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
       render final values; progress bars carry `role="progressbar"`
 - [ ] `'use client'` on exactly 2 non-test files (`Header.tsx`,
       `Footer.tsx`); everything else renders server-side
-- [ ] TEMPLATES.md BOTH `Amor` rows (Bootstrap line 335 + Charity line
-      1330) `[~]` → `[x]` at bookkeeping (no demo URL added — deploy target
+- [ ] TEMPLATES.md BOTH `Amor` rows (Bootstrap line 335 + Charity line 1330) `[~]` → `[x]` at bookkeeping (no demo URL added — deploy target
       undecided); README status counts regenerated
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
