@@ -5,53 +5,136 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 274
-- **Current template:** `voyagely` — DONE (source ColorLib "Colorlib Reg
-  Form V11" / "Colorlib Regform 11", ONE TEMPLATES.md row — Booking Forms
-  line 327 — flipped `[~]` early (`9a1a836`), `[x]` at bookkeeping — the
-  React pipeline maps the row to `voyagely`); ported section-for-section
-  from the React twin `/root/free-react-templates/apps/voyagely`:
+- **Iteration:** 275
+- **Current template:** `innkeep` — DONE (source ColorLib "Colorlib Regform
+  25", ONE TEMPLATES.md row — Booking Forms line 328 — flipped `[~]` early
+  (`bf1d2c6`), `[x]` at bookkeeping — the React pipeline maps the row to
+  `innkeep`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/innkeep`:
   `src/app/page.tsx` **server component** (twin's `App.tsx` minus the title
   effect) → `<>` > `main` > `section#hero` (full-viewport
-  `bg-cover bg-center bg-no-repeat` inline-style photo
-  `picsum.photos/seed/voyagely-hero/1461/973`) > `header` (space-between,
-  `px-[57px] py-[50px]`: white 28px bold uppercase "VOYAGELY" wordmark +
-  lucide `LayoutGrid` "Menu" icon — the source's image wordmark/dots
-  recreated as text + icon, no copied assets) > `VoyageForm` > Component
-  Dock credit `footer` (`bg-ink py-6 … text-white/70`, `text-brand` link);
-  `VoyageForm.tsx` byte-identical to the twin except the ui import swap +
-  `'use client'` — the dark translucent container (`mx-auto mt-[265px]
-w-[calc(100%-30px)] md:w-[960px] rounded-[10px] bg-panel px-[70px]
-pb-[51px] pt-[35px]`, `max-[480px]:px-[30px]`) with the flex
-  Destination 230px · From 155px · To 155px · Quantity 80px · "Book now"
-  140px row (stacks column ≤768px): white `rounded-[5px]` 16px weight-600
-  `#222` inputs with `#999` placeholders + brand focus ring, 12px
-  weight-500 white `<label>`s, native required `type="date"` From/To with
-  lucide `Calendar` at `right-4 top-10`, readOnly quantity stepper (0, min
-  0, `ChevronUp`/`ChevronDown` `aria-label` buttons, spin buttons stripped)
-  and the gold `bg-brand` `#f8ba0f` rectangular "Book now"
-  (`hover:bg-brand-hover` `#ce9906`); Poppins `wght@300;400;500;600;700;800;900`
-  `<link>` in root layout; `src/lib/booking.ts` byte-identical
+  `bg-cover bg-right bg-no-repeat max-[1199px]:bg-center max-[767px]:bg-none`
+  inline-style photo `picsum.photos/seed/innkeep-badlands/1920/1288`) >
+  the 511px card frame div (`absolute top-1/2 left-[11.07%] -translate-y-1/2
+bg-neutral-100 p-[7px] shadow-[0_0_10px_0_rgba(0,0,0,0.2)]
+max-[991px]:w-[60%]`, static full-width ≤767px) > `BookingForm` >
+  Component Dock credit `footer` (`border-t border-neutral-200 bg-white py-6
+…`, `text-brand` link); `BookingForm.tsx` byte-identical to the twin
+  except the ui-import swap + `'use client'` (1 file) — "FIND A ROOM" 35px
+  `#3e91f7` heading, Name/Phone row, native `type="date"` Check-in/Check-out
+  with lucide `Calendar` at `left-4 top-[43px]`, Adults/Children 1–6 selects
+  with lucide `ChevronDown` at `right-4 top-[42px]` ("Chidren" typo fixed),
+  custom consent checkbox (12×13px `#ebebeb`/`#ccc`, `Check` glyph `#333`),
+  173×42px `bg-brand` `#3e91f7` "BOOK ROOM" button (`hover:bg-brand-hover`
+  `#0072fd`, CSS slide-swap via two stacked labels); Poppins 400;500 +
+  Muli 400;600 `<link>` in root layout; `src/lib/booking.ts` byte-identical
   (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata` title
-  "Voyagely — Travel Booking Template"; globals.css tokens 1:1 (brand
-  `#f8ba0f`, brand-hover `#ce9906`, panel `rgba(11,13,24,0.6)`, ink `#222`,
-  muted `#999`, Poppins `--font-sans`); 4 test files, **25 tests**
-  (VoyageForm 9 + booking 9 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-voyagely/spec.md` — **10 requirements
-  / 12 `#### Scenario:` blocks / 18-item checklist (17 checked, TDD box
-  open)**; NOTE: the spec commit subject (`57bfab5`) says "11 requirements"
-  — the shipped spec has **10 requirements** (miscount in the subject; the
-  shipped file is authoritative; pushed history is never rewritten, so the
-  correction lives here); inherited live-demo note (slug-only preview 404s;
-  `colorlib.com/etc/regform/colorlib-regform-11/` authoritative, verified by
-  the React prep), the measured token table (`#f8ba0f` brand / `#ce9906`
-  hover / `rgba(11,13,24,0.6)` panel / `#222` ink / `#999` muted / Poppins
-  300–900) + 10-item port-deltas; `npx openspec validate --specs` → **274
-  passed, 0 failed**.
+  "Innkeep — Room Booking Template"; globals.css tokens 1:1 (brand
+  `#3e91f7`, brand-hover `#0072fd`, label `#4c4c4c`, ink `#666`, border
+  `#e6e6e6`, check `#ebebeb`/`#ccc`/`#333`, Poppins `--font-sans`, Muli
+  `--font-muli`); 4 test files, **26 tests** (BookingForm 11 + booking 9 +
+  layout 3 + page 4)
+- **Spec:** `openspec/specs/template-innkeep/spec.md` — **11 requirements
+  / 13 `#### Scenario:` blocks / 16-item checklist (15 checked, TDD box
+  open)**; `npx openspec validate --specs` → **275 passed, 0 failed**;
+  inherited live-demo note (slug-only preview 404s;
+  `colorlib.com/etc/regform/colorlib-regform-25/` authoritative, verified by
+  the React prep), the measured token table (`#3e91f7` brand / `#0072fd`
+  hover / `#4c4c4c` label / `#666` ink / `#e6e6e6` border / Poppins 400-500
+  - Muli 400-600) + 10-item port-deltas section.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 275 — `innkeep` (2026-12-30), all run for real:
+
+- Claim commit `bf1d2c6` (the single `Colorlib Regform 25` TEMPLATES.md row
+  — Booking Forms line 328 — flipped `[~]` early, `[x]` at bookkeeping —
+  the React pipeline maps the row to `innkeep`) — spec first:
+  `openspec/specs/template-innkeep/spec.md` — **11 requirements / 13
+  `#### Scenario:` blocks / 16-item checklist, 15 checked** (full-viewport
+  `section#hero` with the cover/right-center seeded
+  `innkeep-badlands/1920/1288` photo (hidden ≤767px) → white 511px card
+  frame at left 11.07% vertically centered (7px `bg-neutral-100` frame,
+  `0 0 10px rgba(0,0,0,0.2)` shadow, 60% ≤991px, static full-width ≤767px)
+  → form (padding 57px 46px 55px) with "FIND A ROOM" (35px weight-500
+  `#3e91f7` tracking-3px) → Name ("Your Name") + Phone row → native
+  Check-in/Check-out dates with lucide `Calendar` left icons (padding-left
+  39px, Check-out ≥ Check-in validation) → Adults/Children 1–6 selects with
+  lucide `ChevronDown` right icons (source "Chidren" typo fixed) → custom
+  consent checkbox → 173×42px `#3e91f7` "BOOK ROOM" (hover `#0072fd`,
+  CSS label slide-swap) revealing validation messages or the "Room booked
+  for …" summary; responsive ≤991px/≤767px; Component Dock last-band
+  attribution; clean provenance) plus the inherited live-demo reference note
+  (slug-only preview 404s; `colorlib.com/etc/regform/colorlib-regform-25/`
+  authoritative, verified by the React prep), the measured design-token
+  table (`#3e91f7` / `#0072fd` / `#4c4c4c` / `#666` / `#e6e6e6` /
+  `#ebebeb`+`#ccc`+`#333` / Poppins + Muli) and a 10-item "Next.js port
+  deltas" section; `npx openspec validate --specs` → **275 passed, 0
+  failed**. The TDD checklist box stays open (tests were ported alongside
+  the implementation, not red-first).
+- Spec commit `8e505d9` · feature commit `1b55b23` (`apps/innkeep` +
+  `package-lock.json` + the spec's Prettier reflow — the workspace was
+  registered via `npm install`, adding the `lucide-react` app dependency;
+  the lock diff adds only the workspace + dep entries, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/innkeep` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Innkeep — Room Booking Template", description
+  from the twin's `index.html` with "React" → "Next.js"), `index.html`
+  Poppins 400;500 + Muli 400;600 `<link>` → root layout `<head>` (no
+  display font), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the class-based `@custom-variant dark` + the `@theme`
+  tokens ported 1:1: brand `#3e91f7`, brand-hover `#0072fd`, label
+  `#4c4c4c`, ink `#666`, border `#e6e6e6`, check `#ebebeb`, check-edge
+  `#ccc`, check-glyph `#333`, Poppins `--font-sans`, Muli `--font-muli`);
+  `BookingForm.tsx` byte-identical to the twin except
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` (`Button`, `cn`)
+  with the `'use client'` directive prepended to exactly **1 file**
+  (verified by `diff` after swapping the import path back and stripping the
+  directive); `page` and `layout` stay server components;
+  `src/lib/booking.ts` byte-identical (`diff`-verified); `src/test/setup.ts`
+  is the jest-dom vitest import; the 11 `BookingForm` + 9 `booking` test
+  cases port 1:1 (both test files `diff`-verified byte-identical) +
+  `layout.test.tsx` (metadata — Poppins + Muli stylesheets + `lang`)
+  replacing `App.test.tsx`'s `document.title` assertion, and
+  `page.test.tsx` carrying `App.test.tsx`'s photo, card-frame, in-card
+  form, no-navbar/single-section and footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh innkeep`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the committed tree):
+  `npx tsc --noEmit` exit 0/0 errors · `npx eslint .` exit 0/0 errors ·
+  `npx vitest run apps/innkeep` → **4 test files, 26/26 tests passed**,
+  coverage **100%** (statements 51/51, branches 32/32, functions 19/19,
+  lines 48/48, "No files with missing coverage", 4 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/innkeep/out/index.html` (14,986 B) grep-verified: title `Innkeep —
+Room Booking Template`, the `Poppins:wght@400;500` +
+  `Muli:wght@400;600` Google Fonts stylesheets, the componentdock.com
+  credit, the `innkeep-badlands` seed, `FIND A ROOM` rendered server-side,
+  0 `colorlib` matches (the validation message rides the JS chunk — it
+  only renders after a submit, as in the twin).
+- Provenance: `grep -ril -e colorlib -e sogo apps/innkeep` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly 1 file (`components/BookingForm.tsx`); Prettier clean on spec
+  - app + README + TEMPLATES + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `bf1d2c6` claim ·
+  `8e505d9` spec · `1b55b23` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **640 [x], 0 [~]** (excluding the legend line), 282 unique checked names,
+  README **282 / 2928 (640 checked lines)** + `innkeep` appended to the
+  name parenthetical + ported bullet `apps/innkeep` (iteration 275); spec
+  checklist 15/16 (TDD box open), spec 11 req / 13 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit + Poppins
+  - Muli + `innkeep-badlands` seed confirmed.
+- Template: `apps/innkeep` ← ColorLib "Colorlib Regform 25" (Booking Forms
+  line 328) ← React ref `/root/free-react-templates/apps/innkeep`.
+  Out-of-scope note carried in the commit text: the slug-only preview URL
+  404s, so the live demo `colorlib.com/etc/regform/colorlib-regform-25/` +
+  the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Academy → `campus`, 2) Aid → `succor`, 3)
+  Allfood → `bistro`
 
 Iteration 274 — `voyagely` (2026-12-30), all run for real:
 

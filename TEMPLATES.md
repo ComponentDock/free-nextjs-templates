@@ -325,7 +325,7 @@
 - [x] **Colorlib Booking 8** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-8/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-8.jpg) · [react demo](https://componentdock-demo-dozely.surge.sh)
 - [x] **Colorlib Booking 9** — [colorlib](https://colorlib.com/wp/template/colorlib-booking-9/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-booking-9.jpg) · [react demo](https://componentdock-demo-soarly.surge.sh)
 - [x] **Colorlib Regform 11** — [colorlib](https://colorlib.com/wp/template/colorlib-regform-11/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-reg-form-11.jpg) · [react demo](https://componentdock-demo-voyagely.surge.sh)
-- [~] **Colorlib Regform 25** — [colorlib](https://colorlib.com/wp/template/colorlib-regform-25/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-reg-form-25.jpg) · [react demo](https://componentdock-demo-innkeep.surge.sh)
+- [x] **Colorlib Regform 25** — [colorlib](https://colorlib.com/wp/template/colorlib-regform-25/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/colorlib-reg-form-25.jpg) · [react demo](https://componentdock-demo-innkeep.surge.sh)
 
 ## Bootstrap (216)
 

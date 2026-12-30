@@ -409,7 +409,7 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh innkeep` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh innkeep` passes (typecheck + lint + 100%
       coverage tests + static-export build)
 - [x] Fidelity (1:1 with source): full-viewport `section#hero` with the
       cover/no-repeat right-center seeded photo (`innkeep-badlands/1920/1288`,
@@ -436,7 +436,7 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [x] Mobile (≤767px): card full-width static, photo hidden, fields stack
       1-col, form padding 30px 20px
 - [x] App imports Button/cn from `packages/ui` (knip gate)
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time (the "Colorlib Regform 25" row, Booking Forms line 328)
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
