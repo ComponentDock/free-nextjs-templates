@@ -350,9 +350,9 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh voyagely` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh voyagely` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity (1:1 with source): full-viewport `section#hero` with the
+- [x] Fidelity (1:1 with source): full-viewport `section#hero` with the
       cover/center/no-repeat seeded photo (`voyagely-hero/1461/973`) →
       header (wordmark "VOYAGELY" bold white uppercase + lucide
       `LayoutGrid` menu icon, space-between, padding 50px 57px) → centered
@@ -360,35 +360,35 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
       `mt-[265px]`, form padding 35px 70px 51px 70px) with Destination
       (230px) · From (155px) · To (155px) · Quantity (80px) · "Book now"
       (140px) row; NO navbar, NO extra sections; Component Dock credit band
-- [ ] Brand colors in `@theme`, used via Tailwind classes: `#f8ba0f`
+- [x] Brand colors in `@theme`, used via Tailwind classes: `#f8ba0f`
       (submit bg, hover `#ce9906`), `rgba(11,13,24,0.6)` (container),
       `#222` (input text), `#999` (placeholder/quantity/icons)
-- [ ] Poppins (300–900) via Google Fonts `<link>` in the root layout
+- [x] Poppins (300–900) via Google Fonts `<link>` in the root layout
       (`family=Poppins:wght@300;400;500;600;700;800;900`), title "Voyagely
       — Travel Booking Template"
-- [ ] Hero photo = seeded picsum (`voyagely-hero`); wordmark = styled text;
+- [x] Hero photo = seeded picsum (`voyagely-hero`); wordmark = styled text;
       icons from lucide-react (`LayoutGrid`, `Calendar`, `ChevronUp`,
       `ChevronDown`) — no copied assets
-- [ ] Inputs: white, radius 5px, padding 13px 20px, 16px weight-600 `#222`
+- [x] Inputs: white, radius 5px, padding 13px 20px, 16px weight-600 `#222`
       text, `#999` placeholder, brand focus ring (documented accessibility
       addition — the source has no focus rule)
-- [ ] Labels: real `<label htmlFor>` above each control, 12px weight 500,
+- [x] Labels: real `<label htmlFor>` above each control, 12px weight 500,
       white, 2px bottom margin
-- [ ] Date inputs are native `<input type="date">`; To ≥ From validation;
+- [x] Date inputs are native `<input type="date">`; To ≥ From validation;
       calendar icons absolute right 16px top 40px `#999`
-- [ ] Stepper: readOnly number input at 0 (muted, spin buttons stripped),
+- [x] Stepper: readOnly number input at 0 (muted, spin buttons stripped),
       chevron-up top / chevron-down bottom (`aria-label`s), min 0 clamp;
       submit shows the summary line / validation messages
-- [ ] Source copy kept verbatim: "Destination", "From", "To", "Quantity",
+- [x] Source copy kept verbatim: "Destination", "From", "To", "Quantity",
       "Pick a date", "EG. HAWAII", "Book now"
-- [ ] Mobile (≤768px): container `calc(100% - 30px)`, fields stack 1-col
+- [x] Mobile (≤768px): container `calc(100% - 30px)`, fields stack 1-col
       full width with 20px gaps; ≤480px form padding 30px sides
-- [ ] Grid rhythm: field widths 230 / 155 / 155 / 80 / 140px; container
+- [x] Grid rhythm: field widths 230 / 155 / 155 / 80 / 140px; container
       margin 265px auto; radii 10px container / 5px inputs / 0 submit
-- [ ] App imports Button/cn from `packages/ui` (knip gate)
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] App imports Button/cn from `packages/ui` (knip gate)
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time (the "Colorlib Regform 11" row, Booking Forms line 327)
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR
