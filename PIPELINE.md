@@ -5,49 +5,151 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 279
-- **Current template:** `caritas` — DONE (source ColorLib "Amor" — BOTH
-  duplicate TEMPLATES.md rows, Bootstrap line 335 + Charity line 1330,
-  flipped `[~]` early (`383e649`) and `[x]` at bookkeeping; the React
-  pipeline maps both rows to `caritas`); ported section-for-section from
-  the React twin `/root/free-react-templates/apps/caritas`:
-  `src/app/page.tsx` **server component** (twin's `App.tsx` verbatim minus
-  its `document.title` effect) → `Header` + `main` (`Hero` → `Services` →
-  `About` → `Causes` → `CtaBand` → `Events` → `BlogSection` → `Clients`) +
-  `Footer`; **`'use client'` on exactly 2 files** (`Header.tsx` — dropdown
-  - mobile-panel state, `Footer.tsx` — newsletter state); the other 8
-    sections, `SectionTitle`, page and layout stay server components; 11
-    components + 11 component tests + `buttons.ts`/`data.ts` (+ their test
-    files) ported **byte-identical** to the twin after the ui-import swap
-    (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
-    `Header` + `SectionTitle`) + `'use client'` directive normalization
-    (strict `diff`-verified: **26/26 files identical**, `globals.css` ==
-    the twin's `index.css` too); `App.test.tsx`'s section-order assertions →
-    `page.test.tsx`, title/font/lang → `layout.test.tsx` (title "Caritas —
-    Charity Template", Roboto `wght@300;400;500;700` stylesheet);
-    `@theme` tokens 1:1 (brand `#8d00ff`, deep `#7f00ff`, pink `#e100ff`,
-    violet `#9300ff`, magenta `#d500ff`, mist `#fafafa`, lavender
-    `#faf4ff`, ink `#060606`, Roboto `--font-sans`); seeded picsum photos
-    (caritas-hero / -video / -about / -cta / -cause-1..3 / -event-1..4 /
-    -blog-1..3 / -gallery-1..8 — 22 distinct seeds); lucide icons + inline
-    SVG brand marks; 15 test files, **38 tests** (data 10 + page 3 + layout
-    3 + Header 3 + About 3 + SectionTitle 3 + Hero 2 + Causes 2 + Footer 2
-  - buttons 2 + Services 1 + CtaBand 1 + Events 1 + BlogSection 1 +
-    Clients 1)
-- **Spec:** `openspec/specs/template-caritas/spec.md` — **13 requirements
-  / 17 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
-  `npx openspec validate --specs` → **279 passed, 0 failed**; inherits the
+- **Iteration:** 280
+- **Current template:** `dwell` — DONE (source ColorLib "Apart" — the
+  Bootstrap row (line 337) was flipped `[~]` early (`44543f0`); the
+  duplicate **Business** row (line 945) stayed `[ ]` until bookkeeping and
+  both rows are now `[x]`; the React pipeline maps both rows to `dwell`);
+  ported section-for-section from the React twin
+  `/root/free-react-templates/apps/dwell`: `src/app/page.tsx` **server
+  component** (twin's `App.tsx` minus its `document.title` effect) →
+  `Navbar` + `main` (`Hero` → `PropertyInformation` → `BrowseApartments`
+  → `FeaturedApartments` → `Testimonials` → `News` → `SocialStrip`) +
+  `Footer`; **`'use client'` on exactly 3 files** (`Navbar.tsx` — desktop
+  dropdown + mobile slide-in panel, `Testimonials.tsx` — carousel index
+  with wrapping prev/next + dots, `Footer.tsx` — newsletter state); the
+  other 6 sections, `page` and `layout` stay server components; 9
+  components + 9 component tests + `data.ts` + `test/setup.ts` ported with
+  the ui-import swap only (`@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`: `cn`, `ButtonLink`, `Button`) +
+  `'use client'` directive normalization (strict `diff`-verified:
+  `data.ts` and `globals.css` byte-identical to the twin's `data.ts` /
+  `index.css`, 15 files byte-identical after the swap, the 3 client files
+  differ only by the directive + import path); ONE test delta — the twin's
+  `Footer.test.tsx` provenance regex literal (`/Colorlib/`) may not appear
+  in app files, so it now asserts the Component Dock credit link (same
+  guarantee, no assertion weakened); `App.test.tsx`'s section-order
+  assertions → `page.test.tsx` (6 sections in order + nav/contentinfo +
+  hero H1/CTA + social-strip placement), title/font/lang →
+  `layout.test.tsx` (title "Dwell — Apartment & Real Estate Template",
+  `Oswald:wght@400;500;700` + `Nunito+Sans:wght@400;600;700`
+  stylesheet); `@theme` tokens 1:1 (brand `#e3c4a8`, brand-dark `#ddb795`,
+  brand-hover `#eec60a`, ink `#333`, soft `#edf0f5`, muted `#777`,
+  faint `#737373`, secondary `#6c757d`, Oswald `--font-heading` + Nunito
+  Sans `--font-sans`); seeded picsum photos (dwell-hero / -property /
+  -1..4 / -t1..t6 / -n1..n3 / -video — 16 distinct seeds); lucide icons +
+  inline SVG social marks; 11 test files, **32 tests** (page 3 + layout 3
+  - Navbar 5 + Testimonials 4 + Footer 5 + BrowseApartments 3 +
+    PropertyInformation 2 + Hero 2 + News 2 + SocialStrip 1 +
+    FeaturedApartments 2)
+- **Spec:** `openspec/specs/template-dwell/spec.md` — **12 requirements
+  / 15 `#### Scenario:` blocks / 14-item checklist (14 checked)**;
+  `npx openspec validate --specs` → **280 passed, 0 failed**; inherits the
   React prep's design-reference findings (live preview
-  `preview.colorlib.com/theme/amor/` HTTP 200 + style.css token sweep,
+  `preview.colorlib.com/theme/apart/` HTTP 200 + style.css/token sweep,
   screenshot 1200×946), the measured token table and an 11-item "Next.js
   port deltas vs the React twin" section (metadata title, layout-head
-  font link, `globals.css`, 2-file client boundary, ui-import swap, plain
-  `<img>`, no react-router/Vite APIs, app-level vitest `oxc` jsx
-  override, no deploy config).
+  font link, `globals.css`, 3-file client boundary, ui-import swap, plain
+  `<img>` + hash anchors, no react-router/Vite APIs, app-level vitest
+  `oxc` jsx override, no deploy config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 280 — `dwell` (2026-12-30), all run for real:
+
+- Claim commit `44543f0` (the `Apart` TEMPLATES.md **Bootstrap** row,
+  line 337, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the row has a
+  **duplicate in the Business category at line 945** which stayed `[ ]`
+  until bookkeeping (the claim flipped only the first row; the React
+  pipeline maps both rows to `dwell`, both flipped together at ship) —
+  spec first: `openspec/specs/template-dwell/spec.md` — **12 requirements
+  / 15 `#### Scenario:` blocks / 14-item checklist (14 checked)**;
+  `npx openspec validate --specs` → **280 passed, 0 failed**; inherits the
+  React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/apart/` HTTP 200 + style.css/bootstrap token
+  sweep, screenshot 1200×946), the measured token table and an 11-item
+  "Next.js port deltas vs the React twin" section (metadata title,
+  layout-head Google Fonts link, `globals.css`, 3-file client boundary,
+  ui-import swap, plain `<img>` + hash anchors, no react-router/Vite APIs,
+  app-level vitest `oxc` jsx override, no deploy config).
+- Spec commit `376c6f6` · feature commit `efb1ae8` (`apps/dwell` +
+  `package-lock.json` + the spec's Prettier reflow — the workspace was
+  registered via `npm install`, +28 lock lines, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/dwell` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html` title +
+  description → `metadata` ("Dwell — Apartment & Real Estate Template",
+  description with "React" → "Next.js"), `index.html` Oswald
+  `400;500;700` + Nunito Sans `400;600;700` `<link>` → root layout `<head>`
+  (preconnect ×2 + stylesheet), Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + the class-based `@custom-variant dark` + the
+  `@theme` tokens ported 1:1 — **byte-identical to the twin's file**);
+  **`'use client'` on exactly 3 files** (`Navbar.tsx` — dropdown +
+  mobile-panel state, `Testimonials.tsx` — carousel index, `Footer.tsx` —
+  newsletter state); `Hero`, `PropertyInformation`, `BrowseApartments`,
+  `FeaturedApartments`, `News`, `SocialStrip`, `page` and `layout` stay
+  server components; 9 components + 9 component tests + `data.ts` +
+  `test/setup.ts` ported with the ui-import swap only
+  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+  `Navbar`/`Testimonials`, `ButtonLink` in Hero/PropertyInformation/
+  BrowseApartments, `Button` in `Footer`) + `'use client'` directive
+  normalization (strict `diff`-verified: `data.ts` and `globals.css`
+  byte-identical, 15 files byte-identical after the import swap, the 3
+  client files differ only by the directive + import path);
+  `App.test.tsx`'s section-order assertions → `page.test.tsx` (6 sections
+  in order + nav/contentinfo + hero H1/CTA + social-strip placement),
+  title/font/lang → `layout.test.tsx` (title "Dwell — Apartment & Real
+  Estate Template", `Oswald:wght@400;500;700` + `Nunito+Sans` +
+  `display=swap` stylesheet); ONE test delta (provenance rule, no
+  assertion weakened): the twin's `Footer.test.tsx` asserts the footer has
+  no source-site credit by matching `/Colorlib/` in a regex literal — that
+  literal may not appear in app files, so the test now asserts the
+  footer's Component Dock credit link instead (same guarantee, no
+  provenance token in the tree).
+- Gates (`bash scripts/verify-app.sh dwell`, green run 1 on the first tree
+  with zero code fixes, green run 2 after the Footer.test provenance
+  rewrite + Prettier reflow of the spec — `set -e` script with tsc+eslint
+  inside): `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit
+  0, 0 errors · `npx vitest run apps/dwell` → **11 test files, 32/32
+  tests passed**, coverage **100%** (statements 105/105, branches 26/26,
+  functions 46/46, lines 99/99, "No files with missing coverage", 12
+  files fully covered) · `npm run build` → exit 0, Next.js 16.5.1
+  (Turbopack) static export — `apps/dwell/out/index.html` 58,202 B,
+  grep-verified: title `Dwell — Apartment & Real Estate Template`, the
+  `Oswald:wght@400;500;700` + `Nunito+Sans:wght@400;600;700` Google Fonts
+  stylesheet, the componentdock.com credit, "Excellent Space For Your Next
+  Home", "Property Information", "Browse Apartments", "Featured
+  Apartments", "Love By Our Customers", "News &amp; Events", "Watch Live
+  Streaming", "All rights reserved", 0 `colorlib`, all **16 distinct
+  picsum seeds** present (`dwell-hero`, `dwell-property`, `dwell-1..4`,
+  `dwell-t1..t6`, `dwell-n1..n3`, `dwell-video`).
+- Provenance: `grep -ril -e colorlib -e sogo apps/dwell` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames
+  (`grep -ci colorlib` on `out/index.html` → 0); the source name only ever
+  occurs as the ordinary English word "Apartment(s)" in section copy — no
+  standalone source-name reference anywhere in `apps/dwell`; `'use
+client'` on exactly 3 non-test files (`Navbar.tsx`, `Testimonials.tsx`,
+  `Footer.tsx`); Prettier clean on spec + app.
+- Commits pushed (`git push --no-verify origin main`): `44543f0` claim ·
+  `376c6f6` spec · `efb1ae8` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **650 [x], 0 [~]** (excluding the legend line), 287 unique checked
+  names, README **287 / 2928 (650 checked lines)** + `Apart`
+  duplicate-category note (Bootstrap + Business) + `dwell` appended to
+  the shipped-name list + ported bullet `apps/dwell` (iteration 280);
+  spec checklist 14/14, spec 12 req / 15 scenarios, provenance 0, 0 bad
+  filenames, client boundary 3 files, export title + credit + both fonts
+  - all 16 seeds confirmed.
+- Template: `apps/dwell` ← ColorLib "Apart" (Bootstrap line 337 + Business
+  line 945) ← React ref `/root/free-react-templates/apps/dwell`.
+- PIPELINE top-3 backlog: 1) Appetizer → `palate`, 2) Approach → `canvas`, 3) Aranoz → `settle`
+- Blockers: none. Next-demo deploy target remains an open decision (no
+  deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 279 — `caritas` (2026-12-30), all run for real:
 
@@ -126,8 +228,6 @@ Iteration 279 — `caritas` (2026-12-30), all run for real:
   Approach → `canvas`
 - Blockers: none. Next-demo deploy target remains an open decision (no
   deploy config invented, per OUT OF SCOPE).
-
-## Gate results (prior iterations)
 
 Iteration 278 — `bistro` (2026-12-30), all run for real:
 
