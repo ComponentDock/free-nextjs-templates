@@ -332,7 +332,7 @@
 - [x] **Academy** — [colorlib](https://colorlib.com/wp/template/academy/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/academy-free-template.jpg) · [react demo](https://componentdock-demo-campus.surge.sh)
 - [x] **Aid** — [colorlib](https://colorlib.com/wp/template/aid/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aid-free-template.jpg) · [react demo](https://componentdock-demo-succor.surge.sh)
 - [x] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
-- [~] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
+- [x] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
 - [x] **Andrea** — [colorlib](https://colorlib.com/wp/template/andrea/) · [react demo](https://componentdock-demo-memoir.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/andrea-free-template.jpg)
 - [ ] **Apart** — [colorlib](https://colorlib.com/wp/template/apart/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/apart-free-template.jpg) · [react demo](https://componentdock-demo-dwell.surge.sh)
 - [ ] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
@@ -1327,7 +1327,7 @@
 
 - [ ] **Adopted** — [colorlib](https://colorlib.com/wp/template/adopted/) · [react demo](https://componentdock-demo-giveaid.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/adopted-free-template.jpg)
 - [x] **Aid** — [colorlib](https://colorlib.com/wp/template/aid/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aid-free-template.jpg) · [react demo](https://componentdock-demo-succor.surge.sh)
-- [~] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
+- [x] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
 - [ ] **Aspiration** — [colorlib](https://colorlib.com/wp/template/aspiration/) · [react demo](https://componentdock-demo-kindred.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aspiration-free-template.jpg)
 - [ ] **Bcharity** — [colorlib](https://colorlib.com/wp/template/bcharity/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/bcharity-free-template.jpg) · [react demo](https://componentdock-demo-givemore.surge.sh)
 - [ ] **Cause** — [colorlib](https://colorlib.com/wp/template/cause/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/cause-free-template-1.jpg) · [react demo](https://componentdock-demo-altruist.surge.sh)

@@ -406,30 +406,30 @@ credit Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for `template-caritas`
-- [ ] `bash scripts/verify-app.sh caritas` passes (typecheck + lint + vitest
+- [x] `npx openspec validate --specs` passes for `template-caritas`
+- [x] `bash scripts/verify-app.sh caritas` passes (typecheck + lint + vitest
       100% coverage + static-export build)
-- [ ] Sections in order (1:1 with the twin): header (logo + nav + Learn
+- [x] Sections in order (1:1 with the twin): header (logo + nav + Learn
       More) → hero (photo + purple overlay, H1 + Start Donation + video play
       block) → services (H2 + 4 icon boxes) → about (since badge + counters + Learn More) → causes (3 progress-bar cards) → CTA band (photo +
       overlay + Become a Volunteer) → events (4 rows) → blog (3 cards) →
       clients (logo strip) → footer (4 cols + copyright + Component Dock)
-- [ ] Brand tokens in `@theme`, used via Tailwind classes: `#8d00ff` solid
+- [x] Brand tokens in `@theme`, used via Tailwind classes: `#8d00ff` solid
       purple, gradient `#7f00ff→#e100ff→#7f00ff` (and `#9300ff→#d500ff`
       overlay), `#fafafa` cards, `#faf4ff` footer, `#060606` headings;
       asymmetric radii 20px/50px/46px per section
-- [ ] Font: Roboto (body + headings) via Google Fonts `<link>` in the root
+- [x] Font: Roboto (body + headings) via Google Fonts `<link>` in the root
       layout; title "Caritas — Charity Template" via `metadata`
-- [ ] Photos = seeded picsum (`caritas-hero`, `caritas-video`,
+- [x] Photos = seeded picsum (`caritas-hero`, `caritas-video`,
       `caritas-about`, `caritas-cta`, `caritas-cause-<n>`,
       `caritas-event-<n>`, `caritas-blog-<n>`, `caritas-gallery-<n>`);
       icons from lucide-react + inline SVG brand marks — no copied assets
-- [ ] Newsletter form presentational with inline validation; no backend calls
-- [ ] Mobile nav accessible (`aria-expanded` on both toggles); counters
+- [x] Newsletter form presentational with inline validation; no backend calls
+- [x] Mobile nav accessible (`aria-expanded` on both toggles); counters
       render final values; progress bars carry `role="progressbar"`
-- [ ] `'use client'` on exactly 2 non-test files (`Header.tsx`,
+- [x] `'use client'` on exactly 2 non-test files (`Header.tsx`,
       `Footer.tsx`); everything else renders server-side
-- [ ] TEMPLATES.md BOTH `Amor` rows (Bootstrap line 335 + Charity line 1330) `[~]` → `[x]` at bookkeeping (no demo URL added — deploy target
+- [x] TEMPLATES.md BOTH `Amor` rows (Bootstrap line 335 + Charity line 1330) `[~]` → `[x]` at bookkeeping (no demo URL added — deploy target
       undecided); README status counts regenerated
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/

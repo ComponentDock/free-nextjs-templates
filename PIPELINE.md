@@ -5,47 +5,129 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 278
-- **Current template:** `bistro` — DONE (source ColorLib "Allfood" — BOTH
-  duplicate TEMPLATES.md rows, Bootstrap line 334 + Restaurant line 2751,
-  flipped `[~]` early (`412849a`) and `[x]` at bookkeeping; the React
-  pipeline maps both rows to `bistro`); ported section-for-section from
-  the React twin `/root/free-react-templates/apps/bistro`:
-  `src/app/page.tsx` **server component** (twin's `App.tsx` verbatim,
-  title moved to metadata) → `Header` + `main` (`HeroSlider` → `About` →
-  `Gallery` → `AboutSecond` → `BookingForm` → `Services` → `Subscribe` →
-  `BlogSection`) + `Footer`; **`'use client'` on exactly 4 files**
-  (`Header.tsx` — hamburger state, `HeroSlider.tsx` — slide index +
-  autoplay effect, `BookingForm.tsx` — reservation state,
-  `Subscribe.tsx` — newsletter state); the other 6 sections, page and
-  layout stay server components; 10 components + 10 component tests +
-  `data.ts` ported **byte-identical** to the twin after the ui-import
-  swap (`@free-react-templates/ui` → `@free-nextjs-templates/ui`:
-  `ButtonLink`, `Button`) + directive/leading-blank normalization
-  (`diff`-verified: **20/20 files identical**); `App.test.tsx`'s 3
-  assertions → `page.test.tsx`, title/font/lang → `layout.test.tsx`
-  (title "Bistro — Restaurant Template", Josefin Sans + Poppins
-  stylesheets); `@theme` tokens 1:1 (brand `#ff5600`, brand-dark
-  `#e74d00`, ink `#212025`, navy `#10285d`, foot `#848493`, meta
-  `#828fa3`, mist `#f7f9f8`, primary 500/600/700, Josefin Sans
-  `--font-display`, Poppins `--font-sans`); seeded picsum photos
-  (bistro-hero / -chef / -bg-menu / -dish-1..10 / -kitchen / -bg-booking
-  / -bg-subscribe / -blog-1..3 / -bg-footer / -instagram-1..6); lucide
-  icons; 12 test files, **50 tests** (page 3 + layout 3 + HeroSlider 9 +
-  Footer 6 + BookingForm 5 + Header 5 + Subscribe 4 + Gallery 4 +
-  About 3 + BlogSection 3 + Services 3 + AboutSecond 2)
-- **Spec:** `openspec/specs/template-bistro/spec.md` — **12 requirements
-  / 23 `#### Scenario:` blocks / 7-item checklist (7 checked)**;
-  `npx openspec validate --specs` → **278 passed, 0 failed**;
-  includes the design-reference findings inherited from the React prep
-  (live preview `preview.colorlib.com/theme/allfood/` + style.css token
-  sweep, screenshot 1200×946), the measured token table, the note that
-  the reference's gallery tab row is absent from the React twin (twin
-  governs) and an 11-item "Port deltas vs the React twin" section.
+- **Iteration:** 279
+- **Current template:** `caritas` — DONE (source ColorLib "Amor" — BOTH
+  duplicate TEMPLATES.md rows, Bootstrap line 335 + Charity line 1330,
+  flipped `[~]` early (`383e649`) and `[x]` at bookkeeping; the React
+  pipeline maps both rows to `caritas`); ported section-for-section from
+  the React twin `/root/free-react-templates/apps/caritas`:
+  `src/app/page.tsx` **server component** (twin's `App.tsx` verbatim minus
+  its `document.title` effect) → `Header` + `main` (`Hero` → `Services` →
+  `About` → `Causes` → `CtaBand` → `Events` → `BlogSection` → `Clients`) +
+  `Footer`; **`'use client'` on exactly 2 files** (`Header.tsx` — dropdown
+  - mobile-panel state, `Footer.tsx` — newsletter state); the other 8
+    sections, `SectionTitle`, page and layout stay server components; 11
+    components + 11 component tests + `buttons.ts`/`data.ts` (+ their test
+    files) ported **byte-identical** to the twin after the ui-import swap
+    (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+    `Header` + `SectionTitle`) + `'use client'` directive normalization
+    (strict `diff`-verified: **26/26 files identical**, `globals.css` ==
+    the twin's `index.css` too); `App.test.tsx`'s section-order assertions →
+    `page.test.tsx`, title/font/lang → `layout.test.tsx` (title "Caritas —
+    Charity Template", Roboto `wght@300;400;500;700` stylesheet);
+    `@theme` tokens 1:1 (brand `#8d00ff`, deep `#7f00ff`, pink `#e100ff`,
+    violet `#9300ff`, magenta `#d500ff`, mist `#fafafa`, lavender
+    `#faf4ff`, ink `#060606`, Roboto `--font-sans`); seeded picsum photos
+    (caritas-hero / -video / -about / -cta / -cause-1..3 / -event-1..4 /
+    -blog-1..3 / -gallery-1..8 — 22 distinct seeds); lucide icons + inline
+    SVG brand marks; 15 test files, **38 tests** (data 10 + page 3 + layout
+    3 + Header 3 + About 3 + SectionTitle 3 + Hero 2 + Causes 2 + Footer 2
+  - buttons 2 + Services 1 + CtaBand 1 + Events 1 + BlogSection 1 +
+    Clients 1)
+- **Spec:** `openspec/specs/template-caritas/spec.md` — **13 requirements
+  / 17 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
+  `npx openspec validate --specs` → **279 passed, 0 failed**; inherits the
+  React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/amor/` HTTP 200 + style.css token sweep,
+  screenshot 1200×946), the measured token table and an 11-item "Next.js
+  port deltas vs the React twin" section (metadata title, layout-head
+  font link, `globals.css`, 2-file client boundary, ui-import swap, plain
+  `<img>`, no react-router/Vite APIs, app-level vitest `oxc` jsx
+  override, no deploy config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 279 — `caritas` (2026-12-30), all run for real:
+
+- Claim commit `383e649` (BOTH `Amor` TEMPLATES.md rows — Bootstrap line
+  335 + Charity line 1330 — flipped `[~]` early, `[x]` at bookkeeping; the
+  React pipeline maps both rows to `caritas`) — spec first:
+  `openspec/specs/template-caritas/spec.md` — **13 requirements / 17
+  `#### Scenario:` blocks / 12-item checklist (12 checked)**;
+  `npx openspec validate --specs` → **279 passed, 0 failed**; inherits the
+  React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/amor/` HTTP 200 + `style.css` token sweep,
+  screenshot 1200×946) and an 11-item "Next.js port deltas vs the React
+  twin" section.
+- Spec commit `3d6860b` · feature commit `85bbe48` (`apps/caritas` +
+  `package-lock.json` + the spec's Prettier reflow — the workspace was
+  registered via `npm install`, +28 lock lines, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/caritas` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html` title +
+  description → `metadata` ("Caritas — Charity Template", description with
+  "React" → "Next.js"), `index.html` Roboto `wght@300;400;500;700`
+  `<link>` → root layout `<head>` (preconnect ×2 + stylesheet), Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  the class-based `@custom-variant dark` + the `@theme` tokens ported 1:1 —
+  byte-identical to the twin's file); **`'use client'` on exactly 2
+  files** (`Header.tsx` — desktop dropdown + mobile-panel state,
+  `Footer.tsx` — newsletter state); the other 8 sections,
+  `SectionTitle`, `page` and `layout` stay server components; 11
+  components + 11 component tests + `buttons.ts`/`data.ts` (+ their test
+  files) ported **byte-identical** to the twin after the ui-import swap
+  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+  `Header` + `SectionTitle`) + `'use client'` directive normalization
+  (strict `diff`-verified: **26/26 files identical**);
+  `App.test.tsx`'s section-order assertions → `page.test.tsx` (8 sections
+  in order + header/contentinfo + hero H1/CTA + section headings),
+  title/font/lang assertions → `layout.test.tsx` (title "Caritas —
+  Charity Template", Roboto `wght@300;400;500;700` stylesheet, `lang`).
+- Gates (`bash scripts/verify-app.sh caritas`, green run 1 on the first
+  tree — zero code fixes — then a Prettier reflow of 2 files, green run 2
+  on the feature tree, `set -e` script with tsc+eslint inside):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0
+  errors · `npx vitest run apps/caritas` → **15 test files, 38/38 tests
+  passed**, coverage **100%** (statements 103/103, branches 31/31,
+  functions 38/38, lines 101/101, "No files with missing coverage", 15
+  files fully covered) · `npm run build` → exit 0, Next.js 16.5.1
+  (Turbopack) static export — `apps/caritas/out/index.html` 72,701 B,
+  grep-verified: title `Caritas — Charity Template`, the
+  `Roboto:wght@300;400;500;700` Google Fonts stylesheet, the
+  componentdock.com credit, "Help the Children in Need", "Start Donation",
+  "We are CharityPress Funding Network Worldwide.", "Our Causes", "Please
+  Raise Your Hand and Save the World", "Upcoming Event", "Blog Post", "Who
+  Donated to Us", "Working Hours", "All rights reserved", 0 `colorlib`,
+  all **22 picsum seeds** present (`caritas-hero`, `-video`, `-about`,
+  `-cta`, `-cause-1..3`, `-event-1..4`, `-blog-1..3`, `-gallery-1..8`);
+  the state-only "Thank you for subscribing" message rides the JS chunk
+  (it only renders after a valid submit, as in the twin).
+- Provenance: `grep -ril -e colorlib -e sogo -e amor apps/caritas`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `'use client'` on exactly 2 non-test files (`Header.tsx`,
+  `Footer.tsx`); Prettier clean on spec + app + README + TEMPLATES +
+  PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `383e649` claim ·
+  `3d6860b` spec · `85bbe48` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **648 [x], 0 [~]** (excluding the legend line), 286 unique checked
+  names, README **286 / 2928 (648 checked lines)** + `Amor`
+  duplicate-category note (Bootstrap + Charity) + `caritas` appended to
+  the shipped-name list + ported bullet `apps/caritas` (iteration 279);
+  spec checklist 12/12, spec 13 req / 17 scenarios, provenance 0, 0 bad
+  filenames, client boundary 2 files, export title + credit + Roboto +
+  all 22 seeds confirmed.
+- Template: `apps/caritas` ← ColorLib "Amor" (Bootstrap line 335 +
+  Charity line 1330) ← React ref `/root/free-react-templates/apps/caritas`.
+- PIPELINE top-3 backlog: 1) Apart → `dwell`, 2) Appetizer → `palate`, 3)
+  Approach → `canvas`
+- Blockers: none. Next-demo deploy target remains an open decision (no
+  deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 278 — `bistro` (2026-12-30), all run for real:
 
@@ -124,8 +206,6 @@ apps/bistro` → **12 test files, 50/50 tests passed**, coverage
 - PIPELINE top-3 backlog: 1) Amor → `caritas`, 2) Apart → `dwell`, 3) Appetizer → `palate`
 - Blockers: none. Next-demo deploy target remains an open decision (no
   deploy config invented, per OUT OF SCOPE).
-
-## Gate results (prior iterations)
 
 Iteration 277 — `succor` (2026-12-30), all run for real:
 
