@@ -5,45 +5,139 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 269
-- **Current template:** `wingly` — DONE (source ColorLib "Colorlib Booking
-  Form V5" / "Colorlib Booking 5", ONE TEMPLATES.md row — Booking Forms line
-  322 — flipped `[~]` early (`e26b92a`), `[x]` at bookkeeping — the React
-  pipeline maps the row to `wingly`); ported section-for-section from the
-  React twin `/root/free-react-templates/apps/wingly`: `src/app/page.tsx`
+- **Iteration:** 270
+- **Current template:** `restly` — DONE (source ColorLib "Colorlib Booking
+  Form V6" / "Colorlib Booking 6", ONE TEMPLATES.md row — Booking Forms line
+  323 — flipped `[~]` early (`0b7f0d3`), `[x]` at bookkeeping — the React
+  pipeline maps the row to `restly`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/restly`: `src/app/page.tsx`
   **server component** (twin's `App.tsx` minus the title effect) → `<>` >
   `main` > `section#booking` (full-bleed `bg-cover bg-center` inline-style
-  photo `wingly-9/1920/1080`, NO separate scrim — the card's own
-  `rgba(0,0,0,0.7)` provides contrast) > `w-full max-w-[1140px]` wrapper >
-  `BookingForm` > Component Dock credit `footer` (`bg-ink … text-white/70`,
-  `text-brand` link); `BookingForm.tsx` byte-identical except ui import
-  swap + `'use client'` — the DARK TRANSLUCENT CARD (`w-full rounded-[6px]
-bg-card p-10`, no max-width/shadow/border) with the custom flight-type
-  radios (Roundtrip/One way/Multi-City, `sr-only` inputs + 20px white
-  circles, red `#f23e3e` 10px checked dot) → Flying from/Flying to row
-  (`md:grid-cols-2`, source "Flyning to" typo FIXED) → Departing +
-  Returning (`md:col-span-3` native dates, `text-faded` empty → `text-ink`
-  set) + Adults 1/2/3 + Children 0/2 (`md:col-span-2` selects) → Travel
-  class (`md:col-span-3`) + 50px red pill "Show flights" (`mt-[27px]`); STATIC
-  white 12px uppercase `ml-[20px]` labels; white 50px `rounded-[40px]`
-  borderless `text-ink` pills; rotated `➜` arrows at `right-[10px]
-bottom-[6px]`; validation messages or the red `role="status"` summary;
-  `src/lib/booking.ts` byte-identical (`diff`-verified); **`'use client'` on
-  exactly 1 file**; `metadata` title "Wingly — Flight Booking Template";
-  PT Sans 400 `<link>` in root layout; `globals.css` tokens 1:1; 4 test
-  files, **28 tests** (BookingForm 15 + booking 6 + layout 3 + page 4)
-- **Spec:** `openspec/specs/template-wingly/spec.md` — **10 requirements /
-  15 `#### Scenario:` blocks / 17-item checklist (16 checked, TDD box
+  photo `restly-metropolis/1920/1080`, NO scrim, NO card — the
+  translucent-white fields provide their own contrast) > `w-full
+max-w-[1140px]` wrapper > centered h1 "Make Your Reservation" (Cantata
+  One, white, 52px, `font-bold`, `mb-[30px]`) > `ReservationForm` > Component
+  Dock credit `footer` (`border-t border-ink/10 bg-white py-5 … text-ink`,
+  `text-brand` link); `ReservationForm.tsx` byte-identical to the twin except
+  the ui import swap + `'use client'` — the NO-CARD form (transparent
+  wrapper: no bg/border/shadow/padding) with row 1 (Destination
+  `md:col-span-8`, placeholder "Enter Address, zip, city or airport" + Guests
+  1/2/3 + Children 0/1/2 `md:col-span-2` selects) → row 2 (`mt-[10px]`: Check
+  In + Check out `md:col-span-4` native required dates, `text-faded` empty →
+  `text-ink` set + "Check availability" `md:col-span-4` copper `#8c5d28`
+  80px sharp uppercase button, `hover:bg-brand` neutralizing the base
+  hover — source has NO hover rule); INSET copper `text-brand` 14px labels
+  (`absolute left-[10px] top-0 h-[30px] leading-[30px]`, never float);
+  sharp `rounded-none bg-field` 80px controls (28px Cantata One
+  `font-semibold text-ink`, `pt-[30px]`, `placeholder:text-faded`,
+  `focus:bg-white`); full-height 24px `bg-arrowbg` `➜` arrow strips on both
+  selects (`pointer-events-none bottom-0 right-0 h-20 w-6`); validation
+  messages or the copper `role="status"` summary; `src/lib/reservation.ts`
+  byte-identical (`diff`-verified); **`'use client'` on exactly 1 file**;
+  `metadata` title "Restly — Hotel Booking Template"; Imprima + Cantata One
+  `<link>` in root layout; `globals.css` tokens 1:1 (brand `#8c5d28`, ink
+  `#333`, faded `rgba(51,51,51,0.3)`, field `rgba(255,255,255,0.85)`,
+  arrowbg `rgba(255,255,255,0.3)`, Imprima `--font-sans`, Cantata One
+  `--font-serif`); 4 test files, **26 tests** (ReservationForm 13 +
+  reservation 6 + layout 3 + page 4)
+- **Spec:** `openspec/specs/template-restly/spec.md` — **12 requirements /
+  15 `#### Scenario:` blocks / 18-item checklist (17 checked, TDD box
   open)**; inherited live-demo note (slug-only preview 404s for the classic
-  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-5/`
+  Booking Forms family; `colorlib.com/etc/bforms/colorlib-booking-6/`
   authoritative, verified by the React prep), measured token table
-  (`#f23e3e` brand / `#191a1e` ink / `rgba(82,82,84,0.4)` faded /
-  `rgba(0,0,0,0.3)` arrow / `rgba(0,0,0,0.7)` card / PT Sans) + 10-item
-  port-deltas; `npx openspec validate --specs` → **269 passed, 0 failed**.
+  (`#8c5d28` brand / `#333` ink / `rgba(51,51,51,0.3)` faded /
+  `rgba(255,255,255,0.85)` field / `rgba(255,255,255,0.3)` arrowbg / Imprima
+  - Cantata One) + 10-item port-deltas; `npx openspec validate --specs` →
+    **270 passed, 0 failed**.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 270 — `restly` (2026-12-30), all run for real:
+
+- Claim commit `0b7f0d3` (the single `Colorlib Booking 6` TEMPLATES.md row —
+  Booking Forms line 323 — flipped `[~]` early, `[x]` at bookkeeping — the
+  React pipeline maps the row to `restly`) — spec first:
+  `openspec/specs/template-restly/spec.md` — **12 requirements / 15
+  `#### Scenario:` blocks / 18-item checklist, 17 checked** (full-viewport
+  `#booking` section with the full-bleed cover/center
+  `restly-metropolis/1920/1080` night-cityscape photo and NO scrim/NO card,
+  vertically centering the centered white 52px Cantata One h1 "Make Your
+  Reservation" → the NO-CARD form — Destination 8/12 + Guests 2/12 +
+  Children 2/12 row, then Check In 4/12 + Check out 4/12 + "Check
+  availability" 4/12 row — sharp `rgba(255,255,255,0.85)` 80px fields with
+  INSET copper `#8c5d28` labels, full-height `rgba(255,255,255,0.3)` `➜`
+  arrow strips, no-hover copper submit + validation/summary behavior;
+  mobile `<768px` stacking; Component Dock last-band attribution; clean
+  provenance) plus the inherited live-demo reference note (slug-only preview
+  404s for the classic family; `colorlib.com/etc/bforms/colorlib-booking-6/`
+  authoritative, verified by the React prep), the measured design-token
+  table (`#8c5d28` / `#333` / `rgba(51,51,51,0.3)` /
+  `rgba(255,255,255,0.85)` / `rgba(255,255,255,0.3)` / Imprima + Cantata
+  One) and a 10-item "Next.js port deltas" section; `npx openspec validate
+--specs` → **270 passed, 0 failed**. The TDD checklist box stays open
+  (tests were ported alongside the implementation, not red-first).
+- Spec commit `059a280` · feature commit `03633f6` (`apps/restly` +
+  `package-lock.json` — the workspace was registered via `npm install`; the
+  lock diff adds only the workspace entry, no version churn) —
+  section-for-section port of React twin
+  `/root/free-react-templates/apps/restly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Restly — Hotel Booking Template"),
+  `index.html` Imprima + Cantata One `<link>`
+  (`family=Imprima&family=Cantata+One`) → root layout `<head>`, Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the
+  class-based `@custom-variant dark` + the `@theme` tokens ported 1:1: brand
+  `#8c5d28`, ink `#333`, faded `rgba(51,51,51,0.3)`, field
+  `rgba(255,255,255,0.85)`, arrowbg `rgba(255,255,255,0.3)`, Imprima
+  `--font-sans`, Cantata One `--font-serif`); `ReservationForm.tsx`
+  byte-identical to the twin except `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` (`Button`, `cn`) with the `'use client'`
+  directive prepended to exactly **1 file** (verified by `diff` after
+  swapping the import path back); `page` and `layout` stay server
+  components; `src/lib/reservation.ts` byte-identical (`diff`-verified);
+  `src/test/setup.ts` is the jest-dom vitest import; the 13
+  `ReservationForm` + 6 `reservation` test cases port 1:1 (both test files
+  `diff`-verified byte-identical) + `layout.test.tsx` (metadata + Imprima/
+  Cantata One stylesheet + `lang`) replacing `App.test.tsx`'s
+  `document.title` assertion, and `page.test.tsx` carrying `App.test.tsx`'s
+  photo (plus a `:scope >` no-direct-child-overlay assertion — this design
+  has NO scrim), headline styling, no-navbar/single-section and
+  footer-credit assertions.
+- Gates (`bash scripts/verify-app.sh restly`, green run 1 on the first tree
+  — zero code fixes — and green run 2 on the committed feature tree):
+  `npx tsc --noEmit` → exit 0, 0 errors · `npx eslint .` → exit 0, 0
+  errors (2m20s repo-wide run) · `npx vitest run apps/restly` → **4 test
+  files, 26/26 tests passed**, coverage **100%** (statements 44/44,
+  branches 34/34, functions 15/15, lines 42/42, "No files with missing
+  coverage", 4 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/restly/out/index.html` (12,007
+  B) grep-verified: title `Restly — Hotel Booking Template`, the Imprima +
+  Cantata One Google Fonts stylesheet, the componentdock.com credit, the
+  `restly-metropolis` picsum seed rendered server-side, 0 `colorlib`
+  matches (the validation message rides the JS chunk — it only renders
+  after a submit, as in the twin).
+- Provenance: `grep -ril -e colorlib apps/restly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `'use client'`
+  on exactly 1 file (`components/ReservationForm.tsx`).
+- Commits pushed (`git push --no-verify origin main`): `0b7f0d3` claim ·
+  `059a280` spec · `03633f6` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **635 [x], 0 [~]** (excluding the legend line), 277 unique checked names,
+  README **277 / 2928 (635 checked lines)** + `restly` appended to the name
+  parenthetical + ported bullet `apps/restly` (iteration 270); spec
+  checklist 17/18 (TDD box open), spec 12 req / 15 scenarios, provenance 0,
+  0 bad filenames, client boundary 1 file, export title + credit + Imprima/
+  Cantata One + `restly-metropolis` seed confirmed.
+- Template: `apps/restly` ← ColorLib "Colorlib Booking Form V6" /
+  "Colorlib Booking 6" (Booking Forms line 323) ← React ref
+  `/root/free-react-templates/apps/restly`. Out-of-scope note carried in
+  the commit text: the slug-only preview URL 404s for this classic family,
+  so the screenshot + React twin are the governing reference.
+- PIPELINE top-3 backlog: 1) Colorlib Booking 7 → `sleeply`, 2) Colorlib
+  Booking 8 → `dozely`, 3) Colorlib Booking 9 → `soarly`
 
 Iteration 269 — `wingly` (2026-12-30), all run for real:
 

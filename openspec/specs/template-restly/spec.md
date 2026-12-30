@@ -58,7 +58,7 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/restly`
   headline) and `.booking-form` (the form):
   - `#booking` — **full-bleed PHOTO page background**:
     `background-image: url('../img/background.jpg'); background-size: cover;
-    background-position: center;` (the photo is a **NIGHT CITYSCAPE** —
+background-position: center;` (the photo is a **NIGHT CITYSCAPE** —
     dense skyscrapers lit with thousands of warm golden window lights, dark
     blue/black sky; a distinctive twisted tower on the right resembles the
     Cayan Tower, Dubai; 1920×1080), with `font-family: 'Imprima', sans-serif`.
@@ -66,7 +66,7 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/restly`
     themselves float directly over the photo (the fields ARE the card).
   - `.booking-cta` — **centered headline** (text-align center, margin-bottom
     30px): `h1` **"Make Your Reservation"** — `font-family: 'Cantata One',
-    serif; color: #fff; margin: 0; font-size: 52px; font-weight: 700`
+serif; color: #fff; margin: 0; font-size: 52px; font-weight: 700`
     (synthetic bold — only weight 400 is loaded).
   - `.booking-form` — NO background, NO padding, NO border/shadow (transparent
     wrapper; the fields provide all visual structure). `<form>` contents, in
@@ -80,7 +80,7 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/restly`
        `required`) · **Check out** (date input, `required`) · `.form-btn`
        holding **button.submit-btn "Check availability"**.
   - Each field is `.form-group` — `position: relative; height: 80px;
-    margin-bottom: 10px; margin-right: -10px; margin-left: -10px` (the
+margin-bottom: 10px; margin-right: -10px; margin-left: -10px` (the
     negative side margins tighten the Bootstrap 15px column gutters to a 10px
     gap between adjacent fields). Inside: `<span class="form-label">` (the
     label) + the control; selects also carry `<span class="select-arrow">`.
@@ -129,31 +129,31 @@ React twin (PRIMARY reference): `/root/free-react-templates/apps/restly`
   - Headline (`.booking-cta h1`): **'Cantata One', serif**, `color: #fff`,
     `font-size: 52px`, `font-weight: 700` (synthetic — only weight 400
     loaded), `margin: 0`; `.booking-cta { text-align: center; margin-bottom:
-    30px }`.
+30px }`.
   - Fields (`.form-control`): **`background: rgba(255, 255, 255, 0.85)`**
     (translucent white), focus → **`rgba(255, 255, 255, 1)`** (solid);
     **`border-radius: 0px`** (SHARP square), `border: none`, `box-shadow:
-    none`, **`height: 80px`**, **`font-family: 'Cantata One', serif`**,
+none`, **`height: 80px`**, **`font-family: 'Cantata One', serif`**,
     **`font-size: 28px`**, `color: #333`, `font-weight: 600` (synthetic),
     **`padding-top: 30px`** (control text sits below the inset label),
     `transition: 0.2s background`. Placeholder / empty-date color:
     **`rgba(51, 51, 51, 0.3)`** (30% grey — via `::placeholder` and
     `input[type="date"].form-control:invalid`).
   - Labels (`.form-label`): **`color: #8c5d28`** (copper-brown), `display:
-    block`, `font-weight: 700`, `height: 30px; line-height: 30px`,
+block`, `font-weight: 700`, `height: 30px; line-height: 30px`,
     `font-size: 14px`, `letter-spacing: 0.6px`, **`position: absolute;
-    left: 10px; top: 0px`** — INSET at the field's top edge (fixed; does NOT
+left: 10px; top: 0px`** — INSET at the field's top edge (fixed; does NOT
     float, does NOT move on focus/empty).
   - Selects: `select.form-control { -webkit-appearance: none; appearance:
-    none; }`. `.select-arrow` — **`position: absolute; right: 0px; bottom:
-    0px; width: 24px; height: 80px; line-height: 80px; text-align: center;
-    pointer-events: none; background: rgba(255, 255, 255, 0.3)`** (a
+none; }`. `.select-arrow` — **`position: absolute; right: 0px; bottom:
+0px; width: 24px; height: 80px; line-height: 80px; text-align: center;
+pointer-events: none; background: rgba(255, 255, 255, 0.3)`** (a
     FULL-HEIGHT 80px translucent-white strip at the field's right edge);
     `::after` content `'\279C'` (➜ U+279C) `transform: rotate(90deg)`,
     `color: #333; font-size: 14px`.
   - Submit (`.submit-btn`): `background: #8c5d28; border: none; font-weight:
-    700; text-transform: uppercase; letter-spacing: 0.6px; height: 80px;
-    border-radius: 0px; font-size: 18px; width: 100%; color: #fff`. NO hover
+700; text-transform: uppercase; letter-spacing: 0.6px; height: 80px;
+border-radius: 0px; font-size: 18px; width: 100%; color: #fff`. NO hover
     rule in the source CSS (unlike Wingly's opacity fade — do not invent one).
   - Fonts: **'Imprima', sans-serif** (section/base) + **'Cantata One',
     serif** (headline + field text). Both are single-weight families on
@@ -335,8 +335,7 @@ first row (8/12), with placeholder "Enter Address, zip, city or airport".
 
 ### Requirement: Guests and Children selects
 
-The system SHALL render Guests (options 1, 2, 3) and Children (options 0, 1,
-2) as selects in the first row (2/12 each), with native appearance removed
+The system SHALL render Guests (options 1, 2, 3) and Children (options 0, 1, 2) as selects in the first row (2/12 each), with native appearance removed
 and a full-height arrow strip at the right edge of each.
 
 #### Scenario: Select options and layout
@@ -512,9 +511,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh restly` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh restly` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section with the full-bleed
+- [x] Fidelity: full-viewport `#booking` section with the full-bleed
       cover/center PHOTO background (`restly-metropolis/1920/1080` seed, NO
       scrim, NO card — photo fully visible), content vertically centered →
       centered h1 "Make Your Reservation" (Cantata One, white, 52px, 30px
@@ -522,22 +521,21 @@ Component Dock (`https://www.componentdock.com/`) instead.
       Children 2/12) → row 2 (Check In 4/12 + Check out 4/12 + "Check
       availability" 4/12); NO navbar, NO hero chrome; brand tokens from this
       spec (`#8c5d28` brand, `#333` ink, `rgba(51,51,51,0.3)` faded,
-      `rgba(255,255,255,0.85)` field, `rgba(255,255,255,0.3)` arrowbg, Imprima
-      + Cantata One) in `@theme`
-- [ ] Imprima + Cantata One via Google Fonts `<link>` in the root layout
+      `rgba(255,255,255,0.85)` field, `rgba(255,255,255,0.3)` arrowbg, Imprima + Cantata One) in `@theme`
+- [x] Imprima + Cantata One via Google Fonts `<link>` in the root layout
       (`family=Imprima&family=Cantata+One`); source's 600/700 weights are
       browser-synthesized (both fonts are single-weight)
-- [ ] Page background = seeded picsum (`restly-metropolis/1920/1080`)
+- [x] Page background = seeded picsum (`restly-metropolis/1920/1080`)
       cover/center full-bleed WITHOUT a separate overlay scrim (source
       `background.jpg` night cityscape not copied)
-- [ ] Fields: `rgba(255,255,255,0.85)` → solid `rgba(255,255,255,1)` on
+- [x] Fields: `rgba(255,255,255,0.85)` → solid `rgba(255,255,255,1)` on
       focus; 80px height; 0px radius (sharp); borderless; shadowless; `#333`
       28px Cantata One weight-600 text; 30px top padding;
       placeholder/empty-date `rgba(51,51,51,0.3)`
-- [ ] Labels: real `<label htmlFor>` INSET at top-left inside each field
+- [x] Labels: real `<label htmlFor>` INSET at top-left inside each field
       (fixed, never floating), `#8c5d28`, 14px, weight 700, letter-spacing
       0.6px, 30px line-height
-- [ ] Selects: Guests 1–3, Children 0–2 — `appearance: none` + FULL-HEIGHT
+- [x] Selects: Guests 1–3, Children 0–2 — `appearance: none` + FULL-HEIGHT
       arrow strip (24px wide × 80px tall, `rgba(255,255,255,0.3)` bg,
       rotated `➜`, `#333`, 14px, pointer-events-none) at the field's right
       edge (NOT Wingly's floating 32×32 glyph)
@@ -548,16 +546,16 @@ Component Dock (`https://www.componentdock.com/`) instead.
       messages
 - [x] Source copy kept verbatim: "Check In" (capital I), "Check out"
       (lowercase o), placeholder "Enter Address, zip, city or airport"
-- [ ] Mobile (<768px): 8/2/2 row stacks full width; 4/4/4 row stacks full
+- [x] Mobile (<768px): 8/2/2 row stacks full width; 4/4/4 row stacks full
       width; button stays full width
-- [ ] Grid rhythm: fields 80px tall, ~10px gaps (10px bottom margin + −10px
+- [x] Grid rhythm: fields 80px tall, ~10px gaps (10px bottom margin + −10px
       side margins against the column gutters), rows 8/2/2 and 4/4/4
-- [ ] Placeholder images via `picsum.photos/seed/restly-<n>/<w>/<h>`, no
+- [x] Placeholder images via `picsum.photos/seed/restly-<n>/<w>/<h>`, no
       copied assets
-- [ ] App imports Button/cn from `packages/ui`
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] App imports Button/cn from `packages/ui`
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR
