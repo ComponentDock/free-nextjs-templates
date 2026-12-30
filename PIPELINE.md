@@ -5,47 +5,108 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 275
-- **Current template:** `innkeep` — DONE (source ColorLib "Colorlib Regform
-  25", ONE TEMPLATES.md row — Booking Forms line 328 — flipped `[~]` early
-  (`bf1d2c6`), `[x]` at bookkeeping — the React pipeline maps the row to
-  `innkeep`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/innkeep`:
+- **Iteration:** 276
+- **Current template:** `campus` — DONE (source ColorLib "Academy" — BOTH
+  duplicate TEMPLATES.md rows, Bootstrap line 332 + Education line 1705,
+  flipped `[~]` early (`556bdfb`) and `[x]` at bookkeeping; the React
+  pipeline maps the row to `campus`); ported section-for-section from the
+  React twin `/root/free-react-templates/apps/campus`:
   `src/app/page.tsx` **server component** (twin's `App.tsx` minus the title
-  effect) → `<>` > `main` > `section#hero` (full-viewport
-  `bg-cover bg-right bg-no-repeat max-[1199px]:bg-center max-[767px]:bg-none`
-  inline-style photo `picsum.photos/seed/innkeep-badlands/1920/1288`) >
-  the 511px card frame div (`absolute top-1/2 left-[11.07%] -translate-y-1/2
-bg-neutral-100 p-[7px] shadow-[0_0_10px_0_rgba(0,0,0,0.2)]
-max-[991px]:w-[60%]`, static full-width ≤767px) > `BookingForm` >
-  Component Dock credit `footer` (`border-t border-neutral-200 bg-white py-6
-…`, `text-brand` link); `BookingForm.tsx` byte-identical to the twin
-  except the ui-import swap + `'use client'` (1 file) — "FIND A ROOM" 35px
-  `#3e91f7` heading, Name/Phone row, native `type="date"` Check-in/Check-out
-  with lucide `Calendar` at `left-4 top-[43px]`, Adults/Children 1–6 selects
-  with lucide `ChevronDown` at `right-4 top-[42px]` ("Chidren" typo fixed),
-  custom consent checkbox (12×13px `#ebebeb`/`#ccc`, `Check` glyph `#333`),
-  173×42px `bg-brand` `#3e91f7` "BOOK ROOM" button (`hover:bg-brand-hover`
-  `#0072fd`, CSS slide-swap via two stacked labels); Poppins 400;500 +
-  Muli 400;600 `<link>` in root layout; `src/lib/booking.ts` byte-identical
-  (`diff`-verified); **`'use client'` on exactly 1 file**; `metadata` title
-  "Innkeep — Room Booking Template"; globals.css tokens 1:1 (brand
-  `#3e91f7`, brand-hover `#0072fd`, label `#4c4c4c`, ink `#666`, border
-  `#e6e6e6`, check `#ebebeb`/`#ccc`/`#333`, Poppins `--font-sans`, Muli
-  `--font-muli`); 4 test files, **26 tests** (BookingForm 11 + booking 9 +
-  layout 3 + page 4)
-- **Spec:** `openspec/specs/template-innkeep/spec.md` — **11 requirements
-  / 13 `#### Scenario:` blocks / 16-item checklist (15 checked, TDD box
-  open)**; `npx openspec validate --specs` → **275 passed, 0 failed**;
-  inherited live-demo note (slug-only preview 404s;
-  `colorlib.com/etc/regform/colorlib-regform-25/` authoritative, verified by
-  the React prep), the measured token table (`#3e91f7` brand / `#0072fd`
-  hover / `#4c4c4c` label / `#666` ink / `#e6e6e6` border / Poppins 400-500
-  - Muli 400-600) + 10-item port-deltas section.
+  effect) → skip link + `Header` + `main#main` (`Hero` → `FeatureBand` →
+  `CoursesGrid` → `Testimonials` → `PopularCourses` → `Partners` →
+  `CtaBand`) + `Footer`; **`'use client'` on exactly 2 files**
+  (`Header.tsx` — sticky scroll state + mobile hamburger, `Hero.tsx` —
+  slider state + 5000ms autoplay); the other 7 sections, page and layout
+  stay server components; 10 components + 10 component tests ported
+  **byte-identical** to the twin after the ui-import swap
+  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`) + directive +
+  blank-line normalization (`diff`-verified: 20/20 files identical),
+  `src/data.ts` diff-identical; `metadata` title "Campus — Online
+  University Template" replaces the twin's `document.title` effect;
+  Montserrat 300–900 via `<link>` in the root layout `<head>`;
+  `@theme` tokens 1:1 (brand `#61ba6d`, brand-2 `#83c331`, accent
+  `#69bc5f`, menu `#f5f7fa`, card `#eef3f6`, star `#fbb710` /
+  `#e0e3e4`, muted `#606060`, footer `#232323` / `#141414`, heading
+  `#242424`); seeded picsum photos (hero `campus-1`/`campus-2`,
+  testimonials `campus-testimonials`, avatars `campus-6..9`, popular
+  thumbs `campus-2..5`, partners `campus-partner-1..5`, gallery
+  `campus-gallery-1..6`); lucide-react icons + inline-SVG social glyphs;
+  12 test files, **39 tests** (page 2 + layout 3 + Header 7 + Hero 6 +
+  Testimonials 3 + PopularCourses 3 + Footer 5 + CoursesGrid 2 +
+  FeatureBand 2 + Partners 2 + SocialIcons 3 + CtaBand 1)
+- **Spec:** `openspec/specs/template-campus/spec.md` — **11 requirements
+  / 12 `#### Scenario:` blocks / 16-item checklist (15 checked, TDD box
+  open)**;
+  `npx openspec validate --specs` → **276 passed, 0 failed**; includes
+  the design-reference findings inherited from the React prep (live
+  preview `preview.colorlib.com/theme/academy/` 200 + screenshot
+  1200×946), the measured token table and a 7-item port-deltas section.
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 276 — `campus` (2026-12-30), all run for real:
+
+- Claim commit `556bdfb` (BOTH `Academy` TEMPLATES.md rows — Bootstrap
+  line 332 + Education line 1705 — flipped `[~]` early, `[x]` at
+  bookkeeping) — spec first: `openspec/specs/template-campus/spec.md` —
+  **11 requirements / 12 `#### Scenario:` blocks / 16-item checklist, 15
+  checked (TDD box open)**
+  (`npx openspec validate --specs` → **276 passed, 0 failed**)
+- Feature commit `3700ac4`: `apps/campus` — section-for-section port of
+  the React twin: split header (95px wordmark/Register-Login strip over
+  the `#f5f7fa` 85px menu bar with skewed green phone block, sticky >
+  100px with shadow + 25% `#83c331` band, mobile hamburger) → 850px
+  2-slide hero (`campus-1`/`campus-2` 1920×850, `bg-black/30` overlay,
+  eyebrow + "Welcome to our Online University" + sharp Read More, arrows
+  revealed on group-hover, dot indicators, 5000ms autoplay wrap-around) →
+  green gradient feature band `-mt-14` (3 lucide-iconed features, white
+  dividers) → 3×2 courses grid (91px circular badges) → testimonials
+  (`campus-testimonials` bg + `bg-black/90`, 4 figures 2×2, 55px
+  avatars) → popular courses (`#eef3f6` 46/54 cards, 5-star ratings
+  `#fbb710`/`#e0e3e4`) → 5 partners → green CTA band → `#232323` 4-widget
+  footer + `#141414` bottom bar + Component Dock link band; workspace
+  registered via `npm install` (+28 lock lines); spec Prettier reflow rode
+  this commit
+- One gate fix before commit: `layout.test.tsx` asserted `wght@800` in the
+  Google Fonts href, but the query is the combined
+  `wght@300;400;500;600;700;800;900` — assertion corrected to
+  `700;800;900` (test text, not a gate weakening); gates then green on
+  the first tree and green again on the committed tree
+- Bookkeeping commit: TEMPLATES.md **642 [x] / 0 [~]** (2928 rows), 283
+  unique names; README **283 / 2928 (642 checked lines)** + `Academy`
+  duplicate-category note + `campus` in the shipped-name list + ported
+  bullet `apps/campus` (iteration 276); PIPELINE State/gate entry for 276
+
+**Gates (run for real, `bash scripts/verify-app.sh campus`, green run 1
+after the one test fix — and green run 2 on the committed tree)**
+
+- tsc: exit 0, 0 errors · eslint: exit 0, 0 errors
+- vitest: **12 files, 39/39 tests passed**, coverage **100%** (stmts
+  117/117, br 29/29, fn 44/44, lines 107/107; no files missing coverage)
+- build: exit 0, Next.js 16.5.1 static export — `apps/campus/out/index.html`
+  94,502 B, grep-verified: title `Campus — Online University Template`,
+  `Montserrat`, `componentdock.com`, "Welcome to our Online University",
+  "Top Popular Courses", "Do you want to enrol at Campus", "Usefull
+  Links", "Made with", 0 `colorlib`, 22 distinct seeded picsum URLs
+- provenance grep → 0 files/0 hits; Prettier clean on spec+app+README;
+  strict diff confirms 20/20 component+test files byte-identical to the
+  twin after the ui-import swap + `'use client'` directive, `data.ts`
+  identical
+
+**Commits pushed:** `556bdfb` claim · `1b2407a` spec · `3700ac4` feature ·
+bookkeeping commit below — HEAD == origin/main, tree clean, 0 unpushed.
+
+**Template:** `apps/campus` ← ColorLib "Academy" ← React ref
+`/root/free-react-templates/apps/campus`
+
+**PIPELINE top-3 backlog:** 1) Aid → `succor`, 2) Allfood → `bistro`, 3) Amor → `caritas`
+
+**Blockers:** none. Next-demo deploy target remains an open decision (no
+deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 275 — `innkeep` (2026-12-30), all run for real:
 
@@ -19665,9 +19726,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Colorlib Booking 3 → `nestly`
-2. Colorlib Booking 4 → `drivly`
-3. Colorlib Booking 5 → `wingly`
+1. Aid → `succor`
+2. Allfood → `bistro`
+3. Amor → `caritas`
 
 ## Open decisions
 

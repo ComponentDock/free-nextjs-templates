@@ -384,14 +384,14 @@ instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes for
+- [x] `npx openspec validate --specs` passes for
       `openspec/specs/template-campus`
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh campus` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh campus` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Sections in order (1:1 with source): header (wordmark + Register/Login
+- [x] Sections in order (1:1 with source): header (wordmark + Register/Login
       strip over `#f5f7fa` menu bar with green phone block) → hero slider
       (2 slides, "All the courses you need" / "Welcome to our Online
       University", Read More) → green feature band (Online Courses ·
@@ -401,39 +401,39 @@ instead.
       ("The Best" / "Top Popular Courses", 2×2 cards with thumb + meta +
       stars + See More) → partners (5 logos) → CTA band (Get in touch! +
       See More) → footer (4 widgets + bottom bar)
-- [ ] Brand colors in `@theme`, used via Tailwind classes: `#61ba6d` /
+- [x] Brand colors in `@theme`, used via Tailwind classes: `#61ba6d` /
       `#83c331` (green gradient), `#69bc5f` (hover/accent), `#f5f7fa`
       (menu), `#eef3f6` (popular cards), `#fbb710` + `#e0e3e4` (stars),
       `#606060` (footer links/eyebrow), `#232323` / `#141414` (footer)
-- [ ] Font: Montserrat 300–900 via Google Fonts `<link>` in the root
+- [x] Font: Montserrat 300–900 via Google Fonts `<link>` in the root
       layout; title "Campus — Online University Template" from the
       `metadata` export
-- [ ] Buttons: sharp corners (radius 0), green gradient, white weight-600
+- [x] Buttons: sharp corners (radius 0), green gradient, white weight-600
       uppercase text — no rounded buttons anywhere
-- [ ] Placeholder images via
+- [x] Placeholder images via
       `https://picsum.photos/seed/<seed>/<w>/<h>` (hero `campus-1`/`campus-2`
       1920×850, testimonials bg `campus-testimonials` 1920×900, avatars
       `campus-6..9` 110×110, popular thumbs `campus-2..5` 600×350, partners
       `campus-partner-1..5` 260×80, gallery `campus-gallery-1..6` 300×200)
       — NEVER copy source `img/` assets; icons from lucide-react
-- [ ] Interactions: hero slider (2 slides, prev/next arrows, hover-reveal
+- [x] Interactions: hero slider (2 slides, prev/next arrows, hover-reveal
       on desktop, 5000ms autoplay, dot indicators), sticky menu on scroll
       (threshold 100), mobile hamburger menu; `aria-label` on icon-only
       controls, `aria-current` on active nav/dot
-- [ ] Copy kinds kept: nav labels, feature titles, course titles, quote
+- [x] Copy kinds kept: nav labels, feature titles, course titles, quote
       kinds, "By Simon Smith · March 18, 2018", star ratings, footer
       contact lines; source typos fixed deliberately ("Wellcome" →
       "Welcome", "enrole" → "enrol")
-- [ ] Responsive: courses 3→2→1 columns, popular cards stack ≤767px, hero
+- [x] Responsive: courses 3→2→1 columns, popular cards stack ≤767px, hero
       h1 scales 60→36px, footer 4→2→1 columns, desktop nav → hamburger
       ≤1023px
 - [x] Footer credit reworded (no "made with by Colorlib"); copyright line
       kept
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] `'use client'` on exactly 2 files (`Header.tsx`, `Hero.tsx`); page,
+- [x] `'use client'` on exactly 2 files (`Header.tsx`, `Hero.tsx`); page,
       layout and the seven presentational sections are server components
-- [ ] TEMPLATES.md: both "Academy" rows (Bootstrap line 332 + Education
+- [x] TEMPLATES.md: both "Academy" rows (Bootstrap line 332 + Education
       line 1705) marked `[x]` at ship
 - [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
