@@ -287,47 +287,47 @@ The React twin (`/root/free-react-templates/apps/ascendly`) is the primary
 reference; the port converts its Vite/react-router conventions to Next.js
 App Router conventions and nothing else:
 
-- [ ] `index.html` `<title>`/description → `metadata` export in
+- [x] `index.html` `<title>`/description → `metadata` export in
       `src/app/layout.tsx` ("Ascendly — Business Template", description with
       "React" → "Next.js") — static export has no runtime `document.title`
-- [ ] `index.html` Roboto `400;500;700;900` Google Fonts `<link>` → root
+- [x] `index.html` Roboto `400;500;700;900` Google Fonts `<link>` → root
       layout `<head>` (preconnect ×2 + stylesheet)
-- [ ] Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the conventions-required `@source` lines + the class-based
+- [x] Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the conventions-required `@source` lines + the class-based
       `@custom-variant dark` + the `@theme` tokens ported 1:1)
-- [ ] `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component:
+- [x] `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component:
       Navbar + main (Hero → Features → Solutions → Testimonial → Blog →
       CtaBand) + Footer)
-- [ ] `'use client'` on exactly 2 files (Navbar — dark-mode state +
+- [x] `'use client'` on exactly 2 files (Navbar — dark-mode state +
       document-root effect; Hero — typed-word interval); the other 7
       components, `page` and `layout` stay server components
-- [ ] ui import swap `@free-react-templates/ui` →
+- [x] ui import swap `@free-react-templates/ui` →
       `@free-nextjs-templates/ui` (only `cn` in Features)
-- [ ] `App.test.tsx` → `page.test.tsx` (section assertions) +
+- [x] `App.test.tsx` → `page.test.tsx` (section assertions) +
       `layout.test.tsx` (title/font/lang); 10 component test files port 1:1
-- [ ] app-level `vitest.config.ts` carries the vitest `oxc` jsx
+- [x] app-level `vitest.config.ts` carries the vitest `oxc` jsx
       automatic-runtime override (the tsconfig sets `"jsx": "preserve"`)
-- [ ] plain `<img>` tags + hash anchors (no next/image, no next/link
+- [x] plain `<img>` tags + hash anchors (no next/image, no next/link
       requirements beyond what static export allows); no react-router or
       Vite APIs (`import.meta.env`, plugins) anywhere
-- [ ] NO deploy config (next-demo deploy target is an open decision)
+- [x] NO deploy config (next-demo deploy target is an open decision)
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh ascendly` passes (typecheck + lint + 100% coverage + build)
-- [ ] `npx tsc --noEmit` exit 0, 0 errors
-- [ ] `npx eslint .` exit 0, 0 errors
-- [ ] `npx vitest run apps/ascendly` all pass, coverage 100% lines/functions/branches/statements
-- [ ] `npm run build` static export produces `apps/ascendly/out/index.html` (title, Roboto stylesheet, componentdock.com credit, 0 provenance strings, all picsum seeds)
-- [ ] TEMPLATES.md rows 345, 954, 2580 marked `[x]` at bookkeeping; README status counts regenerated
-- [ ] `'use client'` on exactly 2 non-test files (Navbar, Hero)
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] Navigation bar — the navbar SHALL show the site name "Ascendly" and a "Home" link pointing to the page root
-- [ ] Hero section — it SHALL show a level-1 headline ("Grow Up Your Business.") with the cream right-half band
-- [ ] Feature cards — it SHALL render three cards titled "Financial Analysis", "Marketing Plans", "Optimize Solutions" with the middle card active
-- [ ] Solutions section — it SHALL show the heading "Our Solutions" on the cream left-half band with six cards
-- [ ] Testimonial — it SHALL show the heading "Testimonial" with quote + author + portrait
-- [ ] Blog section — it SHALL show the heading "Blog" and a "View All" link with three bordered cards
-- [ ] CTA band — it SHALL show the headline "Let's work together to make your business growth dramatically."
-- [ ] Footer — it SHALL show the site name "Ascendly" (uppercase logo), Contact Us column, two duplicate link columns, five social icons, copyright
-- [ ] Page composition — the page SHALL compose the Navbar in the banner landmark, all sections in the main landmark, and the Footer in the contentinfo landmark, title "Ascendly — Business Template"
+- [x] `bash scripts/verify-app.sh ascendly` passes (typecheck + lint + 100% coverage + build)
+- [x] `npx tsc --noEmit` exit 0, 0 errors
+- [x] `npx eslint .` exit 0, 0 errors
+- [x] `npx vitest run apps/ascendly` all pass, coverage 100% lines/functions/branches/statements
+- [x] `npm run build` static export produces `apps/ascendly/out/index.html` (title, Roboto stylesheet, componentdock.com credit, 0 provenance strings, all picsum seeds)
+- [x] TEMPLATES.md rows 345, 954, 2580 marked `[x]` at bookkeeping; README status counts regenerated
+- [x] `'use client'` on exactly 2 non-test files (Navbar, Hero)
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
+- [x] Navigation bar — the navbar SHALL show the site name "Ascendly" and a "Home" link pointing to the page root
+- [x] Hero section — it SHALL show a level-1 headline ("Grow Up Your Business.") with the cream right-half band
+- [x] Feature cards — it SHALL render three cards titled "Financial Analysis", "Marketing Plans", "Optimize Solutions" with the middle card active
+- [x] Solutions section — it SHALL show the heading "Our Solutions" on the cream left-half band with six cards
+- [x] Testimonial — it SHALL show the heading "Testimonial" with quote + author + portrait
+- [x] Blog section — it SHALL show the heading "Blog" and a "View All" link with three bordered cards
+- [x] CTA band — it SHALL show the headline "Let's work together to make your business growth dramatically."
+- [x] Footer — it SHALL show the site name "Ascendly" (uppercase logo), Contact Us column, two duplicate link columns, five social icons, copyright
+- [x] Page composition — the page SHALL compose the Navbar in the banner landmark, all sections in the main landmark, and the Footer in the contentinfo landmark, title "Ascendly — Business Template"

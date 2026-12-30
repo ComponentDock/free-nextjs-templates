@@ -3,61 +3,147 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 283
-- **Current template:** `settle` — DONE (source ColorLib "Aranoz" — THREE
-  duplicate checklist rows: **Bootstrap line 343** flipped `[~]` early
-  (`4eab882`); **Business line 949** and **Ecommerce line 1644** stayed
+- **Iteration:** 284
+- **Current template:** `ascendly` — DONE (source ColorLib "Arcwork" — THREE
+  duplicate checklist rows: **Bootstrap line 345** flipped `[~]` early
+  (`11473b3`); **Business line 954** and **Portfolio line 2580** stayed
   `[ ]` until bookkeeping and all three are now `[x]` — same
-  duplicate-row pattern as `canvas`/`palate`; the React pipeline maps all
-  three rows to `settle`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/settle`: `src/app/page.tsx` **server
-  component** (twin's `App.tsx`) = `Navbar` + `main` (`HeroSlider` →
-  `FeaturedCategories` → `ProductGrid` "awesome shop" → `OfferBand` →
-  `ProductGrid` Best Sellers → `SubscribeBand` → `ClientLogos`) +
-  `Footer`; **`'use client'` on exactly 4 files** (`Navbar.tsx` —
-  dark-mode state + document-root effect, `HeroSlider.tsx` — slide index
-  with wrap-around, `SubscribeBand.tsx` — form state, `Footer.tsx` —
-  newsletter state); the other 6 components (FeaturedCategories,
-  ProductGrid, ProductCard, OfferBand, ClientLogos, BrandIcon), `page`
-  and `layout` stay server components; 10 components + 10 component test
-  files + `data.ts` + `test/setup.ts` ported **byte-identical** to the
-  twin after the ui-import swap (`@free-react-templates/ui` →
-  `@free-nextjs-templates/ui`: `ButtonLink` in HeroSlider/OfferBand,
-  `Button` in SubscribeBand, `cn` in ProductCard) + `'use client'`
-  directive normalization (strict `diff`-verified: **21/21 files
-  identical**); **NO copy deltas** (the twin already rebrands everything
-  to "Settle" — "© Settle. All rights reserved.", no source credit line);
-  `App.test.tsx` → `page.test.tsx` (all sections in order, 16 add-to-cart
-  buttons, 2 textboxes, footer) + `layout.test.tsx` (title/fonts/lang);
-  `@theme` tokens 1:1 (brand `#ff3368`, hero `#ecfdff`, paper `#f8fbff`,
-  mist `#f9f9ff`, ink `#2a2a2a`, body `#797979`, primary-400..800 pink
-  scale, Poppins `--font-sans`); Poppins 300–700 Google Fonts `<link>`
-  in the root layout; placeholder photos = 26 seeded picsum URLs
-  (`settle-h1..4`, `settle-c1..4`, `settle-p1..12`, `settle-b1..4`,
-  `settle-offer`, `settle-subscribe` — hero slides 2–4 ride the JS chunk,
-  only the active slide renders server-side, as in the twin); lucide
-  icons (Moon, Sun, Search, Heart, ShoppingCart, ChevronLeft, ChevronRight)
-  - 3 inline-SVG brand glyphs (GitHub, X, LinkedIn); `globals.css` with
-    the conventions-required `@source` lines; 12 test files, **18 tests**
-    (page 1 + layout 3 + Navbar 2 + HeroSlider 2 + SubscribeBand 2 +
-    Footer 2 + FeaturedCategories 1 + OfferBand 1 + ProductCard 1 +
-    ProductGrid 1 + ClientLogos 1 + BrandIcon 1)
-- **Spec:** `openspec/specs/template-settle/spec.md` — **12 requirements /
-  17 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
-  `npx openspec validate --specs` → **283 passed, 0 failed**; inherits the
+  duplicate-row pattern as `canvas`/`settle`; the React pipeline maps all
+  three rows to `ascendly`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/ascendly`: `src/app/page.tsx` **server
+  component** (twin's `App.tsx`) = `Navbar` + `main` (`Hero` → `Features`
+  → `Solutions` → `Testimonial` → `Blog` → `CtaBand`) + `Footer`;
+  **`'use client'` on exactly 2 files** (`Navbar.tsx` — dark-mode state +
+  document-root effect, `Hero.tsx` — typed-word `setInterval` cycle); the
+  other 7 components (Features, Solutions, Testimonial, Blog, CtaBand,
+  CtaLink, BrandIcon), `page` and `layout` stay server components; 10
+  components + 10 component test files + `data.ts` + `test/setup.ts`
+  ported **byte-identical** to the twin after the ui-import swap
+  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+  `Features`) + `'use client'` directive normalization (strict
+  `diff`-verified: **20/22 files identical after the import swap; the 2
+  client files identical after stripping the directive — 22/22**);
+  **NO copy deltas** (the twin already rebrands everything to "Ascendly"
+  — "© Ascendly. All rights reserved.", Component Dock credit already in
+  the twin's footer); `App.test.tsx` → `page.test.tsx` (all sections in
+  order + banner/main/contentinfo landmark assertions) +
+  `layout.test.tsx` (title/Roboto stylesheet/lang); `@theme` tokens 1:1
+  (brand `#3b4eda`, cream `#fff6da`, muted `#6c7b95`, ink `#212529`,
+  tint `#f8f9fa`, primary-400..800 indigo scale, Roboto `--font-sans`);
+  `globals.css` with the conventions-required `@source` lines; Roboto
+  400–900 Google Fonts `<link>` in the root layout; placeholder photos =
+  7 seeded picsum URLs (`ascendly-1..7` — solutions reuse seeds 1–3
+  twice, as in the twin; testimonial uses seed 4, blog 5–7); lucide icons
+  (Moon, Sun, BarChart3, TrendingUp, Briefcase) + 5 inline-SVG brand
+  glyphs (Facebook, X, LinkedIn, Instagram, Skype); 12 test files,
+  **23 tests** (page 1 + layout 3 + Navbar 2 + Hero 2 + Features 2 +
+  CtaLink 2 + BrandIcon 5-it.each + Blog 1 + CtaBand 1 + Solutions 1 +
+  Testimonial 1)
+- **Spec:** `openspec/specs/template-ascendly/spec.md` — **11 requirements
+  / 14 `#### Scenario:` blocks / 18-item verification checklist + 10-item
+  "Next.js port deltas" section (all 28 boxes checked at ship)**;
+  `npx openspec validate --specs` → **284 passed, 0 failed**; inherits the
   React prep's live-preview findings (preview
-  `preview.colorlib.com/theme/aranoz/` HTTP 200 + style.css token sweep,
-  screenshot `aranoz-free-template.jpg`), the measured token table
-  (`#ff3368` / `#ecfdff` / `#f8fbff` / `#f9f9ff` / `#2a2a2a` /
-  `#797979` / Poppins) and a 12-item "Next.js port deltas" section
-  (metadata title, layout-head font link, `globals.css` + `@source`,
-  4-file client boundary, ui-import swap, page/layout test split, vitest
-  `oxc` jsx override, plain `<img>` + hash anchors, no copy deltas, no
-  react-router/Vite APIs, no deploy config).
+  `preview.colorlib.com/theme/arcwork/` HTTP 200 + style.css token sweep,
+  screenshot `arcwork-free-template.jpg`), the measured token table
+  (`#3b4eda` / `#fff6da` / `#6c7b95` / `#212529` / `#f8f9fa` / Roboto
+  400–900) and the 10-item "Next.js port deltas" section (metadata title,
+  layout-head font link, `globals.css` + `@source`, 2-file client
+  boundary, ui-import swap, page/layout test split, vitest `oxc` jsx
+  override, plain `<img>` + hash anchors, no react-router/Vite APIs, no
+  deploy config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 284 — `ascendly` (2026-12-30), all run for real:
+
+- Claim commit `11473b3` (the `Arcwork` TEMPLATES.md **Bootstrap** row, line
+  345, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 954 and Portfolio line 2580** which
+  stayed `[ ]` until bookkeeping (the claim flipped only the first row; the
+  React pipeline maps all three rows to `ascendly`, all three flipped
+  together at ship — same duplicate-row pattern as `palate`/`canvas`/`settle`)
+  — spec first: `openspec/specs/template-ascendly/spec.md` — **11
+  requirements / 14 `#### Scenario:` blocks / 18-item verification
+  checklist + 10-item "Next.js port deltas" section (all 28 boxes checked
+  at ship)**; `npx openspec validate --specs` → **284 passed, 0 failed**;
+  inherits the React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/arcwork/` HTTP 200 + style.css token sweep,
+  screenshot `arcwork-free-template.jpg`), the measured token table
+  (`#3b4eda` / `#fff6da` / `#6c7b95` / `#212529` / `#f8f9fa` / Roboto
+  400–900) and a 10-item "Next.js port deltas vs the React twin" section
+  (metadata title, layout-head Google Fonts link, `globals.css` +
+  `@source`, 2-file client boundary, ui-import swap, page/layout test
+  split, app-level vitest `oxc` jsx override, plain `<img>` + hash
+  anchors, no react-router/Vite APIs, no deploy config).
+- Spec commit `856d0d8` · feature commit `93717a4` (`apps/ascendly` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, +28 lines, no
+  version churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/ascendly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html` title +
+  description → `metadata` ("Ascendly — Business Template", description
+  with "React" → "Next.js"), `index.html` Roboto `400;500;700;900`
+  `<link>` → root layout `<head>` (preconnect ×2 + stylesheet), Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the
+  conventions-required `@source` lines + the class-based
+  `@custom-variant` dark-mode variant + the `@theme` tokens ported 1:1:
+  brand `#3b4eda`, cream `#fff6da`, muted `#6c7b95`, ink `#212529`,
+  tint `#f8f9fa`, primary-400..800 indigo scale, Roboto `--font-sans`);
+  **`'use client'` on exactly 2 files** (Navbar, Hero); Features,
+  Solutions, Testimonial, Blog, CtaBand, CtaLink, BrandIcon, `page` and
+  `layout` stay server components; 10 components + 10 component tests +
+  `data.ts` + `test/setup.ts` ported **byte-identical** to the twin after
+  the ui-import swap (`cn` in Features) + `'use client'` directive
+  normalization (strict `diff`-verified: **22/22 files identical**); no
+  copy deltas; `App.test.tsx`'s section assertions → `page.test.tsx`
+  (plus banner/main/contentinfo landmark assertions), title/font/lang →
+  `layout.test.tsx`.
+- Gates (`bash scripts/verify-app.sh ascendly`, green run 1 on the first
+  tree with zero code fixes, green run 2 on the committed tree, `set -e`
+  script with tsc+eslint inside): `npx tsc --noEmit` → exit 0, 0 errors
+  (also run standalone, exit 0) · `npx eslint .` → exit 0, 0 errors (also
+  run standalone, exit 0) · `npx vitest run apps/ascendly` → **12 test
+  files, 23/23 tests passed**, coverage **100%** (statements 59/59,
+  branches 5/5, functions 30/30, lines 55/55, "No files with missing
+  coverage", 13 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/ascendly/out/index.html`
+  51,713 B, grep-verified: title `Ascendly — Business Template`, the
+  `Roboto:wght@400;500;700;900` Google Fonts stylesheet, the
+  componentdock.com credit, "Grow Up Your", "Financial Analysis",
+  "Marketing Plans", "Optimize Solutions", "Our Solutions", "Testimonial",
+  "Craig Stephen", "View All", "July 17, 2019 by Admin", "Let's work
+  together", "All rights reserved", "hello@mydomain.com", "+1 829 2293
+  382", 0 `colorlib`, all **7 distinct picsum seeds** present
+  (`ascendly-1..7`).
+- Provenance: `grep -ril -e colorlib -e arcwork apps/ascendly` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `colorlib` in
+  `out/index.html` → 0; `'use client'` on exactly 2 non-test files
+  (`Navbar.tsx`, `Hero.tsx`); strict `diff` confirms 22/22 component +
+  test + data files identical to the twin after the ui-import swap +
+  directive; Prettier clean on spec + app.
+- Commits pushed (`git push --no-verify origin main`): `11473b3` claim ·
+  `856d0d8` spec · `93717a4` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **663 [x], 0 [~]** (excluding the legend line), 291 unique checked
+  names, README **291 / 2928 (663 checked lines)** + `Arcwork`
+  duplicate-category note (Bootstrap, Business, Portfolio) + `ascendly`
+  appended to the shipped-name list + ported bullet `apps/ascendly`
+  (iteration 284); spec checklist 28/28 (18 verification + 10 port
+  deltas), spec 11 req / 14 scenarios, provenance 0, 0 bad filenames,
+  client boundary 2 files, export title + credit + Roboto + all 7 seeds
+  confirmed.
+- Template: `apps/ascendly` ← ColorLib "Arcwork" (Bootstrap line 345 +
+  Business line 954 + Portfolio line 2580) ← React ref
+  `/root/free-react-templates/apps/ascendly`.
+- PIPELINE top-3 backlog: 1) Ashion → `atelier`, 2) Aspiration → `kindred`, 3) Basketball → `swish`
+- Blockers: none. Next-demo deploy target remains an open decision (no
+  deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 283 — `settle` (2026-12-30), all run for real:
 
