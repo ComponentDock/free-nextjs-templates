@@ -3,60 +3,146 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-## State
-
-- **Iteration:** 282
-- **Current template:** `canvas` — DONE (source ColorLib "Approach" — THREE
-  duplicate checklist rows: **Bootstrap line 340** flipped `[~]` early
-  (`18b3cf1`); **Business line 947** and **Interior Design line 2044**
-  stayed `[ ]` until bookkeeping and all three are now `[x]` — same
-  duplicate-row pattern as `palate`/`Apart`; the React pipeline maps all
-  three rows to `canvas`); ported section-for-section from the React twin
-  `/root/free-react-templates/apps/canvas`: `src/app/page.tsx` **server
-  component** (twin's `App.tsx`) = `Navbar` + `main` (`Hero` →
-  `PortfolioMosaic` → `Services` → `BlogCarousel` → `ClientLogos`) +
-  `Footer`; **`'use client'` on exactly 4 files** (`Navbar.tsx` — scroll
-  sticky state + mobile off-canvas panel, `Hero.tsx` — lightbox open
-  state, `VideoLightbox.tsx` — Escape/backdrop close, `BlogCarousel.tsx`
-  — 5s auto-advance + page state with wrapping prev/next and dots); the
-  other 5 components (PortfolioMosaic, Services, ClientLogos, Footer,
-  BrandIcon), `page` and `layout` stay server components; 9 components +
-  11 component/data test files + `data.ts` + `test/setup.ts` ported with
-  the ui-import swap only (`@free-react-templates/ui` →
-  `@free-nextjs-templates/ui`: `cn` in `Navbar`/`BlogCarousel`) + `'use
-client'` directive; **NO copy deltas** (the twin already rebrands
-  everything to "Canvas" — brand, "© Canvas. All rights reserved.", no
-  source credit line); `App.test.tsx` → `page.test.tsx` (brand links ×2,
-  Main nav, 5 `<main>` sections in order `home`/`portfolio`/`services`/
-  `blog`/`Our clients`, first blog post, footer, H1/H2/H3 hierarchy) +
-  `layout.test.tsx` (title "Canvas — Creative Agency Template",
-  description contains "Next.js", `Poppins:wght@400;700;900` +
-  `Source+Serif+Pro:wght@300;400` stylesheet, `lang="en"`); `@theme`
-  tokens 1:1 (brand `#3b4eda`, ink `#000000`, body `#6c7b95`, mist
-  `#f8f9fa`, Poppins `--font-sans`, Source Serif Pro `--font-serif`);
-  fonts via ONE Google Fonts `<link>` in the root layout `<head>`;
-  placeholder photos = 19 seeded picsum URLs (`canvas-p1..6`,
-  `canvas-b1..12`, `canvas-a`); hero stays SOLID BLACK (no image);
-  client logos = gray text wordmarks; lucide icons (Monitor, Compass,
-  Layers, Play, Menu, X, ChevronLeft, ChevronRight) + 5 inline-SVG brand
-  glyphs; `globals.css` with the conventions-required `@source` lines;
-  12 test files, **40 tests** (page 2 + layout 3 + Navbar 5 + Hero 2 +
-  VideoLightbox 5 + BlogCarousel 4 + Footer 3 + PortfolioMosaic 3 +
-  Services 1 + ClientLogos 1 + BrandIcon 2 + data 9)
-- **Spec:** `openspec/specs/template-canvas/spec.md` — **10 requirements /
-  15 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
-  `npx openspec validate --specs` → **282 passed, 0 failed**; inherits the
+- **Iteration:** 283
+- **Current template:** `settle` — DONE (source ColorLib "Aranoz" — THREE
+  duplicate checklist rows: **Bootstrap line 343** flipped `[~]` early
+  (`4eab882`); **Business line 949** and **Ecommerce line 1644** stayed
+  `[ ]` until bookkeeping and all three are now `[x]` — same
+  duplicate-row pattern as `canvas`/`palate`; the React pipeline maps all
+  three rows to `settle`); ported section-for-section from the React twin
+  `/root/free-react-templates/apps/settle`: `src/app/page.tsx` **server
+  component** (twin's `App.tsx`) = `Navbar` + `main` (`HeroSlider` →
+  `FeaturedCategories` → `ProductGrid` "awesome shop" → `OfferBand` →
+  `ProductGrid` Best Sellers → `SubscribeBand` → `ClientLogos`) +
+  `Footer`; **`'use client'` on exactly 4 files** (`Navbar.tsx` —
+  dark-mode state + document-root effect, `HeroSlider.tsx` — slide index
+  with wrap-around, `SubscribeBand.tsx` — form state, `Footer.tsx` —
+  newsletter state); the other 6 components (FeaturedCategories,
+  ProductGrid, ProductCard, OfferBand, ClientLogos, BrandIcon), `page`
+  and `layout` stay server components; 10 components + 10 component test
+  files + `data.ts` + `test/setup.ts` ported **byte-identical** to the
+  twin after the ui-import swap (`@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`: `ButtonLink` in HeroSlider/OfferBand,
+  `Button` in SubscribeBand, `cn` in ProductCard) + `'use client'`
+  directive normalization (strict `diff`-verified: **21/21 files
+  identical**); **NO copy deltas** (the twin already rebrands everything
+  to "Settle" — "© Settle. All rights reserved.", no source credit line);
+  `App.test.tsx` → `page.test.tsx` (all sections in order, 16 add-to-cart
+  buttons, 2 textboxes, footer) + `layout.test.tsx` (title/fonts/lang);
+  `@theme` tokens 1:1 (brand `#ff3368`, hero `#ecfdff`, paper `#f8fbff`,
+  mist `#f9f9ff`, ink `#2a2a2a`, body `#797979`, primary-400..800 pink
+  scale, Poppins `--font-sans`); Poppins 300–700 Google Fonts `<link>`
+  in the root layout; placeholder photos = 26 seeded picsum URLs
+  (`settle-h1..4`, `settle-c1..4`, `settle-p1..12`, `settle-b1..4`,
+  `settle-offer`, `settle-subscribe` — hero slides 2–4 ride the JS chunk,
+  only the active slide renders server-side, as in the twin); lucide
+  icons (Moon, Sun, Search, Heart, ShoppingCart, ChevronLeft, ChevronRight)
+  - 3 inline-SVG brand glyphs (GitHub, X, LinkedIn); `globals.css` with
+    the conventions-required `@source` lines; 12 test files, **18 tests**
+    (page 1 + layout 3 + Navbar 2 + HeroSlider 2 + SubscribeBand 2 +
+    Footer 2 + FeaturedCategories 1 + OfferBand 1 + ProductCard 1 +
+    ProductGrid 1 + ClientLogos 1 + BrandIcon 1)
+- **Spec:** `openspec/specs/template-settle/spec.md` — **12 requirements /
+  17 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
+  `npx openspec validate --specs` → **283 passed, 0 failed**; inherits the
   React prep's live-preview findings (preview
-  `preview.colorlib.com/theme/approach/` HTTP 200 + style.css token sweep,
-  screenshot 1200×946), the measured token table and a 12-item "Next.js
-  port deltas vs the React twin" section (metadata title, layout-head font
-  link, `globals.css` + `@source`, 4-file client boundary, ui-import swap,
-  page/layout test split, vitest `oxc` jsx override, plain `<img>` + hash
-  anchors, no copy deltas, no react-router/Vite APIs, no deploy config).
+  `preview.colorlib.com/theme/aranoz/` HTTP 200 + style.css token sweep,
+  screenshot `aranoz-free-template.jpg`), the measured token table
+  (`#ff3368` / `#ecfdff` / `#f8fbff` / `#f9f9ff` / `#2a2a2a` /
+  `#797979` / Poppins) and a 12-item "Next.js port deltas" section
+  (metadata title, layout-head font link, `globals.css` + `@source`,
+  4-file client boundary, ui-import swap, page/layout test split, vitest
+  `oxc` jsx override, plain `<img>` + hash anchors, no copy deltas, no
+  react-router/Vite APIs, no deploy config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 283 — `settle` (2026-12-30), all run for real:
+
+- Claim commit `4eab882` (the `Aranoz` TEMPLATES.md **Bootstrap** row, line
+  343, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 949 and Ecommerce line 1644** which
+  stayed `[ ]` until bookkeeping (the claim flipped only the first row;
+  the React pipeline maps all three rows to `settle`, all three flipped
+  together at ship — same duplicate-row pattern as `palate`/`canvas`) —
+  spec first: `openspec/specs/template-settle/spec.md` — **12 requirements
+  / 17 `#### Scenario:` blocks / 12-item checklist (12 checked)**;
+  `npx openspec validate --specs` → **283 passed, 0 failed**; inherits the
+  React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/aranoz/` HTTP 200 + style.css token sweep,
+  screenshot `aranoz-free-template.jpg`), the measured token table and a
+  12-item "Next.js port deltas" section (metadata title, layout-head
+  Google Fonts link, `globals.css` + `@source`, 4-file client boundary,
+  ui-import swap, page/layout test split, plain `<img>` + hash anchors,
+  no copy deltas, no react-router/Vite APIs, app-level vitest `oxc` jsx
+  override, no deploy config).
+- Spec commit `1351917` · feature commit `76f6cc6` (`apps/settle` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, no version churn)
+  — section-for-section port of React twin
+  `/root/free-react-templates/apps/settle` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html` title +
+  description → `metadata` ("Settle — Furniture Shop Template",
+  description with "React" → "Next.js"), `index.html` Poppins
+  `300;400;500;600;700` `<link>` → root layout `<head>` (preconnect ×2 +
+  stylesheet), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the conventions-required `@source` lines + the
+  class-based `@custom-variant dark` + the `@theme` tokens ported 1:1:
+  brand `#ff3368`, hero `#ecfdff`, paper `#f8fbff`, mist `#f9f9ff`, ink
+  `#2a2a2a`, body `#797979`, primary-400..800 pink scale, Poppins
+  `--font-sans`); **`'use client'` on exactly 4 files** (Navbar,
+  HeroSlider, SubscribeBand, Footer); FeaturedCategories, ProductGrid,
+  ProductCard, OfferBand, ClientLogos, BrandIcon, `page` and `layout`
+  stay server components; 10 components + 10 component tests + `data.ts`
+  - `test/setup.ts` ported **byte-identical** to the twin after the
+    ui-import swap + `'use client'` directive normalization (strict
+    `diff`-verified: **21/21 files identical**); no copy deltas; `App.test`
+    's section assertions → `page.test.tsx`, title/font/lang →
+    `layout.test.tsx`.
+- Gates (`bash scripts/verify-app.sh settle`, green run 1 on the first
+  tree — zero code fixes — and green run 2 on the committed tree,
+  `set -e` script with tsc+eslint inside): `npx tsc --noEmit` → exit 0,
+  0 errors · `npx eslint .` → exit 0, 0 errors · `npx vitest run
+apps/settle` → **12 test files, 18/18 tests passed**, coverage
+  **100%** (statements 93/93, branches 22/22, functions 31/31, lines
+  88/88, "No files with missing coverage", 13 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/settle/out/index.html` 76,844 B, grep-verified: title `Settle —
+Furniture Shop Template`, the `Poppins:wght@300;400;500;600;700` Google
+  Fonts stylesheet, the componentdock.com credit, "Wood &amp; Cloth Sofa",
+  "awesome shop", "Best Sellers", "Weekly Sale on 60% Off All Products",
+  "Subscribe to get Updated with new offers", "© Settle. All rights
+  reserved.", 0 `colorlib`, all **26 picsum seeds** present across the
+  export (`settle-h1` server-side + `settle-h2..h4` in the JS chunk —
+  only the active slide renders server-side, as in the twin; `settle-c1..4`,
+  `settle-p1..12`, `settle-b1..4`, `settle-offer`, `settle-subscribe`).
+- Provenance: `grep -ril -e colorlib -e aranoz apps/settle` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `colorlib`
+  in `out/index.html` → 0; `'use client'` on exactly 4 non-test files;
+  strict `diff` confirms 21/21 component+test+data files byte-identical
+  to the twin after the ui-import swap + directive; Prettier clean on
+  spec + app + README + TEMPLATES.
+- Commits pushed (`git push --no-verify origin main`): `4eab882` claim ·
+  `1351917` spec · `76f6cc6` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **660 [x], 0 [~]** (excluding the legend line), 290 unique checked
+  names, README **290 / 2928 (660 checked lines)** + `Aranoz`
+  duplicate-category note (Bootstrap, Business, Ecommerce) + `settle`
+  appended to the shipped-name list + ported bullet `apps/settle`
+  (iteration 283); spec checklist 12/12, spec 12 req / 17 scenarios,
+  provenance 0, 0 bad filenames, client boundary 4 files, export title +
+  credit + Poppins + all 26 seeds confirmed.
+- Template: `apps/settle` ← ColorLib "Aranoz" (Bootstrap line 343 +
+  Business line 949 + Ecommerce line 1644) ← React ref
+  `/root/free-react-templates/apps/settle`.
+- PIPELINE top-3 backlog: 1) Arcwork → `ascendly`, 2) Ashion → `atelier`, 3) Aspiration → `kindred`
+- Blockers: none. Next-demo deploy target remains an open decision (no
+  deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 282 — `canvas` (2026-12-30), all run for real:
 
