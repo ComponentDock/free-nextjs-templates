@@ -88,13 +88,13 @@ finished React twin `/root/free-react-templates/apps/palate`.
      Headlines: **"Our Delicious Specialties"**, **"The Best Place to Kick
      Off Your Day"** (source typo "Kick of" — fixed), **"Creamy Hot and
      Ready to Serve"**. White dot indicators (18px circles, `2px solid
-     rgba(255,255,255,.5)`, active = white) centered at bottom 40px;
+rgba(255,255,255,.5)`, active = white) centered at bottom 40px;
      auto-advance every 5s, wrapping; dots jump to a slide.
   4. **About** (`#about`) — centered block: script word "About"
      (Miss Fajardose, 100px, orange) floating above the heading **"Palate
      Restaurant"** (50px, weight 900) with a lorem paragraph beneath, and a
      90px orange circle play button (white `Play` glyph, shadow `0 0 34px
-     -8px rgba(0,0,0,.1)`) with `margin-bottom:-45px` so it overlaps the
+-8px rgba(0,0,0,.1)`) with `margin-bottom:-45px` so it overlaps the
      counter section's top edge. (The twin keeps the source brand word in
      this heading; this port rebrands it to "Palate Restaurant" — see the
      provenance requirement; nav/footer brand copy is already "Palate".)
