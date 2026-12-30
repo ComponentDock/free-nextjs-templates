@@ -5,57 +5,147 @@ run; update this file at the end of every run.
 
 ## State
 
-- **Iteration:** 280
-- **Current template:** `dwell` — DONE (source ColorLib "Apart" — the
-  Bootstrap row (line 337) was flipped `[~]` early (`44543f0`); the
-  duplicate **Business** row (line 945) stayed `[ ]` until bookkeeping and
-  both rows are now `[x]`; the React pipeline maps both rows to `dwell`);
-  ported section-for-section from the React twin
-  `/root/free-react-templates/apps/dwell`: `src/app/page.tsx` **server
-  component** (twin's `App.tsx` minus its `document.title` effect) →
-  `Navbar` + `main` (`Hero` → `PropertyInformation` → `BrowseApartments`
-  → `FeaturedApartments` → `Testimonials` → `News` → `SocialStrip`) +
-  `Footer`; **`'use client'` on exactly 3 files** (`Navbar.tsx` — desktop
-  dropdown + mobile slide-in panel, `Testimonials.tsx` — carousel index
-  with wrapping prev/next + dots, `Footer.tsx` — newsletter state); the
-  other 6 sections, `page` and `layout` stay server components; 9
-  components + 9 component tests + `data.ts` + `test/setup.ts` ported with
-  the ui-import swap only (`@free-react-templates/ui` →
-  `@free-nextjs-templates/ui`: `cn`, `ButtonLink`, `Button`) +
-  `'use client'` directive normalization (strict `diff`-verified:
-  `data.ts` and `globals.css` byte-identical to the twin's `data.ts` /
-  `index.css`, 15 files byte-identical after the swap, the 3 client files
-  differ only by the directive + import path); ONE test delta — the twin's
-  `Footer.test.tsx` provenance regex literal (`/Colorlib/`) may not appear
-  in app files, so it now asserts the Component Dock credit link (same
-  guarantee, no assertion weakened); `App.test.tsx`'s section-order
-  assertions → `page.test.tsx` (6 sections in order + nav/contentinfo +
-  hero H1/CTA + social-strip placement), title/font/lang →
-  `layout.test.tsx` (title "Dwell — Apartment & Real Estate Template",
-  `Oswald:wght@400;500;700` + `Nunito+Sans:wght@400;600;700`
-  stylesheet); `@theme` tokens 1:1 (brand `#e3c4a8`, brand-dark `#ddb795`,
-  brand-hover `#eec60a`, ink `#333`, soft `#edf0f5`, muted `#777`,
-  faint `#737373`, secondary `#6c757d`, Oswald `--font-heading` + Nunito
-  Sans `--font-sans`); seeded picsum photos (dwell-hero / -property /
-  -1..4 / -t1..t6 / -n1..n3 / -video — 16 distinct seeds); lucide icons +
-  inline SVG social marks; 11 test files, **32 tests** (page 3 + layout 3
-  - Navbar 5 + Testimonials 4 + Footer 5 + BrowseApartments 3 +
-    PropertyInformation 2 + Hero 2 + News 2 + SocialStrip 1 +
-    FeaturedApartments 2)
-- **Spec:** `openspec/specs/template-dwell/spec.md` — **12 requirements
-  / 15 `#### Scenario:` blocks / 14-item checklist (14 checked)**;
-  `npx openspec validate --specs` → **280 passed, 0 failed**; inherits the
-  React prep's design-reference findings (live preview
-  `preview.colorlib.com/theme/apart/` HTTP 200 + style.css/token sweep,
-  screenshot 1200×946), the measured token table and an 11-item "Next.js
-  port deltas vs the React twin" section (metadata title, layout-head
-  font link, `globals.css`, 3-file client boundary, ui-import swap, plain
-  `<img>` + hash anchors, no react-router/Vite APIs, app-level vitest
-  `oxc` jsx override, no deploy config).
+- **Iteration:** 281
+- **Current template:** `palate` — DONE (source ColorLib "Appetizer" — FOUR
+  duplicate checklist rows: **Bootstrap line 338** flipped `[~]` early
+  (`0cb183d`); **Business line 946**, **Food Drinks line 1852** and
+  **Restaurant line 2752** stayed `[ ]` until bookkeeping and all four are
+  now `[x]` — same duplicate-row pattern as `Apart`/`dwell`; the React
+  pipeline maps all four rows to `palate`); ported section-for-section from
+  the React twin `/root/free-react-templates/apps/palate`: `src/app/page.tsx`
+  **server component** (twin's `App.tsx`) = `TopBar` + `Navbar` + `main`
+  (`HeroSlider` → `About` → `Counter` → `Services` → `MenuSection` →
+  `Reservation` → `Chefs` → `Testimony`) + `Footer`; **`'use client'` on
+  exactly 6 files** (`Navbar.tsx` — scroll `.scrolled` state + mobile
+  panel, `HeroSlider.tsx` — 5s auto-advance + dots, `Counter.tsx` —
+  IntersectionObserver + rAF count-up with render-derived fallback,
+  `Reservation.tsx` — form success state, `Testimony.tsx` — carousel index
+  with wrapping prev/next + dots, `Footer.tsx` — newsletter validation
+  state); the other 7 components (TopBar, About, Services, MenuSection,
+  Chefs, BrandIcon, SectionHeading), `page` and `layout` stay server
+  components; 13 components + 17 test files + `data.ts` + `buttons.ts` +
+  `test/setup.ts` ported with the ui-import swap only
+  (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+  `Navbar`/`HeroSlider`/`Testimony`) + `'use client'` directive
+  normalization; ONE copy delta (provenance rule, documented in the spec's
+  12-item "Next.js port deltas"): the twin's About heading **"Appetizer
+  Restaurant" → "Palate Restaurant"** so no source brand word ships in
+  `apps/palate` (the twin's nav/footer brand copy is already "Palate"; the
+  twin itself kept the source word — this port does not); `App.test.tsx` →
+  `page.test.tsx` (8 `<main>` sections in order — ids `home`/`about`/
+  `menu`/`reservation` — top bar + nav + contentinfo + hero H1/CTA +
+  all six H2s + counter figures + copyright) + `layout.test.tsx` (title
+  "Palate — Restaurant Template", description contains "Next.js",
+  `Poppins:wght@300;400;500;600;700;900` + `Monoton` + `Miss+Fajardose`
+  stylesheet, `lang="en"`); `@theme` tokens 1:1 (brand `#ffa323`, ink
+  `#000`, body `#666666`, footer `#141313`, mist `#fafafa`, Poppins
+  `--font-sans`, Monoton `--font-display`, Miss Fajardose `--font-script`);
+  fonts via ONE Google Fonts `<link>` in the root layout `<head>`;
+  placeholder photos = 4 pinned picsum ids (292/1080/431 hero, 425
+  counter) + 34 seeds (`palate-m1..18`, `palate-c1..4`, `palate-t1..5`,
+  `palate-testimonial`, `palate-i1..i6`); lucide icons + inline-SVG brand
+  marks; `globals.css` gains the conventions-required `@source '../..'` +
+  `@source '../../../../packages/ui/src'` lines; 17 test files, **46
+  tests** (page 3 + layout 3 + Navbar 4 + HeroSlider 4 + Testimony 3 +
+  Footer 3 + Counter 3 + Reservation 2 + BrandIcon 2 + data 11 + buttons
+  2 + TopBar 1 + Services 1 + SectionHeading 1 + MenuSection 1 + Chefs 1
+  - About 1)
+- **Spec:** `openspec/specs/template-palate/spec.md` — **14 requirements /
+  19 `#### Scenario:` blocks / 11-item checklist (11 checked)**;
+  `npx openspec validate --specs` → **281 passed, 0 failed**; inherits the
+  React prep's live-preview findings (preview
+  `preview.colorlib.com/theme/appetizer/` HTTP 200 + style.css token sweep,
+  screenshot 1200×946, food-subject picsum ids verified 2026-08-12), the
+  measured token table and a 12-item "Next.js port deltas vs the React
+  twin" section (metadata title, layout-head font link, `globals.css` +
+  `@source`, 6-file client boundary, ui-import swap, page/layout test
+  split, vitest `oxc` jsx override, plain `<img>` + hash anchors, the
+  About-heading rebrand, no react-router/Vite APIs, no deploy config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE).
 
 ## Gate results
+
+Iteration 281 — `palate` (2026-12-30), all run for real:
+
+- Claim commit `0cb183d` (the `Appetizer` TEMPLATES.md **Bootstrap** row,
+  line 338, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 946, Food Drinks line 1852 and
+  Restaurant line 2752** which stayed `[ ]` until bookkeeping (the claim
+  flipped only the first row; the React pipeline maps all four rows to
+  `palate`, all four flipped together at ship) — spec first:
+  `openspec/specs/template-palate/spec.md` — **14 requirements / 19
+  `#### Scenario:` blocks / 11-item checklist (11 checked)**;
+  `npx openspec validate --specs` → **281 passed, 0 failed**; inherits the
+  React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/appetizer/` HTTP 200 + style.css/bootstrap
+  token sweep, screenshot 1200×946), the measured token table and a
+  12-item "Next.js port deltas vs the React twin" section (metadata
+  title, layout-head Google Fonts link, `globals.css` + `@source`, 6-file
+  client boundary, ui-import swap, plain `<img>` + hash anchors, About
+  heading rebrand, no react-router/Vite APIs, app-level vitest `oxc` jsx
+  override, no deploy config).
+- Spec commit `071ee77` · feature commit `121982d` (`apps/palate` +
+  `package-lock.json` — the workspace was registered via `npm install`,
+  +28 lock lines, no version churn) — section-for-section port of React
+  twin `/root/free-react-templates/apps/palate` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html` title +
+  description → `metadata` ("Palate — Restaurant Template", description
+  with "React" → "Next.js"), `index.html` Poppins + Monoton + Miss
+  Fajardose `<link>` → root layout `<head>` (preconnect ×2 +
+  stylesheet), Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + `@source` lines + the class-based
+  `@custom-variant dark` + the `@theme` tokens ported 1:1);
+  **`'use client'` on exactly 6 files** (Navbar, HeroSlider, Counter,
+  Reservation, Testimony, Footer); TopBar, About, Services, MenuSection,
+  Chefs, BrandIcon, SectionHeading, `page` and `layout` stay server
+  components; 13 components + 17 test files ported with the ui-import
+  swap only; ONE copy delta (provenance, no assertion weakened): About
+  heading "Appetizer Restaurant" → "Palate Restaurant" in `data.ts`,
+  `About.test.tsx` and `page.test.tsx`; `App.test.tsx`'s section-order
+  assertions → `page.test.tsx`, title/font/lang → `layout.test.tsx`.
+- Gates (`bash scripts/verify-app.sh palate`, green run 1 on the first
+  tree with zero code fixes, green run 2 after the Prettier reflow of
+  `page.test.tsx` + `About.test.tsx` + the spec — `set -e` script with
+  tsc+eslint inside): `npx tsc --noEmit` → exit 0, 0 errors (also run
+  standalone, exit 0) · `npx eslint .` → exit 0, 0 errors (also run
+  standalone, exit 0) · `npx vitest run apps/palate` → **17 test files,
+  46/46 tests passed**, coverage **100%** (statements 165/165, branches
+  52/52, functions 59/59, lines 157/157, "No files with missing
+  coverage", 17 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/palate/out/index.html`
+  110,316 B, grep-verified: `<title>Palate — Restaurant Template</title>`,
+  the `Monoton` + `Miss+Fajardose` + `Poppins` Google Fonts stylesheet,
+  the componentdock.com credit, "Our Delicious Specialties", "Palate
+  Restaurant", "Make Reservation", "Our Master Chef", "Happy Customer",
+  "© Palate. All rights reserved.", 0 `colorlib`, 0 `appetizer`, all
+  **34 distinct picsum seeds** + the 4 pinned ids (292/1080/431/425).
+- Provenance: `grep -ril colorlib apps/palate` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames
+  (`grep -ci colorlib` and `grep -ci appetizer` on `out/index.html` → 0);
+  the source brand word appears nowhere in `apps/palate` (the About
+  heading rebrand removed the twin's last occurrence); `'use client'` on
+  exactly 6 non-test files; Prettier clean on spec + app
+  (`npx prettier --check apps/palate openspec/specs/template-palate`).
+- Commits pushed (`git push --no-verify origin main`): `0cb183d` claim ·
+  `071ee77` spec · `121982d` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **654 [x], 0 [~]** (excluding the legend line), 288 unique checked
+  names, README **288 / 2928 (654 checked lines)** + `Appetizer`
+  duplicate-category note (Bootstrap, Business, Food Drinks, Restaurant)
+  - `palate` appended to the shipped-name list + ported bullet
+    `apps/palate` (iteration 281); spec checklist 11/11, spec 14 req / 19
+    scenarios, provenance 0, 0 bad filenames, client boundary 6 files,
+    export title + credit + all three fonts - 34 seeds + 4 ids confirmed.
+- Template: `apps/palate` ← ColorLib "Appetizer" (Bootstrap line 338 +
+  Business line 946 + Food Drinks line 1852 + Restaurant line 2752) ←
+  React ref `/root/free-react-templates/apps/palate`.
+- PIPELINE top-3 backlog: 1) Approach → `canvas`, 2) Aranoz → `settle`, 3) Arcwork → `ascendly`
+- Blockers: none. Next-demo deploy target remains an open decision (no
+  deploy config invented, per OUT OF SCOPE).
+
+## Gate results (prior iterations)
 
 Iteration 280 — `dwell` (2026-12-30), all run for real:
 
@@ -20058,9 +20148,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Aid → `succor`
-2. Allfood → `bistro`
-3. Amor → `caritas`
+1. Approach → `canvas`
+2. Aranoz → `settle`
+3. Arcwork → `ascendly`
 
 ## Open decisions
 

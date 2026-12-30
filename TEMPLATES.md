@@ -335,7 +335,7 @@
 - [x] **Amor** — [colorlib](https://colorlib.com/wp/template/amor/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amor-free-template.jpg) · [react demo](https://componentdock-demo-caritas.surge.sh)
 - [x] **Andrea** — [colorlib](https://colorlib.com/wp/template/andrea/) · [react demo](https://componentdock-demo-memoir.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/andrea-free-template.jpg)
 - [x] **Apart** — [colorlib](https://colorlib.com/wp/template/apart/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/apart-free-template.jpg) · [react demo](https://componentdock-demo-dwell.surge.sh)
-- [~] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
+- [x] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
 - [x] **Appli** — [colorlib](https://colorlib.com/wp/template/appli/) · [react demo](https://componentdock-demo-knotly.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appli-free-template.jpg)
 - [ ] **Approach** — [colorlib](https://colorlib.com/wp/template/approach/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/approach-free-template.jpg) · [react demo](https://componentdock-demo-canvas.surge.sh)
 - [x] **Appru** — [colorlib](https://colorlib.com/wp/template/appru/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appru-free-template.jpg) · [react demo](https://componentdock-demo-rocket.surge.sh)
@@ -943,7 +943,7 @@
 - [ ] **Backstop** — [colorlib](https://colorlib.com/wp/template/backstop/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/backstop-template.jpg) · [react demo](https://componentdock-demo-flowcert.surge.sh)
 - [ ] **Alazea** — [colorlib](https://colorlib.com/wp/template/alazea/) · [react demo](https://componentdock-demo-verdant.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/alazea-free-template.jpg)
 - [x] **Apart** — [colorlib](https://colorlib.com/wp/template/apart/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/apart-free-template.jpg) · [react demo](https://componentdock-demo-dwell.surge.sh)
-- [ ] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
+- [x] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
 - [ ] **Approach** — [colorlib](https://colorlib.com/wp/template/approach/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/approach-free-template.jpg) · [react demo](https://componentdock-demo-canvas.surge.sh)
 - [x] **Appy** — [colorlib](https://colorlib.com/wp/template/appy/) · [react demo](https://componentdock-demo-tandem.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appy-free-template.jpg)
 - [ ] **Aranoz** — [colorlib](https://colorlib.com/wp/template/aranoz/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aranoz-free-template.jpg) · [react demo](https://componentdock-demo-settle.surge.sh)
@@ -1849,7 +1849,7 @@
 
 ## Food Drinks (28)
 
-- [ ] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
+- [x] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
 - [ ] **Bakery** — [colorlib](https://colorlib.com/wp/template/bakery/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/bakery-free-template.jpg) · [react demo](https://componentdock-demo-loaf.surge.sh)
 - [x] **Blog Wordpress Themes** — [colorlib](https://colorlib.com/wp/template/blog-wordpress-themes/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/blog-templates.jpg) · [react demo](https://componentdock-demo-marginalia.surge.sh)
 - [x] **Brewhouse** — [colorlib](https://colorlib.com/wp/template/brewhouse/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/brewhouse-template-1770211139958.jpg) · [react demo](https://componentdock-demo-mocha.surge.sh)
@@ -2749,7 +2749,7 @@
 ## Restaurant (41)
 
 - [x] **Allfood** — [colorlib](https://colorlib.com/wp/template/allfood/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/allfood-free-template.jpg) · [react demo](https://componentdock-demo-bistro.surge.sh)
-- [ ] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
+- [x] **Appetizer** — [colorlib](https://colorlib.com/wp/template/appetizer/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/appetizer-free-template.jpg) · [react demo](https://componentdock-demo-palate.surge.sh)
 - [ ] **Bakery2** — [colorlib](https://colorlib.com/wp/template/bakery2/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/bakery2-free-template.jpg) · [react demo](https://componentdock-demo-crustly.surge.sh)
 - [ ] **Burger** — [colorlib](https://colorlib.com/wp/template/burger/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/burger-free-template.jpg) · [react demo](https://componentdock-demo-griddle.surge.sh)
 - [ ] **Buri** — [colorlib](https://colorlib.com/wp/template/buri/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/buri-free-template.jpg) · [react demo](https://componentdock-demo-ravida.surge.sh)

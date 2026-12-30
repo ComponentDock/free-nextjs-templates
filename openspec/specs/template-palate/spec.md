@@ -458,7 +458,7 @@ instead. (The About heading is design copy rebranded to "Palate Restaurant"
 ## Verification checklist
 
 - [x] `npx openspec validate --specs` passes for `template-palate`
-- [ ] `bash scripts/verify-app.sh palate` passes (typecheck + lint + vitest
+- [x] `bash scripts/verify-app.sh palate` passes (typecheck + lint + vitest
       100% coverage + static-export build)
 - [x] Sections in order (1:1 with the twin): black top info bar →
       transparent navbar (white links, orange active + "Book a table"
@@ -488,7 +488,7 @@ instead. (The About heading is design copy rebranded to "Palate Restaurant"
 - [x] Source typos fixed: hero slide 2 "Kick of Your Day" → "Kick Off Your
       Day"; 18 distinct dish names; About heading rebranded "Palate
       Restaurant"; copyright "© Palate. All rights reserved."
-- [ ] TEMPLATES.md all FOUR "Appetizer" rows `[~]` → `[x]` at bookkeeping
+- [x] TEMPLATES.md all FOUR "Appetizer" rows `[~]` → `[x]` at bookkeeping
       (claim row line 338 early; rows 946/1852/2752 flip at ship); README
       status counts regenerated
 - [x] Footer credits Component Dock with a link to
