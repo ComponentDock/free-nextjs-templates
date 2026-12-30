@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html>) — Tailwind v4 default is
+   prefers-color-scheme; kept for parity with the shared ui package. Bistro
+   itself is a light page. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Bistro brand palette — measured from the reference design
+
+     warm orange #ff5600 is the primary accent (buttons, kickers, nav hover,
+     gallery caption span, blog hover fill, date badge). */
+  --color-brand: #ff5600;
+
+  /* Brand-dark — the documented hover state for the solid orange button
+     (the source CSS sweep-fill uses #e74d00). */
+  --color-brand-dark: #e74d00;
+
+  /* Ink — the near-black heading color (#212025). */
+  --color-ink: #212025;
+
+  /* Navy — body text color (#10285d, with section overrides to ink). */
+  --color-navy: #10285d;
+
+  /* Foot — footer link gray (#848493). */
+  --color-foot: #848493;
+
+  /* Meta — blog meta / date color (#828fa3). */
+  --color-meta: #828fa3;
+
+  /* Mist — light section background family (#f7f9f8, used for blog caption
+     boxes and subtle section bands). */
+  --color-mist: #f7f9f8;
+
+  /* Primary scale — drives the shared packages/ui Button/ButtonLink
+     (bg-primary-600 / hover:bg-primary-700 / ring-primary-500/40), mapped to
+     the bistro orange family so shared buttons render on-brand. */
+  --color-primary-500: #ff7333;
+  --color-primary-600: #ff5600;
+  --color-primary-700: #e74d00;
+
+  /* Headings font: Josefin Sans (300–700); body font: Poppins (300–700). */
+  --font-display: 'Josefin Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-sans:
+    'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
