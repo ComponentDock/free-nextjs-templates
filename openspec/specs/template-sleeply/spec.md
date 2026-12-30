@@ -496,9 +496,9 @@ Component Dock (`https://www.componentdock.com/`) instead.
 - [ ] TDD: tests written before components, one `describe` per component,
       scenario `it` blocks mirroring the spec scenarios (left open — tests
       are ported alongside the implementation, not red-first)
-- [ ] `bash scripts/verify-app.sh sleeply` passes (typecheck + lint + 100%
+- [x] `bash scripts/verify-app.sh sleeply` passes (typecheck + lint + 100%
       coverage tests + static-export build)
-- [ ] Fidelity: full-viewport `#booking` section with the full-bleed
+- [x] Fidelity: full-viewport `#booking` section with the full-bleed
       cover/center PHOTO background (`picsum.photos/id/1029/1920/1080`
       seed, NO scrim — white card provides its own contrast), content
       vertically centered → solid WHITE card (radius 4px, padding 30px
@@ -507,39 +507,39 @@ Component Dock (`https://www.componentdock.com/`) instead.
       4/12); NO headline, NO navbar, NO hero chrome; brand tokens from this
       spec (`#184c8f` brand, `#090a0b` ink, `#b1b6bd` faded, `#f2f1f1`
       field, Montserrat) in `@theme`
-- [ ] Montserrat (300 + 600) via Google Fonts `<link>` in the root layout
+- [x] Montserrat (300 + 600) via Google Fonts `<link>` in the root layout
       (`family=Montserrat:wght@300;600`)
-- [ ] Page background = seeded picsum (`id/1029/1920/1080`) cover/center
+- [x] Page background = seeded picsum (`id/1029/1920/1080`) cover/center
       full-bleed WITHOUT a separate overlay scrim (source `background.jpg`
       daytime cityscape not copied)
-- [ ] Fields: solid `#f2f1f1` background; 65px height; 4px radius;
+- [x] Fields: solid `#f2f1f1` background; 65px height; 4px radius;
       borderless; shadowless; `#090a0b` 24px weight-300 text;
       placeholder/empty-date `#b1b6bd`
-- [ ] Labels: real `<label htmlFor>` as BLOCK elements BELOW each field
+- [x] Labels: real `<label htmlFor>` as BLOCK elements BELOW each field
       (10px top margin, never inside/above), `#184c8f`, uppercase, 16px,
       weight 600, 25px line-height, with the 10px `#f2f1f1` connector
       triangle pointing DOWN (base at top, left 10px)
-- [ ] Selects: Guests 1–3, Children 0–2 — `appearance: none` + plain
+- [x] Selects: Guests 1–3, Children 0–2 — `appearance: none` + plain
       right-edge arrow zone (24px wide × 65px tall, `#b1b6bd` rotated `➜`
       at 14px, pointer-events-none, NO background strip)
-- [ ] "Check availability" button: solid `#184c8f` bg, white uppercase 18px
+- [x] "Check availability" button: solid `#184c8f` bg, white uppercase 18px
       weight-600 text, height 90px (taller than fields), full width of its
       4/12 slot, 4px corners, NO hover rule; validates required fields
       (destination/check-in/check-out) and shows a summary line / validation
       messages
-- [ ] Source copy kept verbatim: "Check In" (capital I), "Check out"
+- [x] Source copy kept verbatim: "Check In" (capital I), "Check out"
       (lowercase o), placeholder "Enter Address, zip, city or airport"
-- [ ] Mobile (<768px): 8/2/2 row stacks full width; 4/4/4 row stacks full
+- [x] Mobile (<768px): 8/2/2 row stacks full width; 4/4/4 row stacks full
       width; button stays full width
-- [ ] Grid rhythm: fields 65px tall, `.form-group` 30px bottom margin,
+- [x] Grid rhythm: fields 65px tall, `.form-group` 30px bottom margin,
       labels 25px tall with 10px top margin, button 90px, rows 8/2/2 and
       4/4/4; radius family 4px; no shadows anywhere
-- [ ] Placeholder images via `picsum.photos/...` (id/1029 seed reused from
+- [x] Placeholder images via `picsum.photos/...` (id/1029 seed reused from
       the twin), no copied assets
-- [ ] App imports Button/cn from `packages/ui` (knip gate)
-- [ ] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
+- [x] App imports Button/cn from `packages/ui` (knip gate)
+- [x] TEMPLATES.md `[~]` → `[x]` + README status counts done by implementer
       at ship time
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the PR
