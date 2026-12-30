@@ -77,7 +77,7 @@ content types (no ColorLib assets copied).
      opening a Vimeo lightbox (`https://vimeo.com/191947042`).
   3. **Portfolio mosaic** (light-gray section pulled UP with
      `margin-top: -5rem` over the hero's bottom edge, `position: relative;
-     z-index: 2`; a `:before` pseudo-element paints a **solid black
+z-index: 2`; a `:before` pseudo-element paints a **solid black
      strip** across the top 70% of the section): row 1 = 3/6/3 columns
      (bottom-aligned), row 2 = three equal 4-column cells. Each cell has
      `overflow:hidden` + `box-shadow 0 4px 40px -5px rgba(0,0,0,.4)`;
@@ -121,13 +121,13 @@ content types (no ColorLib assets copied).
 
 ## Design tokens
 
-| Token | Value | Evidence in the reference |
-| --- | --- | --- |
-| Brand (indigo) | `#3b4eda` | `css/style.css` paints it ×14 (active nav, sticky logo, service icons, blog band, footer logo, mobile-menu hover) — <https://preview.colorlib.com/theme/approach/> |
-| Ink (black) | `#000000` | hero background, all headings, portfolio `:before` strip |
-| Body (slate) | `#6c7b95` | Source Serif Pro body copy color |
-| Mist (bg-light) | `#f8f9fa` | portfolio wrap + client-logos bands |
-| Fonts | Poppins 400/700/900 (headings, logo, vcard) + Source Serif Pro 300/400 (body) | Google Fonts stylesheet in the reference `index.html` |
+| Token           | Value                                                                         | Evidence in the reference                                                                                                                                          |
+| --------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Brand (indigo)  | `#3b4eda`                                                                     | `css/style.css` paints it ×14 (active nav, sticky logo, service icons, blog band, footer logo, mobile-menu hover) — <https://preview.colorlib.com/theme/approach/> |
+| Ink (black)     | `#000000`                                                                     | hero background, all headings, portfolio `:before` strip                                                                                                           |
+| Body (slate)    | `#6c7b95`                                                                     | Source Serif Pro body copy color                                                                                                                                   |
+| Mist (bg-light) | `#f8f9fa`                                                                     | portfolio wrap + client-logos bands                                                                                                                                |
+| Fonts           | Poppins 400/700/900 (headings, logo, vcard) + Source Serif Pro 300/400 (body) | Google Fonts stylesheet in the reference `index.html`                                                                                                              |
 
 ## Requirements
 
