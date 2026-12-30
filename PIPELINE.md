@@ -96,7 +96,7 @@ after the one test fix — and green run 2 on the committed tree)**
   identical
 
 **Commits pushed:** `556bdfb` claim · `1b2407a` spec · `3700ac4` feature ·
-bookkeeping commit below — HEAD == origin/main, tree clean, 0 unpushed.
+bookkeeping `ec95b40` — HEAD == origin/main, tree clean, 0 unpushed.
 
 **Template:** `apps/campus` ← ColorLib "Academy" ← React ref
 `/root/free-react-templates/apps/campus`
