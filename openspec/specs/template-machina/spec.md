@@ -8,7 +8,8 @@ pipeline's `apps/machina` app, which itself is an original recreation of the
 ColorLib free "Braxit" design (see TEMPLATES.md — listed under Bootstrap line
 356, Construction line 1415, and Industrial line 2025), built under the
 monorepo stack: Next.js App Router (static export) + React 19 + Tailwind CSS 4
-+ TypeScript.
+
+- TypeScript.
 
 The original is a corporate industrial landing page: a dark-navy top utility
 bar (phone + email left, red "Free Quote" button right), a white sticky nav
@@ -35,24 +36,24 @@ Inherited from the React prep (`free-react-templates` spec
   "280.Industrial_HTML". New name: **machina** (machinery / Latin "machine";
   single word, no collision with `ls apps/` or existing spec folders).
 - **Live preview re-measured for this port:** `https://preview.colorlib.com/
-  theme/braxit/` — **HTTP 200, 45,087 B** (the React prep measured ~73KB)
-  + stylesheet `assets/css/style.css` **HTTP 200, 120,749 B, sha256
-  bf59033c65aa…** (the React prep measured ~198KB — the preview was slimmed
-  since; token extraction below comes from the React prep's sweep, which
-  matched the CSS still served today for the brand red/navy rows) plus
-  bootstrap.min.css, owl.carousel.min.css, slicknav.css, flaticon.css,
-  progressbar_barfiller.css, gijgo.css, animate.min.css,
-  animated-headline.css, magnific-popup.css, fontawesome-all.min.css,
-  themify-icons.css, slick.css, nice-select.css. The TEMPLATES.md screenshot
-  (`braxit-free-template.jpg`, 1200×946) confirms the visual design:
-  dark-navy top bar with white contact info + red "Free Quote" button, white
-  nav with red geometric logo mark, hero photo of an industrial
-  structure/crane at dusk with white headline + red square CTA + circular
-  play button, light about section with big red numbers, yellow
-  crane-on-dock photo with an orange "20 Years of experience" square
-  overlay, gray section with 4 icon category cards, image-background
-  services row, red square buttons throughout, testimonials, form, blog
-  cards, map, footer.
+theme/braxit/` — **HTTP 200, 45,087 B** (the React prep measured ~73KB)
+  - stylesheet `assets/css/style.css` **HTTP 200, 120,749 B, sha256
+    bf59033c65aa…** (the React prep measured ~198KB — the preview was slimmed
+    since; token extraction below comes from the React prep's sweep, which
+    matched the CSS still served today for the brand red/navy rows) plus
+    bootstrap.min.css, owl.carousel.min.css, slicknav.css, flaticon.css,
+    progressbar_barfiller.css, gijgo.css, animate.min.css,
+    animated-headline.css, magnific-popup.css, fontawesome-all.min.css,
+    themify-icons.css, slick.css, nice-select.css. The TEMPLATES.md screenshot
+    (`braxit-free-template.jpg`, 1200×946) confirms the visual design:
+    dark-navy top bar with white contact info + red "Free Quote" button, white
+    nav with red geometric logo mark, hero photo of an industrial
+    structure/crane at dusk with white headline + red square CTA + circular
+    play button, light about section with big red numbers, yellow
+    crane-on-dock photo with an orange "20 Years of experience" square
+    overlay, gray section with 4 icon category cards, image-background
+    services row, red square buttons throughout, testimonials, form, blog
+    cards, map, footer.
 - **Section order (1:1):** top utility bar → sticky white nav (Pages
   dropdown + search overlay + mobile menu) → 765px photo hero (2 slides,
   red accent word, red square "Learn More", circular play button → video
@@ -114,7 +115,7 @@ Inherited from the React prep (`free-react-templates` spec
   cards; map = OpenStreetMap iframe; CTA bar = logo + double buttons;
   footer = 4 columns + newsletter form + copyright credit bar + 4
   BrandIcon socials; images picsum-seeded (`picsum.photos/seed/machina-N/
-  w/h` and pinned `picsum.photos/id/…`); Google Fonts Muli via `<link>`;
+w/h` and pinned `picsum.photos/id/…`); Google Fonts Muli via `<link>`;
   icons via lucide-react.
 
 Machina lives in `apps/machina` and uses shared components from `packages/ui`
@@ -393,7 +394,7 @@ Dock (`https://www.componentdock.com/`) instead.
    of `src/app/layout.tsx` (title "Machina — Industrial & Manufacturing";
    description ported with "built with React" → "built with Next.js").
 2. `index.html` Muli `300;400;500;600;700;800;900` `css2?family=` `<link>`
-   + both preconnects → the root layout `<head>` (verbatim).
+   - both preconnects → the root layout `<head>` (verbatim).
 3. Vite `src/index.css` → `src/app/globals.css`: `@import 'tailwindcss'` +
    the conventions-required `@source` lines (`../..` and
    `../../../../packages/ui/src`); the twin's class-based
@@ -404,7 +405,7 @@ Dock (`https://www.componentdock.com/`) instead.
 4. `main.tsx` / `App.tsx` → `src/app/page.tsx` (server component; the
    twin's `useEffect(document.title)` is dropped — the title lives in
    `metadata` — everything else, including the `min-h-screen bg-white
-   font-sans text-body` wrapper and the exact section order, is kept 1:1).
+font-sans text-body` wrapper and the exact section order, is kept 1:1).
 5. **`'use client'` on exactly 8 files** — every file that itself uses a
    hook or an event handler: `Header` (menu/dropdown/search state),
    `SearchOverlay` (Escape effect + form), `Hero` (slide + video state),
@@ -423,7 +424,7 @@ Dock (`https://www.componentdock.com/`) instead.
    count-up intervals) + `layout.test.tsx` (title / description / Muli
    stylesheet / `lang`).
 8. App-level `vitest.config.ts` carries the `oxc: { jsx: { runtime:
-   'automatic' } }` override (the tsconfig's `jsx: "preserve"` would emit
+'automatic' } }` override (the tsconfig's `jsx: "preserve"` would emit
    raw JSX in the test pipeline) — same as every other app here.
 9. Plain `<img>` tags (no `next/image`), hash anchors via plain `<a>` (no
    `next/link` needed for same-page anchors), `next.config.mjs` with
