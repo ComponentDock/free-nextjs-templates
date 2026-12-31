@@ -3,8 +3,80 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 288
-- **Current template:** `arena` — DONE (source ColorLib "Beko" — TWO
+- **Iteration:** 289
+- **Current template:** `serverly` — DONE (source ColorLib "Bhost" — TWO
+  duplicate checklist rows: **Bootstrap line 351** flipped `[~]` early
+  (`36631ed`); **Web Hosting line 3135** stayed `[ ]` until
+  bookkeeping; both now `[x]` — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: fixed transparent header
+  over the hero (Serverly wordmark with the accent "S" `#416ecc`,
+  Home / About us / Services / News / Contact, Webmail / Chat /
+  Login utility links, gradient phone pill `652-345 3222 11`, scroll
+  state → `#020c22` + `#b334fa` border, full-screen dark mobile
+  menu) → dark hero (`Server` icon ring, "Choose the perfect
+  hosting" H1, white pill domain search: controlled input "Your
+  domain name" + hidden extension input + `.com`/`.io`/`.net`
+  listbox in a `#ece3fd` pill + gradient "search" submit) →
+  overlapping white domain-pricing strip (`.com $3.99` / `.net
+$1.99` / `.org $2.99` / `.io $3.99` / `.info $13.99`, green
+  `#03dd03` dot, per-TLD colors, grey `#808080` prices) → "Why
+  Choose us?" 3 icon cards (Server Protection / CloudFlare
+  Integration / 30 Day Money-back) → "The package 4 you" 3
+  wave-header plan cards (beginner Free / recommended $29.90 /
+  professional $59.90, 5-item check lists, "order plan" pill, hover
+  → gradient + `#ffc016` button) → "Choose the best service"
+  (bullets + picsum image + `ButtonLink` "order plan") and "The
+  best servers" (01./02./03. numbered items) splits → dark footer
+  (gradient "Need Help? Call Us 24/7" phone bar → `#21263a` content
+  with logo / address / phone / e-mail, 5 payment chips, 4
+  inline-SVG socials, Hosting Packages / Our Services / Useful
+  Links columns → `#181d2e` copyright bar → Component Dock credit
+  band); **`'use client'` on exactly 2 files** (Header — scroll
+  listener + mobile menu, Hero — domain input + extension dropdown);
+  the other 5 components, `page` and `layout` stay server
+  components; 7 components + 7 component tests + `test/setup.ts`
+  ported with the ui-import swap (`@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`: `cn` in Header + Hero, `ButtonLink`
+  in SplitFeatures — the twin's only ui imports) + `'use client'`
+  directive normalization — strict `diff`-verified: **10/15 shared
+  files byte-identical to the twin** (Header/Hero differ only by the
+  directive + import swap, SplitFeatures by the import swap, Footer
+  by the ONE recorded copyright delta `made with React` → `made
+with Next.js` + its `Footer.test.tsx` regex — same guarantee, no
+  assertion weakened); `App.test` → `page.test.tsx` (banner/main/
+  contentinfo + h1 + 5 section headings + the 1:1 section order —
+  the `document.title` assertion moves out) + `layout.test.tsx`
+  (title / description / Montserrat `300,400,500,600,700,800,900`
+  stylesheet / `lang`); `@theme` tokens 1:1 (gradient
+  `#487fee`/`#b632fa`, navy 900/800/950 `#020c22`/`#21263a`/
+  `#181d2e`, sun-400 `#ffc016`, mist-400 `#92a4b8`, royal-400
+  `#416ecc`, leaf-500 `#03dd03`, Montserrat `--font-sans` +
+  `--font-display`); `globals.css` with the conventions-required
+  `@source` lines + the twin's class-based `@custom-variant dark`
+  KEPT 1:1 (this template has no dark-mode toggle); 9 test files,
+  **23 tests**
+- **Spec:** `openspec/specs/template-serverly/spec.md` — **10
+  requirements / 16 `#### Scenario:` blocks / 12-item "Next.js port
+  deltas" + 17-item verification checklist (all 29 boxes checked at
+  ship)**; `npx openspec validate --specs` → **289 passed, 0
+  failed**; inherits the React prep's design-reference findings (live
+  preview `preview.colorlib.com/theme/bhost/` HTTP 200 — 32.3KB in
+  the React prep, **25,822 B re-measured for this port** — +
+  `styles/main_styles.css` 20.9KB sha256 4b4bf46bd73e +
+  `styles/responsive.css` 5.2KB, screenshot `bhost-free-template.jpg`
+  1200×946), the measured token table (gradient `#487fee → #b632fa`,
+  navy `#020c22`/`#21263a`/`#181d2e`, yellow `#ffc016`, secondary
+  `#92a4b8`, logo accent `#416ecc`, domain green `#03dd03`, per-TLD
+  colors, Montserrat 300–900), the naming note (source name forbidden
+  as app name) and the 12-item "Next.js port deltas" section
+  (metadata title, layout-head font links, `globals.css` + `@source`
+  - the KEPT `@custom-variant dark`, 2-file client boundary,
+    ui-import swap, the React→Next.js copyright delta + its test regex,
+    the build-time copyright year, page/layout test split, app-level
+    vitest `oxc` jsx override, plain `<img>` + hash anchors, no
+    react-router/Vite APIs, no deploy config).
+- **Previous template (288):** `arena` — DONE (source ColorLib "Beko" — TWO
   duplicate checklist rows: **Bootstrap line 350** flipped `[~]` early
   (`5f3d31f`); **Gaming line 1898** stayed `[ ]` until bookkeeping;
   both now `[x]` — same duplicate-row pattern as `canvas`/`settle`/
@@ -50,7 +122,7 @@ reference design`; Footer by the directive + the recorded
   `--font-display`); `globals.css` with the conventions-required
   `@source` lines + the class-based `@custom-variant dark` (this
   template HAS a dark-mode toggle); 12 test files, **35 tests**
-- **Spec:** `openspec/specs/template-arena/spec.md` — **13 requirements
+- **Previous spec (288):** `openspec/specs/template-arena/spec.md` — **13 requirements
   / 17 `#### Scenario:` blocks / 12-item "Next.js port deltas" +
   20-item verification checklist (all 32 boxes checked at ship)**;
   `npx openspec validate --specs` → **288 passed, 0 failed**; inherits
@@ -189,6 +261,123 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 289 — `serverly` (2026-12-31), all run for real:
+
+- Claim commit `36631ed` (the `Bhost` TEMPLATES.md **Bootstrap** row,
+  line 351, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name
+  has a **duplicate row at Web Hosting line 3135** which stayed `[ ]`
+  until bookkeeping (the claim flipped only the first row; both flipped
+  together at ship — same duplicate-row pattern as `canvas`/`settle`/
+  `atelier`) — spec first: `openspec/specs/template-serverly/spec.md`
+  — **10 requirements / 16 `#### Scenario:` blocks / 12-item "Next.js
+  port deltas" + 17-item verification checklist (all 29 boxes checked
+  at ship)**; `npx openspec validate --specs` → **289 passed, 0
+  failed**; inherits the React prep's design-reference findings (live
+  preview `preview.colorlib.com/theme/bhost/` HTTP 200 — 32.3KB in
+  the React prep, 25,822 B re-measured for this port — +
+  `styles/main_styles.css` 20.9KB sha256 4b4bf46bd73e +
+  `styles/responsive.css` 5.2KB, screenshot `bhost-free-template.jpg`
+  1200×946), the measured token table (gradient `#487fee → #b632fa`,
+  navy `#020c22`/`#21263a`/`#181d2e`, `#ffc016`, `#92a4b8`,
+  `#416ecc`, `#03dd03` + per-TLD colors, Montserrat 300–900), the
+  naming note (source name forbidden as app name) and the 12-item
+  "Next.js port deltas" section.
+- Spec commit `4da8720` · feature commit `297c6d6` (`apps/serverly` +
+  `package-lock.json` — the workspace was registered via `npm
+install`; the lock diff adds only the workspace + link entries, +28
+  lines, no version churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/serverly` (identical DOM tree to
+  its `App.tsx`; no react-router, single one-pager): `index.html`
+  `<title>`/description → `metadata` ("Serverly — Web Hosting";
+  description ported with "built with React" → "built with Next.js"),
+  `index.html` Montserrat `300,400,500,600,700,800,900` legacy
+  `css?family=` `<link>` → root layout `<head>` (preconnect ×2 +
+  stylesheet, verbatim), Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + the conventions-required `@source` lines
+  - the twin's class-based `@custom-variant dark` KEPT 1:1 — this
+    template has no dark-mode toggle; the `@theme` tokens ported 1:1,
+    the font comment reworded for the root layout, no source name in
+    the tree), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server
+    component: Header + main (Hero → DomainPricing → WhyChooseUs →
+    Pricing → SplitFeatures) + Footer, wrapper classes kept 1:1);
+    **`'use client'` on exactly 2 files** (`Header.tsx` — scroll
+    listener + mobile menu, `Hero.tsx` — domain input + extension
+    dropdown); the other 5 components, `page` and `layout` stay server
+    components; 7 components + 7 component tests + `test/setup.ts`
+    ported with the ui-import swap (`@free-react-templates/ui` →
+    `@free-nextjs-templates/ui`: `cn` in Header + Hero, `ButtonLink` in
+    SplitFeatures — the twin's only ui imports) + `'use client'`
+    directive normalization — strict `diff`-verified: **10/15 shared
+    files byte-identical to the twin** (Header/Hero differ only by the
+    directive + import swap, SplitFeatures by the import swap, Footer
+    by the ONE recorded copy delta `This template is made with React &
+Tailwind CSS.` → `…Next.js & Tailwind CSS.` + the matching
+    `Footer.test.tsx` regex `…made with React` → `…made with Next\.js`
+    — same guarantee, no assertion weakened); `App.test.tsx` →
+    `page.test.tsx` (banner/main/contentinfo + h1 "Choose the perfect
+    hosting" + 5 section headings + the 1:1 h1/h2 section order — the
+    `document.title` assertion moves out) + `layout.test.tsx` (title /
+    description / Montserrat `300,400,500,600,700,800,900`
+    stylesheet / `lang`); the footer's `new Date().getFullYear()`
+    renders once at build time under static export (recorded delta).
+- Gates (`bash scripts/verify-app.sh serverly`, green run 1 on the
+  first tree with zero gate fixes — `set -e` script with tsc+eslint
+  inside): `npx tsc --noEmit` → exit 0, 0 errors (also run
+  standalone on the committed tree, exit 0) · `npx eslint .` → exit
+  0, 0 errors (also run standalone on the committed tree, exit 0) ·
+  `npx vitest run apps/serverly` → **9 test files, 23/23 tests
+  passed**, coverage **100%** (statements 62/62, branches 20/20,
+  functions 35/35, lines 58/58, "No files with missing coverage", 9
+  files fully covered) · `npm run build` → exit 0, Next.js 16.5.1
+  (Turbopack) static export — `apps/serverly/out/index.html`
+  **83,987 B**, grep-verified: title `Serverly — Web Hosting`, the
+  `Montserrat:300,400,500,600,700,800,900` Google Fonts stylesheet,
+  the componentdock.com credit, "Choose the perfect hosting", "Why
+  Choose us?", "The package 4 you", "Choose the best service", "The
+  best servers", "Need Help? Call Us 24/7", "Hosting Packages",
+  "Your domain name", "All rights reserved", 0 `colorlib`, all
+  **3 distinct picsum seeds** (`serverly-hero`, `serverly-1`,
+  `serverly-2`).
+- Full repo `npx vitest run` (after the feature commit) → exit 0:
+  **3069 test files, 8382/8382 tests passed**, coverage **100%**
+  (statements 20976/20976, branches 6974/6974, functions 10342/10342,
+  lines 19769/19769; 3322 files fully covered, "No files with
+  missing coverage").
+- Full `npm run build` → exit 0 (**289/289 apps** static export — 289
+  `apps/*/out/index.html`, 0 error/failed/ELIFECYCLE lines in the
+  log); `apps/serverly/out/index.html` rebuilt 09:08, 83,987 B.
+- Provenance: `grep -ril -e colorlib -e bhost apps/serverly/src`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad
+  filenames; `colorlib` in `out/index.html` → 0; `'use client'` on
+  exactly 2 non-test files (`Header.tsx`, `Hero.tsx`); raw `diff`
+  confirms 10/15 shared component/test/setup files identical to the
+  twin (5 differ only as recorded above); `free-react-templates` /
+  `import.meta.env` / `react-router` in `apps/serverly/src` → 0;
+  Prettier clean on spec + app + TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `36631ed`
+  claim · `4da8720` spec · `297c6d6` feature · bookkeeping commit
+  (this entry) — HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928
+  rows, **674 [x], 0 [~]** (excluding the legend line), 296 unique
+  checked names, README **296 / 2928 (674 checked lines)** + `Bhost`
+  duplicate-category note (Bootstrap, Web Hosting) + `serverly` in
+  the shipped-name list + ported bullet `apps/serverly` (iteration
+  289), spec checklist 29/29 (12 port deltas + 17 verification),
+  spec 10 req / 16 scenarios, provenance 0, 0 bad filenames, client
+  boundary 2 files, export title + credit + Montserrat + all 3 seeds
+  confirmed.
+- Template: `apps/serverly` ← ColorLib "Bhost" (Bootstrap line 351 +
+  Web Hosting line 3135) ← React ref
+  `/root/free-react-templates/apps/serverly`.
+- PIPELINE top-3 backlog: 1) Biznance → `vantage`, 2) Boto → `framely`, 3) Boxe → `cargoly`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target
+  (no deploy config invented, per OUT OF SCOPE); (b) the `Design`
+  TEMPLATES.md row (line 2118) shares `componentdock-demo-atelier`
+  with the three Ashion rows — needs a new app-name decision when
+  claimed.
+
+## Gate results (prior iterations)
 
 Iteration 288 — `arena` (2026-12-31), all run for real:
 

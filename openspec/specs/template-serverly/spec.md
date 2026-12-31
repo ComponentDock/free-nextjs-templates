@@ -394,7 +394,7 @@ App Router conventions and nothing else:
       template is made with React & Tailwind CSS." → "…Next.js &
       Tailwind CSS." and the matching assertion in the ported
       `Footer.test.tsx` regex (`…made with React` → `…made with
-    Next\.js` — same guarantee, no assertion weakened)
+Next\.js` — same guarantee, no assertion weakened)
 - [x] The footer copyright year (`new Date().getFullYear()`) renders
       once at build time under static export (the twin rendered it on
       the client); the test asserts the surrounding copy, not the
@@ -406,7 +406,7 @@ App Router conventions and nothing else:
       1:1 apart from the recorded copyright regex
 - [x] app-level `vitest.config.ts` carries the vitest `oxc` jsx
       automatic-runtime override (the tsconfig sets `"jsx":
-    "preserve"`)
+"preserve"`)
 - [x] plain `<img>` tags + hash anchors (static-export-safe); no
       react-router or Vite APIs (`import.meta.env`, plugins) anywhere
 - [x] NO deploy config (next-demo deploy target is an open decision)
