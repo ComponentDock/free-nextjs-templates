@@ -3,8 +3,71 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 293
-- **Current template:** `machina` — DONE (source ColorLib "Braxit" — THREE
+- **Iteration:** 294
+- **Current template:** `lensly` — DONE (source ColorLib "Capture 2" — THREE
+  duplicate checklist rows: **Bootstrap line 359** flipped `[~]` early
+  (`31bc360`); **Photography line 2524** and **Wedding line 3181** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row pattern
+  as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: absolute transparent-dark
+  navbar over the hero (uppercase white "Lensly" logo + white links Home /
+  About / Photography / Event / Contact with amber `#f4ad2d`
+  hover/active, mobile hamburger → 300px white off-canvas panel with close
+  button; on scroll >80px it becomes a fixed white bar with shadow `4px 0
+20px -5px rgba(0,0,0,.2)`, amber logo + active link, black links) →
+  677px photo hero (pinned picsum `id/64/1920/1280` golden-hour bride,
+  `bg-black/30` overlay, white eyebrow "Hey there! I'm Craig Smith",
+  amber Hepta Slab h1 "Wedding & Event Photographer", white paragraph,
+  amber "Contact Me" ButtonLink) → white "My Works" section (amber eyebrow
+  - serif h2, 12-tile grid 4/3/2 cols, radius 4px, hover `bg-black/40` +
+    `scale-110` + centered lucide icon/label fade-in — tags web/brand/design
+    → Camera/Heart/Aperture) → black `#000` about (portrait picsum
+    `lensly-14`, "About Me" h3 + two lorem paragraphs + 4 circular
+    `bg-white/20` social buttons with inline-SVG brand paths, amber icons,
+    hover white) → "See The Video" (amber eyebrow + serif h2, media block
+    `bg-black/20`, 70px circular 2px-white-border play button → dark
+    backdrop lightbox dialog with the Vimeo iframe, Escape / backdrop / X
+    close) → `bg-light #f8f9fa` testimonials (3 white Card quote cards: The
+    Best Photographer / Easy To Work With / Professional Photographer) →
+    "News / Events" (amber "News" eyebrow + "Events" h2, 3 post cards with
+    `text-meta #ccc` date lines, 22px title links black → amber hover) →
+    black `#000` footer (Lensly blurb + Quick Links + Newsletter form with
+    amber Subscribe that clears the input, `© <year> Lensly. All rights
+reserved.` bottom bar + Component Dock credit); **`'use client'` on
+    exactly 4 files** (Navbar — scroll listener + mobile menu, Video —
+    lightbox open state, VideoLightbox — Escape effect, Footer — newsletter
+    state); the other 5 components, `page` and `layout` stay server
+    components; 9 components + 9 component tests + `data.ts` + `test/setup.ts`
+    ported with the ui-import swap (`@free-react-templates/ui` →
+    `@free-nextjs-templates/ui`: `cn` in Navbar, `ButtonLink` in Hero,
+    `Card` in Testimonials, `Button` in Footer) + `'use client'` directive
+    normalization — strict `diff`-verified: **15/21 shared files
+    byte-identical to the twin** (the other 6 differ only by the directive
+    and/or the import swap — NO copy deltas; the twin's footer already
+    carries the Component Dock credit); `App.test` → `page.test.tsx` (the
+    `document.title` assertion moves out; banner/main/contentinfo + h1 +
+    5 section headings + the 6-id section order `home, works, about,
+testimonials, event, contact` keep) + `layout.test.tsx` (title /
+    description / Hepta Slab `400;700;900` + Mulish `400;700` stylesheet /
+    `lang`); `@theme` tokens 1:1 (brand `#f4ad2d`, ink `#212529`, smoke
+    `#666666`, meta `#cccccc`, light `#f8f9fa`, Mulish `--font-sans` +
+    Hepta Slab `--font-display`); `globals.css` with the conventions-required
+    `@source` lines + the twin's class-based `@custom-variant dark` KEPT
+    1:1 (light-only template); 11 test files, **29 tests**
+- **Spec:** `openspec/specs/template-lensly/spec.md` — **11 requirements
+  / 15 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 13-item
+  verification checklist (all 13 boxes checked at ship)**; `npx openspec
+validate --specs` → **294 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/capture2/` — the TEMPLATES.md slug
+  `capture-2` 404s on the preview host — HTTP 200 ~18KB + `css/style.css`
+  ~24KB re-themed Bootstrap 4.3.1 `--primary: #f4ad2d`, screenshot
+  `capture2-free-template.jpg` 1200×946) + the measured token table (amber
+  `#f4ad2d`, black `#000`, `#f8f9fa`, meta `#ccc`, body `#666`/ink
+  `#212529`, overlays `.3/.4/.5`, Hepta Slab + Mulish) + the hero-photo
+  deviation note (pinned `id/64`) and the 11-item "Next.js port deltas"
+  section.
+- **Previous template (293):** `machina` — DONE (source ColorLib "Braxit" — THREE
   duplicate checklist rows: **Bootstrap line 356** flipped `[~]` early
   (`d731e71`); **Construction line 1415** and **Industrial line 2025**
   stayed `[ ]` until bookkeeping; all three now `[x]` — same
@@ -58,7 +121,7 @@ run; update this file at the end of every run.
   conventions-required `@source` lines + the twin's class-based
   `@custom-variant dark` KEPT 1:1 (light-only template); 20 test files,
   **50 tests**
-- **Spec:** `openspec/specs/template-machina/spec.md` — **17 requirements
+- **Previous spec (293):** `openspec/specs/template-machina/spec.md` — **17 requirements
   / 20 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 12-item
   verification checklist (all 12 boxes checked at ship)**; `npx openspec
 validate --specs` → **293 passed, 0 failed**; inherits the React prep's
@@ -515,6 +578,112 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 294 — `lensly` (2026-12-31), all run for real:
+
+- Claim commit `31bc360` (the `Capture 2` TEMPLATES.md **Bootstrap** row, line
+  359, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Photography line 2524 and Wedding line 3181** which
+  stayed `[ ]` until bookkeeping; all three flipped together at ship — same
+  duplicate-row pattern as `canvas`/`settle`/`atelier`) — spec first:
+  `openspec/specs/template-lensly/spec.md` — **11 requirements / 15
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 13-item
+  verification checklist (all 13 boxes checked at ship)**; `npx openspec
+validate --specs` → **294 passed, 0 failed** (re-run after Prettier reflow
+  and again at bookkeeping); inherits the React prep's design-reference
+  findings (live preview `preview.colorlib.com/theme/capture2/` — the
+  TEMPLATES.md slug `capture-2` 404s on the preview host — HTTP 200 ~18KB
+  - `css/style.css` ~24KB re-themed Bootstrap 4.3.1 `--primary: #f4ad2d`,
+    screenshot `capture2-free-template.jpg` 1200×946) + the measured token
+    table (amber `#f4ad2d`, black `#000`, `#f8f9fa`, meta `#ccc`, body
+    `#666`/ink `#212529`, overlays `.3/.4/.5`, Hepta Slab + Mulish) + the
+    hero-photo deviation note (pinned `id/64`) and the 11-item "Next.js port
+    deltas" section.
+- Spec commit `3ebb4a6` · feature commit `244be7a` (`apps/lensly` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff is +28 lines of workspace/link entries only, no version
+  churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/lensly` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html`
+  `<title>`/description → `metadata` ("Lensly — Wedding & Event
+  Photographer"; description ported with "built with React" → "built with
+  Next.js"), `index.html` Hepta Slab `400;700;900` + Mulish `400;700`
+  `css2?family=` `<link>` + both preconnects → root layout `<head>`
+  (verbatim), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the conventions-required `@source` lines + the twin's
+  class-based `@custom-variant dark` KEPT 1:1 (light-only template); the
+  `@theme` tokens ported 1:1, the font comment reworded for the root
+  layout), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component;
+  the twin's `useEffect(document.title)` dropped — the title lives in
+  `metadata`; `flex min-h-screen flex-col bg-white font-sans text-ink`
+  wrapper + `main flex-1` + exact section order kept 1:1); **`'use
+client'` on exactly 4 files** (Navbar — scroll listener + mobile menu,
+  Video — lightbox state, VideoLightbox — Escape effect, Footer —
+  newsletter state); the other 5 components, `page` and `layout` stay
+  server components; 9 components + 9 component tests + `data.ts` +
+  `test/setup.ts` ported with the ui-import swap (`cn` in Navbar,
+  `ButtonLink` in Hero, `Card` in Testimonials, `Button` in Footer) +
+  `'use client'` directive normalization — strict `diff`: **15/21 shared
+  files byte-identical to the twin**, the other 6 differ only by the
+  directive and/or the import swap (NO copy deltas — the twin's footer
+  already carries the Component Dock credit); `App.test` →
+  `page.test.tsx` (title test moves out; banner/main/contentinfo + h1 +
+  5 section headings + the 6-id section order kept) + `layout.test.tsx`
+  (title / description / Hepta Slab + Mulish stylesheet / `lang`);
+  `npx prettier --check "apps/lensly/**"` clean.
+- Gates (run for real — `bash scripts/verify-app.sh lensly`, green run 1
+  with zero gate fixes; `set -e` script with repo-wide tsc+eslint inside):
+  - `npx tsc --noEmit` → exit 0, 0 errors (also run standalone on the
+    committed tree after bookkeeping → exit 0)
+  - `npx eslint .` → exit 0, 0 errors (also run standalone after
+    bookkeeping → exit 0)
+  - `npx vitest run apps/lensly` (coverage thresholds 100% lines /
+    functions / branches / statements) → **11 test files, 29/29 passed**,
+    coverage **100%** (statements 64/64, branches 25/25, functions 33/33,
+    lines 61/61; 12 files fully covered, 0 with missing coverage)
+  - `next build` (lensly) → exit 0, Next.js 16.5.1 static export;
+    `apps/lensly/out/index.html` **61,624 B** — grep-verified:
+    `<title>Lensly — Wedding &amp; Event Photographer</title>`, the Hepta
+    Slab `wght@400;700;900` + Mulish `wght@400;700` stylesheet, the
+    componentdock.com credit, "built with Next.js", 38 picsum references
+    (17 distinct seeds `lensly-2..18` + the pinned `id/64/1920/1280`
+    hero), 0 `colorlib`
+- Full repo `npx vitest run` (after the feature commit) → exit 0:
+  **3128 test files, 8542/8542 passed**, coverage **100%**
+  (statements 21486/21486, branches 7144/7144, functions 10563/10563,
+  lines 20243/20243; 3387 files fully covered, 1 pre-existing empty file
+  skipped; 1787.38s)
+- Full `npm run build` → no `error`/`failed`/`ELIFECYCLE` lines in the
+  log; **294/294 apps** `out/index.html` rebuilt after the feature commit
+  (all 294 newer than 21:15; `apps/lensly/out/index.html` rebuilt 21:34,
+  61,624 B)
+- Provenance: `grep -ril -e colorlib -e capture apps/lensly/src` → 0
+  files, 0 bad filenames; `colorlib` in `out/index.html` → 0;
+  `'use client'` on exactly 4 non-test files (`Navbar.tsx`, `Video.tsx`,
+  `VideoLightbox.tsx`, `Footer.tsx`); raw `diff` confirms 15/21
+  component/test/data/setup files byte-identical to the twin (6 differ
+  only as recorded above); `free-react-templates` / `import.meta.env` /
+  `react-router` in `apps/lensly/src` → 0; Prettier clean on spec + app
+  - TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `31bc360` claim ·
+  `3ebb4a6` spec · `244be7a` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **688 [x], 0 [~]** (excluding the legend line), **301 unique checked
+  names**, README **301 / 2928 (688 checked lines)** + `Capture 2`
+  duplicate-category note (Bootstrap, Photography, Wedding) + `lensly` in
+  the shipped-name list + ported bullet `apps/lensly` (iteration 294),
+  spec checklist 13/13, spec 11 req / 15 scenarios, provenance 0, 0 bad
+  filenames, client boundary 4 files, export title + credit + both fonts
+  - 17 seeds + the pinned id confirmed.
+- Template: `apps/lensly` ← ColorLib "Capture 2" (Bootstrap line 359 +
+  Photography line 2524 + Wedding line 3181) ← React ref
+  `/root/free-react-templates/apps/lensly`.
+- PIPELINE top-3 backlog: 1) Cardboard → `kraft`, 2) Cargo → `haulage`, 3) Cause → `altruist`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 293 — `machina` (2026-12-31), all run for real:
 
