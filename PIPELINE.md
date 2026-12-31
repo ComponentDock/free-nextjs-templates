@@ -76,6 +76,8 @@ with Next.js` + its `Footer.test.tsx` regex — same guarantee, no
     the build-time copyright year, page/layout test split, app-level
     vitest `oxc` jsx override, plain `<img>` + hash anchors, no
     react-router/Vite APIs, no deploy config).
+    _(Note: the pushed spec-commit subject says "13 scenarios" — actual
+    count is 16; PIPELINE and this report carry the real numbers.)_
 - **Previous template (288):** `arena` — DONE (source ColorLib "Beko" — TWO
   duplicate checklist rows: **Bootstrap line 350** flipped `[~]` early
   (`5f3d31f`); **Gaming line 1898** stayed `[ ]` until bookkeeping;
