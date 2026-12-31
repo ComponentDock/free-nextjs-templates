@@ -396,7 +396,7 @@ conventions and nothing else:
       server components
 - [x] SSR guard on the dark-mode initializer (static export prerenders
       client components): `useState(() => typeof window === 'undefined'
-    || window.localStorage.getItem(DARK_KEY) !== 'light')` — same
+|| window.localStorage.getItem(DARK_KEY) !== 'light')` — same
       default-dark semantics as the twin, `window` access guarded
 - [x] ui import swap `@free-react-templates/ui` →
       `@free-nextjs-templates/ui` (`cn` in Navbar — the twin's only ui
