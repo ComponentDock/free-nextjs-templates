@@ -3,8 +3,71 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 294
-- **Current template:** `lensly` — DONE (source ColorLib "Capture 2" — THREE
+- **Iteration:** 295
+- **Current template:** `kraft` — DONE (source ColorLib "CardBoard" — THREE
+  duplicate checklist rows: **Bootstrap line 360** flipped `[~]` early
+  (`72e0ff5`); **Business line 984** and **Portfolio line 2589** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row pattern
+  as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: dark `#343a40` navbar
+  (uppercase white "Kraft" logo + search input with Search icon on the right
+  - mobile hamburger toggle → nav Home (active amber) / About / Projects /
+    Contact + Services button → dropdown Branding / Web Design / App Design /
+    Start Up, mobile search form; desktop links sit over the hero) → 100vh
+    hero (picsum `kraft-hero/1920/1080` cover, `bg-black/30` overlay, kicker
+    "A free template by Kraft", white DM Serif Display h1 "We create awesome
+    stuff.", 60px white circle play link → YouTube `target="_blank"`) →
+    "Latest Work" (serif h2 + grey lorem + amber "View All Portfolio", 2×2
+    grid `kraft-1..4` with 10px white borders, hover `bg-black/50` caption
+    overlay with white title + white/50 category, "More Portfolio" square
+    outline button) → "Who We Are" split (amber eyebrow, serif h2 "Do Things
+    That Matters. Plan. Create. Grow.", 2 paragraphs, "Learn More" outline;
+    image side: radial-gradient dotted panel behind `kraft-about` + overlapping
+    `kraft-work` bottom-right) → 4 services (lucide Magnet / MonitorSmartphone
+    / Smartphone / Search, 3rem amber — Designing, Branding Identity, Mobile
+    Application, Search Engine) → `bg-fog #f8f9fa` "Testimonial" carousel
+    (60px round avatar + name + "Customer Corp." + quote, 4 cards
+    `kraft-t1..4`, 5s autoplay, prev/next arrows, dots with `aria-current`) →
+    `bg-brand #ffc107` CTA band ("Let's do more together" + outline-white "Get
+    In Touch!") → `bg-footer #ffc809` amber footer (About Kraft blurb + 4
+    circular inline-SVG socials, Contact Info Address / Telephone / Email rows,
+    Quick Links, © line **with the ONE recorded copy delta `Free React
+Template` → `Free Next.js Template`** + Component Dock credit); **`'use
+client'` on exactly 2 files** (Navbar — menu + Services-dropdown state +
+    search submit, Testimonials — index state + 5s autoplay interval); the
+    other 7 components, `page` and `layout` stay server components (footer
+    `new Date().getFullYear()` renders once at export); 8 components + 8
+    component tests + `buttons.ts` + `social-icons.tsx` + `test/setup.ts`
+    ported with the ui-import swap (`@free-react-templates/ui` →
+    `@free-nextjs-templates/ui`: `cn` in Navbar, Portfolio, Testimonials —
+    the twin's only ui imports) + `'use client'` directive normalization —
+    strict `diff`-verified: **13/19 shared files byte-identical to the
+    twin** (the other 6 differ only by the directive and/or the import swap
+    and/or the recorded copyright delta + its test regex, plus `test/setup.ts`
+    = the Next-minimal jest-dom line vs the twin's jsdom-30 storage polyfill —
+    NO other copy deltas; the twin's footer already carries the Component Dock
+    credit); `App.test` → `page.test.tsx` (the `document.title` assertion
+    moves out; skip link + `main#main` + the 14-heading within(main) order +
+    contentinfo keep) + `layout.test.tsx` (title / description / DM Serif
+    Display + Roboto Mono stylesheet / `lang`); `@theme` tokens 1:1 (brand
+    `#ffc107` / brand-dark `#d39e00`, footer `#ffc809`, night `#343a40`, fog
+    `#f8f9fa`, ink `#212529`, mist `#6c757d`, line `#dee2e6`, Roboto Mono
+    `--font-sans` + DM Serif Display `--font-display`, body `border-top: 2px
+solid #dee2e6`); `globals.css` with the conventions-required `@source`
+    lines + the twin's class-based `@custom-variant dark` KEPT 1:1 (light-only
+    template, kept for shared-ui parity); 10 test files, **27 tests**
+- **Spec:** `openspec/specs/template-kraft/spec.md` — **11 requirements /
+  17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 17-item
+  verification checklist (all 17 checked)**; `npx openspec validate --specs`
+  → **295 passed, 0 failed**; inherits the React prep's design-reference
+  findings (live preview `preview.colorlib.com/theme/cardboard/` HTTP 200
+  ~20KB + `css/style.css` ~42KB, screenshot `cardboard-free-template.jpg`
+  1200×946) + the measured token table (amber `#ffc107` → `#d39e00`,
+  footer `#ffc809`, dark `#343a40`, fog `#f8f9fa`, ink `#212529`, mist
+  `#6c757d`, line `#dee2e6`, DM Serif Display + Roboto Mono, square 2px
+  outline buttons) + the naming note (source name forbidden as app name) and
+  the 11-item "Next.js port deltas" section.
+- **Previous template (294):** `lensly` — DONE (source ColorLib "Capture 2" — THREE
   duplicate checklist rows: **Bootstrap line 359** flipped `[~]` early
   (`31bc360`); **Photography line 2524** and **Wedding line 3181** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row pattern
@@ -54,7 +117,7 @@ testimonials, event, contact` keep) + `layout.test.tsx` (title /
     Hepta Slab `--font-display`); `globals.css` with the conventions-required
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (light-only template); 11 test files, **29 tests**
-- **Spec:** `openspec/specs/template-lensly/spec.md` — **11 requirements
+- **Previous spec (294):** `openspec/specs/template-lensly/spec.md` — **11 requirements
   / 15 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 13-item
   verification checklist (all 13 boxes checked at ship)**; `npx openspec
 validate --specs` → **294 passed, 0 failed**; inherits the React prep's
@@ -578,6 +641,118 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 295 — `kraft` (2026-12-31), all run for real:
+
+- Claim commit `72e0ff5` (the `Cardboard` TEMPLATES.md **Bootstrap** row,
+  line 360, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 984 and Portfolio line 2589** which
+  stayed `[ ]` until bookkeeping; all three flipped together at ship — same
+  duplicate-row pattern as `canvas`/`settle`/`atelier`) — spec first:
+  `openspec/specs/template-kraft/spec.md` — **11 requirements / 17
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 17-item
+  verification checklist (all 17 checked)**; `npx openspec validate --specs`
+  → **295 passed, 0 failed** (re-run after the spec's Prettier reflow and
+  again at bookkeeping); inherits the React prep's design-reference findings
+  (live preview `preview.colorlib.com/theme/cardboard/` HTTP 200 ~20KB +
+  `css/style.css` ~42KB — Bootstrap 4 base vars + custom styles, fonts DM
+  Serif Display + Roboto Mono; screenshot `cardboard-free-template.jpg`
+  1200×946) + the measured token table (amber `#ffc107` → `#d39e00`,
+  footer `#ffc809`, dark `#343a40`, fog `#f8f9fa`, ink `#212529`, mist
+  `#6c757d`, line `#dee2e6`, DM Serif Display + Roboto Mono, square 2px
+  outline buttons) + the naming note (source name forbidden as app name) and
+  the 11-item "Next.js port deltas" section.
+- Spec commit `1e3351d` (a Prettier reflow of the spec followed and is
+  folded into the feature commit) · feature commit `797619d` (`apps/kraft`
+  - `package-lock.json` — the workspace was registered via `npm install`;
+    the lock diff is +28 lines of workspace/link entries only, no version
+    churn) — section-for-section port of React twin
+    `/root/free-react-templates/apps/kraft` (identical DOM tree to its
+    `App.tsx`; no react-router, single one-pager): `index.html`
+    `<title>`/description → `metadata` ("Kraft — Creative Agency";
+    description ported with "built with React" → "built with Next.js"),
+    `index.html` DM Serif Display + Roboto Mono `300;400;500;700`
+    `css2?family=` `<link>` + both preconnects → root layout `<head>`
+    (verbatim), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the conventions-required `@source` lines + the twin's
+    class-based `@custom-variant dark` KEPT 1:1 (light-only template, kept
+    for shared-ui parity); the `@theme` tokens ported 1:1 including the body
+    `border-top: 2px solid #dee2e6` base rule, the font comment reworded for
+    the root layout), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server
+    component; the twin's `useEffect(document.title)` dropped — the title
+    lives in `metadata`; `flex min-h-screen flex-col bg-white font-sans text-ink`
+    wrapper + skip link + `main#main flex-1` + exact section order kept
+    1:1); **`'use client'` on exactly 2 files** (Navbar — menu +
+    Services-dropdown state + search submit, Testimonials — index state + 5s
+    autoplay interval); the other 7 components, `page` and `layout` stay
+    server components (footer `new Date().getFullYear()` renders once at
+    build time); 8 components + 8 component tests + `buttons.ts` +
+    `social-icons.tsx` + `test/setup.ts` ported with the ui-import swap
+    (`cn` in Navbar, Portfolio, Testimonials — the twin's only ui imports) +
+    `'use client'` directive normalization — strict `diff`: **13/19 shared
+    files byte-identical to the twin** (Navbar/Testimonials differ only by
+    the directive + import swap, Portfolio by the import swap, Footer by the
+    ONE recorded copy delta `Free React Template` → `Free Next.js Template` +
+    its `Footer.test.tsx` assertion, `test/setup.ts` by the Next-minimal
+    jest-dom line vs the twin's jsdom-30 storage polyfill — NO other copy
+    deltas); `App.test` → `page.test.tsx` (title test moves out; skip link +
+    `main#main` + the 14-heading within(main) order + contentinfo keep) +
+    `layout.test.tsx` (title / description / DM Serif Display + Roboto Mono
+    stylesheet / `lang`); `npx prettier --check "apps/kraft/**"` clean.
+- Gates (run for real — `bash scripts/verify-app.sh kraft`, green run 1
+  with zero gate fixes; `set -e` script with repo-wide tsc+eslint inside):
+  - `npx tsc --noEmit` → exit 0, 0 errors (also run standalone on the
+    committed tree after bookkeeping → exit 0)
+  - `npx eslint .` → exit 0, 0 errors (also run standalone after
+    bookkeeping → exit 0)
+  - `npx vitest run apps/kraft` (coverage thresholds 100% lines /
+    functions / branches / statements) → **10 test files, 27/27 passed**,
+    coverage **100%** (statements 61/61, branches 16/16, functions 37/37,
+    lines 56/56; 12 files fully covered, 0 with missing coverage)
+  - `next build` (kraft) → exit 0, Next.js 16.5.1 static export;
+    `apps/kraft/out/index.html` **52,156 B** — grep-verified:
+    `<title>Kraft — Creative Agency</title>`, the DM Serif Display +
+    Roboto Mono `wght@300;400;500;700` stylesheet, the componentdock.com
+    credit, "built with Next.js" copyright, **15 picsum references (8
+    distinct seeds in the export: `kraft-1..4`, `kraft-about`,
+    `kraft-hero`, `kraft-t1`, `kraft-work` — the `kraft-t2..t4`
+    testimonial seeds render only after carousel interaction; the source
+    carries all 11 seeds `kraft-t1..t4`)**, 0 `colorlib`
+- Full repo `npx vitest run` (after the feature commit, concurrent with the
+  full build) → exit 0: **3138 test files, 8569/8569 passed**, coverage
+  **100%** (statements 21547/21547, branches 7160/7160, functions
+  10600/10600, lines 20299/20299; 3399 files fully covered, 1 pre-existing
+  empty file skipped; 1963.46s)
+- Full `npm run build` → `BUILD_EXIT=0`; no `error`/`failed`/`ELIFECYCLE`
+  lines in the log; **295/295 apps** `out/index.html` rebuilt after the
+  feature commit (all newer than 23:15; `apps/kraft/out/index.html`
+  rebuilt 23:49, 52,156 B)
+- Provenance: `grep -ril -e colorlib -e cardboard apps/kraft/src` → 0
+  files, 0 bad filenames; `colorlib` in `out/index.html` → 0; `'use
+client'` on exactly 2 non-test files (`Navbar.tsx`, `Testimonials.tsx`);
+  raw `diff` confirms 13/19 component/test/data/setup files byte-identical
+  to the twin (6 differ only as recorded above); `free-react-templates` /
+  `import.meta.env` / `react-router` in `apps/kraft/src` → 0; Prettier
+  clean on spec + app + TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `72e0ff5` claim ·
+  `1e3351d` spec · `797619d` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **691 [x], 0 [~]** (excluding the legend line), **302 unique checked
+  names**, README **302 / 2928 (691 checked lines)** + `Cardboard`
+  duplicate-category note (Bootstrap, Business, Portfolio) + `kraft` in
+  the shipped-name list + ported bullet `apps/kraft` (iteration 295),
+  spec checklist 17/17, spec 11 req / 17 scenarios, provenance 0, 0 bad
+  filenames, client boundary 2 files, export title + credit + both fonts
+  - 8 export seeds (11 in source) confirmed.
+- Template: `apps/kraft` ← ColorLib "CardBoard" (Bootstrap line 360 +
+  Business line 984 + Portfolio line 2589) ← React ref
+  `/root/free-react-templates/apps/kraft`.
+- PIPELINE top-3 backlog: 1) Cargo → `haulage`, 2) Cause → `altruist`, 3) Clark → `maverick`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 294 — `lensly` (2026-12-31), all run for real:
 
