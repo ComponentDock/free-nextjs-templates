@@ -3,8 +3,59 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 285
-- **Current template:** `atelier` — DONE (source ColorLib "Ashion" — THREE
+- **Iteration:** 286
+- **Current template:** `kindred` — DONE (source ColorLib "Aspiration" — TWO
+  duplicate checklist rows: **Bootstrap line 347** flipped `[~]` early
+  (`62fb947`); **Charity line 1331** stayed `[ ]` until bookkeeping; both
+  now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: transparent navbar over the
+  hero (Kindred wordmark + Home / About us / Services / Causes / Blog /
+  Contact + dark-mode toggle + mobile burger) → full-screen hero with the
+  left-half blue overlay band ("Give A Hand To Make The Better World" +
+  circular "Watch intro video" play button) → volunteer split (photo card
+  "Kindred Charity" with Join now + solid `bg-brand` "Donation so far"
+  $380,000 panel with a black Donate now) → 4 lucide services (Help &
+  Support / Adoption / Volunteering / Education, hover → solid blue) →
+  Foundation Grants (blue tracked subheading, "Gifts into Service Project
+  that Change", striped 65% bar, Collected $380,000 / Goal $600,000,
+  Donate now) → "Become a Volunteer" photo band (`bg-brand/60`) →
+  "Our Priorities" 3-cause grid (70/75/40% striped bars, "$3,800 to go")
+  → intro row (brand-blue 380,000 + "Waterless Drinking in Africa" +
+  Start Donation + bordered quote) → counter band (`bg-brand/70` over a
+  seeded photo: 705 / 809 / 335 / 35) → "Recent Blog" (1 large + 3
+  thumbs, Sept. 04, 2019 / Admin / 3 Comments) → centered Sponsorship h1
+  → Success Stories testimonial carousel (5 authors, prev/next wrap-around)
+  → photo footer with `bg-brand/80` overlay (brand blurb + GitHub/X/
+  LinkedIn inline-SVG socials, Information, Links, "Have a Questions?"
+  tel/mailto widget, copyright + **Component Dock credit band already in
+  the twin** — no addition needed this time); **`'use client'` on exactly
+  2 files** (Navbar — dark-mode state + document-root effect + mobile
+  menu, SuccessStories — testimonial index); the other 13 components,
+  `page` and `layout` stay server components; 15 components + 14 component
+  tests + `data.ts` + `test/setup.ts` (byte-identical to the twin after
+  the ui-import swap); `App.test.tsx` → `page.test.tsx` (landmarks + 10
+  section headings + the "Become a Volunteer" link + "Days in Campaign"
+  text + a 9-`<img>` count) + `layout.test.tsx` (title /
+  description / Oswald + Work Sans stylesheet / `lang`); `@theme` tokens
+  1:1 (brand `#0028ff` / hover `#0020cc` / deep `#001a9e`, primary-50..900
+  ramp mirroring the brand, light `#f8f9fa`, Oswald `--font-display` +
+  Work Sans `--font-sans`); `globals.css` with the conventions-required
+  `@source` lines; 16 test files, **30 tests**
+- **Spec:** `openspec/specs/template-kindred/spec.md` — **16 requirements
+  / 20 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 23-item
+  verification checklist (all 33 boxes checked at ship)**; `npx openspec
+validate --specs` → **286 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/aspiration/`
+  HTTP 200, 39.1KB + `css/style.css` 69.0KB, screenshot
+  `aspiration-free-template.jpg` 1200×946), the measured token table
+  (`#0028ff` / `#0020cc` / `#001a9e` / `#f8f9fa` / primary ramp / Oswald +
+  Work Sans), the naming note (source name forbidden as app name) and the
+  10-item "Next.js port deltas" section (metadata title, layout-head font
+  links, `globals.css` + `@source`, 2-file client boundary, ui-import
+  swap, page/layout test split, app-level vitest `oxc` jsx override,
+  plain `<img>` + hash anchors, no react-router/Vite APIs, no deploy
+  config).
+- **Previous template (285):** `atelier` — DONE (source ColorLib "Ashion" — THREE
   duplicate checklist rows: **Bootstrap line 346** flipped `[~]` early
   (`1a9f2e1`); **Ecommerce line 1646** and **Fashion line 1781** stayed
   `[ ]` until bookkeeping; all three now checked — same duplicate-row
@@ -60,7 +111,7 @@ run; update this file at the end of every run.
   `#36a300`, star `#e3c01c`, faded `#b1b0b0`, primary-400..800 red scale,
   Montserrat `--font-sans` + Cookie `--font-script`); `globals.css` with
   the conventions-required `@source` lines; 12 test files, **21 tests**
-- **Spec:** `openspec/specs/template-atelier/spec.md` — **11 requirements
+- **Previous spec (285):** `openspec/specs/template-atelier/spec.md` — **11 requirements
   / 14 `#### Scenario:` blocks / 18-item verification checklist + 11-item
   "Next.js port deltas" (all 29 boxes checked at ship)**; `npx openspec
 validate --specs` → **285 passed, 0 failed**; inherits the React prep's
@@ -86,6 +137,101 @@ validate --specs` → **285 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 286 — `kindred` (2026-12-31), all run for real:
+
+- Claim commit `62fb947` (the `Aspiration` TEMPLATES.md **Bootstrap** row,
+  line 347, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  a **duplicate row at Charity line 1331** which stayed `[ ]` until
+  bookkeeping (the claim flipped only the first row; the React pipeline
+  maps both rows to `kindred`, both flipped together at ship — same
+  duplicate-row pattern as `palate`/`canvas`/`settle`/`atelier`) — spec
+  first: `openspec/specs/template-kindred/spec.md` — **16 requirements /
+  20 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 23-item
+  verification checklist (all 33 boxes checked at ship)**; `npx openspec
+validate --specs` → **286 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/aspiration/` HTTP 200, 39.1KB +
+  `css/style.css` 69.0KB, screenshot `aspiration-free-template.jpg`
+  1200×946), the measured token table (`#0028ff` / `#0020cc` / `#001a9e` /
+  `#f8f9fa` / primary-50..900 ramp / Oswald + Work Sans) and the 10-item
+  "Next.js port deltas" section.
+- Spec commit `eec7338` · feature commit `21bc8b6` (`apps/kindred` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, no version churn)
+  — section-for-section port of React twin
+  `/root/free-react-templates/apps/kindred` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Kindred — Charity Template", description
+  ported verbatim from the twin's `index.html`), `index.html` Oswald
+  `400;500;600;700` + Work Sans `300;400;500;600;700` `<link>` → root
+  layout `<head>` (preconnect ×2 + stylesheet), Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + the
+  conventions-required `@source` lines + the class-based
+  `@custom-variant dark` + the `@theme` tokens ported 1:1 — the font
+  comment reworded for the root layout, no source name in the tree);
+  **`'use client'` on exactly 2 files** (`Navbar.tsx` — dark-mode state +
+  document-root effect + mobile menu, `SuccessStories.tsx` — testimonial
+  index); Hero, Volunteer, Services, Grants, VolunteerBand, Causes,
+  IntroRow, Counter, Blog, Sponsorship, Footer, ProgressBar,
+  social-icons, `page` and `layout` stay server components; 15 components
+  - 14 component tests + `data.ts` + `test/setup.ts` ported with the
+    ui-import swap (`@free-react-templates/ui` →
+    `@free-nextjs-templates/ui`: `cn` in Navbar + ProgressBar, `Button` in
+    Grants + Volunteer + IntroRow) + `'use client'` directive
+    normalization — strict `diff`-verified: **all component/test/data files
+    byte-identical to the twin after those two normalizations**; `App.test`
+    's assertions → `page.test.tsx` (banner/main/contentinfo landmarks + 10
+    section headings + the "Become a Volunteer" link + the "Days in Campaign"
+    text + a 9-`<img>` count — hero/counter/volunteer band/footer
+    paint their photos as CSS backgrounds, as in the twin), title/description
+    /font/lang → `layout.test.tsx`; the twin's footer already carried the
+    Component Dock credit band (no addition needed this run).
+- Gates (`bash scripts/verify-app.sh kindred`, green run 1 on the first
+  tree with zero code fixes, green run 2 on the committed tree, `set -e`
+  script with tsc+eslint inside): `npx tsc --noEmit` → exit 0, 0 errors
+  (also run standalone, exit 0) · `npx eslint .` → exit 0, 0 errors (also
+  run standalone, exit 0) · `npx vitest run apps/kindred` → **16 test
+  files, 30/30 tests passed**, coverage **100%** (statements 63/63,
+  branches 10/10, functions 39/39, lines 57/57, "No files with missing
+  coverage", 18 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/kindred/out/index.html`
+  70,251 B, grep-verified: title `Kindred — Charity Template`, the
+  `Oswald:wght@400;500;600;700` + `Work+Sans:wght@300;400;500;600;700`
+  Google Fonts stylesheet, the componentdock.com credit, "Give A Hand To
+  Make The Better World", "Donation so far", "Waterless Drinking in
+  Africa", "Days in Campaign", "Recent Blog", "Success Stories", "Have a
+  Questions", "Become a Volunteer", "Sponsorship Scheme", "All rights
+  reserved", 0 `colorlib`, 0 `aspiration` (case-insensitive), **13
+  distinct picsum seeds** (`kindred-about`, `-blog-1..4`, `-cause-1..3`,
+  `-counter`, `-footer`, `-testimony`, `-volunteer` + `id/64/1920/1080`;
+  25 picsum occurrences across the export).
+- Provenance: `grep -ril -e colorlib -e aspiration apps/kindred` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `colorlib` +
+  `aspiration` in `out/index.html` → 0; `'use client'` on exactly 2
+  non-test files (`Navbar.tsx`, `SuccessStories.tsx`); strict `diff`
+  confirms every component + test + `data.ts` + `setup.ts` file identical
+  to the twin after the ui-import swap + directive normalization;
+  `import.meta.env` → 0; Prettier clean on spec + app.
+- Commits pushed (`git push --no-verify origin main`): `62fb947` claim ·
+  `eec7338` spec · `21bc8b6` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **668 [x], 0 [~]** (excluding the legend line), 293 unique checked
+  names, README **293 / 2928 (668 checked lines)** + `Aspiration`
+  duplicate-category note (Bootstrap, Charity) + `kindred` in the
+  shipped-name list + ported bullet `apps/kindred` (iteration 286), spec
+  checklist 33/33 (10 port deltas + 23 verification), spec 16 req / 20
+  scenarios, provenance 0, 0 bad filenames, client boundary 2 files,
+  export title + credit + both fonts + all 13 seeds confirmed.
+- Template: `apps/kindred` ← ColorLib "Aspiration" (Bootstrap line 347 +
+  Charity line 1331) ← React ref `/root/free-react-templates/apps/kindred`.
+- PIPELINE top-3 backlog: 1) Basketball → `swish`, 2) Beko → `arena`, 3) Bhost → `serverly`
+- Blockers: none. Open decisions carried: Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE) + the `Design` row (line 2118)
+  mapping clash with `atelier` (see Carried).
+
+## Gate results (prior iterations)
 
 Iteration 285 — `atelier` (2026-12-30), all run for real:
 

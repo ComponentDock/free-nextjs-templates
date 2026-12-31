@@ -36,7 +36,7 @@ typography, and content types (no ColorLib assets copied).
 - **Original:** ColorLib "Aspiration" — free charity / NGO website template
   (source: https://colorlib.com/wp/template/aspiration/). Categories in
   TEMPLATES.md: **Bootstrap (347)** and **Charity (1331)** — TWO
-  `- [ ] **Aspiration**` duplicate rows, both pointing at
+  `- [x] **Aspiration**` duplicate rows, both pointing at
   https://colorlib.com/wp/template/aspiration/ (claim flips line 347 `[~]`
   early; both flip `[x]` together at bookkeeping — same duplicate-row
   pattern as `canvas`/`settle`/`atelier`).
@@ -359,60 +359,60 @@ The React twin (`/root/free-react-templates/apps/kindred`) is the primary
 reference; the port converts its Vite conventions to Next.js App Router
 conventions and nothing else:
 
-- [ ] `index.html` `<title>`/description → `metadata` export in
+- [x] `index.html` `<title>`/description → `metadata` export in
       `src/app/layout.tsx` ("Kindred — Charity Template", description
       ported verbatim from the twin's `index.html`) — static export has no
       runtime `document.title` (the twin's `App.tsx` `document.title`
       effect is dropped)
-- [ ] `index.html` Oswald `400;500;600;700` + Work Sans
+- [x] `index.html` Oswald `400;500;600;700` + Work Sans
       `300;400;500;600;700` Google Fonts `<link>` → root layout `<head>`
       (preconnect ×2 + stylesheet)
-- [ ] Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the conventions-required `@source` lines + the class-based
+- [x] Vite `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the conventions-required `@source` lines + the class-based
       `@custom-variant dark` + the `@theme` tokens ported 1:1 — font
       comment reworded for the root layout, no source name in the tree)
-- [ ] `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component: Navbar + main (Hero → Volunteer → Services → Grants → VolunteerBand →
+- [x] `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component: Navbar + main (Hero → Volunteer → Services → Grants → VolunteerBand →
       Causes → IntroRow → Counter → Blog → Sponsorship → SuccessStories) +
       Footer)
-- [ ] `'use client'` on exactly 2 files (Navbar — dark-mode state +
+- [x] `'use client'` on exactly 2 files (Navbar — dark-mode state +
       document-root effect + mobile menu; SuccessStories — testimonial
       index); the other 13 components, `page` and `layout` stay server
       components
-- [ ] ui import swap `@free-react-templates/ui` →
+- [x] ui import swap `@free-react-templates/ui` →
       `@free-nextjs-templates/ui` (`cn` in Navbar + ProgressBar, `Button`
       in Grants + Volunteer + IntroRow)
-- [ ] `App.test.tsx` → `page.test.tsx` (landmark + section-heading
+- [x] `App.test.tsx` → `page.test.tsx` (landmark + section-heading
       assertions; the `document.title` assertion moves to
       `layout.test.tsx`) + `layout.test.tsx` (title/description/Oswald +
       Work Sans stylesheet/`lang`); the 14 component test files port 1:1
-- [ ] app-level `vitest.config.ts` carries the vitest `oxc` jsx
+- [x] app-level `vitest.config.ts` carries the vitest `oxc` jsx
       automatic-runtime override (the tsconfig sets `"jsx": "preserve"`)
-- [ ] plain `<img>` tags + hash anchors (no next/image requirements beyond
+- [x] plain `<img>` tags + hash anchors (no next/image requirements beyond
       what static export allows); no react-router or Vite APIs
       (`import.meta.env`, plugins) anywhere
-- [ ] NO deploy config (next-demo deploy target is an open decision)
+- [x] NO deploy config (next-demo deploy target is an open decision)
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh kindred` passes (typecheck + lint + 100% coverage + build)
-- [ ] `npx tsc --noEmit` exit 0, 0 errors
-- [ ] `npx eslint .` exit 0, 0 errors
-- [ ] `npx vitest run apps/kindred` all pass, coverage 100% lines/functions/branches/statements
-- [ ] `npm run build` static export produces `apps/kindred/out/index.html` (title, Oswald + Work Sans stylesheet, componentdock.com credit, 0 provenance strings, all picsum seeds)
-- [ ] TEMPLATES.md rows 347 and 1331 marked `[x]` at bookkeeping; README status counts regenerated
-- [ ] `'use client'` on exactly 2 non-test files (Navbar, SuccessStories)
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) or the source template name in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
-- [ ] Navigation bar — "Kindred" brand + Home/About us/Services/Causes/Blog/Contact links, dark-mode toggle, mobile menu
-- [ ] Hero — "Give A Hand To Make The Better World" h1, left-half blue overlay band, "Watch intro video" play button
-- [ ] Donation split — "Kindred Charity" photo card with "Join now" + solid-blue "Donation so far" panel with $380,000 and a black "Donate now"
-- [ ] Services grid — four cards (Help & Support, Adoption, Volunteering, Education) with icons
-- [ ] Foundation grants — subheading + heading, striped 65% bar, Collected/Goal amounts, "Donate now"
-- [ ] Volunteer band — "Become a Volunteer" centered over a photo band
-- [ ] Causes grid — "Our Priorities" + three cards with 70/75/40% progress bars
-- [ ] Intro row — 380,000 + "Waterless Drinking in Africa" + "Start Donation" + quote
-- [ ] Stats counter — 705 / 809 / 335 / 35 with labels
-- [ ] Recent blog — "Recent Blog" + four entries with meta rows
-- [ ] Sponsorship headline — the centered h1
-- [ ] Success stories — photo, first testimonial, next/previous wrap-around navigation
-- [ ] Footer — brand + blurb + socials, Information/Links lists, "Have a Questions?" widget, copyright
-- [ ] Page composition — Navbar in banner, all sections in main, Footer in contentinfo; title "Kindred — Charity Template"
+- [x] `bash scripts/verify-app.sh kindred` passes (typecheck + lint + 100% coverage + build)
+- [x] `npx tsc --noEmit` exit 0, 0 errors
+- [x] `npx eslint .` exit 0, 0 errors
+- [x] `npx vitest run apps/kindred` all pass, coverage 100% lines/functions/branches/statements
+- [x] `npm run build` static export produces `apps/kindred/out/index.html` (title, Oswald + Work Sans stylesheet, componentdock.com credit, 0 provenance strings, all picsum seeds)
+- [x] TEMPLATES.md rows 347 and 1331 marked `[x]` at bookkeeping; README status counts regenerated
+- [x] `'use client'` on exactly 2 non-test files (Navbar, SuccessStories)
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] No references to ColorLib (name, domain or URL) or the source template name in any app file or filename — provenance stays in this spec, TEMPLATES.md and the commit text
+- [x] Navigation bar — "Kindred" brand + Home/About us/Services/Causes/Blog/Contact links, dark-mode toggle, mobile menu
+- [x] Hero — "Give A Hand To Make The Better World" h1, left-half blue overlay band, "Watch intro video" play button
+- [x] Donation split — "Kindred Charity" photo card with "Join now" + solid-blue "Donation so far" panel with $380,000 and a black "Donate now"
+- [x] Services grid — four cards (Help & Support, Adoption, Volunteering, Education) with icons
+- [x] Foundation grants — subheading + heading, striped 65% bar, Collected/Goal amounts, "Donate now"
+- [x] Volunteer band — "Become a Volunteer" centered over a photo band
+- [x] Causes grid — "Our Priorities" + three cards with 70/75/40% progress bars
+- [x] Intro row — 380,000 + "Waterless Drinking in Africa" + "Start Donation" + quote
+- [x] Stats counter — 705 / 809 / 335 / 35 with labels
+- [x] Recent blog — "Recent Blog" + four entries with meta rows
+- [x] Sponsorship headline — the centered h1
+- [x] Success stories — photo, first testimonial, next/previous wrap-around navigation
+- [x] Footer — brand + blurb + socials, Information/Links lists, "Have a Questions?" widget, copyright
+- [x] Page composition — Navbar in banner, all sections in main, Footer in contentinfo; title "Kindred — Charity Template"
