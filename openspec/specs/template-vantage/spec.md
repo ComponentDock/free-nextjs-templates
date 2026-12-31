@@ -383,23 +383,23 @@ portfolio, contact, blog`; the `document.title` assertion moves out) +
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes.
-- [ ] `bash scripts/verify-app.sh vantage` passes: typecheck → lint → vitest
+- [x] `npx openspec validate --specs` passes.
+- [x] `bash scripts/verify-app.sh vantage` passes: typecheck → lint → vitest
       (100% coverage) → static-export build.
-- [ ] Section order matches the original 1:1 (header → hero → offer →
+- [x] Section order matches the original 1:1 (header → hero → offer →
       features → gallery → contact band → latest blog → footer).
-- [ ] Design tokens applied: brand purple #8d83ff (active nav, hover
+- [x] Design tokens applied: brand purple #8d83ff (active nav, hover
       states), pink→purple gradient #e187f0→#f27fd3→#a276ff→#8889ff
       (hero tint, offer hover, gallery overlay, contact band), button
       gradients #f766a5→#f78762 (Explore Us) and #73ca96→#98d370 (Get
       Free Quote) with 200% slide hover, #222222 footer, #f9f9ff section
       backgrounds, #eeeeee borders, Roboto + Poppins fonts, 50px/5px-radius
       uppercase buttons, 120px section padding.
-- [ ] All images are picsum placeholders (no ColorLib assets): hero
+- [x] All images are picsum placeholders (no ColorLib assets): hero
       `id/60`, contact `id/180`, the rest seeded `vantage-*`.
-- [ ] The pushed commit records the source template (Biznance), preview
+- [x] The pushed commit records the source template (Biznance), preview
       URL, tokens, and the port deltas.
 - [x] Footer credits Component Dock with a link to https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file or
+- [x] No references to ColorLib (name, domain or URL) in any app file or
       filename — provenance stays in this spec, TEMPLATES.md and the commit
       text.

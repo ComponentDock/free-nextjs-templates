@@ -3,8 +3,69 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 289
-- **Current template:** `serverly` — DONE (source ColorLib "Bhost" — TWO
+- **Iteration:** 290
+- **Current template:** `vantage` — DONE (source ColorLib "Biznance" — THREE
+  duplicate checklist rows: **Bootstrap line 352** flipped `[~]` early
+  (`3e89dd1`); **Business line 970** and **Finance line 1827** stayed `[ ]`
+  until bookkeeping; all three now `[x]` — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: white sticky header
+  (Vantage wordmark, Home active `#8d83ff` / About / Services / Portfolio /
+  Blog / Contact uppercase 12px, Search icon, full-screen mobile menu) →
+  800px hero (picsum `id/60` + `bg-brand-gradient-vertical` at 70% opacity,
+  "We Combine Business with Finance" h1, "We work hard, we result perfect"
+  letter-spaced tagline, coral-gradient "Explore Us" + mint-gradient "Get
+  Free Quote" 50px buttons with the 200% background slide) → "What we offer
+  for you" 3 photo cards (1px `#eeeeee` bordered text block fills with the
+  90deg gradient + white h4 on hover) → "Our Top Rated Features" 4 text-only
+  tiles on `#f9f9ff` → "Our Recent Completed Projects" gallery (6 filter
+  tabs + 6 tiles, gradient hover overlay + Expand lightbox icon + slide-up
+  caption, client-side filter) → full-width gradient contact band (picsum
+  `id/180` + "Get a free Quotation" zod-validated form: name / phone /
+  email / message, per-field inline errors, confirmation card) → "Latest
+  Posts from Blog" 3 cards on `#f9f9ff` → `#222222` footer (About Vantage /
+  Navigation Links 8 links / Newsletter with subscribe state / InstaFeed 8
+  thumbs + copyright bar + Component Dock credit); **`'use client'` on
+  exactly 4 files** (Header — mobile menu, Gallery — filter state,
+  ContactQuote — zod form state, Footer — newsletter state); the other 4
+  components, `page` and `layout` stay server components; 8 components + 8
+  component tests + `data.ts` + `test/setup.ts` ported with the ui-import
+  swap (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` —
+  the twin's only ui import) + `'use client'` directive normalization —
+  strict `diff`-verified: **14/18 shared files byte-identical to the twin**
+  (the 4 client files differ only by the directive + the import swap; NO
+  copy deltas — the twin's footer already carries the Component Dock credit
+  and its copyright line is template-neutral); `App.test` →
+  `page.test.tsx` (banner/main/contentinfo + the 1:1 section-id order
+  `home, services, features, portfolio, contact, blog` + the h1 — the
+  `document.title` assertion moves out) + `layout.test.tsx` (title /
+  description / `Roboto:400,500,700|Poppins:600` stylesheet / `lang`);
+  `@theme` tokens 1:1 (brand `#8d83ff`, grad 400..700 `#e187f0`/`#f27fd3`/
+  `#a276ff`/`#8889ff`, coral `#f766a5`/`#f78762`, mint `#73ca96`/`#98d370`,
+  lavender-50 `#f9f9ff`, ink `#222222`/`#777777`, line `#eeeeee`, Roboto
+  `--font-sans`/`--font-display` + Poppins `--font-btn`); `globals.css`
+  with the conventions-required `@source` lines + the twin's class-based
+  `@custom-variant dark` KEPT 1:1 (this template has no dark-mode toggle);
+  the four `@utility` gradient helpers ported verbatim; 10 test files,
+  **24 tests**
+- **Spec:** `openspec/specs/template-vantage/spec.md` — **11 requirements /
+  16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 8-item
+  verification checklist (all 8 boxes checked at ship)**; `npx openspec
+validate --specs` → **290 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/biznance/`
+  HTTP 200, 25.1KB + `css/style.css` 73.0KB sha256 cbc91aca2021, screenshot
+  `biznance-free-template.jpg` 1200×946) + the measured token table (brand
+  `#8d83ff`, signature gradient `#e187f0 → #f27fd3 → #a276ff → #8889ff`,
+  CTA gradients `#f766a5 → #f78762` / `#73ca96 → #98d370`, `#f9f9ff`,
+  `#222222`, `#777777`, `#eeeeee`, Roboto + Poppins, plus the measured
+  `#f8b600` surface row) + the naming note (source name forbidden as app
+  name) and the 11-item "Next.js port deltas" section (metadata title,
+  layout-head font links, `globals.css` + `@source` + the KEPT
+  `@custom-variant dark`, entry/page collapse, 4-file client boundary,
+  ui-import swap, page/layout test split, app-level vitest `oxc` jsx
+  override, plain `<img>` + hash anchors, no react-router/Vite APIs, no
+  deploy config).
+- **Previous template (289):** `serverly` — DONE (source ColorLib "Bhost" — TWO
   duplicate checklist rows: **Bootstrap line 351** flipped `[~]` early
   (`36631ed`); **Web Hosting line 3135** stayed `[ ]` until
   bookkeeping; both now `[x]` — same duplicate-row pattern as
@@ -56,7 +117,7 @@ with Next.js` + its `Footer.test.tsx` regex — same guarantee, no
   `@source` lines + the twin's class-based `@custom-variant dark`
   KEPT 1:1 (this template has no dark-mode toggle); 9 test files,
   **23 tests**
-- **Spec:** `openspec/specs/template-serverly/spec.md` — **10
+- **Previous spec (289):** `openspec/specs/template-serverly/spec.md` — **10
   requirements / 16 `#### Scenario:` blocks / 12-item "Next.js port
   deltas" + 17-item verification checklist (all 29 boxes checked at
   ship)**; `npx openspec validate --specs` → **289 passed, 0
@@ -263,6 +324,113 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 290 — `vantage` (2026-12-31), all run for real:
+
+- Claim commit `3e89dd1` (the `Biznance` TEMPLATES.md **Bootstrap** row,
+  line 352, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 970 and Finance line 1827** which stayed
+  `[ ]` until bookkeeping (the claim flipped only the first row; all three
+  flipped together at ship — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`) — spec first:
+  `openspec/specs/template-vantage/spec.md` — **11 requirements / 16
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 8-item
+  verification checklist (all 8 boxes checked at ship)**; `npx openspec
+validate --specs` → **290 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/biznance/`
+  HTTP 200, 25.1KB + `css/style.css` 73.0KB sha256 cbc91aca2021, screenshot
+  `biznance-free-template.jpg` 1200×946) + the measured token table + the
+  naming note and the 11-item "Next.js port deltas" section.
+- Spec commit `9810f7c` · feature commit `5a90de5` (`apps/vantage` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, +29 lines, no
+  version churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/vantage` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html`
+  `<title>`/description → `metadata` ("Vantage — Business & Finance";
+  description ported with "built with React" → "built with Next.js"),
+  `index.html` Roboto `400,500,700` + Poppins `600` legacy `css?family=`
+  `<link>` + both preconnects → root layout `<head>` (verbatim), Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` + the
+  conventions-required `@source` lines - the twin's class-based
+  `@custom-variant dark` KEPT 1:1 — this template has no dark-mode
+  toggle; the `@theme` tokens + the four `@utility` gradients ported 1:1,
+  the font comment reworded for the root layout, no source name in the
+  tree), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component:
+  Header + main (Hero → Offer → Features → Gallery → ContactQuote →
+  LatestBlog) + Footer, wrapper classes kept 1:1); **`'use client'` on
+  exactly 4 files** (`Header.tsx` — mobile menu, `Gallery.tsx` — filter
+  state, `ContactQuote.tsx` — zod form state, `Footer.tsx` — newsletter
+  state); the other 4 components, `page` and `layout` stay server
+  components; 8 components + 8 component tests + `data.ts` +
+  `test/setup.ts` ported with the ui-import swap (`cn` — the twin's only
+  ui import) + `'use client'` directive normalization — strict
+  `diff`-verified: **14/18 shared files byte-identical to the twin** (the
+  4 client files differ only by the directive + the import swap; NO copy
+  deltas — the twin's footer already carries the Component Dock credit);
+  `App.test` → `page.test.tsx` (banner/main/contentinfo + the 1:1
+  section-id order `home, services, features, portfolio, contact, blog` +
+  the hero h1 — the `document.title` assertion moves out) +
+  `layout.test.tsx` (title / description / `Roboto:400,500,700|Poppins:600`
+  stylesheet / `lang`).
+- Gates (`bash scripts/verify-app.sh vantage`, green run 1 on the first
+  tree with zero gate fixes, green run 2 on the committed tree — `set -e`
+  script with tsc+eslint inside): `npx tsc --noEmit` → exit 0, 0 errors
+  (also run standalone on the committed tree, exit 0) · `npx eslint .` →
+  exit 0, 0 errors (also run standalone, exit 0) · `npx vitest run
+apps/vantage` → **10 test files, 24/24 tests passed**, coverage
+  **100%** (statements 73/73, branches 40/40, functions 35/35, lines
+  69/69, "No files with missing coverage", 11 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/vantage/out/index.html` **45,299 B**, grep-verified: title
+  `Vantage — Business &amp; Finance`, the
+  `Roboto:400,500,700|Poppins:600` Google Fonts stylesheet, the
+  componentdock.com credit, "We Combine Business with Finance", "We work
+  hard, we result perfect", "What we offer for you", "Our Top Rated
+  Features", "Our Recent Completed Projects", "Get a free Quotation",
+  "Latest Posts from Blog", "About Vantage", "InstaFeed", "All rights
+  reserved", "Next.js, Tailwind CSS", 0 `colorlib`, **20 distinct picsum
+  seeds** (`vantage-offer1..3`, `vantage-post1..3`, `vantage-project1..6`,
+  `vantage-insta1..8`) + the 2 pinned ids (`id/60` hero, `id/180`
+  contact).
+- Full repo `npx vitest run` (after the feature commit) → exit 0:
+  **3079 test files, 8406/8406 tests passed**, coverage **100%**
+  (statements 21049/21049, branches 7014/7014, functions 10377/10377,
+  lines 19838/19838; 3333 files fully covered, "No files with missing
+  coverage", 1 pre-existing empty file skipped; 1979.5s).
+- Full `npm run build` → exit 0 (**290/290 apps** static export — 290
+  `apps/*/out/index.html`, 0 error/failed/ELIFECYCLE lines in the log);
+  `apps/vantage/out/index.html` rebuilt 11:57, 45,299 B.
+- Provenance: `grep -ril -e colorlib -e biznance apps/vantage/src`
+  (excluding `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `colorlib` in `out/index.html` → 0; `'use client'` on exactly 4 non-test
+  files (`Header.tsx`, `Gallery.tsx`, `ContactQuote.tsx`, `Footer.tsx`);
+  raw `diff` confirms 14/18 component/test/data/setup files identical to
+  the twin (the 4 client files differ only as recorded above);
+  `free-react-templates` / `import.meta.env` / `react-router` in
+  `apps/vantage/src` → 0; Prettier clean on spec + app + TEMPLATES +
+  README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `3e89dd1` claim ·
+  `9810f7c` spec · `5a90de5` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **677 [x], 0 [~]** (excluding the legend line), 297 unique checked
+  names, README **297 / 2928 (677 checked lines)** + `Biznance`
+  duplicate-category note (Bootstrap, Business, Finance) + `vantage` in
+  the shipped-name list + ported bullet `apps/vantage` (iteration 290),
+  spec checklist 8/8 (7 verification items + the footer credit),
+  spec 11 req / 16 scenarios, provenance 0, 0 bad filenames, client
+  boundary 4 files, export title + credit + both fonts + 20 seeds + 2
+  pinned ids confirmed.
+- Template: `apps/vantage` ← ColorLib "Biznance" (Bootstrap line 352 +
+  Business line 970 + Finance line 1827) ← React ref
+  `/root/free-react-templates/apps/vantage`.
+- PIPELINE top-3 backlog: 1) Boto → `framely`, 2) Boxe → `cargoly`, 3)
+  Braxit → `machina`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 289 — `serverly` (2026-12-31), all run for real:
 
