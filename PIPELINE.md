@@ -3,8 +3,76 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 292
-- **Current template:** `cargoly` — DONE (source ColorLib "Boxe" — THREE
+- **Iteration:** 293
+- **Current template:** `machina` — DONE (source ColorLib "Braxit" — THREE
+  duplicate checklist rows: **Bootstrap line 356** flipped `[~]` early
+  (`d731e71`); **Construction line 1415** and **Industrial line 2025**
+  stayed `[ ]` until bookkeeping; all three now `[x]` — same
+  duplicate-row pattern as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: dark-navy top utility bar
+  (phone `+880 278 367 367` + email left, red "Free Quote" button right,
+  desktop-only) → sticky white nav ("Machina" text logo + red `M` mark,
+  uppercase Home / About / Services / Project / Blog / Pages
+  (hover/focus dropdown: Blog Details, Element, Project Details,
+  Services Details) / Contact, search icon → full-screen navy search
+  overlay with the "Searching key....." input (Escape closes), mobile
+  hamburger panel) → 765px photo hero (2 slides, "Market **leading**
+  Manufacturer" red accent word, prev/next arrows + dots, red square
+  "Learn More" ButtonLink with ArrowRight, circular play button → dark
+  video-modal dialog) → about split (red "About Us" eyebrow, "We have all
+  your needs, from micro macro", paragraph, count-up counters "Delivery
+  Packages" 454 m / "Countries Covered" 127 via `lib/countUp` 24ms
+  steps, orange `#ff8a00` "20 Years of experience" badge on the picsum
+  photo) → full-bleed 3-tile gallery (Building Yead / Meghna Bridge /
+  Kalis Vadru, hover overlay) → `#f7f7fd` categories (eyebrow + heading +
+  4 lucide cards Quality / Reliability / Experience / Manufacturing) →
+  services (3 cards on the fixed-attachment picsum background, "View
+  More") → `#f5f9fb` "Up to 40% Off" CTA banner → testimonials (2 quote
+  slides, 5-star rating, "- Micky Mouse, Business Man", 4 avatar
+  thumbnails switch slides) → enquiry card + "Drop your message"
+  5-field zod form (Your Name / Email / Phone no. / Topic select /
+  Message, per-field errors, `role=status` confirmation) → "News & Media
+  center" 2 blog cards → OpenStreetMap iframe → logo + double-CTA bar
+  (solid + outline "Learn More") → `#f5f9fb` 4-column footer (Company /
+  Production / Contact Us / Newsletter form + copyright bar with the
+  Component Dock credit + 4 BrandIcon socials); **`'use client'` on
+  exactly 8 files** (Header — menu/dropdown/search state, SearchOverlay —
+  Escape effect, Hero — slide + video state, VideoModal — Escape effect,
+  About — count-up, Testimonials — slider state, Contact — zod form
+  state, Footer — newsletter submit); the other 9 components, `page` and
+  `layout` stay server components (`lib/countUp.ts` carries no
+  directive); 17 components + 17 component tests + `data.ts` +
+  `test/setup.ts` + the `countUp` hook pair ported with the ui-import
+  swap (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+  Header / Testimonials / BrandIcon, `ButtonLink` in Hero / LogoCta) +
+  `'use client'` directive normalization — strict `diff`-verified:
+  **38/38 shared files byte-identical to the twin** (NO copy deltas);
+  `App.test` → `page.test.tsx` (the `document.title` test moves out;
+  the section-order test keeps its `vi.useFakeTimers()` guard for the
+  count-up intervals + landmark/region assertions) + `layout.test.tsx`
+  (title / description / Muli `300..900` stylesheet / `lang`); `@theme`
+  tokens 1:1 (brand `#ff3514` / brand-dark `#d62d12`, ink `#140c40`,
+  body `#7a8290`, mist `#999999`, soft `#fff7f5`, lilac `#f7f7fd`, foam
+  `#f5f9fb`, line `#f1f1f1`, ember `#ff8a00`, primary-50..900 red scale,
+  Muli `--font-sans` + `--font-display`); `globals.css` with the
+  conventions-required `@source` lines + the twin's class-based
+  `@custom-variant dark` KEPT 1:1 (light-only template); 20 test files,
+  **50 tests**
+- **Spec:** `openspec/specs/template-machina/spec.md` — **17 requirements
+  / 20 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 12-item
+  verification checklist (all 12 boxes checked at ship)**; `npx openspec
+validate --specs` → **293 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/braxit/` re-measured HTTP 200, **45,087 B**
+  - `assets/css/style.css` HTTP 200, **120,749 B** sha256 `bf59033c65aa`
+    — the React prep measured ~73KB/~198KB, the preview was slimmed since;
+    screenshot `braxit-free-template.jpg` 1200×946) + the measured token
+    table (brand red `#ff3514` → `#d62d12`, navy `#140c40`, body greys
+    `#7a8290`/`#999999`, bgs `#fff7f5`/`#f7f7fd`/`#f5f9fb`, ember
+    `#ff8a00`, Muli 300–900, square capitalized buttons) + the naming note
+    (source name forbidden as app name) and the 11-item "Next.js port
+    deltas" section.
+- **Previous template (292):** `cargoly` — DONE (source ColorLib "Boxe" — THREE
   duplicate checklist rows: **Bootstrap line 355** flipped `[~]` early
   (`c380ff9`); **Business line 975** and **Transportation line 3036** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row pattern
@@ -56,10 +124,10 @@ run; update this file at the end of every run.
   conventions-required `@source` lines + the twin's class-based
   `@custom-variant dark` KEPT 1:1 (light-only template, kept for
   shared-ui parity); 12 test files, **33 tests**
-- **Spec:** `openspec/specs/template-cargoly/spec.md` — **13 requirements
+- **Previous spec (292):** `openspec/specs/template-cargoly/spec.md` — **13 requirements
   / 17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 10-item
   verification checklist (all 10 boxes checked at ship)**; `npx openspec
-  validate --specs` → **292 passed, 0 failed**; inherits the React prep's
+validate --specs` → **292 passed, 0 failed**; inherits the React prep's
   design-reference findings (live preview `preview.colorlib.com/theme/boxe/`
   HTTP 200, 33KB + `css/style.css` 176KB + bootstrap/owl/themify-icons/
   flaticon/slick/nice-select/all/intlInputPhone stylesheets, screenshot
@@ -448,6 +516,112 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
 
 ## Gate results
 
+Iteration 293 — `machina` (2026-12-31), all run for real:
+
+- Claim commit `d731e71` (the `Braxit` TEMPLATES.md **Bootstrap** row, line
+  356, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Construction line 1415 and Industrial line 2025**
+  which stayed `[ ]` until bookkeeping (the claim flipped only the first
+  row; all three flipped together at ship — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`) — spec first:
+  `openspec/specs/template-machina/spec.md` — **17 requirements / 20
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 12-item
+  verification checklist (all 12 boxes checked at ship)**; `npx openspec
+validate --specs` → **293 passed, 0 failed** (re-run after the spec's
+  Prettier reflow and again at bookkeeping); inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/braxit/`
+  re-measured for this port: HTTP 200, **45,087 B** + `assets/css/style.css`
+  HTTP 200, **120,749 B** sha256 `bf59033c65aa` — the React prep measured
+  ~73KB/~198KB, the preview has been slimmed since; screenshot
+  `braxit-free-template.jpg` 1200×946) + the measured token table (brand
+  red `#ff3514` → `#d62d12`, navy `#140c40`, body greys
+  `#7a8290`/`#999999`, bgs `#fff7f5`/`#f7f7fd`/`#f5f9fb`, ember `#ff8a00`,
+  Muli 300–900, square capitalized buttons) + the naming note (source name
+  forbidden as app name) and the 11-item "Next.js port deltas" section.
+- Spec commit `609dbaf` (a Prettier reflow of the spec followed and is
+  folded into the feature commit) · feature commit `ec4356b` (`apps/machina`
+  - `package-lock.json` — the workspace was registered via `npm install`;
+    the lock diff is +29 lines of workspace/link entries only, no version
+    churn) — section-for-section port of React twin
+    `/root/free-react-templates/apps/machina` (identical DOM tree to its
+    `App.tsx`; no react-router, single one-pager): `index.html`
+    `<title>`/description → `metadata` ("Machina — Industrial &
+    Manufacturing"; description ported with "built with React" → "built with
+    Next.js"), `index.html` Muli `300;400;500;600;700;800;900`
+    `css2?family=` `<link>` + both preconnects → root layout `<head>`
+    (verbatim), Vite `src/index.css` → `src/app/globals.css` (`@import
+'tailwindcss'` + the conventions-required `@source` lines - the twin's
+    class-based `@custom-variant dark` KEPT 1:1 (light-only template, kept
+    for shared-ui parity); `@theme` tokens ported 1:1, font comment reworded
+    for the root layout), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server
+    component; the twin's `useEffect(document.title)` dropped — the title
+    lives in `metadata`; section order + the `min-h-screen bg-white
+font-sans text-body` wrapper kept 1:1); **`'use client'` on exactly 8
+    files** (Header, SearchOverlay, Hero, VideoModal, About, Testimonials,
+    Contact, Footer); the other 9 components, `page` and `layout` stay
+    server components (`lib/countUp.ts` directive-free, like every other
+    app's `src/lib`); 17 components + 17 component tests + `data.ts` +
+    `test/setup.ts` + the `countUp` hook pair ported with the ui-import swap
+    (`cn` in Header/Testimonials/BrandIcon, `ButtonLink` in Hero/LogoCta) +
+    directive normalization — strict `diff`: **38/38 shared files
+    byte-identical to the twin** (NO copy deltas); `App.test` →
+    `page.test.tsx` (title test moves out; section-order test keeps its
+    `vi.useFakeTimers()` guard for the count-up intervals, plus landmark +
+    11-region assertions) + `layout.test.tsx` (title / description / Muli
+    stylesheet / `lang`); `npx prettier --check "apps/machina/**"` clean.
+- Gates (run for real — `bash scripts/verify-app.sh machina`, green run 1
+  with zero gate fixes; `set -e` script with repo-wide tsc+eslint inside):
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/machina` (coverage thresholds 100% lines /
+    functions / branches / statements) → **20 test files, 50/50 passed**,
+    coverage **100%** (statements 197/197, branches 49/49, functions
+    76/76, lines 182/182; 21 files fully covered, 0 with missing
+    coverage)
+  - `next build` (machina) → exit 0, Next.js 16.5.1 static export;
+    `apps/machina/out/index.html` **67,704 B** — grep-verified:
+    `<title>Machina — Industrial &amp; Manufacturing</title>`, the Muli
+    `wght@300;400;500;600;700;800;900` stylesheet, the componentdock.com
+    credit, "built with Next.js", 34 picsum references (10 distinct seeds
+    `machina-about`, `-av-1..4`, `-blog-1..2`, `-gal-1..3` + the pinned
+    `id/1078` hero and `id/1033` services bg), "Up to 40% Off" / "Drop
+    your message" / "News &amp; Media center" / "Need to make an
+    enquiry?" present, 0 `colorlib`
+- Full repo `npx vitest run` (after the feature commit) → exit 0:
+  **3117 test files, 8513/8513 passed**, coverage **100%**
+  (statements 21422/21422, branches 7119/7119, functions 10530/10530,
+  lines 20182/20182; 3375 files fully covered, 1 pre-existing empty file
+  skipped; ~1900s)
+- Full `npm run build` → exit 0, **293/293 apps** compiled (293 ×
+  `apps/*/out/index.html`, 0 error/failed/ELIFECYCLE lines);
+  `apps/machina/out/index.html` rebuilt 19:09, 67,704 B.
+- Provenance: `grep -ril -e colorlib -e braxit apps/machina/src` → 0 files,
+  0 bad filenames; `colorlib` in `out/index.html` → 0; `'use client'` on
+  exactly 8 non-test files; raw `diff` confirms 38/38 component/test/
+  data/setup/lib files byte-identical to the twin after the ui-import
+  swap + directive; `free-react-templates` / `import.meta.env` /
+  `react-router` in `apps/machina/src` → 0; Prettier clean on spec + app
+  - TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `d731e71` claim ·
+  `609dbaf` spec · `ec4356b` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **685 [x], 0 [~]** (excluding the legend line), 300 unique checked
+  names, README **300 / 2928 (685 checked lines)** + `Braxit`
+  duplicate-category note (Bootstrap, Construction, Industrial) +
+  `machina` in the shipped-name list + ported bullet `apps/machina`
+  (iteration 293), spec checklist 12/12, spec 17 req / 20 scenarios,
+  provenance 0, 0 bad filenames, client boundary 8 files, export title +
+  credit + Muli + 34 picsum refs (10 seeds + 2 pinned ids) confirmed.
+- Template: `apps/machina` ← ColorLib "Braxit" (Bootstrap line 356 +
+  Construction line 1415 + Industrial line 2025) ← React ref
+  `/root/free-react-templates/apps/machina`.
+- PIPELINE top-3 backlog: 1) Capture 2 → `lensly`, 2) Cardboard → `kraft`, 3) Cargo → `haulage`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
+
 Iteration 292 — `cargoly` (2026-12-31), all run for real:
 
 - Claim commit `c380ff9` (the `Boxe` TEMPLATES.md **Bootstrap** row, line
@@ -458,7 +632,7 @@ Iteration 292 — `cargoly` (2026-12-31), all run for real:
   first: `openspec/specs/template-cargoly/spec.md` — **13 requirements /
   17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 10-item
   verification checklist (all 10 boxes checked at ship)**; `npx openspec
-  validate --specs` → **292 passed, 0 failed** (re-run after
+validate --specs` → **292 passed, 0 failed** (re-run after
   bookkeeping); inherits the React prep's design-reference findings (live
   preview `preview.colorlib.com/theme/boxe/` HTTP 200, 33KB +
   `css/style.css` 176KB + bootstrap/owl.carousel/themify-icons/flaticon/
@@ -466,9 +640,9 @@ Iteration 292 — `cargoly` (2026-12-31), all run for real:
   `boxe-free-template.jpg` 1200×946) + the measured token table (brand
   violet `#6345fe`, accent yellow `#f6a515`, ink `#415094`, greys
   `#999999/#777777/#888888`, `#f9f9ff`/`#f0e9ff`/`#000`, Poppins 300–800
-  + Roboto 300/400/500, 4px-radius uppercase buttons) - the naming note
-  (source name forbidden as app name) and the 11-item "Next.js port
-  deltas" section.
+  - Roboto 300/400/500, 4px-radius uppercase buttons) - the naming note
+    (source name forbidden as app name) and the 11-item "Next.js port
+    deltas" section.
 - Spec commit `6fbb4c0` · feature commit `a520225` (`apps/cargoly` +
   `package-lock.json` — the workspace was registered via `npm install`;
   the lock diff is +29 lines of workspace/link entries only, no version
@@ -497,7 +671,7 @@ Iteration 292 — `cargoly` (2026-12-31), all run for real:
   8-region section order — the `document.title` assertion moves to
   `layout.test.tsx`) + `layout.test.tsx` (title / description /
   Poppins+Roboto stylesheet / `lang`); `npx prettier --check
-  apps/cargoly/**` → all files clean.
+apps/cargoly/**` → all files clean.
 - Gates (run for real — `bash scripts/verify-app.sh cargoly`, green run 1
   with zero gate fixes):
   - `npx tsc --noEmit` → exit 0, 0 errors (re-run after bookkeeping →
