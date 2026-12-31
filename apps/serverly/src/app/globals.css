@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+/* Class-based dark mode (toggled on <html>), instead of Tailwind v4's
+   default prefers-color-scheme media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Serverly brand colors — measured from the reference stylesheet
+     (styles/main_styles.css): a web-hosting landing theme with a
+     blue-to-purple gradient
+     (#487fee -> #b632fa), dark navy backgrounds #020c22 / #21263a /
+     #181d2e, a yellow #ffc016 hover accent, muted secondary text
+     #92a4b8, and a #416ecc logo accent. */
+
+  /* Gradient start (.phone /.domain_search_button / waves). */
+  --color-brand-400: #487fee;
+  /* Gradient end (the reference design, #b632fa). */
+  --color-brand-500: #b632fa;
+
+  /* Dark navy (the reference design / menu #020c22). */
+  --color-navy-900: #020c22;
+  /* Dark navy (the reference design #21263a). */
+  --color-navy-800: #21263a;
+  /* Dark navy (the reference design #181d2e). */
+  --color-navy-950: #181d2e;
+
+  /* Accent yellow (.pricing_button hover #ffc016). */
+  --color-sun-400: #ffc016;
+
+  /* Secondary text (#92a4b8 — pricing list, footer list). */
+  --color-mist-400: #92a4b8;
+
+  /* Logo accent (.logo a span #416ecc). */
+  --color-royal-400: #416ecc;
+
+  /* Domain dot/extension green (#03dd03). */
+  --color-leaf-500: #03dd03;
+
+  /* Montserrat (headings + body) via the Google Fonts stylesheet link
+     in the root layout, matching the reference font pairing. */
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+}
