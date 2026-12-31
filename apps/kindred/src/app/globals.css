@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@source '../..';
+@source '../../../../packages/ui/src';
+
+/* Class-based dark mode (toggled on <html>) — Tailwind v4 default is
+   prefers-color-scheme; the app toggles a .dark class instead. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Kindred brand palette — measured from the reference design:
+     brand blue #0028ff (nav hover, hero overlay, .bg-primary, .btn-primary,
+     service icons, footer overlay opacity .8). */
+  --color-brand: #0028ff;
+  --color-brand-600: #0028ff;
+  --color-brand-700: #0020cc;
+  --color-brand-800: #001a9e;
+
+  /* Primary scale mirrors the brand so the shared Button's default
+     variant resolves (bg-primary-600). */
+  --color-primary-50: #eef1ff;
+  --color-primary-100: #dbe2ff;
+  --color-primary-200: #bcc8ff;
+  --color-primary-300: #93a8ff;
+  --color-primary-400: #6683ff;
+  --color-primary-500: #3d5cff;
+  --color-primary-600: #0028ff;
+  --color-primary-700: #0020cc;
+  --color-primary-800: #001a9e;
+  --color-primary-900: #00146e;
+
+  /* Light section background — grants + testimony areas (#f8f9fa). */
+  --color-light: #f8f9fa;
+
+  /* Original fonts: "Oswald" (headings, uppercase) + "Work Sans"
+     (body) via Google Fonts (loaded in the root layout). */
+  --font-display: 'Oswald', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Work Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
