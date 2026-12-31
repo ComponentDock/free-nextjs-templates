@@ -8,7 +8,8 @@ pipeline's `apps/kraft` app, which itself is an original recreation of the
 ColorLib free "CardBoard" design (see TEMPLATES.md — listed under Bootstrap
 line 360, Business line 984, and Portfolio line 2589), built under the
 monorepo stack: Next.js App Router (static export) + React 19 + Tailwind CSS 4
-+ TypeScript.
+
+- TypeScript.
 
 The original is a bold agency landing page: a dark navbar with a search field
 over a full-viewport photo hero with a huge serif headline and a circular play
@@ -33,7 +34,7 @@ the React twin is the PRIMARY reference for this port:
   vars + custom template styles), plus animate.css, owl.carousel,
   jquery.fancybox, ionicons, fontawesome, flaticon, simple-line-icons, aos.
   Fonts: **"DM Serif Display"** (headings: `h1,h2,h3 { font-family: "DM Serif
-  Display", sans-serif; font-weight: 900 }`) and **"Roboto Mono"** (body:
+Display", sans-serif; font-weight: 900 }`) and **"Roboto Mono"** (body:
   `--font-family-sans-serif` and `body` default — the whole UI is set in a
   monospace-style sans), both served via inline Cloudflare `cf-fonts`
   `@font-face` blocks — in the recreation load them from Google Fonts `<link>`
@@ -50,7 +51,7 @@ the React twin is the PRIMARY reference for this port:
      (`background: #343a40`): left brand "Kraft"; right nav links **Home**
      (`.active`), About, **Services** (dropdown: Branding, Web Design, App
      Design, Start Up), Projects, Contact; then a search form (magnifier icon
-     + input placeholder "Search...").
+     - input placeholder "Search...").
   2. `div.slider-item.overlay` — full-viewport hero (`height: calc(100vh)`,
      `min-height: 700px`, cover background photo; `:before` overlay
      `background: #000; opacity: .3`). Centered kicker `p` "A website template
@@ -76,7 +77,7 @@ the React twin is the PRIMARY reference for this port:
      **Mobile Application** (smartphone), **Search Engine** (magnifier).
   6. `div.section.bg-light` — light (`#f8f9fa`) testimonial carousel: centered
      `h2` **"Testimonial"** + card (60px circular avatar `border: 5px solid
-     #fff` + name + "Customer Corp." meta + blockquote) — four cards (**Carl
+#fff` + name + "Customer Corp." meta + blockquote) — four cards (**Carl
      Smith**, **Craig Darren**, **John Smith** ×2), auto-advancing with
      prev/next arrows + dots.
   7. `div.bg-primary` — amber (`#ffc107`) full-width CTA band: white `h3`
@@ -104,7 +105,7 @@ the React twin is the PRIMARY reference for this port:
     text on amber).
   - Dark: **#343a40** — navbar. Light: **#f8f9fa** — testimonial section.
     Body text **#212529**; muted **#6c757d**; hairline **#dee2e6** (`body {
-    border-top: 2px solid #dee2e6 }`).
+border-top: 2px solid #dee2e6 }`).
   - Buttons: **square** (`border-radius: 0`), 2px border, uppercase, bold
     13px, letter-spacing .2em, padding 10px 20px; `.btn-outline-white` /
     `.btn-outline-black` hover inverts.
@@ -385,7 +386,7 @@ font-sans text-ink` wrapper, the skip link, the `main flex-1` landmark and
 6. ui-import swap: `@free-react-templates/ui` → `@free-nextjs-templates/ui`
    (`cn` in Navbar, Portfolio, Testimonials — the twin's only ui imports).
 7. ONE recorded copy delta: the footer copyright line `© <year> Kraft — Free
-   React Template` → `© <year> Kraft — Free Next.js Template`, with the
+React Template` → `© <year> Kraft — Free Next.js Template`, with the
    matching `Footer.test.tsx` assertion updated to the same literal (same
    guarantee, no assertion weakened).
 8. `App.test.tsx` → `page.test.tsx` (the `document.title` assertion moves
@@ -393,7 +394,7 @@ font-sans text-ink` wrapper, the skip link, the `main flex-1` landmark and
    stay) + `layout.test.tsx` (title / description / DM Serif Display + Roboto
    Mono stylesheet / `lang`).
 9. App-level `vitest.config.ts` carries the `oxc: { jsx: { runtime:
-   'automatic' } }` override (the tsconfig's `jsx: "preserve"` would emit
+'automatic' } }` override (the tsconfig's `jsx: "preserve"` would emit
    raw JSX in the test pipeline) — same as every other app here.
 10. Plain `<img>` tags (no `next/image`), hash anchors via plain `<a>` (no
     `next/link` needed for same-page anchors), `next.config.mjs` with
