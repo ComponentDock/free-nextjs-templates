@@ -3,8 +3,66 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 290
-- **Current template:** `vantage` — DONE (source ColorLib "Biznance" — THREE
+- **Iteration:** 291
+- **Current template:** `framely` — DONE (source ColorLib "Boto" — TWO
+  duplicate checklist rows: **Bootstrap line 354** flipped `[~]` early
+  (`0031c70`); **Photography line 2522** stayed `[ ]` until bookkeeping;
+  both now `[x]` — same duplicate-row pattern as `canvas`/`settle`/
+  `atelier`).
+  Section-for-section port of the React twin: white header (3 social
+  BrandIcon links left, centered "Frame**ly**" text logo with the green
+  span, Search / Menu / ShoppingCart switches right → desktop uppercase
+  nav Home (active, ink + 1.5 green underline bar on hover/focus) /
+  About / Gallery / Blog ▾ (hover dropdown "Blog Single") / Contact,
+  full-screen mobile menu panel) → coverflow hero (`#home`: 7 picsum
+  `framely-1..7` slides at 300px translate + 1/0.85/0.7 scale falloff,
+  3s autoplay, prev/next round arrows, click → black lightbox dialog
+  with X close + Escape key, synced caption `aria-live`: slide-title h1
+  - "Photography" label) → white footer (© year Framely. All rights
+    reserved | made with ♥ `#d32a2a` heart + **the ONE recorded copy
+    delta** `React & Tailwind CSS.` → `Next.js & Tailwind CSS.` + its
+    `Footer.test.tsx` regex, + Component Dock credit line); **`'use
+client'` on exactly 3 files** (Header — mobile menu + search-open
+    state, SearchOverlay — Escape effect, HeroSlider — autoplay +
+    lightbox state); `Footer`, `BrandIcon`, `page` and `layout` stay
+    server components (footer `new Date().getFullYear()` renders once at
+    export); 5 components + 5 component tests + `data.ts` +
+    `test/setup.ts` ported with the ui-import swap (`cn` in Header — the
+    twin's only ui import) + `'use client'` directive normalization —
+    strict `diff`-verified: **6/10 shared files byte-identical to the
+    twin** (`BrandIcon`, `data.ts`, `setup.ts`, `Header.test`,
+    `HeroSlider.test`, `SearchOverlay.test`; `Header`/`HeroSlider`/
+    `SearchOverlay` differ only by the directive — Header also the import
+    swap —, `Footer`/`Footer.test` by the recorded copyright delta);
+    `App.test` → `page.test.tsx` (banner/main/contentinfo + the "Framely"
+    logo + Home link + h1 + "Photography" + "All rights reserved" — the
+    `document.title` assertion moves out) + `layout.test.tsx` (title /
+    description / `Arimo:ital,wght@0,400;0,700;1,400` +
+    `Raleway:wght@400;700` stylesheet / `lang`); `@theme` tokens 1:1
+    (brand `#8db952` / brand-dark `#7aa844`, ink `#222222`, ash
+    `#7e858b`, heart `#d32a2a`, frost `#f3f3f3`, primary-50..900 green
+    scale, Arimo `--font-sans` + Raleway `--font-display`); `globals.css`
+    with the conventions-required `@source` lines + the twin's class-based
+    `@custom-variant dark` KEPT 1:1 (light-only template, kept for
+    shared-ui parity); 6 test files, **24 tests**
+- **Spec:** `openspec/specs/template-framely/spec.md` — **7 requirements
+  / 12 `#### Scenario:` blocks / 12-item "Next.js port deltas" + 10-item
+  verification checklist (all 10 boxes checked at ship)**; `npx openspec
+validate --specs` → **291 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/boto/`
+  HTTP 200, 6.5KB + `css/style.css` 15.9KB + bootstrap/font-awesome/
+  fresco/slick/slicknav stylesheets, screenshot
+  `boto-photography-website-template.jpeg` 1200×946) + the measured
+  token table (brand green `#8DB952`, ink `#222222`, ash `#7E858B`, heart
+  `#d32a2a`, frost `#f3f3f3`, Arimo + Raleway, 6px green nav underline)
+  - the naming note (source name forbidden as app name) and the 12-item
+    "Next.js port deltas" section (metadata title, layout-head font links,
+    `globals.css` + `@source` + the KEPT `@custom-variant dark`,
+    entry/page collapse, 3-file client boundary, ui-import swap, the
+    React→Next.js copyright delta + its test regex, page/layout test
+    split, app-level vitest `oxc` jsx override, plain `<img>` + hash
+    anchors, no react-router/Vite APIs, no deploy config).
+- **Previous template (290):** `vantage` — DONE (source ColorLib "Biznance" — THREE
   duplicate checklist rows: **Bootstrap line 352** flipped `[~]` early
   (`3e89dd1`); **Business line 970** and **Finance line 1827** stayed `[ ]`
   until bookkeeping; all three now `[x]` — same duplicate-row pattern as
@@ -324,6 +382,113 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 291 — `framely` (2026-12-31), all run for real:
+
+- Claim commit `0031c70` (the `Boto` TEMPLATES.md **Bootstrap** row, line
+  354, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has a
+  **duplicate row at Photography line 2522** which stayed `[ ]` until
+  bookkeeping (the claim flipped only the first row; both flipped together
+  at ship — same duplicate-row pattern as `canvas`/`settle`/`atelier`) —
+  spec first: `openspec/specs/template-framely/spec.md` — **7 requirements
+  / 12 `#### Scenario:` blocks / 12-item "Next.js port deltas" + 10-item
+  verification checklist (all 10 boxes checked at ship)**; `npx openspec
+validate --specs` → **291 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/boto/`
+  HTTP 200, 6.5KB + `css/style.css` 15.9KB + bootstrap/font-awesome/
+  fresco/slick/slicknav stylesheets, screenshot
+  `boto-photography-website-template.jpeg` 1200×946) + the measured token
+  table (brand green `#8DB952`, ink `#222222`, ash `#7E858B`, heart
+  `#d32a2a`, frost `#f3f3f3`, Arimo + Raleway, 6px green nav underline)
+  - the naming note (source name forbidden as app name) and the 12-item
+    "Next.js port deltas" section.
+- Spec commit `7686d17` · feature commit `59c0cd4` (`apps/framely` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, +28 lines, no
+  version churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/framely` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html`
+  `<title>`/description → `metadata` ("Framely — Photography Studio";
+  description ported with "built with React" → "built with Next.js"),
+  `index.html` Arimo `ital,wght@0,400;0,700;1,400` + Raleway
+  `wght@400;700` `css2?family=` `<link>` + both preconnects → root layout
+  `<head>` (verbatim), Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + the conventions-required `@source` lines -
+  the twin's class-based `@custom-variant dark` KEPT 1:1 (light-only
+  template, kept for shared-ui parity); the `@theme` tokens ported 1:1,
+  the font comment reworded for the root layout, no source name in the
+  tree), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component:
+  Header + main (HeroSlider) + Fragment wrapper kept 1:1); **`'use
+client'` on exactly 3 files** (`Header.tsx` — mobile menu + search-open
+  state, `SearchOverlay.tsx` — Escape key effect, `HeroSlider.tsx` —
+  autoplay + lightbox state); `Footer`, `BrandIcon`, `page` and `layout`
+  stay server components (the footer's `new Date().getFullYear()` renders
+  once at build time under static export — recorded delta); 5 components
+  - 5 component tests + `data.ts` + `test/setup.ts` ported with the
+    ui-import swap (`cn` in Header — the twin's only ui import) + `'use
+client'` directive normalization — strict `diff`-verified: **6/10
+    shared files byte-identical to the twin** (`BrandIcon`, `data.ts`,
+    `setup.ts`, `Header.test`, `HeroSlider.test`, `SearchOverlay.test`;
+    `Header`/`HeroSlider`/`SearchOverlay` differ only by the directive —
+    `Header` also the import swap; `Footer`/`Footer.test` by the ONE
+    recorded copy delta `React & Tailwind CSS.` → `Next.js & Tailwind CSS.`
+  - the matching `Footer.test.tsx` regex — same guarantee, no assertion
+    weakened); `App.test` → `page.test.tsx` (banner/main/contentinfo +
+    the "Framely" logo P + Home link + h1 + "Photography" + "All rights
+    reserved" — the `document.title` assertion moves out) +
+    `layout.test.tsx` (title / description / Arimo + Raleway stylesheet /
+    `lang`).
+- Gates (`bash scripts/verify-app.sh framely`, green run 1 on the first
+  tree with zero gate fixes — a Prettier reflow of 6 files followed run 1
+  — green run 2 on the committed tree; `set -e` script with tsc+eslint
+  inside): `npx tsc --noEmit` → exit 0, 0 errors (also run standalone on
+  the committed tree after the full build, exit 0) · `npx eslint .` →
+  exit 0, 0 errors (also run standalone, exit 0) · `npx vitest run
+apps/framely` → **6 test files, 24/24 tests passed**, coverage
+  **100%** (statements 72/72, branches 34/34, functions 36/36, lines
+  60/60, "No files with missing coverage", 8 files fully covered) ·
+  `npm run build` → exit 0, Next.js 16.5.1 (Turbopack) static export —
+  `apps/framely/out/index.html` **20,989 B**, grep-verified: title
+  `Framely — Photography Studio`, the `Arimo:ital,wght@0,400;0,700;1,400`
+  - `Raleway:wght@400;700` Google Fonts stylesheet, the componentdock.com
+    credit, `Next.js &amp; Tailwind CSS` copyright, 0 `colorlib`, all
+    **7 distinct picsum seeds** (`framely-1..7`).
+- Full repo `npx vitest run` (after the feature commit) → exit 0:
+  **3085 test files, 8430/8430 tests passed**, coverage **100%**
+  (statements 21121/21121, branches 7048/7048, functions 10413/10413,
+  lines 19898/19898; 3341 files fully covered, "No files with missing
+  coverage", 1 pre-existing empty file skipped; 2115.15s).
+- Full `npm run build` → exit 0 (**291/291 apps** static export — 291
+  `apps/*/out/index.html`, 0 error/failed/ELIFECYCLE lines in the log);
+  `apps/framely/out/index.html` rebuilt 14:10, 20,989 B.
+- Provenance: `grep -ril -e colorlib -e boto apps/framely/src` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames; `colorlib` in
+  `out/index.html` → 0; `'use client'` on exactly 3 non-test files
+  (`Header.tsx`, `SearchOverlay.tsx`, `HeroSlider.tsx`); raw `diff`
+  confirms 6/10 shared component/test/data/setup files identical to the
+  twin (4 differ only as recorded above); `free-react-templates` /
+  `import.meta.env` / `react-router` in `apps/framely/src` → 0; Prettier
+  clean on spec + app + TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `0031c70` claim ·
+  `7686d17` spec · `59c0cd4` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **679 [x], 0 [~]** (excluding the legend line), 298 unique checked
+  names, README **298 / 2928 (679 checked lines)** + `Boto`
+  duplicate-category note (Bootstrap, Photography) + `framely` in the
+  shipped-name list + ported bullet `apps/framely` (iteration 291),
+  spec checklist 10/10, spec 7 req / 12 scenarios, provenance 0, 0 bad
+  filenames, client boundary 3 files, export title + credit + both fonts
+  - all 7 seeds confirmed.
+- Template: `apps/framely` ← ColorLib "Boto" (Bootstrap line 354 +
+  Photography line 2522) ← React ref
+  `/root/free-react-templates/apps/framely`.
+- PIPELINE top-3 backlog: 1) Boxe → `cargoly`, 2) Braxit → `machina`, 3)
+  Capture 2 → `lensly`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 290 — `vantage` (2026-12-31), all run for real:
 
