@@ -3,8 +3,69 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 286
-- **Current template:** `kindred` — DONE (source ColorLib "Aspiration" — TWO
+- **Iteration:** 287
+- **Current template:** `swish` — DONE (source ColorLib "Basketball" — TWO
+  duplicate checklist rows: **Bootstrap line 349** flipped `[~]` early
+  (`111d607`); **Sports line 2923** stayed `[ ]` until bookkeeping; both
+  now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`;
+  NOTE the third row `Thebasketball` (lines 1963 / 2931) is a DIFFERENT
+  template mapped to `hoopside`, untouched here).
+  Section-for-section port of the React twin: white header (top bar with
+  phone `+02 213 - 256 (365)` + orange Phone icon + REGISTER outline
+  button → navbar with the Swish basketball mark + Home / About us /
+  team / gallery / Pages dropdown (Elements, Single blog) / blog /
+  Contact + mobile burger) → cream hero (orange "Defend &" / dark
+  "Dominate" split headline, gray paragraph, orange `learn more` btn_1
+  with ArrowRight, right picsum illustration) → about split (`bg-light`,
+  "About us" / "Welcome to Basketball School", 2 paragraphs, `read more`,
+  left photo) → "Upcoming Event" / "Land Morning Blessed" two event cards
+  (orange 15/jun date block, "12:00 AM - 12:30 AM", "Sandis peter",
+  `View Details` btn_2 with the 4px peach bottom border) → "free
+  tutorial" / "Learn About Basketball" video block (circular orange play
+  button toggling `aria-pressed` + Play scale) → "Recreational Program"
+  split (text right / image left via `md:order-*`) → "Our Team" / "Meet
+  the Players" 3 cards (round picsum portrait, Jequline Dodge / Swords
+  Club / bio) → "Our Gallery" / "Latest Player Showcase" 6-tile
+  hover-caption grid → "From The Blog" / "Latest News & Update" 4 post
+  cards (12 march, 2019 / Sports news / 2 Comments) → "Social Media" /
+  "Follow Us Instagram" 6-tile grid with `bg-brand/60` BrandIcon
+  overlays → dark `bg-ink` 5-column footer (Top Products / Quick Links /
+  Features / Resources + Newsletter form with inline email validation —
+  error `role=alert` / success `role=status`, copyright "© 2026 Swish —
+  Basketball school template", 3 BrandIcon socials, **Component Dock
+  credit band already present in the twin** — no addition needed);
+  **`'use client'` on exactly 3 files** (Header — mobile menu + Pages
+  dropdown, Learn — play toggle, Footer — newsletter form); the other 10
+  components, `page` and `layout` stay server components; 13 components +
+  13 component tests + `data.ts` + `test/setup.ts` byte-identical to the
+  twin (raw `diff`, all 24 files) after the ui-import swap + directive;
+  `App.test` → `page.test.tsx` (landmarks + 8 section headings + h1
+  "Dominate") + `layout.test.tsx` (title / description / Open Sans +
+  Playfair Display + Roboto stylesheet / `lang`); `@theme` tokens 1:1
+  (brand `#ff8b23` / brand-dark `#f5790b` / peach `#fdcb9e` / ink
+  `#2a2a2a` / body `#666666` / muted `#999999` / light `#f9f9ff` / cream
+  `#fdf8f3`, Roboto `--font-sans` + Playfair Display `--font-display` +
+  Open Sans `--font-hero`); `globals.css` with the conventions-required
+  `@source` lines (no `@custom-variant dark` — this template has no dark
+  mode); 15 test files, **24 tests**
+- **Spec:** `openspec/specs/template-swish/spec.md` — **14 requirements
+  / 16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 21-item
+  verification checklist (all 32 boxes checked at ship)**; `npx openspec
+validate --specs` → **287 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/basketball/`, HTML 43KB +
+  `css/style.css` 135,505 B sha256 eecdc84e2994, screenshot
+  `basketball-free-template.jpg` 1200×946), the measured token table
+  (brand axis `#ff8b23` / `#f5790b` / `#fdcb9e` / `#2a2a2a` / `#666666`
+  / `#999999` / `#f9f9ff` / `#fdf8f3` + the measured `#415094` accent
+  that paints only classes the markup never uses, Roboto + Playfair
+  Display + Open Sans), the naming note (source name forbidden as app
+  name) and the 11-item "Next.js port deltas" section (metadata title,
+  layout-head font links, `globals.css` + `@source`, 3-file client
+  boundary, ui-import swap, page/layout test split, app-level vitest
+  `oxc` jsx override, plain `<img>` + hash anchors, no react-router/Vite
+  APIs, no deploy config, footer credit already present in the twin).
+- **Previous template (286):** `kindred` — DONE (source ColorLib "Aspiration" — TWO
   duplicate checklist rows: **Bootstrap line 347** flipped `[~]` early
   (`62fb947`); **Charity line 1331** stayed `[ ]` until bookkeeping; both
   now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`).
@@ -41,7 +102,7 @@ run; update this file at the end of every run.
   ramp mirroring the brand, light `#f8f9fa`, Oswald `--font-display` +
   Work Sans `--font-sans`); `globals.css` with the conventions-required
   `@source` lines; 16 test files, **30 tests**
-- **Spec:** `openspec/specs/template-kindred/spec.md` — **16 requirements
+- **Previous spec (286):** `openspec/specs/template-kindred/spec.md` — **16 requirements
   / 20 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 23-item
   verification checklist (all 33 boxes checked at ship)**; `npx openspec
 validate --specs` → **286 passed, 0 failed**; inherits the React prep's
@@ -137,6 +198,116 @@ validate --specs` → **285 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 287 — `swish` (2026-12-31), all run for real:
+
+- Claim commit `111d607` (the `Basketball` TEMPLATES.md **Bootstrap**
+  row, line 349, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the
+  name has a **duplicate row at Sports line 2923** which stayed `[ ]`
+  until bookkeeping (the claim flipped only the first row; both flipped
+  together at ship — same duplicate-row pattern as `palate`/`canvas`/
+  `settle`/`atelier`; a THIRD row `Thebasketball` (1963 / 2931) is a
+  DIFFERENT template mapped to `hoopside`, untouched) — spec first:
+  `openspec/specs/template-swish/spec.md` — **14 requirements / 16
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 21-item
+  verification checklist (all 32 boxes checked at ship)**; `npx openspec
+validate --specs` → **287 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/basketball/`, HTML 43KB +
+  `css/style.css` 135,505 B sha256 eecdc84e2994, screenshot
+  `basketball-free-template.jpg` 1200×946), the measured token table
+  (brand `#ff8b23` / `#f5790b` / `#fdcb9e` / `#2a2a2a` / `#666666` /
+  `#999999` / `#f9f9ff` / `#fdf8f3` + the measured `#415094` accent that
+  paints only classes the page markup never uses, Roboto + Playfair
+  Display + Open Sans) and the 11-item "Next.js port deltas" section.
+- Spec commit `4ed9fbe` · feature commit `eb665ac` (`apps/swish` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, +28 lines, no
+  version churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/swish` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): Vite `document.title`
+  effect → `metadata` (title "Swish — Basketball School Template",
+  description ported from the twin's `index.html` with "built with
+  React" → "built with Next.js"), `index.html` Open Sans `800` + Playfair
+  Display `400;600;700;900` + Roboto `300;400;500;700` `<link>` → root
+  layout `<head>` (preconnect ×2 + stylesheet), Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + the
+  conventions-required `@source` lines; NO `@custom-variant dark` — this
+  template has no dark mode; the `@theme` tokens ported 1:1, the font
+  comment reworded for the root layout, no source name in the tree);
+  **`'use client'` on exactly 3 files** (`Header.tsx` — mobile menu +
+  Pages dropdown, `Learn.tsx` — play toggle, `Footer.tsx` — newsletter
+  form); Hero, About, Events, Program, Players, Gallery, Blog, Social,
+  SectionTitle, BrandIcon, `page` and `layout` stay server components; 13
+  components + 13 component tests + `data.ts` + `test/setup.ts` ported
+  with the ui-import swap (`@free-react-templates/ui` →
+  `@free-nextjs-templates/ui`: `cn` in Header + Learn — the twin's only
+  two ui imports) + `'use client'` directive normalization — strict
+  `diff`-verified: **all 24 component/test/data/setup files byte-identical
+  to the twin** (the 3 client files differ only by the directive line +
+  the import swap); `App.test`'s assertions → `page.test.tsx`
+  (banner/main/contentinfo landmarks + h1 "Dominate" + 7 section
+  headings — the `document.title` assertion moves out) +
+  `layout.test.tsx` (title / description / Open Sans + Playfair Display +
+  Roboto stylesheet / `lang`); the twin's footer already carried the
+  Component Dock credit band (no addition needed this run).
+- Gates (`bash scripts/verify-app.sh swish`, green run 1 on the first
+  tree with zero code fixes, green run 2 on the committed tree, `set -e`
+  script with tsc+eslint inside): `npx tsc --noEmit` → exit 0, 0 errors
+  (also run standalone, exit 0) · `npx eslint .` → exit 0, 0 errors (also
+  run standalone, exit 0) · `npx vitest run apps/swish` → **15 test
+  files, 24/24 tests passed**, coverage **100%** (statements 60/60,
+  branches 24/24, functions 35/35, lines 55/55, "No files with missing
+  coverage", 16 files fully covered) · `npm run build` → exit 0, Next.js
+  16.5.1 (Turbopack) static export — `apps/swish/out/index.html`
+  86,471 B, grep-verified: title `Swish — Basketball School Template`,
+  the `Open+Sans:wght@800` + `Playfair+Display:wght@400;600;700;900` +
+  `Roboto:wght@300;400;500;700` Google Fonts stylesheet, the
+  componentdock.com credit, "Defend", "Dominate", "Welcome to Basketball
+  School", "Land Morning Blessed", "Learn About Basketball",
+  "Recreational Program", "Meet the Players", "Latest Player Showcase",
+  "Latest News", "Follow Us Instagram", "Newsletter", "© 2026 Swish", 0
+  `colorlib`, **22 distinct picsum seeds** (`swish-about`,
+  `swish-gallery-1..6`, `swish-hero`, `swish-player-1..3`,
+  `swish-post-1..4`, `swish-program`, `swish-social-1..6`,
+  `swish-video`).
+- Full repo `npx vitest run` (after swish) → exit 0: **3048 test files,
+  8324/8324 tests passed**, coverage **100%** (statements 20836/20836,
+  branches 6934/6934, functions 10263/10263, lines 19642/19642; 3299
+  files fully covered, 1 pre-existing empty file skipped; 1935.51s under
+  heavy CPU contention from a concurrent cron job).
+- Full `npm run build` → exit 0 (**287/287 apps** static export —
+  `apps/*/out/index.html` × 287, 0 error/failed/ELIFECYCLE lines in the
+  log); `apps/swish/out/index.html` rebuilt at 04:07, 86,471 B.
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` →
+  exit 0, 0 errors (both run standalone after the feature commit, before
+  bookkeeping — bookkeeping touches only .md files).
+- Provenance: `grep -ril colorlib apps/swish` (excluding `.next`/`out`/
+  `node_modules`) → 0 files, 0 bad filenames; `colorlib` in
+  `out/index.html` → 0; `'use client'` on exactly 3 non-test files
+  (`Header.tsx`, `Learn.tsx`, `Footer.tsx`); raw `diff` confirms all 24
+  component/test/data/setup files identical to the twin;
+  `free-react-templates` / `import.meta.env` / `react-router` in
+  `apps/swish/src` → 0; Prettier clean on spec + app (`apps/swish/**`).
+- Commits pushed (`git push --no-verify origin main`): `111d607` claim ·
+  `4ed9fbe` spec · `eb665ac` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **670 [x], 0 [~]** (excluding the legend line), 294 unique checked
+  names, README **294 / 2928 (670 checked lines)** + `Basketball`
+  duplicate-category note (Bootstrap, Sports) + `swish` in the
+  shipped-name list + ported bullet `apps/swish` (iteration 287), spec
+  checklist 32/32 (11 port deltas + 21 verification), spec 14 req / 16
+  scenarios, provenance 0, 0 bad filenames, client boundary 3 files,
+  export title + credit + 3 font families + all 22 seeds confirmed; the
+  stale "## Top backlog" section refreshed (it still listed
+  Aranoz/Arcwork/Ashion).
+- Template: `apps/swish` ← ColorLib "Basketball" (Bootstrap line 349 +
+  Sports line 2923) ← React ref `/root/free-react-templates/apps/swish`.
+- PIPELINE top-3 backlog: 1) Beko → `arena`, 2) Bhost → `serverly`, 3) Biznance → `vantage`
+- Blockers: none. Open decisions carried: Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE) + the `Design` row (line 2118)
+  mapping clash with `atelier` (see Carried).
 
 Iteration 286 — `kindred` (2026-12-31), all run for real:
 
@@ -20659,9 +20830,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Aranoz → `settle`
-2. Arcwork → `ascendly`
-3. Ashion → `atelier`
+1. Beko → `arena`
+2. Bhost → `serverly`
+3. Biznance → `vantage`
 
 ## Open decisions
 

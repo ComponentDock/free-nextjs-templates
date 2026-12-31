@@ -346,7 +346,7 @@
 - [x] **Ashion** — [colorlib](https://colorlib.com/wp/template/ashion/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/ashion-free-template.jpg) · [react demo](https://componentdock-demo-atelier.surge.sh)
 - [x] **Aspiration** — [colorlib](https://colorlib.com/wp/template/aspiration/) · [react demo](https://componentdock-demo-kindred.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aspiration-free-template.jpg)
 - [x] **Avision** — [colorlib](https://colorlib.com/wp/template/avision/) · [react demo](https://componentdock-demo-dispatch.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/avision-free-template.jpg)
-- [~] **Basketball** — [colorlib](https://colorlib.com/wp/template/basketball/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/basketball-free-template.jpg) · [react demo](https://componentdock-demo-swish.surge.sh)
+- [x] **Basketball** — [colorlib](https://colorlib.com/wp/template/basketball/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/basketball-free-template.jpg) · [react demo](https://componentdock-demo-swish.surge.sh)
 - [ ] **Beko** — [colorlib](https://colorlib.com/wp/template/beko/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/beko-free-template.jpg) · [react demo](https://componentdock-demo-arena.surge.sh)
 - [ ] **Bhost** — [colorlib](https://colorlib.com/wp/template/bhost/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/bhost-free-template.jpg) · [react demo](https://componentdock-demo-serverly.surge.sh)
 - [ ] **Biznance** — [colorlib](https://colorlib.com/wp/template/biznance/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/biznance-free-template.jpg) · [react demo](https://componentdock-demo-vantage.surge.sh)
@@ -2920,7 +2920,7 @@
 
 ## Sports (9)
 
-- [ ] **Basketball** — [colorlib](https://colorlib.com/wp/template/basketball/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/basketball-free-template.jpg) · [react demo](https://componentdock-demo-swish.surge.sh)
+- [x] **Basketball** — [colorlib](https://colorlib.com/wp/template/basketball/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/basketball-free-template.jpg) · [react demo](https://componentdock-demo-swish.surge.sh)
 - [ ] **Knights** — [colorlib](https://colorlib.com/wp/template/knights/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/knights-free-template.jpg) · [react demo](https://componentdock-demo-kickoff.surge.sh)
 - [ ] **Phoenix** — [colorlib](https://colorlib.com/wp/template/phoenix/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/phoenix-free-template.jpg) · [react demo](https://componentdock-demo-slugger.surge.sh)
 - [ ] **Skater** — [colorlib](https://colorlib.com/wp/template/skater/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/skater-free-template.jpg) · [react demo](https://componentdock-demo-cruiser.surge.sh)
