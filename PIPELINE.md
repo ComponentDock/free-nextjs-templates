@@ -3,8 +3,70 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 287
-- **Current template:** `swish` — DONE (source ColorLib "Basketball" — TWO
+- **Iteration:** 288
+- **Current template:** `arena` — DONE (source ColorLib "Beko" — TWO
+  duplicate checklist rows: **Bootstrap line 350** flipped `[~]` early
+  (`5f3d31f`); **Gaming line 1898** stayed `[ ]` until bookkeeping;
+  both now `[x]` — same duplicate-row pattern as `canvas`/`settle`/
+  `atelier`).
+  Section-for-section port of the React twin: fixed dark navbar
+  (Arena wordmark + Gamepad2 icon, Home / Fighter / Team / Streams /
+  Pricing / Contact, dark-mode toggle persisting under the `theme`
+  key — default dark —, gradient "Install Now" → dark hero ("Live
+  gaming arena" pill, "Best Highlights **of the Latest**" with the
+  magenta span, gradient Install Now + white Watch Tutorial, round
+  ringed picsum graphic) → 5-logo grayscale strip → about split ("Our
+  story" / "Find out about us in history" + both CTAs) → "live
+  stareams" 3 match cards (gradient hover overlay, white play link to
+  the stream video, score / date / title) → "Featured fight" /
+  "Latest War Fight" banner (title, date, split 190 / 189 display
+  digits, view fight + Watch Tutorial) → "Gallery" / "All Fighter"
+  6 hover-caption tiles → "Get ready" / "Upcoming Fighter" / "Dark
+  Dragon" 1s countdown (Day/Hour/Minute/Second from
+  `2026-09-01T00:00:00Z`) + Open → "Membership" / "Pricing plans"
+  Silver $50.00 / Gold $60.00 / Platinum $80.00 cards with Check
+  feature lists + Choose Plane → dark footer (wordmark blurb,
+  Important Link / Contact Info / Newsletter with inline email
+  validation — error `role=alert` / success `role=status`, © line +
+  **Component Dock credit band already present in the twin** — no
+  addition needed); **`'use client'` on exactly 3 files** (Navbar —
+  mobile menu + dark mode + SSR-guarded `localStorage` initializer,
+  Footer — newsletter form, UpcomingFighter — countdown interval);
+  the other 7 components, `page` and `layout` stay server components;
+  10 components + 10 component tests + `data.ts` + `brand.ts` +
+  `test/setup.ts` ported with the ui-import swap (`cn` in Navbar — the
+  twin's only ui import) + `'use client'` directive normalization —
+  strict `diff`-verified: **21/24 files byte-identical to the twin**
+  (Navbar differs only by the directive + the SSR-safe initializer +
+  the provenance-comment reword `The original Beko design` → `The
+reference design`; Footer by the directive + the recorded
+  React→Next.js copyright delta; UpcomingFighter by the directive
+  only); `App.test` → `page.test.tsx` (banner/main/contentinfo +
+  6 section headings) + `layout.test.tsx` (title / description /
+  Aclonica + Poppins stylesheet / `lang`); `@theme` tokens 1:1 (ember
+  400/500/600 `#ff4040`/`#ff0000`/`#d10000`, magenta 500/600
+  `#c6019a`/`#a1017d`, navy 700/800/900/950 `#182031`/`#0b111f`/
+  `#070a13`/`#05070d`, Poppins `--font-sans` + Aclonica
+  `--font-display`); `globals.css` with the conventions-required
+  `@source` lines + the class-based `@custom-variant dark` (this
+  template HAS a dark-mode toggle); 12 test files, **35 tests**
+- **Spec:** `openspec/specs/template-arena/spec.md` — **13 requirements
+  / 17 `#### Scenario:` blocks / 12-item "Next.js port deltas" +
+  20-item verification checklist (all 32 boxes checked at ship)**;
+  `npx openspec validate --specs` → **288 passed, 0 failed**; inherits
+  the React prep's design-reference findings (live preview
+  `preview.colorlib.com/theme/beko/` HTTP 200, 37.9KB + `css/style.css`
+  161.4 KB sha256 5bc3d287e4c7, screenshot `beko-free-template.jpg`),
+  the measured token table (brand gradient `#ff0000 → #c6019a →
+#ff0000`, ember/magenta scales, navy 700–950, Aclonica + Poppins),
+  the naming note (source name forbidden as app name) and the 12-item
+  "Next.js port deltas" section (metadata title, layout-head font
+  links, `globals.css` + `@source` + the KEPT `@custom-variant dark`,
+  3-file client boundary, SSR-guarded `localStorage` initializer,
+  ui-import swap, the React→Next.js copyright delta, page/layout test
+  split, app-level vitest `oxc` jsx override, plain `<img>` + hash
+  anchors, no react-router/Vite APIs, no deploy config).
+- **Previous template (287):** `swish` — DONE (source ColorLib "Basketball" — TWO
   duplicate checklist rows: **Bootstrap line 349** flipped `[~]` early
   (`111d607`); **Sports line 2923** stayed `[ ]` until bookkeeping; both
   now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`;
@@ -48,7 +110,7 @@ run; update this file at the end of every run.
   Open Sans `--font-hero`); `globals.css` with the conventions-required
   `@source` lines (no `@custom-variant dark` — this template has no dark
   mode); 15 test files, **24 tests**
-- **Spec:** `openspec/specs/template-swish/spec.md` — **14 requirements
+- **Previous spec (287):** `openspec/specs/template-swish/spec.md` — **14 requirements
   / 16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 21-item
   verification checklist (all 32 boxes checked at ship)**; `npx openspec
 validate --specs` → **287 passed, 0 failed**; inherits the React prep's
@@ -116,77 +178,6 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   swap, page/layout test split, app-level vitest `oxc` jsx override,
   plain `<img>` + hash anchors, no react-router/Vite APIs, no deploy
   config).
-- **Previous template (285):** `atelier` — DONE (source ColorLib "Ashion" — THREE
-  duplicate checklist rows: **Bootstrap line 346** flipped `[~]` early
-  (`1a9f2e1`); **Ecommerce line 1646** and **Fashion line 1781** stayed
-  `[ ]` until bookkeeping; all three now checked — same duplicate-row
-  pattern as `canvas`/`settle`; the React pipeline maps all three rows to
-  `atelier`).
-  **REFERENCE-IDENTITY DECISION (the important thing about this run):** the
-  React twin `/root/free-react-templates/apps/atelier` was ORIGINALLY this
-  template — React commit `1ac733d78` "feat: Atelier — Fashion E-commerce
-  Storefront template (ColorLib Ashion) (#304)" — but PR `f27b1d07e`
-  (#1316) later OVERWROTE `App`/`Navbar`/`Footer`/`Services`/`index.css`/
-  `index.html` with a DIFFERENT ColorLib design ("Design" — creative
-  agency), leaving the Ashion fashion components (`Banner`, `Categories`,
-  `Discount`, `Instagram`, `NewProduct`, `ProductCard`, `Trend`,
-  `BrandIcon` + `data.ts`) in the tree as unrendered leftovers (only
-  `data.ts` got the later provenance fix `75681d328`). This port therefore
-  sources the six overwritten files from React HISTORY
-  (`git show 1ac733d78:apps/atelier/...`) and the rest from the current
-  tree — the faithful Ashion implementation, NOT the agency rewrite: the
-  row's screenshot (`ashion-free-template.jpg`) and the live preview
-  `preview.colorlib.com/theme/ashion/` (HTTP 200, title "Ashion | Women's,
-  Men's and Kids' Fashion Store", re-verified 2026-12-30) are the fashion
-  store, so shipping the agency page under the Ashion rows would
-  contradict both references (the twin's demo at
-  `componentdock-demo-atelier.surge.sh` currently shows the agency rewrite
-  — stale for these rows). Ported section-for-section: sticky white
-  navbar (Atelier wordmark + Home / Categories / New Products / Trend /
-  Contact + dark-mode toggle + mobile burger) → category tiles (large
-  "Women's fashion" + Men's / Kid's / Cosmetics / Accessories 2×2 with
-  SHOP NOW) → "NEW PRODUCT" 8-card grid (NEW / SALE / OUT OF STOCK badges,
-  star ratings, strikethrough prices, hover action icons) → 3-slide
-  banner carousel ("The Project Jacket" h1 in Cookie script + EXPLORE,
-  prev/next + dots, wrap-around) → "Trending Now" tabbed products (HOT
-  TREND / BEST SELLER / FEATURE, 3 cards each) → discount band ("Summer
-  2030" Cookie h2 + "SALE 50%" + live countdown + SHOP NOW) → 4 services
-  with lucide icons → Instagram strip (6 tiles) → dark footer (about +
-  payment badges + Quick Links / Account / Newsletter form with inline
-  validation + 5 BrandIcon socials + © line + Component Dock credit band
-  ADDED — the twin's Ashion-era footer predates the repo-wide credit fix,
-  AGENTS.md rule 5 is binding); **`'use client'` on exactly 5 files**
-  (Navbar — dark-mode state + document-root effect + mobile menu, Banner —
-  slide index, Trend — tab state, Discount — countdown state + interval,
-  Footer — newsletter form state); the other 6 components (Categories,
-  NewProduct, ProductCard, Services, Instagram, BrandIcon), `page` and
-  `layout` stay server components; 11 components + 10 component tests +
-  `data.ts` (the provenance-fixed current twin version) +
-  `test/setup.ts` ported with the ui-import swap (`cn` in Categories /
-  Trend / ProductCard, `ButtonLink` + `cn` in Banner) + `'use client'`
-  directive normalization; `App.tsx`'s `document.title` effect →
-  `metadata`; `App.test.tsx` → `page.test.tsx` (landmark + section +
-  24-image assertions, title assertion moved out) + `layout.test.tsx`
-  (title / Cookie + Montserrat stylesheet / `lang`); `@theme` tokens 1:1
-  (brand `#ca1515`, ink `#111111`, muted `#666666`, tint `#f4f4f4`, sale
-  `#36a300`, star `#e3c01c`, faded `#b1b0b0`, primary-400..800 red scale,
-  Montserrat `--font-sans` + Cookie `--font-script`); `globals.css` with
-  the conventions-required `@source` lines; 12 test files, **21 tests**
-- **Previous spec (285):** `openspec/specs/template-atelier/spec.md` — **11 requirements
-  / 14 `#### Scenario:` blocks / 18-item verification checklist + 11-item
-  "Next.js port deltas" (all 29 boxes checked at ship)**; `npx openspec
-validate --specs` → **285 passed, 0 failed**; inherits the React prep's
-  design-reference findings (live preview `preview.colorlib.com/theme/ashion/`
-  HTTP 200 + style.css token sweep, screenshot `ashion-free-template.jpg`),
-  the measured token table (`#ca1515` / `#111111` / `#666666` / `#f4f4f4`
-  / `#36a300` / `#e3c01c` / `#b1b0b0` / Montserrat 400–700 + Cookie), the
-  reference-identity note (twin rewritten by PR #1316; six files recovered
-  from React history `1ac733d78`) and an 11-item "Next.js port deltas"
-  section (metadata title, layout-head font link, `globals.css` +
-  `@source`, 5-file client boundary, ui-import swap, page/layout test
-  split, footer credit band addition, app-level vitest `oxc` jsx override,
-  plain `<img>` + hash anchors, no react-router/Vite APIs, no deploy
-  config).
 - **Carried:** Next demo deploy target is still an open decision — no
   deploy config invented (see task OUT OF SCOPE). ALSO OPEN: the `Design`
   TEMPLATES.md row (line 2118) points at the SAME `react demo`
@@ -198,6 +189,131 @@ validate --specs` → **285 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 288 — `arena` (2026-12-31), all run for real:
+
+- Claim commit `5f3d31f` (the `Beko` TEMPLATES.md **Bootstrap** row,
+  line 350, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name
+  has a **duplicate row at Gaming line 1898** which stayed `[ ]` until
+  bookkeeping (the claim flipped only the first row; both flipped
+  together at ship — same duplicate-row pattern as `canvas`/`settle`/
+  `atelier`) — spec first: `openspec/specs/template-arena/spec.md` —
+  **13 requirements / 17 `#### Scenario:` blocks / 12-item "Next.js
+  port deltas" + 20-item verification checklist (all 32 boxes checked
+  at ship)**; `npx openspec validate --specs` → **288 passed, 0
+  failed**; inherits the React prep's design-reference findings (live
+  preview `preview.colorlib.com/theme/beko/` HTTP 200, 37.9 KB +
+  `css/style.css` 161.4 KB sha256 5bc3d287e4c7, screenshot
+  `beko-free-template.jpg`), the measured token table (brand gradient
+  `#ff0000 → #c6019a → #ff0000`, ember 400/500/600, magenta 500/600,
+  navy 700–950, Aclonica + Poppins), the naming note (source name
+  forbidden as app name) and the 12-item "Next.js port deltas"
+  section (metadata title, layout-head font links, `globals.css` +
+  `@source` + the KEPT `@custom-variant dark`, 3-file client boundary,
+  SSR-guarded `localStorage` initializer, ui-import swap, the
+  React→Next.js copyright delta, page/layout test split, app-level
+  vitest `oxc` jsx override, plain `<img>` + hash anchors, no
+  react-router/Vite APIs, no deploy config).
+- Spec commit `c6f7f94` · feature commit `af9bb3e` (`apps/arena` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff adds only the workspace + link entries, +28 lines, no
+  version churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/arena` (identical DOM tree to its
+  `App.tsx`; no react-router, single one-pager): `index.html`
+  `<title>`/description → `metadata` ("Arena — Gaming Template";
+  description ported with "built with React" → "built with Next.js"),
+  `index.html` Aclonica + Poppins `300;400;500;600;700` `<link>` →
+  root layout `<head>` (preconnect ×2 + stylesheet), Vite
+  `src/index.css` → `src/app/globals.css` (`@import 'tailwindcss'` +
+  the conventions-required `@source` lines + the class-based
+  `@custom-variant dark` KEPT — this template has a dark-mode toggle —
+  - the `@theme` tokens ported 1:1: ember `#ff4040`/`#ff0000`/
+    `#d10000`, magenta `#c6019a`/`#a1017d`, navy `#182031`/`#0b111f`/
+    `#070a13`/`#05070d`, Poppins `--font-sans` + Aclonica
+    `--font-display`; the font comment reworded for the root layout);
+    `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component: skip
+    link + Navbar + main (Hero → ClientLogos → About → LiveStreams →
+    LatestWar → Gallery → UpcomingFighter → Pricing) + Footer);
+    **`'use client'` on exactly 3 files** (`Navbar.tsx` — mobile menu +
+    dark-mode state + `localStorage` persistence with an SSR-safe
+    initializer `typeof window === 'undefined' || … !== 'light'` (same
+    default-dark semantics; static export prerenders client components),
+    `Footer.tsx` — newsletter form, `UpcomingFighter.tsx` — 1s countdown
+    interval); the other 7 components, `page` and `layout` stay server
+    components; 10 components + 10 component tests + `data.ts` +
+    `brand.ts` + `test/setup.ts` ported with the ui-import swap
+    (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+    Navbar — the twin's only ui import) + `'use client'` directive
+    normalization — strict `diff`-verified: **21/24 files byte-identical
+    to the twin** (Navbar differs only by the directive + the SSR-safe
+    initializer + the provenance-comment reword `The original Beko
+design` → `The reference design` — the source name may not appear in
+    app files; Footer by the directive + ONE recorded copy delta
+    `made with React & Tailwind CSS.` → `made with Next.js & Tailwind
+CSS.` (the twin's `Footer.test.tsx` asserts `/All rights reserved/i`
+    only, no test changed); UpcomingFighter by the directive only);
+    `App.test.tsx` → `page.test.tsx` (banner/main/contentinfo landmarks
+  - 6 section headings — the `document.title` assertion moves out) +
+    `layout.test.tsx` (title / description / Aclonica + Poppins
+    stylesheet / `lang`).
+- Gates (`bash scripts/verify-app.sh arena`, green run 1 on the first
+  tree with zero gate fixes — one provenance-comment reword followed
+  run 1 (the twin's source-name comment, not a gate failure) — green
+  run 2 on the committed tree, `set -e` script with tsc+eslint
+  inside): `npx tsc --noEmit` → exit 0, 0 errors (also run standalone,
+  exit 0) · `npx eslint .` → exit 0, 0 errors (also run standalone,
+  exit 0) · `npx vitest run apps/arena` → **12 test files, 35/35
+  tests passed**, coverage **100%** (statements 78/78, branches 20/20,
+  functions 44/44, lines 69/69, "No files with missing coverage", 14
+  files fully covered) · `npm run build` → exit 0, Next.js 16.5.1
+  (Turbopack) static export — `apps/arena/out/index.html` **66,848 B**,
+  grep-verified: title `Arena — Gaming Template`, the `Aclonica` +
+  `Poppins:wght@300;400;500;600;700` Google Fonts stylesheet, the
+  componentdock.com credit, the YouTube stream link, the `Next.js &
+Tailwind CSS` copyright, "Best Highlights", "Live gaming arena",
+  "Find out about us in history", "live stareams", "Latest War
+  Fight", "All Fighter", "Upcoming Fighter", "Dark Dragon", "Pricing
+  plans", "Choose Plane", "Important Link", 0 `colorlib`, all **17
+  distinct picsum seeds** (`arena-about`, `arena-gallery-1..6`,
+  `arena-hero`, `arena-logo-1..5`, `arena-stream-1..3`, `arena-war`).
+- Full repo `npx vitest run` (after arena) → exit 0: **3060 test
+  files, 8359/8359 tests passed**, coverage **100%** (statements
+  20914/20914, branches 6954/6954, functions 10307/10307, lines
+  19711/19711; 3313 files fully covered, "No files with missing
+  coverage"; 2223.16s under CPU contention from concurrent cron
+  jobs).
+- Full `npm run build` → exit 0 (**288/288 apps** static export —
+  all 288 `apps/*/out/index.html` rebuilt after the feature commit, 0
+  error/failed/ELIFECYCLE lines in the log); `apps/arena/out/index.html`
+  rebuilt at 05:44, 66,848 B.
+- Repo-wide `npx eslint .` → exit 0, 0 errors; `npx tsc --noEmit` →
+  exit 0, 0 errors (both run standalone after the feature commit,
+  before bookkeeping — bookkeeping touches only .md files).
+- Provenance: `grep -ril -e colorlib -e beko apps/arena/src` (excluding
+  `.next`/`out`/`node_modules`) → 0 files, 0 bad filenames;
+  `colorlib` in `out/index.html` → 0; `'use client'` on exactly 3
+  non-test files (`Navbar.tsx`, `Footer.tsx`, `UpcomingFighter.tsx`);
+  raw `diff` confirms 21/24 component/test/data/setup files identical
+  to the twin (3 client files differ only as recorded above);
+  `free-react-templates` / `import.meta.env` / `react-router` in
+  `apps/arena/src` → 0; Prettier clean on spec + app + TEMPLATES +
+  README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `5f3d31f`
+  claim · `c6f7f94` spec · `af9bb3e` feature · bookkeeping commit
+  (this entry) — HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928
+  rows, **672 [x], 0 [~]** (excluding the legend line), 295 unique
+  checked names, README **295 / 2928 (672 checked lines)** + `Beko`
+  duplicate-category note (Bootstrap, Gaming) + `arena` in the
+  shipped-name list + ported bullet `apps/arena` (iteration 288), spec
+  checklist 32/32 (12 port deltas + 20 verification), spec 13 req / 17
+  scenarios, provenance 0, 0 bad filenames, client boundary 3 files,
+  export title + credit + both fonts + all 17 seeds confirmed.
+- Template: `apps/arena` ← ColorLib "Beko" (Bootstrap line 350 +
+  Gaming line 1898) ← React ref `/root/free-react-templates/apps/arena`.
+- PIPELINE top-3 backlog: 1) Bhost → `serverly`, 2) Biznance → `vantage`, 3) Boto → `framely`
+- Blockers: none. Open decisions carried: Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE) + the `Design` row (line 2118) mapping clash with `atelier` (see Carried).
 
 Iteration 287 — `swish` (2026-12-31), all run for real:
 

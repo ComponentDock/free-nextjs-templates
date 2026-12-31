@@ -418,44 +418,44 @@ conventions and nothing else:
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh arena` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh arena` passes (typecheck + lint +
       100% coverage + build)
-- [ ] `npx tsc --noEmit` exit 0, 0 errors
-- [ ] `npx eslint .` exit 0, 0 errors
-- [ ] `npx vitest run apps/arena` all pass, coverage 100%
+- [x] `npx tsc --noEmit` exit 0, 0 errors
+- [x] `npx eslint .` exit 0, 0 errors
+- [x] `npx vitest run apps/arena` all pass, coverage 100%
       lines/functions/branches/statements
-- [ ] `npm run build` static export produces `apps/arena/out/index.html`
+- [x] `npm run build` static export produces `apps/arena/out/index.html`
       (title, Aclonica + Poppins stylesheet, componentdock.com credit,
       0 provenance strings, all picsum seeds)
-- [ ] TEMPLATES.md rows 350 (Bootstrap) and 1898 (Gaming) marked
+- [x] TEMPLATES.md rows 350 (Bootstrap) and 1898 (Gaming) marked
       `[x]` at bookkeeping; README status counts regenerated
-- [ ] `'use client'` on exactly 3 non-test files (Navbar, Footer,
+- [x] `'use client'` on exactly 3 non-test files (Navbar, Footer,
       UpcomingFighter)
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) in any app file
+- [x] No references to ColorLib (name, domain or URL) in any app file
       or filename — provenance stays in this spec, TEMPLATES.md and the
       commit text
-- [ ] Navbar — "Arena" wordmark + Gamepad2 icon, Home / Fighter / Team
+- [x] Navbar — "Arena" wordmark + Gamepad2 icon, Home / Fighter / Team
       / Streams / Pricing / Contact, dark-mode toggle, "Install Now",
       mobile burger
-- [ ] Hero — "Live gaming arena" pill, "Best Highlights of the
+- [x] Hero — "Live gaming arena" pill, "Best Highlights of the
       Latest" headline with magenta span, paragraph, both CTAs, round
       ringed picsum graphic
-- [ ] ClientLogos — five grayscale picsum logos
-- [ ] About — "Our story" + "Find out about us in history" + paragraph + both CTAs, left image
-- [ ] LiveStreams — "live stareams" heading + three match cards
+- [x] ClientLogos — five grayscale picsum logos
+- [x] About — "Our story" + "Find out about us in history" + paragraph + both CTAs, left image
+- [x] LiveStreams — "live stareams" heading + three match cards
       (image, gradient hover, play link, score, date, title)
-- [ ] LatestWar — "Featured fight" / "Latest War Fight" banner with
+- [x] LatestWar — "Featured fight" / "Latest War Fight" banner with
       title, date, split score, "view fight" + "Watch Tutorial"
-- [ ] Gallery — "Gallery" / "All Fighter" + six hover-caption tiles
-- [ ] UpcomingFighter — "Get ready" / "Upcoming Fighter" / "Dark
+- [x] Gallery — "Gallery" / "All Fighter" + six hover-caption tiles
+- [x] UpcomingFighter — "Get ready" / "Upcoming Fighter" / "Dark
       Dragon" + 1s countdown blocks + "Open" button
-- [ ] Pricing — "Membership" / "Pricing plans" + Silver/Gold/Platinum
+- [x] Pricing — "Membership" / "Pricing plans" + Silver/Gold/Platinum
       cards with feature lists + "Choose Plane"
-- [ ] Footer — blurb + Important Link / Contact Info / Newsletter
+- [x] Footer — blurb + Important Link / Contact Info / Newsletter
       columns + inline validation (error/success) + copyright +
       Component Dock credit band
-- [ ] Page composition — skip link, Navbar in banner, sections in
+- [x] Page composition — skip link, Navbar in banner, sections in
       main, Footer in contentinfo; metadata title "Arena — Gaming
       Template"

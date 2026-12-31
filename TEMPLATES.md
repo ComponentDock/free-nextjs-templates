@@ -347,7 +347,7 @@
 - [x] **Aspiration** — [colorlib](https://colorlib.com/wp/template/aspiration/) · [react demo](https://componentdock-demo-kindred.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/aspiration-free-template.jpg)
 - [x] **Avision** — [colorlib](https://colorlib.com/wp/template/avision/) · [react demo](https://componentdock-demo-dispatch.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/avision-free-template.jpg)
 - [x] **Basketball** — [colorlib](https://colorlib.com/wp/template/basketball/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/basketball-free-template.jpg) · [react demo](https://componentdock-demo-swish.surge.sh)
-- [~] **Beko** — [colorlib](https://colorlib.com/wp/template/beko/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/beko-free-template.jpg) · [react demo](https://componentdock-demo-arena.surge.sh)
+- [x] **Beko** — [colorlib](https://colorlib.com/wp/template/beko/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/beko-free-template.jpg) · [react demo](https://componentdock-demo-arena.surge.sh)
 - [ ] **Bhost** — [colorlib](https://colorlib.com/wp/template/bhost/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/bhost-free-template.jpg) · [react demo](https://componentdock-demo-serverly.surge.sh)
 - [ ] **Biznance** — [colorlib](https://colorlib.com/wp/template/biznance/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/biznance-free-template.jpg) · [react demo](https://componentdock-demo-vantage.surge.sh)
 - [x] **Blog Wordpress Themes** — [colorlib](https://colorlib.com/wp/template/blog-wordpress-themes/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/blog-templates.jpg) · [react demo](https://componentdock-demo-marginalia.surge.sh)
@@ -1895,7 +1895,7 @@
 
 - [ ] **Amin** — [colorlib](https://colorlib.com/wp/template/amin/) · [react demo](https://componentdock-demo-fragstorm.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/amin-free-template.jpg)
 - [ ] **Anime** — [colorlib](https://colorlib.com/wp/template/anime/) · · [react demo](https://componentdock-demo-anipulse.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/anime-free-template.jpg)
-- [ ] **Beko** — [colorlib](https://colorlib.com/wp/template/beko/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/beko-free-template.jpg) · [react demo](https://componentdock-demo-arena.surge.sh)
+- [x] **Beko** — [colorlib](https://colorlib.com/wp/template/beko/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/beko-free-template.jpg) · [react demo](https://componentdock-demo-arena.surge.sh)
 - [ ] **Comodo** — [colorlib](https://colorlib.com/wp/template/comodo/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/comodo-free-template.jpg) · [react demo](https://componentdock-demo-gambit.surge.sh)
 - [ ] **Egames** — [colorlib](https://colorlib.com/wp/template/egames/) · [react demo](https://componentdock-demo-joystick.surge.sh) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/egames-free-template-1.jpg)
 - [x] **Endgam** — [colorlib](https://colorlib.com/wp/template/endgam/) · ![preview](https://colorlib.com/wp/wp-content/uploads/sites/2/endgam-free-template.jpg) · [react demo](https://componentdock-demo-pixelpress.surge.sh)
