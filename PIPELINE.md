@@ -3,8 +3,73 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 291
-- **Current template:** `framely` — DONE (source ColorLib "Boto" — TWO
+- **Iteration:** 292
+- **Current template:** `cargoly` — DONE (source ColorLib "Boxe" — THREE
+  duplicate checklist rows: **Bootstrap line 355** flipped `[~]` early
+  (`c380ff9`); **Business line 975** and **Transportation line 3036** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row pattern
+  as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: sticky white header (Truck
+  lucide icon + "Cargoly" text logo, uppercase nav Home / About / Services /
+  Delivery (hover/focus dropdown: Blog, Single Blog, Elements) / Contact,
+  search icon, mobile hamburger panel) → 835px dark hero (picsum
+  `cargoly-hero/1600/835`, "Run on the **rocky streets**" white headline
+  with the yellow accent span, "Fast landing delivery / for your goods
+  business" subline, white phone pill: country-code select +1..+971
+  (default +33) + tel input + yellow `#f6a515` arrow submit, floating
+  yellow "Logistics World 2019 / Get Pick Up Here" card bottom-right) →
+  about split (`-mt-44` overlap, lavender `#f0e9ff` corner panel + picsum
+  image, "about us" eyebrow, "Cargoly Best" h2, 2 paragraphs, violet
+  "learn more" ButtonLink) → 4 service cards (Planning / List Delivery /
+  Transport / Inventory on `#f9f9ff` → `#f0e9ff` hover, lucide
+  ClipboardList / Truck / Package / Boxes) → black CTA band (picsum at
+  25% opacity, "International Truck Freight" + violet "view all") →
+  "World Wide" / "Deliveries Process" 4 stats with `role=progressbar`
+  bars (Trucks 50% / Air 10% / Railway 20% / Ship 20%) → violet `#6345fe`
+  quote section (6-field zod form — Name, Email or phone, Departure,
+  Arrival, Cargo Description, Transportation Method select — per-field
+  errors, `role=status` confirmation, + "Are You A Sender?" column with
+  "check now") → "Recent Deliveries" 4 cargo cards (picsum seeds
+  `cargoly-delivery-1..4`, Melbourne address) → "Latest Blog" 3 cards
+  (picsum date blocks, likes/comments meta, "read more") → dark `#111534`
+  footer (about + Working Hours rows, CATEGORY links, 6-thumb gallery,
+  newsletter email form, © year + `#d32a2a` heart + Component Dock credit);
+  **`'use client'` on exactly 4 files** (Header — mobile menu + Delivery
+  dropdown state, Hero — phone form submit handler, Quote — zod form
+  state, Footer — newsletter submit handler); the other 6 components,
+  `page` and `layout` stay server components; 10 components + 10
+  component tests + `data.ts` + `test/setup.ts` ported with the ui-import
+  swap (`@free-react-templates/ui` → `@free-nextjs-templates/ui`: `cn` in
+  Header, `ButtonLink` in About + CtaBanner) + `'use client'` directive
+  normalization — strict `diff`-verified: **16/22 shared files
+  byte-identical to the twin** (the other 6 differ only by the directive
+  and/or the import swap — NO copy deltas; the twin's footer already
+  carries the Component Dock credit); `App.test` → `page.test.tsx`
+  (banner/main/contentinfo + the 1:1 8-region section order — the
+  `document.title` assertion moves out) + `layout.test.tsx` (title /
+  description / Poppins `400,600,700,800` + Roboto `300,400,500`
+  stylesheet / `lang`); `@theme` tokens 1:1 (brand `#6345fe` /
+  brand-dark `#4f35d4`, accent `#f6a515`, ink `#415094`, body `#777777`,
+  mist `#999999`, heart `#d32a2a`, soft `#f9f9ff`, lavender `#f0e9ff`,
+  line `#f1f1f1`, night `#111534`, primary-50..900 violet scale, Roboto
+  `--font-sans` + Poppins `--font-display`); `globals.css` with the
+  conventions-required `@source` lines + the twin's class-based
+  `@custom-variant dark` KEPT 1:1 (light-only template, kept for
+  shared-ui parity); 12 test files, **33 tests**
+- **Spec:** `openspec/specs/template-cargoly/spec.md` — **13 requirements
+  / 17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 10-item
+  verification checklist (all 10 boxes checked at ship)**; `npx openspec
+  validate --specs` → **292 passed, 0 failed**; inherits the React prep's
+  design-reference findings (live preview `preview.colorlib.com/theme/boxe/`
+  HTTP 200, 33KB + `css/style.css` 176KB + bootstrap/owl/themify-icons/
+  flaticon/slick/nice-select/all/intlInputPhone stylesheets, screenshot
+  `boxe-free-template.jpg` 1200×946) + the measured token table (brand
+  violet `#6345fe`, accent yellow `#f6a515`, ink `#415094`, greys
+  `#999999/#777777/#888888`, `#f9f9ff` / `#f0e9ff` / `#000`, Poppins
+  300–800 + Roboto 300/400/500, 4px-radius uppercase buttons) + the naming
+  note (source name forbidden as app name) and the 11-item "Next.js port
+  deltas" section.
+- **Previous template (291):** `framely` — DONE (source ColorLib "Boto" — TWO
   duplicate checklist rows: **Bootstrap line 354** flipped `[~]` early
   (`0031c70`); **Photography line 2522** stayed `[ ]` until bookkeeping;
   both now `[x]` — same duplicate-row pattern as `canvas`/`settle`/
@@ -382,6 +447,83 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 292 — `cargoly` (2026-12-31), all run for real:
+
+- Claim commit `c380ff9` (the `Boxe` TEMPLATES.md **Bootstrap** row, line
+  355, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **duplicate rows at Business line 975 and Transportation line 3036**
+  which stayed `[ ]` until bookkeeping; all three flipped together at ship
+  — same duplicate-row pattern as `canvas`/`settle`/`atelier`) — spec
+  first: `openspec/specs/template-cargoly/spec.md` — **13 requirements /
+  17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 10-item
+  verification checklist (all 10 boxes checked at ship)**; `npx openspec
+  validate --specs` → **292 passed, 0 failed** (re-run after
+  bookkeeping); inherits the React prep's design-reference findings (live
+  preview `preview.colorlib.com/theme/boxe/` HTTP 200, 33KB +
+  `css/style.css` 176KB + bootstrap/owl.carousel/themify-icons/flaticon/
+  slick/nice-select/all/intlInputPhone stylesheets, screenshot
+  `boxe-free-template.jpg` 1200×946) + the measured token table (brand
+  violet `#6345fe`, accent yellow `#f6a515`, ink `#415094`, greys
+  `#999999/#777777/#888888`, `#f9f9ff`/`#f0e9ff`/`#000`, Poppins 300–800
+  + Roboto 300/400/500, 4px-radius uppercase buttons) - the naming note
+  (source name forbidden as app name) and the 11-item "Next.js port
+  deltas" section.
+- Spec commit `6fbb4c0` · feature commit `a520225` (`apps/cargoly` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff is +29 lines of workspace/link entries only, no version
+  churn — `zod` was already hoisted) — section-for-section port of React
+  twin `/root/free-react-templates/apps/cargoly` (no react-router, single
+  one-pager): `index.html` `<title>`/description → `metadata` ("Cargoly —
+  Logistics & Freight"; description ported with "built with React" →
+  "built with Next.js"), `index.html` Poppins `400;600;700;800` + Roboto
+  `300;400;500` `css2?family=` `<link>` + both preconnects → root layout
+  `<head>` (verbatim), Vite `src/index.css` → `src/app/globals.css`
+  (`@import 'tailwindcss'` + the conventions-required `@source` lines -
+  the twin's class-based `@custom-variant dark` KEPT 1:1 (light-only
+  template, kept for shared-ui parity); `@theme` tokens ported 1:1, font
+  comment reworded for the root layout), `main.tsx`/`App.tsx` →
+  `src/app/page.tsx` (server component; section order + the twin's
+  `min-h-screen bg-white font-sans text-body` wrapper kept 1:1);
+  **`'use client'` on exactly 4 files** (Header — mobile menu + Delivery
+  dropdown, Hero — phone form submit, Quote — zod form state, Footer —
+  newsletter submit); the other 6 components, `page` and `layout` stay
+  server components; 10 components + 10 component tests + `data.ts` +
+  `test/setup.ts` ported with the ui-import swap (`cn` in Header,
+  `ButtonLink` in About + CtaBanner) + directive normalization — strict
+  `diff`: **16/22 shared files byte-identical to the twin**, the other 6
+  differ only by the directive and/or the import swap (NO copy deltas);
+  `App.test` → `page.test.tsx` (banner/main/contentinfo + the 1:1
+  8-region section order — the `document.title` assertion moves to
+  `layout.test.tsx`) + `layout.test.tsx` (title / description /
+  Poppins+Roboto stylesheet / `lang`); `npx prettier --check
+  apps/cargoly/**` → all files clean.
+- Gates (run for real — `bash scripts/verify-app.sh cargoly`, green run 1
+  with zero gate fixes):
+  - `npx tsc --noEmit` → exit 0, 0 errors (re-run after bookkeeping →
+    exit 0)
+  - `npx eslint .` → exit 0, 0 errors (re-run after bookkeeping → exit 0)
+  - `npx vitest run apps/cargoly` (coverage thresholds 100% lines /
+    functions / branches / statements) → **12 test files, 33/33 passed**,
+    coverage **100%** (statements 104/104, branches 22/22, functions
+    41/41, lines 102/102; 13 files fully covered, 0 with missing
+    coverage)
+  - `next build` (cargoly) → exit 0, Next.js 16.5.1 static export;
+    `apps/cargoly/out/index.html` **69,483 B** — grep-verified:
+    `<title>Cargoly — Logistics &amp; Freight</title>`, the Poppins
+    `wght@400;600;700;800` + Roboto `wght@300;400;500` stylesheet, the
+    componentdock.com credit, "built with Next.js", 44 picsum references,
+    "Get Pick Up Here" / "International Truck Freight" / `cargoly-hero`
+    present, 0 `colorlib`
+- Full repo `npx vitest run` (after cargoly) → exit 0: **3097 files,
+  8463/8463 passed**, coverage **100%** (statements 21225/21225, branches
+  7070/7070, functions 10454/10454, lines 20000/20000; 3354 files fully
+  covered, 1 pre-existing empty file skipped; 1816.9s)
+- Full `npm run build` → exit 0, **292/292 apps** compiled, 292 ×
+  `apps/*/out/index.html`, 0 error lines
+- `npx openspec validate --specs` → **292 passed, 0 failed**
+- Provenance: `grep -ril colorlib apps/cargoly/src` → 0; no `colorlib` /
+  `boxe` filenames; 0 `react-router` / `import.meta` refs in the app
 
 Iteration 291 — `framely` (2026-12-31), all run for real:
 
@@ -21470,9 +21612,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Beko → `arena`
-2. Bhost → `serverly`
-3. Biznance → `vantage`
+1. Braxit → `machina`
+2. Capture 2 → `lensly`
+3. Cardboard → `kraft`
 
 ## Open decisions
 

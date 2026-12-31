@@ -406,23 +406,23 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npm run spec:validate` passes.
-- [ ] `npm run verify:app -- cargoly` passes: typecheck → lint → vitest
+- [x] `npm run spec:validate` passes.
+- [x] `npm run verify:app -- cargoly` passes: typecheck → lint → vitest
       (100% coverage) → build.
-- [ ] Section order matches the original 1:1 (header → hero → about →
+- [x] Section order matches the original 1:1 (header → hero → about →
       services → CTA banner → delivery process → quote → recent deliveries →
       blog → footer).
-- [ ] Design tokens applied: brand violet #6345fe (buttons, quote section
+- [x] Design tokens applied: brand violet #6345fe (buttons, quote section
       bg, logo), accent yellow #f6a515 (hero CTA, pick-up card, hovers),
       heading ink #415094, body grey #999999/#777777, light bg
       #f9f9ff/#f0e9ff, dark #000 CTA banner, Poppins headings + Roboto body,
       4px-radius uppercase bold buttons, 835px hero with dark cover image.
-- [ ] Hero has phone input + country select + yellow arrow button and the
+- [x] Hero has phone input + country select + yellow arrow button and the
       floating "Get Pick Up Here" yellow card.
-- [ ] Quote form has all six fields, validation with per-field errors, and a
+- [x] Quote form has all six fields, validation with per-field errors, and a
       white/violet submit button.
 - [x] All images are picsum-seeded placeholders (no ColorLib assets).
-- [ ] Commit message records source template (Boxe), preview URL, tokens,
+- [x] Commit message records source template (Boxe), preview URL, tokens,
       and the port deltas.
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
