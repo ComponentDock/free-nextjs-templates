@@ -1194,9 +1194,9 @@ Iteration 302 — `summit` (2027-01-01), all run for real:
   `@free-react-templates/ui` → `@free-nextjs-templates/ui` `cn` import
   swap — Header, HeroSlider, Schedule, TicketPricing, Sponsors; zero copy
   deltas). Provenance: `grep -rin -e colorlib -e free-react-templates -e
-  import.meta -e react-router apps/summit/src apps/summit/*.mjs
-  apps/summit/*.json` → 0 matches; `grep -ic colorlib
-  apps/summit/out/index.html` → 0; no `*colorlib*`/`*confer*` filenames;
+import.meta -e react-router apps/summit/src apps/summit/*.mjs
+apps/summit/*.json` → 0 matches; `grep -ic colorlib
+apps/summit/out/index.html` → 0; no `*colorlib*`/`*confer*` filenames;
   `'use client'` on exactly 6 non-test files.
 - Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
   **712 [x], 0 [~]** (excluding the legend line), **2216 [ ]**, **309
