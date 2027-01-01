@@ -473,40 +473,40 @@ font-sans text-smoke` wrapper and the `main flex-1` landmark holding all
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes.
-- [ ] `bash scripts/verify-app.sh haulage` passes: typecheck → lint →
+- [x] `npx openspec validate --specs` passes.
+- [x] `bash scripts/verify-app.sh haulage` passes: typecheck → lint →
       vitest (100% coverage) → build.
-- [ ] Section order matches the original 1:1 (top bar → navbar → hero →
+- [x] Section order matches the original 1:1 (top bar → navbar → hero →
       service cards → offers → about → video/counters → staff → pricing →
       faq → why us → testimonials → articles → contact → footer).
-- [ ] Design tokens applied: accent #ff8b00, hero gradient #377aff →
+- [x] Design tokens applied: accent #ff8b00, hero gradient #377aff →
       #00d9ff (45°, 95%), body Rubik 1rem/1.7 #939393, headings Oswald
       uppercase, bg-light #f6f5f5, footer #333333, section h2 3rem orange,
       role 12px uppercase #b8b8b8, counters 4rem orange, top-bar hairline
       #e9ecef.
-- [ ] Navbar: orange weight-900 "Haulage" logo, the 10 hash links, scroll
+- [x] Navbar: orange weight-900 "Haulage" logo, the 10 hash links, scroll
       shadow, mobile off-canvas panel with aria-expanded + Escape close.
-- [ ] Hero: 100vh blue→cyan gradient overlay, white Oswald headline, 55px
+- [x] Hero: 100vh blue→cyan gradient overlay, white Oswald headline, 55px
       tracking input + orange "Track Now", zod validation, status
       confirmation with the entered number.
-- [ ] Service cards overlap the hero by ~70px with hover lift; offer grid
+- [x] Service cards overlap the hero by ~70px with hover lift; offer grid
       renders the six icon cards on #f6f5f5.
-- [ ] About: white intro, play button opens the dialog modal, 4 counters
+- [x] About: white intro, play button opens the dialog modal, 4 counters
       count up (50+/300+/108+/1500+, 4rem orange).
-- [ ] Staff grid (6 members), pricing ($47/$200/$750, 4 checks, Buy Now),
+- [x] Staff grid (6 members), pricing ($47/$200/$750, 4 checks, Buy Now),
       2-column 8-item FAQ grid, Why Us checklist + image block.
-- [ ] Happy Clients (4 figures), Articles (2 entries with 150px thumbs),
+- [x] Happy Clients (4 figures), Articles (2 entries with 150px thumbs),
       Contact form (per-field errors + success) and Contact Info card.
-- [ ] Footer is #333 with 4 columns, validated newsletter, copyright bar,
+- [x] Footer is #333 with 4 columns, validated newsletter, copyright bar,
       and the repo-standard Component Dock credit.
-- [ ] `metadata` title and description ported from the twin's index.html
+- [x] `metadata` title and description ported from the twin's index.html
       (React → Next.js in the description) and asserted in
       `layout.test.tsx`.
-- [ ] `'use client'` on exactly the 5 hook/handler files listed above; all
+- [x] `'use client'` on exactly the 5 hook/handler files listed above; all
       other components, `page` and `layout` stay directive-free.
-- [ ] All images are picsum-seeded placeholders (no ColorLib assets).
-- [ ] Footer credits Component Dock with a link to
+- [x] All images are picsum-seeded placeholders (no ColorLib assets).
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) or the source
+- [x] No references to ColorLib (name, domain or URL) or the source
       template name in any app file or filename — provenance stays in this
       spec, TEMPLATES.md and the PR.

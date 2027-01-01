@@ -3,8 +3,98 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 295
-- **Current template:** `kraft` — DONE (source ColorLib "CardBoard" — THREE
+- **Iteration:** 296
+- **Current template:** `haulage` — DONE (source ColorLib "Cargo" — FOUR
+  duplicate checklist rows: **Bootstrap line 361** flipped `[~]` early
+  (`2de35a4`); **Business line 986**, **One Page line 2381** and
+  **Transportation line 3040** stayed `[ ]` until bookkeeping; all four
+  now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: light top bar (email
+  `info@yourdomain.com` + phone `1+ (234) 5678 9101` left, Twitter +
+  Facebook inline-SVG icon links right, `#e9ecef` bottom border) →
+  sticky white navbar (orange weight-900 uppercase "Haulage" logo, the
+  10 hash links Home (active) / Services / About Us / Team / Pricing /
+  FAQ / Why Us / Testimonials / Blog / Contact with orange hover/active,
+  shadow once scrolled, mobile hamburger → 300px white off-canvas panel
+  with close button + Escape) → 100vh hero (picsum `haulage-1/1920/780`
+  under `linear-gradient(45deg,#377aff 0%,#00d9ff 100%)` at 95%
+  opacity, white Oswald h1 "Choose Your Quality Delivery of Your Cargo",
+  white subtext, 55px white tracking input + 55px orange "Track Now" zod
+  form → `role="status"` confirmation with the entered number) →
+  service image cards (`-mt-[70px]` hero overlap: Sea Freight / Air
+  Freight / Package Forwarding, orange Oswald title + `#999` copy, hover
+  lift 5px + soft shadow) → "What We Offer" (`#f6f5f5`, 3rem orange
+  SectionHeading + blurb, 6 cards Ship / Plane / Package / Truck /
+  Warehouse / PackageCheck 3rem orange icons, white card → orange border
+  on hover) → "About Us" (white intro) + video/counters band
+  (`#f6f5f5`: `haulage-5` figure with an 80px white-circle Play button →
+  `role="dialog"` lightbox modal, then 4 counters 50+ Years of
+  Experience / 300+ Companies / 108+ Covered Countries / 1500+ Couriers
+  — count-up via `requestAnimationFrame` over 1200ms on scroll-into-view,
+  instant final value when `IntersectionObserver` is unavailable, 4rem
+  orange numbers) → "Our Staff" (6 rounded centered cards
+  `haulage-7..12`: Max Carlson / Charlotte Pilat / Nicole Lewis / Jean
+  Smith / Bob Carry / Anne Fisher, uppercase 12px `#b8b8b8` roles, bio,
+  4 circular inline-SVG socials) → "Pricing" (`#f6f5f5`, Basic $47 /
+  Premium $200 / Professional $750 in 3rem orange with `#cccccc`
+  "/year", 4 orange Check features, orange ButtonLink "Buy Now") →
+  "Frequently Ask Questions" (centered heading + 2-column 8-item Q&A
+  grid, MessageCircleQuestion icon — not an accordion) → "Why Us"
+  (border-t: 5-item orange checkmark checklist — Cargo express / Secure
+  Services / Secure Warehouseing / Cost savings / Proven by great
+  companies — beside a `haulage-6` cover-bg role=img block) → "Happy
+  Clients" (`#f6f5f5`, 4 centered figures: italic Georgia quote +
+  Oswald name Ricky Fisher / Ken Davis / Mellisa Griffin / Robert
+  Steward) → "Articles" (2 entries `haulage-13/14` 150px 4px-radius
+  thumbs, "Apr 19, 2019" meta, black → orange hover title links, Read
+  More + ArrowRight) → "Contact Us" (`#f6f5f5`: LEFT "Get In Touch" zod
+  form — First name / Last name / Email address / rows=10 "Write your
+  message." textarea / orange Send Message — per-field errors +
+  `role="status"` success; RIGHT white "Contact Info" card with plain
+  Address / Phone / Email rows) → `#333333` dark footer (4 columns:
+  About Haulage blurb / Features 5 links / Subscribe to Newsletter zod
+  form / Follow Us 4 inline-SVG socials; bottom bar
+  `Copyright © <year> All rights reserved | Haulage` + **ONE recorded
+  copy delta `Made with
+love in the free-react-templates monorepo` → `…free-nextjs-templates
+monorepo`** + its new `Footer.test.tsx` assertion + Component Dock
+  credit); **`'use client'` on exactly 5 files** (Navbar — scroll
+  listener + mobile menu + Escape, Hero — tracking form state, About —
+  counter hooks + video modal, Contact — form state, Footer —
+  newsletter state); the other 9 components, `page` and `layout` stay
+  server components (footer year renders once at build); 15 components +
+  15 component tests + `icons.tsx` + `data.ts` + `lib/forms.ts` (+ its
+  test) + `test/setup.ts` ported with the ui-import swap (`cn` in
+  Navbar + SectionHeading, `Button` in Hero + Contact + Footer,
+  `ButtonLink` in Pricing — the twin's only ui imports) + `'use client'`
+  directive normalization — strict `diff`: **27/35 shared files
+  byte-identical to the twin** (the other 8 differ only by the directive
+  and/or the import swap and/or the recorded copy delta + its new
+  assertion — NO other copy deltas); `App.test` → `page.test.tsx` (the
+  `document.title` assertion moves out; nav "Main" + `main` + the 9 h2
+  headings + the 11-id section order + contentinfo keep) +
+  `layout.test.tsx` (title / description / Oswald + Rubik stylesheet /
+  `lang`); `@theme` tokens 1:1 (brand `#ff8b00` / brand-dark `#e07d00`,
+  ink `#212529`, smoke `#939393`, meta `#999999`, faint `#b8b8b8`,
+  cc `#cccccc`, light `#f6f5f5`, footer `#333333`, Rubik `--font-sans`
+  - Oswald `--font-display`); `globals.css` with the conventions-required
+    `@source` lines + the twin's class-based `@custom-variant dark` KEPT
+    1:1 (light-only template, kept for shared-ui parity); 18 test files,
+    **45 tests**
+- **Spec:** `openspec/specs/template-haulage/spec.md` — **17 requirements
+  / 22 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist**; `npx openspec validate --specs` → **296
+  passed, 0 failed** (re-run after the spec's Prettier reflow and again
+  at bookkeeping); inherits the React prep's design-reference findings
+  (live preview `preview.colorlib.com/theme/cargo/` HTTP 200, 47.7KB +
+  `css/style.css` 28.8KB + bootstrap btn-primary override, screenshot
+  `cargo-free-template.jpg` 1200×946) + the measured token table (brand
+  orange `#ff8b00` → `#e07d00`, hero gradient `#377aff → #00d9ff` 45°,
+  `#f6f5f5`, footer `#333333`, smoke `#939393`, meta `#999999`, faint
+  `#b8b8b8`, cc `#cccccc`, Oswald + Rubik, 55px / 4px-radius controls) +
+  the naming note (source name forbidden as app name) and the 11-item
+  "Next.js port deltas" section.
+- **Previous template (295):** `kraft` — DONE (source ColorLib "CardBoard" — THREE
   duplicate checklist rows: **Bootstrap line 360** flipped `[~]` early
   (`72e0ff5`); **Business line 984** and **Portfolio line 2589** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row pattern
@@ -56,7 +146,7 @@ client'` on exactly 2 files** (Navbar — menu + Services-dropdown state +
 solid #dee2e6`); `globals.css` with the conventions-required `@source`
     lines + the twin's class-based `@custom-variant dark` KEPT 1:1 (light-only
     template, kept for shared-ui parity); 10 test files, **27 tests**
-- **Spec:** `openspec/specs/template-kraft/spec.md` — **11 requirements /
+- **Previous spec (295):** `openspec/specs/template-kraft/spec.md` — **11 requirements /
   17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 17-item
   verification checklist (all 17 checked)**; `npx openspec validate --specs`
   → **295 passed, 0 failed**; inherits the React prep's design-reference
@@ -641,6 +731,118 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 296 — `haulage` (2027-01-01), all run for real:
+
+- Claim commit `2de35a4` (the `Cargo` TEMPLATES.md **Bootstrap** row,
+  line 361, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name
+  has **duplicate rows at Business line 986, One Page line 2381 and
+  Transportation line 3040** which stayed `[ ]` until bookkeeping; all
+  four flipped together at ship — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`) — spec first:
+  `openspec/specs/template-haulage/spec.md` — **17 requirements / 22
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked at ship)**; `npx openspec
+validate --specs` → **296 passed, 0 failed** (re-run after the spec's
+  Prettier reflow and again at bookkeeping); inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/cargo/` HTTP 200, 47.7KB + `css/style.css`
+  28.8KB + bootstrap btn-primary override, screenshot
+  `cargo-free-template.jpg` 1200×946) + the measured token table (brand
+  orange `#ff8b00` → `#e07d00`, hero gradient `#377aff → #00d9ff` 45°,
+  `#f6f5f5`, footer `#333333`, smoke `#939393`, meta `#999999`, faint
+  `#b8b8b8`, cc `#cccccc`, Oswald + Rubik, 55px / 4px-radius controls) +
+  the naming note (source name forbidden as app name) and the 11-item
+  "Next.js port deltas" section.
+- Spec commit `436aafe` · feature commit `f57a052` (`apps/haulage` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff is +29 lines of workspace/link entries only, no version
+  churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/haulage` (no react-router, single
+  one-pager): `index.html` `<title>`/description → `metadata`
+  ("Haulage — Logistics & Cargo"; description ported with "built with
+  React" → "built with Next.js"), `index.html` Oswald
+  `400;500;600;700` + Rubik `400;500;700` `css2?family=` `<link>` + both
+  preconnects → root layout `<head>` (verbatim), Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + the
+  conventions-required `@source` lines + the twin's class-based
+  `@custom-variant dark` KEPT 1:1 (light-only template, kept for
+  shared-ui parity); the `@theme` tokens ported 1:1, the font comment
+  reworded for the root layout), `main.tsx`/`App.tsx` →
+  `src/app/page.tsx` (server component; the twin's
+  `useEffect(document.title)` dropped — the title lives in `metadata`;
+  the `flex min-h-screen flex-col bg-white font-sans text-smoke` wrapper
+  and the `main flex-1` landmark holding all 14 sections kept 1:1);
+  **`'use client'` on exactly 5 files** (Navbar, Hero, About, Contact,
+  Footer); the other 9 components, `page` and `layout` stay server
+  components; 15 components + 15 component tests + `icons.tsx` +
+  `data.ts` + `lib/forms.ts` (+ test) + `test/setup.ts` ported with the
+  ui-import swap (`cn` in Navbar + SectionHeading, `Button` in Hero +
+  Contact + Footer, `ButtonLink` in Pricing — the twin's only ui
+  imports) + `'use client'` directive normalization — strict `diff`:
+  **27/35 shared files byte-identical to the twin** (the other 8 differ
+  only by the directive and/or the import swap and/or the ONE recorded
+  copy delta `Made with love in the free-react-templates monorepo` →
+  `…free-nextjs-templates monorepo` + its new `Footer.test.tsx`
+  assertion — NO other copy deltas); `App.test` → `page.test.tsx`
+  (title test moves out; nav "Main" + main + 9 h2 headings + the 11-id
+  section order + contentinfo keep) + `layout.test.tsx` (title /
+  description / Oswald + Rubik stylesheet / `lang`);
+  `npx prettier --check "apps/haulage/**"` clean.
+- Gates (run for real — `bash scripts/verify-app.sh haulage`, green run 1
+  with zero gate fixes; `set -e` script with repo-wide tsc+eslint inside):
+  - `npx tsc --noEmit` → exit 0, 0 errors (also run standalone on the
+    committed tree after bookkeeping → exit 0)
+  - `npx eslint .` → exit 0, 0 errors (also run standalone after
+    bookkeeping → exit 0)
+  - `npx vitest run apps/haulage` (coverage thresholds 100% lines /
+    functions / branches / statements) → **18 test files, 45/45 passed**,
+    coverage **100%** (statements 178/178, branches 72/72, functions
+    72/72, lines 171/171; 20 files fully covered, 0 with missing
+    coverage)
+  - `next build` (haulage) → exit 0, Next.js 16.5.1 static export;
+    `apps/haulage/out/index.html` **145,318 B** — grep-verified:
+    `<title>Haulage — Logistics &amp; Cargo</title>`, the Oswald
+    `wght@400;500;600;700` + Rubik `wght@400;500;700` stylesheet, the
+    componentdock.com credit, "built with Next.js", **14 distinct picsum
+    seeds** (`haulage-1..14`), 0 `colorlib`
+- Full repo `npx vitest run` (after the feature commit, concurrent with
+  the full build) → exit 0: **3156 test files, 8614/8614 passed**,
+  coverage **100%** (statements 21725/21725, branches 7232/7232,
+  functions 10672/10672, lines 20470/20470; 3419 files fully covered, 1
+  pre-existing empty file skipped; 2989.78s)
+- Full `npm run build` → `BUILD_EXIT=0`; 0 `error`/`failed`/`ELIFECYCLE`
+  lines in the log; **296/296** `next build` invocations and
+  **296/296** `apps/*/out/index.html` rebuilt after the feature commit
+  (`apps/haulage/out/index.html` rebuilt 02:03, 145,318 B)
+- Provenance: `grep -ril -e colorlib -e free-react-templates apps/haulage/src`
+  → 0 files (also `import.meta.env` / `react-router` → 0), 0 bad
+  filenames (`*colorlib*` / `*cargo*` → 0); `colorlib` in
+  `out/index.html` → 0; `'use client'` on exactly 5 non-test files
+  (`Navbar.tsx`, `Hero.tsx`, `About.tsx`, `Contact.tsx`, `Footer.tsx`);
+  raw `diff` confirms 27/35 component/test/data/lib/setup files
+  byte-identical to the twin (8 differ only as recorded above); Prettier
+  clean on spec + app + TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `2de35a4` claim ·
+  `436aafe` spec · `f57a052` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **695 [x], 0 [~]** (excluding the legend line), **303 unique checked
+  names**, README **303 / 2928 (695 checked lines)** + `Cargo`
+  duplicate-category note (Bootstrap, Business, One Page, Transportation)
+  - `haulage` in the shipped-name list + ported bullet `apps/haulage`
+    (iteration 296), spec checklist 16/16, spec 17 req / 22 scenarios,
+    provenance 0, 0 bad filenames, client boundary 5 files, export title +
+    credit + both fonts - 14 picsum seeds confirmed.
+- Template: `apps/haulage` ← ColorLib "Cargo" (Bootstrap line 361 +
+  Business line 986 + One Page line 2381 + Transportation line 3040) ←
+  React ref `/root/free-react-templates/apps/haulage`.
+- PIPELINE top-3 backlog: 1) Cause → `altruist`, 2) Clark → `maverick`, 3)
+  Cloud83 → `stratus`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 295 — `kraft` (2026-12-31), all run for real:
 
