@@ -38,7 +38,7 @@ overlays and the active ticket plan. Font: **Poppins**.
   word, no collision with `ls apps/`, `openspec/specs/`, or
   `docs/templates/`).
 - **Live preview REACHABLE (re-probed for this port):** `curl -4
-  https://preview.colorlib.com/theme/confer/` → HTTP 200, 84,056 B HTML;
+https://preview.colorlib.com/theme/confer/` → HTTP 200, 84,056 B HTML;
   title "Confer Science Conference 2032 | Talks, Workshops and Tickets".
   Stylesheets: `style.css` (~273KB — Bootstrap 5 base + custom theme),
   plus fontawesome, animate, aos, swiper-bundle, glightbox,
@@ -98,13 +98,13 @@ overlays and the active ticket plan. Font: **Poppins**.
      prev/next (`border-radius: 50%`, 46×46, `2px solid #9293bc`, hover
      `rgba(255,255,255,0.5)` bg + black icon) and pagination dots.
      Scroll-down mouse indicator (`div.icon-scroll`, 26×39, `inset 0 0 0
-     2px #fff`, radius 25px, animated white dot, absolute bottom 40px,
+2px #fff`, radius 25px, animated white dot, absolute bottom 40px,
      centered).
   3. About + countdown (`section.about-us-countdown-area`, id="about",
      `background-color: #151853`, `section-padding-100-0`): two columns —
      left: `p.section-subtitle` "ABOUT CONFERENCE" (14px, 500, uppercase,
      pink `#df42b1`, letter-spacing 1px, `border-bottom: 2px solid
-     #4b4d7b`, inline-block) + `h3` "WELCOME TO THE PROJECT MANAGEMENT"
+#4b4d7b`, inline-block) + `h3` "WELCOME TO THE PROJECT MANAGEMENT"
      (40px white uppercase, letter-spacing 1px, margin-bottom 20px) +
      paragraph (white) + **INTERESTED** confer-btn; right: subtitle
      "CONFERENCE DATE" + `h4` "COUNT EVERY SECOND UNTIL THE EVENT" (white
@@ -115,7 +115,7 @@ overlays and the active ticket plan. Font: **Poppins**.
      Months / Days / Hours / Minutes / Seconds.
   4. Speakers (`section.our-speaker-area`, `bg-img bg-gradient-overlay`,
      photo background + `::after` gradient overlay `linear-gradient(120deg,
-     #df42b1 0%, #505add 100%)` at `opacity: 0.9`, `section-padding-100-60`):
+#df42b1 0%, #505add 100%)` at `opacity: 0.9`, `section-padding-100-60`):
      `div.section-heading` centered — `p` "OUR SPEAKINGS" (white,
      uppercase, letter-spacing 1px) + `h4` "WHO'S SPEAKING" (38px white
      uppercase); grid of 6 `div.single-speaker-area` (radius 10px,
@@ -140,26 +140,26 @@ overlays and the active ticket plan. Font: **Poppins**.
      below: **DOWLOAD SCHEDULE (PDF)** confer-btn (source typo "DOWLOAD"
      — fixed to "DOWNLOAD").
   6. Tickets (`section.our-ticket-pricing-table-area`, `bg-img
-     bg-gradient-overlay jarallax`, photo + gradient overlay,
+bg-gradient-overlay jarallax`, photo + gradient overlay,
      `section-padding-100-0`): `div.section-heading-2` — "CHOOSE A TICKET"
      - "TICKET PRICING"; 3 × `div.single-ticket-pricing-table` (white bg,
-     radius 10px, `padding: 0 40px 40px`, `box-shadow: 0 10px 30px
-     rgba(0,0,0,0.1)`; hover `translateY(-10px)` + `0 25px 50px
-     rgba(0,0,0,0.25)`; `.active` = FULL PASS — larger shadow + gradient
-     plan label): `h6.ticket-plan` (gradient bg, white, uppercase, 13px
-     600, letter-spacing 1px, `padding: 12px 30px`, `border-radius: 0 0
-     8px 8px`) — "1 DAY PASS" / "FULL PASS" / "GROUP PASS";
-     `h2.ticket-price` (60px 700 `#111343`, `span` "$" 24px 600
-     `#5d5e8d`, top -25px) + "per person"/"for 3 people" (`#9293bc`);
-     **GET TICKETS** confer-btn; feature list (check icons): 1 Day —
-     Single Day Access, Coffee Breaks, Lunch Included, Workshop Access,
-     Networking Dinner; Full — All Days Access, Coffee Breaks, Lunch
-     Included, Workshop Access, Networking Dinner; Group — All Days Access
-     (x3), Coffee Breaks, Lunch Included, Workshop Access, VIP Networking
-     Event.
+       radius 10px, `padding: 0 40px 40px`, `box-shadow: 0 10px 30px
+rgba(0,0,0,0.1)`; hover `translateY(-10px)` + `0 25px 50px
+rgba(0,0,0,0.25)`; `.active` = FULL PASS — larger shadow + gradient
+       plan label): `h6.ticket-plan` (gradient bg, white, uppercase, 13px
+       600, letter-spacing 1px, `padding: 12px 30px`, `border-radius: 0 0
+8px 8px`) — "1 DAY PASS" / "FULL PASS" / "GROUP PASS";
+       `h2.ticket-price` (60px 700 `#111343`, `span` "$" 24px 600
+       `#5d5e8d`, top -25px) + "per person"/"for 3 people" (`#9293bc`);
+       **GET TICKETS** confer-btn; feature list (check icons): 1 Day —
+       Single Day Access, Coffee Breaks, Lunch Included, Workshop Access,
+       Networking Dinner; Full — All Days Access, Coffee Breaks, Lunch
+       Included, Workshop Access, Networking Dinner; Group — All Days Access
+       (x3), Coffee Breaks, Lunch Included, Workshop Access, VIP Networking
+       Event.
   7. Sponsors + testimonials (`section.our-sponsor-client-area`,
      `background-color: #151853`, `section-padding-100`): `div.
-     section-heading-2` — "PARTNERS & SPONSORS" + "OFFICIAL SPONSOR";
+section-heading-2` — "PARTNERS & SPONSORS" + "OFFICIAL SPONSOR";
      `div.our-sponsor-area` flex-wrap grid of 8 `div.single-sponsor`
      (border `1px solid #444675`, `flex: 0 0 25%`, height 240px→200px,
      centered logo placeholder); then `div.client-area` swiper (mt-100) —
@@ -175,7 +175,7 @@ overlays and the active ticket plan. Font: **Poppins**.
      "OUR BLOG" (white) + "LATEST NEWS" (38px white uppercase); 3 ×
      `div.single-blog-area` (margin-bottom 70px): `div.single-blog-thumb`
      (cover image, radius `10px 10px 0 0`, hover zoom) + `div.single-blog-
-     text` (white bg, `padding: 30px 30px 50px`, radius `0 0 10px 10px`):
+text` (white bg, `padding: 30px 30px 50px`, radius `0 0 10px 10px`):
      `h6.blog-title` link (20px 600 `#111343`, hover pink `#df42b1`),
      `div.post-meta` (links `#9293bc` 14px, hover pink: calendar icon +
      date, user icon + author), excerpt `p` (dark), read-more link/icon.
@@ -213,7 +213,7 @@ overlays and the active ticket plan. Font: **Poppins**.
   body, countdown numbers. In this repo the `<link>` tags live in the root
   layout's `<head>` (see port deltas).
 - Brand gradient (THE signature): `linear-gradient(120deg, #df42b1 0%,
-  #505add 100%)` (pink → indigo) — `.confer-btn` fill,
+#505add 100%)` (pink → indigo) — `.confer-btn` fill,
   `.bg-gradient-overlay::after` (opacity 0.9), `.ticket-plan`,
   `.client-icon` text-fill.
 - Brand pink: **`#df42b1`** — all accents: subtitles, section-heading-2
@@ -233,11 +233,11 @@ overlays and the active ticket plan. Font: **Poppins**.
   `1px solid #4c4f8d`; about subtitle `2px solid #4b4d7b`; countdown box
   `2px solid rgba(255,255,255,0.15)`.
 - White surfaces: ticket cards (with `box-shadow: 0 10px 30px
-  rgba(0,0,0,0.1)`; hover `translateY(-10px)` + `0 25px 50px
-  rgba(0,0,0,0.25)`), blog cards (radius `0 0 10px 10px`), dropdown
+rgba(0,0,0,0.1)`; hover `translateY(-10px)` + `0 25px 50px
+rgba(0,0,0,0.25)`), blog cards (radius `0 0 10px 10px`), dropdown
   panel.
 - Header: fixed, `rgba(0,0,0,0.8)` → `#000` sticky + `0 2px 40px 8px
-  rgba(15,15,15,0.15)`.
+rgba(15,15,15,0.15)`.
 - Shapes: `.confer-btn` pill — height 46px, `line-height: 46px`, 14px
   500 uppercase, letter-spacing 0.5px, `padding: 0 25px`, radius **23px**,
   white text, gradient bg; hover → white bg + `#111343` text + shadow
@@ -450,9 +450,9 @@ The system SHALL render three blog cards over the gradient overlay.
 - **WHEN** it is inspected
 - **THEN** it SHALL show the heading ("Our Blog" white subtitle +
   "Latest News") and THREE white cards (rounded thumbnail with hover zoom
-  + white body `padding: 30px 30px 50px`) each with a 20px dark title
-  (hover → pink), a meta row (calendar + date, user + author, `#9293bc`
-  → pink hover) and an excerpt
+  - white body `padding: 30px 30px 50px`) each with a 20px dark title
+    (hover → pink), a meta row (calendar + date, user + author, `#9293bc`
+    → pink hover) and an excerpt
 - **AND** the three titles and dates SHALL be distinct (the source
   repeats one lorem excerpt and the date "January 14, 2032")
 
@@ -583,29 +583,29 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `apps/summit` scaffolded from the twin's structure; package renamed
+- [x] `apps/summit` scaffolded from the twin's structure; package renamed
       `@free-nextjs-templates/summit`; workspace registered in
       `package-lock.json` (npm-managed — `npm install` at root)
-- [ ] Root layout loads Poppins (400/500/600/700) via Google Fonts
+- [x] Root layout loads Poppins (400/500/600/700) via Google Fonts
       `<link>`; `metadata.title` = "Summit — Conference & Event"
-- [ ] `src/app/globals.css` keeps the twin's `@theme` tokens 1:1 plus the
+- [x] `src/app/globals.css` keeps the twin's `@theme` tokens 1:1 plus the
       two `@source` lines
-- [ ] Components (one per section, colocated Vitest tests, 100% coverage):
+- [x] Components (one per section, colocated Vitest tests, 100% coverage):
       Header, HeroSlider, AboutCountdown, Speakers, Schedule,
       TicketPricing, Sponsors (+ testimonials), LatestNews, Contact,
       Footer (+ `BrandIcon` covered through Speakers/Footer)
-- [ ] `src/app/page.tsx` composes sections in the DOM order above
+- [x] `src/app/page.tsx` composes sections in the DOM order above
       (Header → Hero → About/Countdown → Speakers → Schedule → Tickets →
       Sponsors/Testimonials → News → Contact → Footer)
-- [ ] All images `https://picsum.photos/seed/summit-<n>/<w>/<h>` (hero
+- [x] All images `https://picsum.photos/seed/summit-<n>/<w>/<h>` (hero
       1920×1080, speaker 400×400, schedule thumb 90×90, testimonial
       avatar 80×80, blog 600×400, gallery 100×100, stage/hall/news bands
       1920×1080); no source assets copied
-- [ ] `bash scripts/verify-app.sh summit` passes (typecheck + lint +
+- [x] `bash scripts/verify-app.sh summit` passes (typecheck + lint +
       vitest 100% + static-export build)
-- [ ] Full repo gates green (tsc, eslint, vitest + coverage, build,
+- [x] Full repo gates green (tsc, eslint, vitest + coverage, build,
       `openspec validate --specs`)
-- [ ] TEMPLATES.md: all three Confer rows (367 Bootstrap, 1009 Business,
+- [x] TEMPLATES.md: all three Confer rows (367 Bootstrap, 1009 Business,
       1752 Event) flipped `[x]`; PIPELINE.md updated
 - [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/

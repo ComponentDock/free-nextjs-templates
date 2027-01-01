@@ -3,8 +3,81 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 301
-- **Current template:** `gambit` — DONE (source ColorLib "Comodo" — THREE
+- **Iteration:** 302
+- **Current template:** `summit` — DONE (source ColorLib "Confer" — THREE
+  duplicate checklist rows: **Bootstrap line 367** flipped `[~]` early
+  (`b4fa8a5`); **Business line 1009** and **Event line 1752** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
+  pattern as `maverick`/`haulage`/`stratus`/`gambit`). Section-for-section
+  port of the React twin: fixed dark header (`rgba(0,0,0,0.8)` → solid
+  `#000` + soft shadow past 50px scroll, "Summit" wordmark, uppercase
+  menu Home / Pages (hover dropdown: Home, About Us, Speakers, Schedule,
+  Tickets, Blog, Single Blog, Contact) / Speakers / Blog / Contact,
+  outline pink "Get Tickets" pill, hamburger → mobile panel with
+  `aria-expanded` + link-close) → full-screen 2-slide hero (picsum photo
+  - `navy-deep/60` overlay — slide 1 right-aligned "Science Conference" +
+    venue line + More Information pill; slide 2 centered eyebrow "The Event
+    Consistently" + "OSHA Compliance" + calendar/user meta + View More /
+    Get Tickets; 46×46 `border-muted` circular prev/next, pagination dots
+    with `aria-current`, animated mouse scroll indicator → `#about`) →
+    About + countdown on `#151853` (pink subtitle with `#4b4d7b`
+    underline, 40px white uppercase heading, lorem, Interested pill;
+    right column "Conference Date" + 5 bordered boxes ticking each second
+    to the fixed 2032-01-14 target via the pure `getCountdown`) → Speakers
+    over the pink→indigo `bg-gradient-overlay` band (6 rounded photo cards,
+    name + pink role bottom-left, 4 inline-SVG socials top-right, white
+    View All Speaker pill) → Schedule on `#151853` (3 day tabs — inactive
+    `#1f2371`/`#9293bc`, active `#5d5e8d`/white, `#4c4f8d` separators —
+    4 bordered cards each with a 90×90 thumb, white title, "by <name> /
+    <role>", Clock/MapPin pink time-place row, View More; Download
+    Schedule (PDF) pill) → TicketPricing over the gradient overlay (3
+    white cards, gradient rounded-bottom plan labels, 60px `#111343`
+    price with the `$` span, Full Pass `aria-current` active with the
+    stronger shadow, Check-marked feature lists) → Sponsors on `#151853`
+    (8 bordered `#444675` tiles + testimonial carousel: translucent
+    `white/10` card, gradient-filled Quote icon, avatar, name/role, prev /
+    next wrap-around + `aria-current` dots) → LatestNews over the gradient
+    overlay (3 white cards, hover-zoom thumb, 20px title, calendar/user
+    meta `#9293bc`, excerpt, Read More) → Contact on `#151853` (4 info
+    rows with MapPin/Phone/Mail/Globe + underline-style form: 2×2 inputs +
+    textarea on `#dbdcf1` bottom borders, zod validation with per-field
+    `role="alert"` errors, success swap) → footer `#111343` (4 columns
+    About / Contact / Workshops / Gallery = 19 links + socials, copyright
+    bar with the **Component Dock credit** + Terms/Privacy); **`'use
+client'` on exactly 6 files** (Header — scroll/dropdown/mobile state,
+    HeroSlider — slide index, AboutCountdown — ticking interval,
+    Schedule — day tabs, Sponsors — carousel, Contact — form); the other 5
+    components (`Speakers`, `TicketPricing`, `LatestNews`, `Footer`,
+    `BrandIcon`), `data`, `page` and `layout` stay server components
+    (footer year renders once at build); ZERO copy deltas — strict `diff`:
+    **16/23 shared files byte-identical to the React twin** (the other 7
+    differ only by the directive and/or the `cn` ui-import swap — no copy
+    changes); 11 components + 10 component tests + `data.ts` +
+    `test/setup.ts` (the twin's single jest-dom line — no storage polyfill
+    needed) + `page.test.tsx` + `layout.test.tsx`; `@theme` tokens 1:1
+    (brand `#df42b1`, brand-deep `#c63fa4`, indigo `#505add`, navy
+    `#151853`, navy-deep `#111343`, tab `#1f2371`, tab-active `#5d5e8d`,
+    muted `#9293bc`, line `#444675`, form-line `#dbdcf1`, Poppins
+    `--font-sans`); `globals.css` with the conventions-required `@source`
+    lines + the twin's class-based `@custom-variant dark` KEPT 1:1;
+    `bg-brand-gradient` / `bg-gradient-overlay` utilities 1:1; **12 test
+    files, 37 tests**
+- **Spec:** `openspec/specs/template-summit/spec.md` — **12 requirements
+  / 21 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 11-item
+  verification checklist (all 11 checked)**; `npx openspec validate
+--specs` → **302 passed, 0 failed**; inherits the React prep's design
+  reference findings (live preview `preview.colorlib.com/theme/confer/`
+  re-probed for this run: HTTP 200, 84,056 B, title "Confer Science
+  Conference 2032 | Talks, Workshops and Tickets"; screenshot
+  `confer-free-template-1.jpg` 1200×946; the repeated date/author and
+  "Maria Hernandez" placeholder-copy caveats, all already fixed in the
+  twin) + the measured token table (pink `#df42b1` → indigo `#505add`
+  120° gradient, navies `#151853`/`#111343`, tab `#1f2371`/`#5d5e8d`,
+  muted `#9293bc`, line `#444675`, form-line `#dbdcf1`, Poppins
+  400/500/600/700, 46px-tall / 23px-radius pill buttons, 46×46 circular
+  arrows) + the naming note (source name forbidden as app name) + the
+  10-item port-delta list.
+- **Previous template (301):** `gambit` — DONE (source ColorLib "Comodo" — THREE
   duplicate checklist rows: **Bootstrap line 366** flipped `[~]` early
   (`320dada`); **Gaming line 1899** and **Landing Page line 2114** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
@@ -59,7 +132,7 @@ run; update this file at the end of every run.
     `globals.css` with the conventions-required `@source` lines + the
     twin's class-based `@custom-variant dark` KEPT 1:1; **14 test files,
     35 tests**
-- **Spec:** `openspec/specs/template-gambit/spec.md` — **14 requirements
+- **Previous spec (301):** `openspec/specs/template-gambit/spec.md` — **14 requirements
   / 21 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 19-item
   verification checklist (all 19 checked)**; `npx openspec validate
 --specs` → **301 passed, 0 failed**; inherits the React prep's design
@@ -1077,6 +1150,71 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 302 — `summit` (2027-01-01), all run for real:
+
+- Claim commit `b4fa8a5` (the `Confer` TEMPLATES.md **Bootstrap** row, line
+  367, flipped `[~]` early — NOTE: the name has **DUPLICATE rows at Business
+  line 1009 and Event line 1752** which stayed `[ ]` until bookkeeping; all
+  three flipped `[x]` together at ship — same duplicate-row pattern as
+  `gambit`/`maverick`/`haulage`/`stratus`). Spec commit `6625ec3` · feature
+  commit `38f5d58` (`apps/summit` + `package-lock.json` — the workspace was
+  registered via `npm install`; the lock diff is +29 lines of workspace/link
+  entries only, no version churn).
+- `npx openspec validate --specs` → **302 passed, 0 failed** (re-run after
+  the spec's Prettier reflow and the checklist flips).
+- `bash scripts/verify-app.sh summit` → exit 0 on run 1 and again on the
+  final tree after the Prettier pass, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/summit` (coverage gate) → **12 test files,
+    37/37 passed**; coverage **100%** — statements 136/136, branches 44/44,
+    functions 68/68, lines 119/119; 14 files fully covered, 0 with missing
+    coverage
+  - `next build` (summit) → exit 0, Next.js 16.5.1 static export;
+    `apps/summit/out/index.html` **142,908 B** — grep-verified: Poppins
+    `wght@400;500;600;700` Google Fonts stylesheet,
+    `<title>Summit — Conference &amp; Event</title>`, componentdock.com
+    credit, **25 distinct picsum seeds** (hero1/hero2, stage, hall,
+    speaker1-6, session-×4, news, news1-3, client-1, gallery1-6), 0
+    `colorlib`
+- Repo-wide gates (run after the spec commit): full `npx vitest run` →
+  exit 0, **3236 test files, 8834/8834 passed**, coverage **100%**
+  (statements 22420/22420, branches 7481/7481, functions 10998/10998,
+  lines 21123/21123; 3510 files fully covered, 1 pre-existing empty file
+  skipped, 0 with missing coverage) · full `npm run build` →
+  `BUILD_EXIT=0`, **302/302** `apps/*/out/index.html` rebuilt, 0
+  `error`/`failed`/`ELIFECYCLE` lines · repo `npx tsc --noEmit` → exit 0
+  (re-run after the formatting pass) · repo `npx eslint .` → exit 0 ·
+  openspec 302/0 · Prettier clean on every file this run touched
+  (PIPELINE.md included).
+- Strict `diff` vs the React twin: **16/23 shared files byte-identical**
+  (the other 7 differ only by `'use client'` — Header, HeroSlider,
+  AboutCountdown, Schedule, Sponsors, Contact — and/or the
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` `cn` import
+  swap — Header, HeroSlider, Schedule, TicketPricing, Sponsors; zero copy
+  deltas). Provenance: `grep -rin -e colorlib -e free-react-templates -e
+  import.meta -e react-router apps/summit/src apps/summit/*.mjs
+  apps/summit/*.json` → 0 matches; `grep -ic colorlib
+  apps/summit/out/index.html` → 0; no `*colorlib*`/`*confer*` filenames;
+  `'use client'` on exactly 6 non-test files.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **712 [x], 0 [~]** (excluding the legend line), **2216 [ ]**, **309
+  unique checked names**; README **309 / 2928 (712 checked lines)** +
+  `Confer` duplicate-category note (Bootstrap, Business, Event) +
+  `summit` in the shipped-name list + ported bullet `apps/summit`
+  (iteration 302); spec 12 req / 21 scenarios / 11-item checklist all
+  checked; client boundary 6 files; export title + credit + Poppins +
+  25 picsum seeds confirmed.
+- Template: `apps/summit` ← ColorLib "Confer" (Bootstrap line 367 +
+  Business line 1009 + Event line 1752) ← React ref
+  `/root/free-react-templates/apps/summit`.
+- PIPELINE top-3 backlog: 1) Consulting → `meridian`, 2) Consultingbiz →
+  `consilio`, 3) Courses → `edify`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 301 — `gambit` (2027-01-01), all run for real:
 
