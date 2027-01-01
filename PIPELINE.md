@@ -3,8 +3,76 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 300
-- **Current template:** `nebuly` — DONE (source ColorLib "Cloudtemplate" — TWO
+- **Iteration:** 301
+- **Current template:** `gambit` — DONE (source ColorLib "Comodo" — THREE
+  duplicate checklist rows: **Bootstrap line 366** flipped `[~]` early
+  (`320dada`); **Gaming line 1899** and **Landing Page line 2114** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
+  pattern as `maverick`/`haulage`/`stratus`). Section-for-section port
+  of the React twin: absolute dark-purple `#2c2172` navbar over the hero
+  (gradient play-mark logo + "Gambit Games" wordmark, 10 uppercase white
+  links Home / About / Gallery / Pages / Pricing / Games / Elements /
+  Blog / Blog Details / Contact, gradient "join us" CTA, dark-mode
+  toggle persisting under the `gambit-theme` key — default light —,
+  hamburger → mobile panel with `aria-expanded` + link-close) →
+  dark-purple hero with a CSS grid pattern (inline-SVG isometric game
+  tower art left, 60px Rajdhani headline "For Every Gamer, Victory Is a
+  Must Try" + lorem right, pulsing circular play button + "Watch the
+  video") → About (gradient purple block left with white 45px heading
+  - lorem + gradient "Learn More", picsum `gambit-about` image right,
+    hidden below `lg`) → Upcoming Games (ghost 72px cyan-at-10% title
+    behind the solid heading, 4 cards `gambit-game1..4` with the
+    `rgba(44,37,93,0.8)` overlay band that grows to full height on hover,
+    title links) → Recent Update (3 Rajdhani tab pills — Live Streaming /
+    Upcoming Challenges / Recent Famous Games — active + hover =
+    cyan→mint gradient with dark `#22195e` text, one image+text pane at a
+    time: 45px heading + lorem + "Learn More") → Screens Gallery (4
+    `gambit-gallery1..4` tiles, hover `Eye` icon + purple wash, click →
+    `role="dialog"` lightbox with X / backdrop close) → Testimonials
+    (centered carousel on `bg-purple-deep`: quote icon, name, 5 yellow
+    `#f8b600` stars, italic quote, prev/next wrap-around + dots with
+    `aria-current`) → Pricing (3 `#231a60`→`#3c338d` gradient cards —
+    Silver $49 / Golden $69 (active, `ring-2 ring-brand`) / Platinum $99
+    — price on the `#342b7e` block, 3 features each, outlined
+    radial-gradient "Order Now" with 10px radius) → FAQ (6 accordion rows,
+    one open at a time, first open by default, dashed dividers,
+    `aria-expanded`) → Blog (3 cards `gambit-blog1..3`, title link +
+    `#ddd` excerpt + calendar/heart/comment meta) → cyan→mint Newsletter
+    band (`#22195e` heading + "no spam" blurb, cyan pill email input with
+    the embedded Subscribe button, submit → `role="status"` success swap)
+    → deep purple gradient footer (4 columns About Gambit / Company /
+    Support / Legal = 19 links, brand row + copyright bar with the
+    **Component Dock credit**); **`'use client'` on exactly 6 files**
+    (Navbar — mobile menu + dark-mode state + SSR-guarded
+    `gambit-theme` initializer, RecentUpdate — tabs, Gallery — lightbox,
+    Testimonials — carousel, Faq — accordion, Newsletter — form); the
+    other 6 components, `data`, `page` and `layout` stay server components
+    (footer year renders once at build); ZERO copy deltas — strict `diff`:
+    **19/26 shared files byte-identical to the React twin** (the other 7
+    differ only by the directive and/or the `cn` ui-import swap and/or the
+    SSR guard — no copy changes); 12 components + 12 component tests +
+    `data.ts` + `test/setup.ts` (the jsdom-30 `localStorage` polyfill
+    kept) + `page.test.tsx` + `layout.test.tsx`; `@theme` tokens 1:1
+    (brand `#3fcaff` / brand-2 `#a4ffb0`, purples `#231a60`/`#2c2172`/
+    `#342b7e`/`#3b328b`/`#3c338d`/`#22195e`, ink `#222222`, star
+    `#f8b600`, Rajdhani `--font-display` + Roboto `--font-sans`);
+    `globals.css` with the conventions-required `@source` lines + the
+    twin's class-based `@custom-variant dark` KEPT 1:1; **14 test files,
+    35 tests**
+- **Spec:** `openspec/specs/template-gambit/spec.md` — **14 requirements
+  / 21 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 19-item
+  verification checklist (all 19 checked)**; `npx openspec validate
+--specs` → **301 passed, 0 failed**; inherits the React prep's design
+  reference findings (live preview `preview.colorlib.com/theme/comodo/`
+  HTTP 200, ~28.5KB HTML + `css/style.css` ~93.5KB, screenshot
+  `comodo-free-template.jpg` 1200×946, salon-placeholder-copy caveat) +
+  the measured token table (cyan `#3fcaff` → mint `#a4ffb0` gradient,
+  purples `#231a60`/`#2c2172`/`#342b7e`/`#3b328b`/`#3c338d`/`#22195e`,
+  ink `#222222`, star `#f8b600`, overlay `rgba(44,37,93,0.8)`, Rajdhani
+  600/700 + Roboto 400/500/500i, 72px ghost titles at 10% opacity, 10px
+  `gradient_btn` radius) + the naming note (source name forbidden as
+  app name) + the 11-item port-delta list.
+- **Previous template (300):** `nebuly` — DONE (source ColorLib "Cloudtemplate" — TWO
   duplicate checklist rows: **Bootstrap line 365** flipped `[~]` early
   (`ade5825`); **Web Hosting line 3138** stayed `[ ]` until bookkeeping; both
   now `[x]` — same duplicate-row pattern as `stratus`/`maverick`). Section-
@@ -55,7 +123,7 @@ run; update this file at the end of every run.
 smooth }`); `globals.css` with the conventions-required `@source` lines +
   the twin's class-based `@custom-variant dark` KEPT 1:1; **15 test files,
   38 tests**
-- **Spec:** `openspec/specs/template-nebuly/spec.md` — **15 requirements /
+- **Previous spec (300):** `openspec/specs/template-nebuly/spec.md` — **15 requirements /
   20 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
   verification checklist (all 16 checked)**; `npx openspec validate --specs`
   → **300 passed, 0 failed**; inherits the React prep's design reference
@@ -1009,6 +1077,68 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 301 — `gambit` (2027-01-01), all run for real:
+
+- Claim commit `320dada` (the `Comodo` TEMPLATES.md **Bootstrap** row, line
+  366, flipped `[~]` early — NOTE: the name has **DUPLICATE rows at Gaming
+  line 1899 and Landing Page line 2114** which stayed `[ ]` until
+  bookkeeping; all three flipped `[x]` together at ship — same
+  duplicate-row pattern as `maverick`/`haulage`/`stratus`). Spec commit
+  `8759f74` · feature commit `b62695d` (`apps/gambit` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff is +24 lines of workspace/link entries only, no version
+  churn).
+- `npx openspec validate --specs` → **301 passed, 0 failed** (run after
+  the spec's Prettier reflow).
+- `bash scripts/verify-app.sh gambit` → exit 0 on run 1, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/gambit` (coverage gate) → **14 test files,
+    35/35 passed**; coverage **100%** — statements 90/90, branches 30/30,
+    functions 50/50, lines 87/87; 15 files fully covered, 0 with missing
+    coverage
+  - `next build` (gambit) → exit 0, Next.js 16.5.1 static export;
+    `apps/gambit/out/index.html` **77,891 B** — grep-verified: Rajdhani
+    `wght@600;700` + Roboto `ital,wght@0,400;0,500;1,400` Google Fonts
+    stylesheet, `<title>Gambit — Gaming &amp; Esports Template</title>`,
+    componentdock.com credit, 13 distinct picsum seeds, 0 `colorlib`
+- Repo-wide gates (run after the feature commit, concurrently): full
+  `npx vitest run` → exit 0, **3224 test files, 8797/8797 passed**,
+  coverage **100%** (statements 22284/22284, branches 7437/7437,
+  functions 10930/10930, lines 21004/21004; 3496 files fully covered, 1
+  pre-existing empty file skipped, 0 with missing coverage) · full
+  `npm run build` → `BUILD_EXIT=0`, **301/301** `apps/*/out/index.html`
+  rebuilt, 0 `error`/`failed`/`ELIFECYCLE` lines · repo `npx tsc
+--noEmit` → exit 0 · repo `npx eslint .` → exit 0 · openspec 301/0 ·
+  Prettier clean on every file this run touched.
+- Strict `diff` vs the React twin: **19/26 shared files byte-identical**
+  (the other 7 differ only by `'use client'` — Navbar, RecentUpdate,
+  Gallery, Testimonials, Faq, Newsletter — and/or the
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` `cn` import
+  swap — Navbar, RecentUpdate, Testimonials, Pricing, Faq — and/or the
+  Navbar SSR guard; zero copy deltas). Provenance: `grep -ril -e colorlib
+-e free-react-templates -e import.meta -e react-router apps/gambit/src`
+  → 0 files; `grep -ci colorlib apps/gambit/out/index.html` → 0; no
+  `*colorlib*`/`*comodo*` filenames; `'use client'` on exactly 6 non-test
+  files.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **709 [x], 0 [~]** (excluding the legend line), **2219 [ ]**, **308
+  unique checked names**; README **308 / 2928 (709 checked lines)** +
+  `Comodo` duplicate-category note (Bootstrap, Gaming, Landing Page) +
+  `gambit` in the shipped-name list + ported bullet `apps/gambit`
+  (iteration 301); spec 14 req / 21 scenarios / 19-item checklist all
+  checked; client boundary 6 files; export title + credit + both fonts +
+  13 picsum seeds confirmed.
+- Template: `apps/gambit` ← ColorLib "Comodo" (Bootstrap line 366 +
+  Gaming line 1899 + Landing Page line 2114) ← React ref
+  `/root/free-react-templates/apps/gambit`.
+- PIPELINE top-3 backlog: 1) Confer → `summit`, 2) Consulting →
+  `meridian`, 3) Consultingbiz → `consilio`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 300 — `nebuly` (2027-01-01), all run for real:
 
