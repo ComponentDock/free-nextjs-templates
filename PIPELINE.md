@@ -3,8 +3,87 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 296
-- **Current template:** `haulage` — DONE (source ColorLib "Cargo" — FOUR
+- **Iteration:** 297
+- **Current template:** `altruist` — DONE (source ColorLib "Cause" — TWO
+  duplicate checklist rows: **Bootstrap line 362** flipped `[~]` early
+  (`2c20968`); **Charity line 1333** stayed `[ ]` until bookkeeping; both
+  now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`).
+  Section-for-section port of the React twin: fixed transparent header
+  (leaf-icon + Playfair "Altruist" wordmark, 12px `#333` links Home
+  (active) / About / Causes / Events / Blog ▾ (Blog Home, Blog Single) /
+  Pages ▾ (Donation, Event Details, Elements) / Contact, green `#61c524`
+  hover/active, scrolled → `rgba(0,0,0,0.8)`, mobile hamburger → 280px
+  white slide-in panel with submenus + Escape) → white split hero (Playfair
+  h1 "New way to give back" + lorem + teal 60px circular play button →
+  `role="dialog"` youtube-nocookie modal with Escape/backdrop/X close;
+  right picsum `altruist-2` photo with the white donation box overlay —
+  shadow `0 20px 50px rgba(153,153,153,.2)`, label "Enter Monthly
+  Donation Amount", USD select, "125.00" amount, green square "Donate
+  Now" zod form → `role="status"` confirmation) → "Our Major Causes"
+  (3 `1px #eee` cards: picsum `altruist-3..5` photos, 21px serif titles
+  green-on-hover, lorem, 10px progress bar 76% green, stats 76% Funded /
+  $7,689 Pledged / 29 Days Remaining, "View Details" + green "Donate
+  Here") → "Experience" stats band (`#f9f9ff`, h2 + "How your Donation
+  Reach Over Years" + blurb; 4 white boxes USD 21 M 2015 orange `#f9a22b`
+  / 15 M 2016 black / 23 M 2017 green / 25 M 2018 purple `#a978e0`, teal
+  hover) → condition section (`#about`: two alternating photo/copy rows —
+  picsum `altruist-6` + `h1` "New way to give back" + 2 lorem paragraphs +
+  4-item checklist with teal `#46dbb7` square bullets) → donation banner
+  (`#donation`: picsum `altruist-7/1920/700` + `bg-black/60`, white h1
+  "Donate to help People Around the World" + subtext, `pb-[280px]`) →
+  overlapping white donation form (`mt-[-170px]`, USD select + amount +
+  One Time / Ongoing radios ("Donate your amount for this session only")
+  - green "Donate Now", per-field error + `role="status"` success) → brand
+    strip (5 wordmarks NOVAPLEX / Vertex / Orbitly / Alterra / Boltline) →
+    "Upcoming Events" (3 `#f9f9ff` cards: "12th September, 2018" + serif
+    title link green-on-hover) → `#04091e` 3-column footer (About Us lorem
+  - copyright with **ONE recorded copy delta `a free React template …
+free-react-templates monorepo` → `a free Next.js template …
+free-nextjs-templates monorepo`** + its new `Footer.test.tsx`
+    assertion; Newsletter "Stay update with our latest" + `#14192c` input +
+    teal "Go" zod form; Follow Us "Let us be social" + 4 inline-SVG socials
+    teal-on-hover; Component Dock credit band); **`'use client'` on exactly
+    4 files** (Header — scroll listener + desktop/mobile dropdowns + mobile
+    menu + Escape, Hero — video modal state + VideoModal Escape effect,
+    DonationForm — form state shared by hero + banner boxes, Footer —
+    newsletter state); the other 7 components, `icons`, `data`,
+    `lib/forms`, `page` and `layout` stay server components (footer year
+    renders once at build); 11 components + 11 component tests +
+    `icons.tsx` + `data.ts` + `lib/forms.ts` (+ test) + `test/setup.ts`
+    ported with the ui-import swap (`@free-react-templates/ui` →
+    `@free-nextjs-templates/ui`: `cn` in Header + CollectionSection,
+    `Button` in CausesSection + DonationForm + Footer — the twin's only ui
+    imports) + `'use client'` directive normalization — strict `diff`:
+    **20/27 shared files byte-identical to the React twin** (the other 7
+    differ only by the directive and/or the import swap and/or the recorded
+    copy delta + its new assertion — NO other copy deltas); `App.test` →
+    `page.test.tsx` (the `document.title` assertion moves out; the 6-id
+    section order `home, causes, about, donation, events, contact` + the 3
+    "New way to give back" h1s + the 4 section headings + 2 "Donate Now"
+    buttons + 2 radios + banner/main/contentinfo keep) +
+    `layout.test.tsx` (title / description / Playfair Display + Roboto
+    stylesheet / `lang`); `@theme` tokens 1:1 (accent `#61c524`,
+    accent-dark `#54ab1f`, teal `#46dbb7`, ink `#000000`, body `#777777`,
+    light `#f9f9ff`, footer `#04091e`, footer-input `#14192c`,
+    stat-orange `#f9a22b`, stat-purple `#a978e0`, Roboto `--font-sans` +
+    Playfair Display `--font-display`, `html { scroll-behavior: smooth }`);
+    `globals.css` with the conventions-required `@source` lines + the
+    twin's class-based `@custom-variant dark` KEPT 1:1 (light-only
+    template, kept for shared-ui parity); 14 test files, **45 tests**
+- **Spec:** `openspec/specs/template-altruist/spec.md` — **12 requirements
+  / 17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked)**; `npx openspec validate
+--specs` → **297 passed, 0 failed** (re-run after the spec's Prettier
+  reflow and again at bookkeeping); inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/cause/` HTTP 200, 41.5KB + `css/main.css`
+  65.4KB, screenshot `cause-free-template-1.jpg` 1200×946) + the measured
+  token table (green `#61c524` → `#54ab1f`, teal `#46dbb7`, stat colors
+  `#f9a22b` / black / `#61c524` / `#a978e0`, `#f9f9ff`, footer `#04091e`
+  / input `#14192c`, body `#777777`, Playfair Display + Roboto, 150px
+  section rhythm, radius-0 buttons) + the naming note (source name
+  forbidden as app name) and the 11-item "Next.js port deltas" section.
+- **Previous template (296):** `haulage` — DONE (source ColorLib "Cargo" — FOUR
   duplicate checklist rows: **Bootstrap line 361** flipped `[~]` early
   (`2de35a4`); **Business line 986**, **One Page line 2381** and
   **Transportation line 3040** stayed `[ ]` until bookkeeping; all four
@@ -81,7 +160,7 @@ monorepo`** + its new `Footer.test.tsx` assertion + Component Dock
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (light-only template, kept for shared-ui parity); 18 test files,
     **45 tests**
-- **Spec:** `openspec/specs/template-haulage/spec.md` — **17 requirements
+- **Previous spec (296):** `openspec/specs/template-haulage/spec.md` — **17 requirements
   / 22 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
   verification checklist**; `npx openspec validate --specs` → **296
   passed, 0 failed** (re-run after the spec's Prettier reflow and again
@@ -731,6 +810,114 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 297 — `altruist` (2027-01-01), all run for real:
+
+- Claim commit `2c20968` (the `Cause` TEMPLATES.md **Bootstrap** row, line
+  362, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has a
+  **duplicate row at Charity line 1333** which stayed `[ ]` until
+  bookkeeping; both flipped together at ship — same duplicate-row pattern
+  as `canvas`/`settle`/`atelier`) — spec first:
+  `openspec/specs/template-altruist/spec.md` — **12 requirements / 17
+  `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked at ship)**; `npx openspec
+validate --specs` → **297 passed, 0 failed** (re-run after the spec's
+  Prettier reflow and again at bookkeeping); inherits the React prep's
+  design-reference findings (live preview
+  `preview.colorlib.com/theme/cause/` HTTP 200, 41.5KB + `css/main.css`
+  65.4KB, screenshot `cause-free-template-1.jpg` 1200×946) + the measured
+  token table (green `#61c524` → `#54ab1f`, teal `#46dbb7`, stat colors
+  `#f9a22b` / black / `#61c524` / `#a978e0`, `#f9f9ff`, footer `#04091e`
+  / input `#14192c`, body `#777777`, Playfair Display + Roboto, 150px
+  section rhythm, radius-0 buttons) + the naming note (source name
+  forbidden as app name) and the 11-item "Next.js port deltas" section.
+- Spec commit `ad1e0e8` · feature commit `31973fe` (`apps/altruist` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff is +29 lines of workspace/link entries only, no version
+  churn) — section-for-section port of React twin
+  `/root/free-react-templates/apps/altruist` (no react-router, single
+  one-pager): `index.html` `<title>`/description → `metadata`
+  ("Altruist — Charity & Donation"; description ported with "built with
+  React" → "built with Next.js"), `index.html` Playfair Display
+  `600;700` + Roboto `400;500;700` `css2?family=` `<link>` + both
+  preconnects → root layout `<head>` (verbatim), Vite `src/index.css` →
+  `src/app/globals.css` (`@import 'tailwindcss'` + the
+  conventions-required `@source` lines + the twin's class-based
+  `@custom-variant dark` KEPT 1:1 (light-only template, kept for
+  shared-ui parity); the `@theme` tokens ported 1:1 including `html {
+scroll-behavior: smooth }`, the font comment reworded for the root
+  layout), `main.tsx`/`App.tsx` → `src/app/page.tsx` (server component;
+  the twin's `useEffect(document.title)` dropped — the title lives in
+  `metadata`; the `flex min-h-screen flex-col bg-white font-sans
+text-body` wrapper and the `main flex-1` landmark holding all 9
+  sections kept 1:1); **`'use client'` on exactly 4 files** (Header,
+  Hero, DonationForm, Footer); the other 7 components, `icons`, `data`,
+  `lib/forms`, `page` and `layout` stay server components (footer year
+  renders once at build); 11 components + 11 component tests +
+  `icons.tsx` + `data.ts` + `lib/forms.ts` (+ test) + `test/setup.ts`
+  ported with the ui-import swap (`cn` in Header + CollectionSection,
+  `Button` in CausesSection + DonationForm + Footer — the twin's only ui
+  imports) + `'use client'` directive normalization — strict `diff`:
+  **20/27 shared files byte-identical to the twin** (the other 7 differ
+  only by the directive and/or the import swap and/or the ONE recorded
+  copy delta `a free React template … free-react-templates monorepo` →
+  `a free Next.js template … free-nextjs-templates monorepo` + its new
+  `Footer.test.tsx` assertion — NO other copy deltas); `App.test` →
+  `page.test.tsx` (title test moves out; the 6-id section order + 3 h1s
+  - 4 headings + 2 "Donate Now" buttons + 2 radios + landmarks keep) +
+    `layout.test.tsx` (title / description / Playfair Display + Roboto
+    stylesheet / `lang`); `npx prettier --check "apps/altruist/**"` clean.
+- Gates (run for real — `bash scripts/verify-app.sh altruist`, green run 1
+  with zero gate fixes; `set -e` script with repo-wide tsc+eslint inside):
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/altruist` (coverage thresholds 100% lines /
+    functions / branches / statements) → **14 test files, 45/45 passed**,
+    coverage **100%** (statements 137/137, branches 71/71, functions
+    63/63, lines 133/133; 16 files fully covered, 0 with missing coverage)
+  - `next build` (altruist) → exit 0, Next.js 16.5.1 static export;
+    `apps/altruist/out/index.html` **54,322 B** — grep-verified:
+    `<title>Altruist — Charity &amp; Donation</title>`, the Playfair
+    Display `wght@600;700` + Roboto `wght@400;500;700` stylesheet, the
+    componentdock.com credit, "built with Next.js", **6 distinct picsum
+    seeds** (`altruist-2..7`), 0 `colorlib`
+- Full repo `npx vitest run` (after the feature commit, concurrent with
+  the full build) → exit 0: **3170 test files, 8659/8659 passed**,
+  coverage **100%** (statements 21862/21862, branches 7303/7303,
+  functions 10735/10735, lines 20603/20603; 3435 files fully covered, 1
+  pre-existing empty file skipped, 0 files with missing coverage;
+  2189.36s)
+- Full `npm run build` → `BUILD_EXIT=0`; 0 `error`/`failed`/`ELIFECYCLE`
+  lines in the log; **297/297** `next build` invocations and
+  **297/297** `apps/*/out/index.html` rebuilt after the feature commit
+  (`apps/altruist/out/index.html` rebuilt 04:14, 54,322 B)
+- Provenance: `grep -ril -e colorlib -e 'free-react-templates' -e
+import.meta -e react-router apps/altruist/src` → 0 files, 0 bad
+  filenames (`*colorlib*` → 0; the two `CausesSection*` filenames are the
+  section's own content copy, identical to the twin); `colorlib` in
+  `out/index.html` → 0; `'use client'` on exactly 4 non-test files
+  (`Header.tsx`, `Hero.tsx`, `DonationForm.tsx`, `Footer.tsx`); raw
+  `diff` confirms 20/27 component/test/data/lib/setup files byte-identical
+  to the twin (7 differ only as recorded above); Prettier clean on spec +
+  app + TEMPLATES + README + PIPELINE.
+- Commits pushed (`git push --no-verify origin main`): `2c20968` claim ·
+  `ad1e0e8` spec · `31973fe` feature · bookkeeping commit (this entry) —
+  HEAD == origin/main, tree clean, 0 unpushed.
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **697 [x], 0 [~]** (excluding the legend line), **304 unique checked
+  names**, README **304 / 2928 (697 checked lines)** + `Cause`
+  duplicate-category note (Bootstrap, Charity) + `altruist` in the
+  shipped-name list + ported bullet `apps/altruist` (iteration 297), spec
+  checklist 16/16, spec 12 req / 17 scenarios, provenance 0, 0 bad
+  filenames, client boundary 4 files, export title + credit + both fonts
+  - 6 picsum seeds confirmed.
+- Template: `apps/altruist` ← ColorLib "Cause" (Bootstrap line 362 +
+  Charity line 1333) ← React ref `/root/free-react-templates/apps/altruist`.
+- PIPELINE top-3 backlog: 1) Clark → `maverick`, 2) Cloud83 → `stratus`, 3) Cloudtemplate → `nebuly`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 296 — `haulage` (2027-01-01), all run for real:
 

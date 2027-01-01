@@ -426,46 +426,46 @@ bg-white font-sans text-body` wrapper and the `main flex-1` landmark
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes.
-- [ ] `bash scripts/verify-app.sh altruist` passes: typecheck → lint →
+- [x] `npx openspec validate --specs` passes.
+- [x] `bash scripts/verify-app.sh altruist` passes: typecheck → lint →
       vitest (100% coverage) → build.
-- [ ] Section order matches the original 1:1 (header → hero → causes →
+- [x] Section order matches the original 1:1 (header → hero → causes →
       experience → condition → donation banner → donation form → brand
       logos → events → footer).
-- [ ] Design tokens applied: accent `#61c524`, accent-dark `#54ab1f`, teal
+- [x] Design tokens applied: accent `#61c524`, accent-dark `#54ab1f`, teal
       `#46dbb7`, stat colors `#f9a22b` / black / `#61c524` / `#a978e0`,
       body Roboto 16px `#777777`, headings Playfair Display 600 black,
       `bg-light #f9f9ff` (collection + cause-card middle + event cards),
       footer `#04091e` (input `#14192c`), 150px section rhythm with
       95px-padded centered titles.
-- [ ] Buttons are square (radius 0) green primary with outline hover;
+- [x] Buttons are square (radius 0) green primary with outline hover;
       footer "Go" button teal.
-- [ ] Header: fixed transparent → dark translucent on scroll, leaf + serif
+- [x] Header: fixed transparent → dark translucent on scroll, leaf + serif
       logo, the 7 nav entries with Blog/Pages dropdowns, mobile slide-in
       menu with `aria-expanded` + Escape close.
-- [ ] Hero: split copy/photo, teal 60px play button → dialog modal, white
+- [x] Hero: split copy/photo, teal 60px play button → dialog modal, white
       donation box with USD select + "125.00" amount + green "Donate Now"
       (zod validation, `role="status"` confirmation).
-- [ ] Cause cards: 10px green progress bar at 76%, stats 76% Funded /
+- [x] Cause cards: 10px green progress bar at 76%, stats 76% Funded /
       $7,689 Pledged / 29 Days Remaining, "View Details" + "Donate Here".
-- [ ] Experience band: 4 stat boxes USD 21/15/23/25 M over 2015–2018 in
+- [x] Experience band: 4 stat boxes USD 21/15/23/25 M over 2015–2018 in
       orange/black/green/purple.
-- [ ] Condition: two alternating photo/copy rows with the teal-square
+- [x] Condition: two alternating photo/copy rows with the teal-square
       checklist; donation banner photo + `bg-black/60` + white copy;
       overlapping banner form with One Time/Ongoing radios, validation and
       `role="status"` success; brand strip 5 wordmarks; 3 event cards.
-- [ ] Footer is `#04091e` with 3 columns, validated newsletter
+- [x] Footer is `#04091e` with 3 columns, validated newsletter
       (`role="status"` success), socials teal on hover, copyright line with
       the recorded Next.js copy delta, and the repo-standard Component Dock
       credit.
-- [ ] `metadata` title and description ported from the twin's index.html
+- [x] `metadata` title and description ported from the twin's index.html
       (React → Next.js in the description) and asserted in
       `layout.test.tsx`.
-- [ ] `'use client'` on exactly the 4 hook/handler files listed above; all
+- [x] `'use client'` on exactly the 4 hook/handler files listed above; all
       other components, `page` and `layout` stay directive-free.
-- [ ] All images are picsum-seeded placeholders (no ColorLib assets).
-- [ ] Footer credits Component Dock with a link to
+- [x] All images are picsum-seeded placeholders (no ColorLib assets).
+- [x] Footer credits Component Dock with a link to
       https://www.componentdock.com/
-- [ ] No references to ColorLib (name, domain or URL) or the source
+- [x] No references to ColorLib (name, domain or URL) or the source
       template name in any app file or filename — provenance stays in this
       spec, TEMPLATES.md and the PR.
