@@ -3,8 +3,108 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 303
-- **Current template:** `meridian` — DONE (source ColorLib "Consulting" — THREE
+- **Iteration:** 304
+- **Current template:** `consilio` — DONE (source ColorLib "Consultingbiz" — THREE
+  duplicate checklist rows: **Bootstrap line 369** flipped `[~]` early
+  (`5c66435`); **Business line 1015** and **Consulting line 1457** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
+  pattern as `summit`/`gambit`/`maverick`/`haulage`/`stratus`). Section-
+  for-section port of the React twin: sticky white header (top info bar —
+  hours "MON - SAT: 6.00 AM - 10.00 PM" / "SUN: CLOSED" left + Facebook /
+  Twitter / LinkedIn / Google Plus inline-SVG socials right, `bg-brand`
+  `#14435c`, hidden below lg — over the main bar: "Consilio" wordmark
+  with the red accent dot, 6 nav items Home (`aria-current=page`) /
+  About ▾ (About Us, Testimonials) / Services ▾ (All Services, Service
+  Details) / Portfolio / Blog ▾ (Blog Details) / Contact ▾ (Careers) with
+  `#0d2d3e` dropdown panels, dark `#0b1416` "Get Free Consultation"
+  button, dark-mode toggle flipping the `dark` class on `<html>`,
+  hamburger → mobile panel with `aria-expanded` + link-close) →
+  full-screen 2-slide hero (picsum `consilio-1/2` backgrounds under
+  `bg-black/60`, red eyebrow "Committed to success" with the 54px accent
+  line, white Roboto h1 "We help to grow your business", subtext, red
+  uppercase "Our Services" button; 6s autoplay + dots with
+  `aria-current`) → Top Services (eyebrow "Our Top Services" + h2 "Our
+  Best Services" + 3 lucide cards Target / Shield / Scale — Strategy
+  Planning / Insurance Service / Audit & Evaluation, distinct blurbs) →
+  Company Support split (LEFT `#ff2143` panel with the
+  `repeating-linear-gradient` diagonal stripes + picsum `consilio-3`
+  meeting photo; RIGHT `#0d2d3e` navy panel: eyebrow "About Our
+  Company", h2 "We support our clients at every stage of growth", 2
+  paragraphs, red "More About Us" button; stacks below md) → Video Intro
+  (picsum `consilio-4` thumbnail + 80px red circular Play button
+  (decorative, no lightbox), eyebrow "Inside Our Process", h2 "See How
+  We Transform Businesses", paragraph + 4-item red-Check list) →
+  Featured Case Studies (eyebrow "Our Portfolios of Cases" + h2
+  "Featured Case Study" + 4 cards `consilio-5..8` with `Badge` tags +
+  title links) → Case Studies (eyebrow "Success Stories" + h2 "Our Case
+  Studies" + 3 cards `consilio-9..11` — Finance / Healthcare /
+  Manufacturing `Badge` tags, title links, distinct blurbs, "Client:"
+  lines, `#092c3f` metric chips +45% efficiency / -30% wait time / $2M
+  saved) → navy gradient CTA banner
+  (`linear-gradient(135deg,#14435c,#06151d)`, h2 "Ready to Transform
+  Your Business?", white solid "Get Free Consultation" + white outline
+  "View Our Services") → dark `#06151d` testimonials (eyebrow "Client
+  Feedback" + h2 "What Our Clients Say", 3 distinct quotes/authors/roles,
+  round prev/next wrap-around + "n / 3" `aria-live` counter) → Counters
+  (4 boxes: 8705 Projects Completed / **480 Active Clients on the red
+  `#ff2143` box with white text** / 626 Cups of Coffee / 9774 Happy
+  Clients — static values, no animation) → Team (eyebrow "Our
+  Professional Members" + h2 "Our Team Members" + 3 cards
+  `consilio-12..14`: Ethan Welch / Olivia Hart / Marcus Reid) → Pricing
+  (eyebrow "Our Pricing Plans" + h2 "Choose Your Plan", Monthly/Yearly
+  `role="switch"` toggle with `aria-checked` + "Save 20%" chip, Starter
+  $499 / Professional $999 (MOST POPULAR badge, `border-2 border-accent`)
+  / Enterprise "Custom" with "Contact Us" while the others use "Get
+  Started"; yearly = $399 / $799) → FAQ (eyebrow "Got Questions?" + h2
+  "Frequently Asked Questions", 5 accordion rows, first open, one open at
+  a time with `aria-expanded` + chevron rotate) → WantToWork
+  (`#0d2d3e` band: h2 "Are you Searching For a First-Class Consultant?"
+  - red "More About Us") → Blog (eyebrow "Recent News of Us" + h2 "Our
+    Recent Blog" + 3 cards `consilio-15..17` with "By Admin - <date>" meta,
+    title links, distinct excerpts, "Read More") → Brands (6 grayscale
+    wordmarks Northgate / Meridian / Carewell / Vantage / Apexline /
+    Bluepeak) → `#11141b` footer (top border `#233148`: wordmark + blurb +
+    zod newsletter — email input + red "Sign Up", `role="alert"` error /
+    `role="status"` success; Contact column phone `+564 7885 3222` / email
+    `youremail@gmail.com` / address with lucide Phone/Mail/MapPin; LOCATION
+    5 links; EXPLORE 5 links; copyright bar "© <year> Consilio. Made with
+    ♥ by the Consilio team." + **the Component Dock credit** + 4
+    inline-SVG socials); **`'use client'` on exactly 6 files** (Header —
+    dark mode + dropdowns + mobile menu, HeroSlider — slide index + 6s
+    interval, Testimonials — slide index, Pricing — billing toggle, Faq —
+    accordion, Footer — newsletter form); the other 11 components, `page`
+    and `layout` stay server components (footer year renders once at
+    build); ZERO copy deltas — strict `diff`: **26/35 shared files
+    byte-identical to the React twin** (the other 9 — Header, HeroSlider,
+    Testimonials, Pricing, Faq, Footer, FeaturedCases, CaseStudies,
+    Counters — differ only by the `'use client'` directive and/or the
+    `@free-react-templates/ui` → `@free-nextjs-templates/ui` `cn`/`Badge`
+    import swap, verified by normalizing both); 17 components + 17
+    component tests + `test/setup.ts` (the Next-minimal jest-dom line) +
+    `page.test.tsx` + `layout.test.tsx`; `@theme` tokens 1:1 (brand
+    `#14435c`, brand-deep `#092c3f`, navy `#0d2d3e`, navy-dark `#06151d`,
+    ink `#0b1416`, accent `#ff2143`, eyebrow `#eb566c`, footer `#11141b`,
+    footer-border `#233148`, body `#10285d`, Poppins `--font-sans` +
+    Roboto `--font-display`); `globals.css` with the conventions-required
+    `@source` lines + the twin's class-based `@custom-variant dark` KEPT
+    1:1 (this template HAS a dark-mode toggle); **19 test files, 46 tests**
+- **Spec:** `openspec/specs/template-consilio/spec.md` — **19 requirements
+  / 26 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 13-item
+  verification checklist (all 13 checked)**; `npx openspec validate
+--specs` → **304 passed, 0 failed**; live preview re-probed for this run
+  (`curl -4 preview.colorlib.com/theme/consultingbiz/` → HTTP 200,
+  **65,221 B**, title "ConsultingBiz | Business Strategy and Management
+  Consulting" — the React prep measured ~56KB) + inherits the React
+  prep's design reference findings (DOM section order, screenshot
+  `consultingbiz-free-template.jpeg`, placeholder-copy caveats — all
+  already resolved in the twin) + the measured token table (navy
+  `#14435c`, deep navy `#092c3f`/`#0d2d3e`/`#06151d`/`#0b1416`, accent
+  red `#ff2143`, eyebrow `#eb566c`, footer `#11141b`/border `#233148`,
+  body `#10285d`, Roboto headings + Poppins body, 5px-radius buttons,
+  `linear-gradient(135deg,#14435c,#06151d)` CTA banner) + the naming
+  note (source name forbidden as app name) + the 10-item port-delta
+  list.
+- **Previous template (303):** `meridian` — DONE (source ColorLib "Consulting" — THREE
   duplicate checklist rows: **Bootstrap line 368** flipped `[~]` early
   (`2296ab3`); **Business line 1014** and **Consulting line 1456** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
@@ -48,7 +148,7 @@ min-h-[755px]`, picsum `meridian-team/1600/900` cover background,
   with the conventions-required `@source` lines + the twin's class-based
   `@custom-variant dark` KEPT 1:1 + the `@utility eyebrow` rule; **8 test
   files, 18 tests**
-- **Spec:** `openspec/specs/template-meridian/spec.md` — **9 requirements
+- **Previous spec (303):** `openspec/specs/template-meridian/spec.md` — **9 requirements
   / 11 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 10-item
   verification checklist (all 10 checked)**; `npx openspec validate
 --specs` → **303 passed, 0 failed**; live preview re-probed for this run
@@ -1207,6 +1307,75 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 304 — `consilio` (2027-01-01), all run for real:
+
+- Claim commit `5c66435` (the `Consultingbiz` TEMPLATES.md **Bootstrap**
+  row, line 369, flipped `[~]` early — NOTE: the name has **DUPLICATE
+  rows at Business line 1015 and Consulting line 1457** which stayed `[ ]`
+  until bookkeeping; all three flipped `[x]` together at ship — same
+  duplicate-row pattern as `summit`/`gambit`/`maverick`/`haulage`/
+  `stratus`). Spec commit `db38a5a` · feature commit `defd634`
+  (`apps/consilio` + `package-lock.json` — the workspace was registered
+  via `npm install`; the lock diff is +29 lines of workspace/link entries
+  only, no version churn) · bookkeeping commit (this entry).
+- `npx openspec validate --specs` → **304 passed, 0 failed** (re-run
+  after the spec's Prettier pass and again at bookkeeping).
+- `bash scripts/verify-app.sh consilio` → exit 0 on run 1 AND run 2 on
+  the final tree (after the Prettier pass on `page.test.tsx`), zero gate
+  fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/consilio` (coverage gate) → **19 test files,
+    46/46 passed**; coverage **100%** — statements 118/118, branches
+    66/66, functions 67/67, lines 109/109; 19 files fully covered, 0
+    with missing coverage
+  - `next build` (consilio) → exit 0, Next.js 16.5.1 static export;
+    `apps/consilio/out/index.html` **100,410 B** — grep-verified:
+    Poppins `300;400;500;600;700` + Roboto `300;400;500;700;900` Google
+    Fonts stylesheet, page title "Consilio — Business Consulting
+    Template", componentdock.com credit, **16 of the 17 picsum seeds in
+    the HTML** (`consilio-2` is slide 2 of the client-rendered hero
+    slider — present in `out/_next/static/chunks/*.js`, absent from the
+    static HTML by design), 0 `colorlib`
+- Repo-wide gates (run for real): full `npx vitest run` → exit 0,
+  **3263 test files, 8898/8898 passed**, coverage **100%**
+  (statements 22590/22590, branches 7561/7561, functions 11094/11094,
+  lines 21279/21279; 3539 files fully covered, 1 pre-existing empty file
+  skipped, 0 with missing coverage) · full `npm run build` →
+  `BUILD_EXIT=0`, **304/304** `apps/*/out/index.html` rebuilt (304
+  "Compiled successfully" lines), 0 `error`/`failed`/`ELIFECYCLE` lines ·
+  repo `npx tsc --noEmit` → exit 0 · repo `npx eslint .` → exit 0 ·
+  openspec 304/0 · Prettier clean on every file this run touched
+  (PIPELINE.md, README.md, TEMPLATES.md included).
+- Strict `diff` vs the React twin: **26/35 shared files byte-identical**
+  (the other 9 — Header, HeroSlider, Testimonials, Pricing, Faq, Footer,
+  FeaturedCases, CaseStudies, Counters — differ only by the `'use client'`
+  directive and/or the `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` `cn`/`Badge` import swap; a normalized
+  re-diff of all 9 confirms ZERO copy deltas). Provenance:
+  `grep -rin -e colorlib -e free-react-templates -e import.meta -e
+react-router apps/consilio/src` → 0 matches; `grep -ic colorlib
+apps/consilio/out/index.html` → 0; no `*colorlib*`/`*consultingbiz*`
+  filenames; `'use client'` on exactly 6 non-test files (Header,
+  HeroSlider, Testimonials, Pricing, Faq, Footer).
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **718 [x], 0 [~]** (excluding the legend line), **2210 [ ]**, **311
+  unique checked names**; README **311 / 2928 (718 checked lines)** +
+  `Consultingbiz` duplicate-category note (Bootstrap, Business,
+  Consulting) + `consilio` in the shipped-name list + ported bullet
+  `apps/consilio` (iteration 304); spec 19 req / 26 scenarios / 13-item
+  checklist all checked; client boundary 6 files; export title + credit +
+  both fonts confirmed.
+- Template: `apps/consilio` ← ColorLib "Consultingbiz" (Bootstrap line
+  369 + Business line 1015 + Consulting line 1457) ← React ref
+  `/root/free-react-templates/apps/consilio`.
+- PIPELINE top-3 backlog: 1) Courses → `edify`, 2) Craft → `forge`, 3)
+  Creative Agency 2 → `imagine`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target
+  (no deploy config invented, per OUT OF SCOPE); (b) the `Design`
+  TEMPLATES.md row (line 2118) shares `componentdock-demo-atelier` with
+  the three Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 303 — `meridian` (2027-01-01), all run for real:
 
