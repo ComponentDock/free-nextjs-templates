@@ -3,8 +3,71 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 299
-- **Current template:** `stratus` — DONE (source ColorLib "Cloud83" — THREE
+- **Iteration:** 300
+- **Current template:** `nebuly` — DONE (source ColorLib "Cloudtemplate" — TWO
+  duplicate checklist rows: **Bootstrap line 365** flipped `[~]` early
+  (`ade5825`); **Web Hosting line 3138** stayed `[ ]` until bookkeeping; both
+  now `[x]` — same duplicate-row pattern as `stratus`/`maverick`). Section-
+  for-section port of the React twin: fixed navbar transparent over the
+  royal-blue hero (white Nebuly wordmark + Cloud icon, 6 links Home
+  (`aria-current=page`) / Company / Pricing / Leadership / Blog / Contact,
+  rounded green `#21bf73` outlined "Get started" CTA — on scroll OR
+  menu-open the bar turns solid white with dark links and the CTA fills brand
+  indigo `#3f52e3`; mobile hamburger → white dropdown with `aria-expanded` +
+  Escape + link-close) → 750px royal-blue hero (picsum `nebuly-hero/640/520`
+  panel left, text right: uppercase letter-spaced "Cloud Services" eyebrow,
+  60px white h1 "Cloud, Management, Template", lorem subtext with green
+  `99.9%` highlight, green "Get in touch" button; stacks on narrow) → white
+  partner strip (Microsoft / Android / Java / Google / Adobe text wordmarks,
+  `opacity-20 grayscale` → full on hover) → domain search (heading + subtext,
+  zod-validated input, 5 TLD pills .com/.net/.biz/.co/.me with `aria-pressed`,
+  availability success `role="status"` / invalid `role="alert"`, price rows
+  $9.75 / $9.50 / $8.95 / $7.80 / $7.95) → light `#f8f9fa` Cloud Services
+  (6 cards, green lucide icons in `bg-accent/10` circles — Cloud databases /
+  Website Hosting / File Storage / Forex Trading / File Backups / Remote
+  Desktop) → white feature row (5 bordered cards — Responsive Design /
+  Android Apps Development / iOS Apps Development / UX/UI Design / Print
+  Ready Design) → royal-blue `#3f52e3` counter band ("We Always Try To
+  Understand Users Expectation" + 4 stats 1,284 Download / 120 Awards Won /
+  300 Contributors / 5,620 Satisfied Customers) → light CTA strip ("Have any
+  question about us?" + lorem + green "Get in Touch") → FAQ (picsum
+  `nebuly-faq/560/700` panel hidden below `lg` + 4 pill accordion rows — one
+  open at a time, first open by default, active `bg-brand` white text,
+  chevron rotate, `aria-expanded`) → pricing (Basic $0 "100% free. Forever" /
+  Advance $19 / Expert $49 / Pro $99, 3 feature rows each + "Choose Plan") →
+  testimonial carousel (green quote circle, one quote at a time, round
+  prev/next controls wrap around) → blog (3 cards, picsum
+  `nebuly-blog-1..3/600/400`, meta "May 17, 2020 · Admin · 3", title links) →
+  purple `#421b9b` footer (brand + blurb + 4 inline-SVG socials Twitter /
+  Facebook / Instagram / LinkedIn with green hover, Useful Links 5 /
+  Navigational 4 / Office 4 columns, copyright bar + Component Dock credit);
+  **`'use client'` on exactly 4 files** (Header — scroll state + menu +
+  Escape, Domain — form state + zod validation, Faq — accordion, Testimonials
+  — carousel); the other 9 components, `icons`, `data`, `page` and `layout`
+  stay server components (footer year renders once at build); ZERO copy
+  deltas — strict `diff`: **10/15 shared files byte-identical to the React
+  twin** (other 5 = `'use client'` and/or `cn` ui-import swap only, no copy
+  changes); 14 components + 13 component tests + `icons.tsx` + `data.ts` +
+  `test/setup.ts` + `page.test.tsx` + `layout.test.tsx`; `@theme` tokens 1:1
+  (brand `#3f52e3`, branddark `#293ee0`, accent `#21bf73`, accentdark
+  `#1da966`, pink `#ff8ba7`, footer `#421b9b`, light `#f8f9fa`, navy
+  `#203d67`, Work Sans 400–700 `--font-sans`, `html { scroll-behavior:
+smooth }`); `globals.css` with the conventions-required `@source` lines +
+  the twin's class-based `@custom-variant dark` KEPT 1:1; **15 test files,
+  38 tests**
+- **Spec:** `openspec/specs/template-nebuly/spec.md` — **15 requirements /
+  20 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked)**; `npx openspec validate --specs`
+  → **300 passed, 0 failed**; inherits the React prep's design reference
+  findings (live preview `preview.colorlib.com/theme/cloudtemplate/` HTTP 200,
+  ~42KB HTML + `css/style.css` 78KB, screenshot `cloudtemplate-free-template.jpg`,
+  type-rhythm re-verify note) + the measured token table (indigo `#3f52e3` →
+  hover `#293ee0`, green `#21bf73` → hover `#1da966`, pink `#ff8ba7`, footer
+  `#421b9b`, light `#f8f9fa`, navy `#203d67`, Work Sans 400–700, 5px buttons
+  — live sheet re-verify `.button{border-radius:7px}` —, 40px pill FAQ rows,
+  750px hero, 700px FAQ panel) + the naming note (source name forbidden as
+  app name) + the 11-item port-delta list.
+- **Previous template (299):** `stratus` — DONE (source ColorLib "Cloud83" — THREE
   duplicate checklist rows: **Bootstrap line 364** flipped `[~]` early
   (`4e3d6f4`); **Landing Page line 2111** and **Web Hosting line 3136**
   stayed `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
@@ -47,7 +110,7 @@ run; update this file at the end of every run.
     `--font-sans`, `html { scroll-behavior: smooth }`); `globals.css` with the
     conventions-required `@source` lines + the twin's class-based
     `@custom-variant dark` KEPT 1:1; **10 test files, 22 tests**
-- **Spec:** `openspec/specs/template-stratus/spec.md` — **13 requirements /
+- **Previous spec (299):** `openspec/specs/template-stratus/spec.md` — **13 requirements /
   16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
   verification checklist (all 16 checked)**; `npx openspec validate --specs`
   → **299 passed, 0 failed**; inherits the React prep's design reference
@@ -946,6 +1009,39 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 300 — `nebuly` (2027-01-01), all run for real:
+
+- Claim commit `ade5825` (the `Cloudtemplate` TEMPLATES.md **Bootstrap** row,
+  line 365, flipped `[~]` early — NOTE: the name has a **DUPLICATE row at
+  Web Hosting line 3138** which stayed `[ ]` until bookkeeping; both flipped
+  `[x]` together at ship — same duplicate-row pattern as
+  `maverick`/`haulage`/`stratus`). Spec commit `ff4254d`.
+- `npx openspec validate --specs` → **300 passed, 0 failed** (re-run after
+  the verification checklist was ticked: still 300/0).
+- `bash scripts/verify-app.sh nebuly` → exit 0 on run 1, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/nebuly` (coverage gate) → **15 test files,
+    38/38 passed**; coverage **100%** — statements 118/118, branches 48/48,
+    functions 52/52, lines 110/110; 17 files fully covered, 0 with missing
+    coverage
+  - `next build` (nebuly) → exit 0, `apps/nebuly/out/index.html` (82.5KB)
+    with the Work Sans `400;500;600;700` Google Fonts stylesheet, title
+    "Nebuly — Cloud Services", Component Dock credit, 0 `colorlib` strings
+- Repo-wide gates: full `npx vitest run` → **3210 files, 8762/8762 passed**
+  (3210 = 3195 + nebuly's 15), coverage **100%** (22194/22194 stmts,
+  7407/7407 br, 10880/10880 fn, 20917/20917 lines; 3481 files fully
+  covered, 0 with missing coverage) · full `npm run build` → `BUILD_EXIT=0`,
+  **300/300** `apps/*/out/index.html`, 0 `failed` lines · repo tsc 0 ·
+  eslint 0 · openspec 300/0 · Prettier clean on every file this run touched.
+- Strict `diff` vs the React twin: **10/15 shared files byte-identical**; the
+  other 5 differ only by `'use client'` (Header, Domain, Faq, Testimonials)
+  and/or the `cn` ui-import swap (Header, Domain, Faq, Footer) — zero copy
+  deltas. Provenance: `grep -ri colorlib apps/nebuly` and
+  `grep -ri cloudtemplate apps/nebuly` → 0 matches (source + built output).
+- PIPELINE top-3 backlog: 1) Comodo → `gambit`, 2) Confer → `summit`, 3)
+  Consulting → `meridian`
 
 Iteration 299 — `stratus` (2027-01-01), all run for real:
 

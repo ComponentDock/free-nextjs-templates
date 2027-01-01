@@ -12,15 +12,18 @@ Tailwind CSS 4 + TypeScript.
 ## Design reference (replication findings)
 
 <!-- type-rhythm-reverify:2026-10-22 -->
+
 > **Type-rhythm re-verify (2026-10-22).** The reference now serves a REBUILT kit (`?v=3`/`?v=4` restyle at https://preview.colorlib.com/theme/cloudtemplate/), so the line-height / letter-spacing values below no longer match the rules the live sheet paints. Compare with the screenshot before copying a number.
 >
 > Drift found (prep vs the live sheet today):
+>
 > - `body` `line-height` — the prep states **1.8**, the live sheet paints **1.6**
 > - `h1` `letter-spacing` — the prep states **2px**, the live sheet paints **-2.6px, -2px**
 >
 > Status: the app has shipped (in the React pipeline), so these numbers remain
 > the design-of-record for the built template. Re-check the screenshot before
 > copying any of these numbers.
+
 <!-- /type-rhythm-reverify -->
 
 - **Original:** ColorLib "Cloudtemplate" — modern SaaS/cloud-services landing
@@ -464,30 +467,30 @@ Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `bash scripts/verify-app.sh nebuly` passes (typecheck + lint + vitest
+- [x] `bash scripts/verify-app.sh nebuly` passes (typecheck + lint + vitest
       100% coverage + static-export build)
-- [ ] Section order matches the original 1:1 (navbar → hero → partner strip →
+- [x] Section order matches the original 1:1 (navbar → hero → partner strip →
       domain search → cloud services → feature row → counter band → CTA strip
       → FAQ → pricing → testimonials → blog → footer)
-- [ ] Tokens wired through `@theme`: brand indigo `#3f52e3`, accent green
+- [x] Tokens wired through `@theme`: brand indigo `#3f52e3`, accent green
       `#21bf73`, hover `#1da966` / `#293ee0`, pink `#ff8ba7`, footer `#421b9b`,
       light `#f8f9fa`, navy `#203d67`
-- [ ] Work Sans loaded via Google Fonts `<link>` in the root layout `<head>`
-- [ ] Navbar transparent over hero, solid on scroll; green rounded CTA;
+- [x] Work Sans loaded via Google Fonts `<link>` in the root layout `<head>`
+- [x] Navbar transparent over hero, solid on scroll; green rounded CTA;
       mobile toggle with aria-expanded
-- [ ] Hero: royal-blue band, illustration left / text right, green "Get in
+- [x] Hero: royal-blue band, illustration left / text right, green "Get in
       touch" button
-- [ ] Domain form validates (zod) with success state; TLD pills + price rows
+- [x] Domain form validates (zod) with success state; TLD pills + price rows
       rendered
-- [ ] Counter band on `#3f52e3`; FAQ accordion one-open-at-a-time with brand
+- [x] Counter band on `#3f52e3`; FAQ accordion one-open-at-a-time with brand
       indigo active toggle; pricing 4 tiers; testimonial carousel with
       controls
-- [ ] Placeholder images use `https://picsum.photos/seed/nebuly-<n>/<w>/<h>`;
+- [x] Placeholder images use `https://picsum.photos/seed/nebuly-<n>/<w>/<h>`;
       no assets copied from the original
-- [ ] Footer purple `#421b9b`; social icons are inline SVGs
-- [ ] Dark-mode `.dark` variants per repo conventions
-- [ ] `'use client'` only on Header, Domain, Faq, Testimonials
-- [ ] Strict `diff` vs the React twin shows no copy deltas
-- [ ] README status counts regenerated
+- [x] Footer purple `#421b9b`; social icons are inline SVGs
+- [x] Dark-mode `.dark` variants per repo conventions
+- [x] `'use client'` only on Header, Domain, Faq, Testimonials
+- [x] Strict `diff` vs the React twin shows no copy deltas
+- [x] README status counts regenerated
 - [x] No references to ColorLib (name, domain or URL) in any app file or filename — provenance stays in this spec, TEMPLATES.md and the PR
-- [ ] Footer credits Component Dock with a link to https://www.componentdock.com/
+- [x] Footer credits Component Dock with a link to https://www.componentdock.com/
