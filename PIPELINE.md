@@ -3,8 +3,63 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 298
-- **Current template:** `maverick` — DONE (source ColorLib "Clark" — FOUR
+- **Iteration:** 299
+- **Current template:** `stratus` — DONE (source ColorLib "Cloud83" — THREE
+  duplicate checklist rows: **Bootstrap line 364** flipped `[~]` early
+  (`4e3d6f4`); **Landing Page line 2111** and **Web Hosting line 3136**
+  stayed `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
+  pattern as `maverick`/`haulage`). Section-for-section port of the React
+  twin: absolute semi-transparent header (`bg-black/63`, 2px `#25ae88`
+  bottom border, Cloud-icon + "Stratus" brand, 5 links Home (active-ish
+  white→green hover) / About us / Services / News / Contact, right "Support
+  24/7" + soft-blue `#7fabda` Login + green `#25ae88` Register square
+  buttons; mobile hamburger → `bg-darkbar` menu with `aria-expanded` +
+  Escape + link-click close) → 750px hero (picsum `stratus-1/1920/950`
+  cover + `bg-black/60`, white 48/64px "The Best Hosting", 2 lorem
+  paragraphs, slate `#556080` square "Read More", bottom-center dots — TWO
+  identical slides kept so the green active dot is meaningful, dots
+  switchable with `aria-current`) → white Features row (3 cards: 60px
+  green lucide Globe/ShieldCheck/Cloud icons — Worldwide Support / Safe &
+  Secure / Cloud Hosting + lorem) → dark Services band (picsum
+  `stratus-2/1920/950` + `bg-black/70`, "The only ones / Our Best Services",
+  central picsum `stratus-3/420/420` circle hidden below `lg`, 6 items
+  3-left/3-right — Free Domains / Shared Hosting / Reseller Hosting / VPS
+  Hosting / Dedicated Hosting / Cloud Hosting with 36px green icons) → light
+  `#f4f7fa` Trust (picsum `stratus-4/600/500` left, "We Generate Trust",
+  intro, 4-item checklist with green CheckCircle2 icons) → slate `#556080`
+  milestones band (`py-[125px]`, 4 stats 31k Clients / 98k Domains / 14k
+  Awards / 362 VPS — icon + 44px number + label) → white CTA ("We are here
+  to help you get started" + lorem + green square "Start") → two-tone dark
+  footer (`#1f2430` top: brand + about + 4 circular inline-SVG socials
+  Twitter/Facebook/Instagram/LinkedIn + four link columns Our Products 8 /
+  Our Solutions 8 / Our Products 3 / Company 2 = 21 links; `#171b26` bar:
+  "Copyright © <year> … made with ❤ by Stratus" + footer nav Home / About
+  us / Services / News / Contact) + Component Dock credit; **`'use client'`
+  on exactly 2 files** (Header — menu state + Escape, Hero — slide state);
+  the other 7 components, `icons`, `data`, `page` and `layout` stay server
+  components (footer year renders once at build); ZERO copy deltas — strict
+  `diff`: **16/19 shared files byte-identical to the React twin** (other 3 =
+  `'use client'` and/or `cn` ui-import swap only); 8 components + 8
+  component tests + `icons.tsx` + `data.ts` + `test/setup.ts` + `page.test.tsx`
+  - `layout.test.tsx`; `@theme` tokens 1:1 (brand `#25ae88`, slate `#556080`,
+    softblue `#7fabda`, darktop `#1f2430`, darkbar `#171b26`, light `#f4f7fa`,
+    heading `#151414`, body `#7c7c7c`, muted `#636363`, Poppins 400–700
+    `--font-sans`, `html { scroll-behavior: smooth }`); `globals.css` with the
+    conventions-required `@source` lines + the twin's class-based
+    `@custom-variant dark` KEPT 1:1; **10 test files, 22 tests**
+- **Spec:** `openspec/specs/template-stratus/spec.md` — **13 requirements /
+  16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked)**; `npx openspec validate --specs`
+  → **299 passed, 0 failed**; inherits the React prep's design reference
+  findings (live preview `preview.colorlib.com/theme/cloud83/` HTTP 200,
+  ~21KB + `css/style.css` ~29KB, screenshot `cloud83-free-template.jpg`) +
+  the measured token table (green `#25ae88`, slate `#556080`, soft blue
+  `#7fabda`, `#1f2430` / `#171b26`, `#f4f7fa`, `#151414`, `#7c7c7c` /
+  `#636363`, Poppins 400–700, square buttons min-width 110px / padding
+  14px 25px, 87px section-title margin, 125px milestones, 127px footer top)
+  - the naming note (source name forbidden as app name) and the 11-item
+    "Next.js port deltas" section.
+- **Previous template (298):** `maverick` — DONE (source ColorLib "Clark" — FOUR
   duplicate checklist rows: **Bootstrap line 363** flipped `[~]` early
   (`96772a3`); **Business line 2384**, **One Page line 2471** and
   **Portfolio line 2797** stayed `[ ]` until bookkeeping; all four now
@@ -73,7 +128,7 @@ group-hover:opacity-90` with centered title + amber category) → Blog (3
     `--font-sans`, `html { scroll-behavior: smooth }`); `globals.css` with
     the conventions-required `@source` lines + the twin's class-based
     `@custom-variant dark` KEPT 1:1; 16 test files, **43 tests**
-- **Spec:** `openspec/specs/template-maverick/spec.md` — **13 requirements
+- **Previous spec (298):** `openspec/specs/template-maverick/spec.md` — **13 requirements
   / 16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
   verification checklist (all 16 checked)**; `npx openspec validate
 --specs` → **298 passed, 0 failed**; inherits the React prep's design
@@ -891,6 +946,53 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 299 — `stratus` (2027-01-01), all run for real:
+
+- Claim commit `4e3d6f4` (the `Cloud83` TEMPLATES.md **Bootstrap** row, line
+  364, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **TWO duplicate rows at Landing Page line 2111 and Web Hosting line 3136**
+  which stayed `[ ]` until bookkeeping; all three flipped together at ship —
+  same duplicate-row pattern as `maverick`/`haulage`).
+- `bash scripts/verify-app.sh stratus` → exit 0 on run 1, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/stratus` (with the coverage gate) → 10 test
+    files, 22/22 passed; coverage **100%** — statements 77/77,
+    branches 14/14, functions 34/34, lines 75/75; 12 files fully
+    covered, 0 with missing coverage
+  - `next build` (stratus) → exit 0, `apps/stratus/out/index.html`
+    produced with the Poppins `400;500;600;700` Google Fonts stylesheet
+    (grep-verified), the title "Stratus — Hosting & Cloud Services", the
+    componentdock.com footer credit (grep → 1 match) and 0 `colorlib`
+    matches
+- Full repo `npx vitest run` (after stratus) → exit 0: **3195 test
+  files, 8724/8724 passed**, coverage **100%** — statements 22076/22076,
+  branches 7359/7359, functions 10828/10828, lines 20807/20807; 3464
+  files fully covered, 1 pre-existing empty file skipped, none missing
+- Full `npm run build` → **BUILD_EXIT=0**, **299/299** `out/index.html`
+  rebuilt, 0 error lines
+- Repo-wide `npx tsc --noEmit` → exit 0; repo-wide `npx eslint .` →
+  exit 0
+- `npx openspec validate --specs` → **299 passed, 0 failed**
+- `grep -ri colorlib apps/stratus/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/stratus/out/index.html`
+  → 0
+- Strict `diff` vs the React twin: **16/19 shared files byte-identical**
+  (the other 3 — Header, Hero, Footer — differ only by the `'use client'`
+  directive and/or the `cn` `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` import swap; ZERO copy deltas)
+- Prettier: all `apps/stratus/**` + `openspec/specs/template-stratus/**` +
+  TEMPLATES.md/PIPELINE.md/README.md files clean (38 pre-existing
+  `prettier --check .` warnings live in OTHER apps/specs untouched by this
+  run)
+- Note: `Cloud83` appears three times in `TEMPLATES.md` (Bootstrap, Landing
+  Page, Web Hosting) — all three lines were claimed `[~]`/`[x]` and flipped
+  `[x]`, so the checklist shows 704 checked lines / 306 unique marked names
+  (0 `[~]`, 2224 `[ ]`, 2928 total).
+- Note: the two stateful components (Header, Hero) are `'use client'`;
+  everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
 
 Iteration 298 — `maverick` (2027-01-01), all run for real:
 
@@ -22647,9 +22749,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Cloud83 → `stratus`
-2. Cloudtemplate → `nebuly`
-3. Comodo → `gambit`
+1. Cloudtemplate → `nebuly`
+2. Comodo → `gambit`
+3. Confer → `summit`
 
 ## Open decisions
 

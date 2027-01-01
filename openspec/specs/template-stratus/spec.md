@@ -355,42 +355,42 @@ Component Dock (`https://www.componentdock.com/`) instead.
 
 ## Verification checklist
 
-- [ ] `npx openspec validate --specs` passes (299 specs, 0 failed).
-- [ ] `bash scripts/verify-app.sh stratus` passes: typecheck → lint → vitest
+- [x] `npx openspec validate --specs` passes (299 specs, 0 failed).
+- [x] `bash scripts/verify-app.sh stratus` passes: typecheck → lint → vitest
       (100% coverage) → build (`out/index.html` produced).
-- [ ] Section order matches the original 1:1 (header → hero → features →
+- [x] Section order matches the original 1:1 (header → hero → features →
       services → trust → milestones → CTA → footer).
-- [ ] Design tokens applied: brand green #25ae88 (header bottom border,
+- [x] Design tokens applied: brand green #25ae88 (header bottom border,
       Register/Start buttons, active slider dot, checklist icons), slate
       #556080 (Read More + milestones band), soft blue #7fabda (Login), dark
       #1f2430 footer top / #171b26 footer bar, header `bg-black/63`, light
       #f4f7fa, headings #151414, body #7c7c7c, Poppins 400–700, square
       buttons.
-- [ ] Header is a semi-transparent dark bar with 2px green bottom border,
+- [x] Header is a semi-transparent dark bar with 2px green bottom border,
       brand, five nav links, "Support 24/7", Login/Register square buttons;
       mobile toggler has `aria-expanded` + Escape + link-click close.
-- [ ] Hero is full-width with a dark cover photo + `bg-black/60` overlay,
+- [x] Hero is full-width with a dark cover photo + `bg-black/60` overlay,
       "The Best Hosting" heading, two paragraphs, square slate "Read More"
       button, two dots with the active one green (`aria-current="true"`).
-- [ ] Features row renders three white cards (Worldwide Support / Safe &
+- [x] Features row renders three white cards (Worldwide Support / Safe &
       Secure / Cloud Hosting) with icon + heading + description.
-- [ ] Services section is a dark cover-photo band with white "The only ones /
+- [x] Services section is a dark cover-photo band with white "The only ones /
       Our Best Services" title, central circular graphic, and six white
       service items (3 left / 3 right on desktop).
-- [ ] Trust section renders "We Generate Trust", a photo, paragraph, and
+- [x] Trust section renders "We Generate Trust", a photo, paragraph, and
       four green-check list items.
-- [ ] Milestones band is solid #556080 with four stats (31k Clients, 98k
+- [x] Milestones band is solid #556080 with four stats (31k Clients, 98k
       Domains, 14k Awards, 362 VPS).
-- [ ] CTA renders "We are here to help you get started" with subtext and a
+- [x] CTA renders "We are here to help you get started" with subtext and a
       square green "Start" button.
-- [ ] Footer is two-tone dark (#1f2430 top with brand/social/four link
+- [x] Footer is two-tone dark (#1f2430 top with brand/social/four link
       columns, #171b26 bar with copyright + footer nav + Component Dock
       credit).
-- [ ] All images are picsum-seeded placeholders (no source-site assets).
-- [ ] `metadata.title` is "Stratus — Hosting & Cloud Services" and the
+- [x] All images are picsum-seeded placeholders (no source-site assets).
+- [x] `metadata.title` is "Stratus — Hosting & Cloud Services" and the
       Poppins 400–700 stylesheet is present in `out/index.html`.
-- [ ] Footer credits Component Dock with a link to
+- [x] Footer credits Component Dock with a link to
       `https://www.componentdock.com/`.
-- [ ] No references to the source site (name, domain or URL) in any app file
+- [x] No references to the source site (name, domain or URL) in any app file
       or filename — provenance stays in this spec, TEMPLATES.md and the
       commit text.
