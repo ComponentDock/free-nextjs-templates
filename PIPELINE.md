@@ -3,8 +3,65 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 302
-- **Current template:** `summit` — DONE (source ColorLib "Confer" — THREE
+- **Iteration:** 303
+- **Current template:** `meridian` — DONE (source ColorLib "Consulting" — THREE
+  duplicate checklist rows: **Bootstrap line 368** flipped `[~]` early
+  (`2296ab3`); **Business line 1014** and **Consulting line 1456** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
+  pattern as `summit`/`gambit`/`maverick`/`haulage`/`stratus`). Section-
+  for-section port of the React twin: fixed transparent navbar (white
+  "Meridian" uppercase wordmark left → brand green `#1fab89` once
+  scrolled, 5 plain text links Home (`aria-current=page`) / About /
+  Services / Blog / Contact in `black/70` → `#000` hover, NO CTA,
+  hamburger → slide-in mobile menu with backdrop dismiss + close button +
+  `aria-expanded`) → white hero text band (min-h 420px, centered black
+  Poppins-64/900 h1 "We are consulting agency based in New York City", no
+  image, no button) → empty full-screen photo band (`h-screen
+min-h-[755px]`, picsum `meridian-team/1600/900` cover background,
+  `aria-label="Office team"`, zero content) → Services (green uppercase
+  eyebrow "Services" + black h2 "What we do best" beside a 3-card row —
+  lucide Wrench / Lightbulb / MessageCircle at 4rem `#d1d1d1`, Poppins-20/900
+  headings Consultation / Innovative Ideas / 24/7 Support + DISTINCT
+  Source-Serif slate `#6c7b95` paragraphs) → dark `#343a40` testimonial
+  carousel (4 distinct quotes/authors, 20px white blockquote with the
+  40×3px `white/50` underline, 60px circular picsum `meridian-client-N`
+  avatar, "by <name>" + role, 10px dots with `aria-current`, 5s autoplay)
+  → Office Gallery (green eyebrow + h2 "Work with us" + slate paragraph,
+  edge-to-edge 3-col grid of 6 picsum `meridian-office-1..6/800/600`,
+  2-col on mobile, lazy) → `#1fab89` green footer (white "Meridian"
+  wordmark + 3 link columns Contact Info / Nav Links / Navigation = 12
+  links, `white/50` → white hover; green bottom bar "Copyright © <year>
+  All rights reserved | made with ♥ by **Component Dock**" with the
+  componentdock.com credit); **`'use client'` on exactly 2 files**
+  (Navbar — scroll listener + mobile menu state, Testimonials — slide
+  index + 5s autoplay interval); the other 5 components (`HeroText`,
+  `PhotoBand`, `Services`, `Gallery`, `Footer`), `data.ts`, `page` and
+  `layout` stay server components (footer year renders once at build);
+  ZERO copy deltas — strict `diff`: **13/15 shared files byte-identical to
+  the React twin** (the other 2 — Navbar, Testimonials — differ only by
+  the `'use client'` directive and the `cn` ui-import swap); no zod (this
+  template has no forms); 7 components + 6 component tests (`HeroText.test`
+  also covers `PhotoBand`) + `data.ts` + `test/setup.ts` (the Next-minimal
+  jest-dom line) + `page.test.tsx` + `layout.test.tsx`; `@theme` tokens
+  1:1 (brand `#1fab89`, ink `#6c7b95`, charcoal `#343a40`, icon `#d1d1d1`,
+  Poppins `--font-sans` + Source Serif Pro `--font-serif`); `globals.css`
+  with the conventions-required `@source` lines + the twin's class-based
+  `@custom-variant dark` KEPT 1:1 + the `@utility eyebrow` rule; **8 test
+  files, 18 tests**
+- **Spec:** `openspec/specs/template-meridian/spec.md` — **9 requirements
+  / 11 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 10-item
+  verification checklist (all 10 checked)**; `npx openspec validate
+--specs` → **303 passed, 0 failed**; live preview re-probed for this run
+  (`curl -4 preview.colorlib.com/theme/consulting/` → 200, 17,625 B,
+  title "Consulting | Management Consultants in New York City") + inherits
+  the React prep's design reference findings (computed tokens, section
+  order, placeholder-copy caveats — distinct service paragraphs and four
+  distinct testimonial quotes already written in the twin) + the measured
+  token table (brand `#1fab89`, charcoal `#343a40`, slate `#6c7b95`, icon
+  `#d1d1d1`, Poppins 400/600/700/900 + Source Serif Pro 300/400, eyebrow
+  13px/700 ls .2rem, NO buttons anywhere) + the naming note (source name
+  forbidden as app name) + the 10-item port-delta list.
+- **Previous template (302):** `summit` — DONE (source ColorLib "Confer" — THREE
   duplicate checklist rows: **Bootstrap line 367** flipped `[~]` early
   (`b4fa8a5`); **Business line 1009** and **Event line 1752** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
@@ -62,7 +119,7 @@ client'` on exactly 6 files** (Header — scroll/dropdown/mobile state,
     lines + the twin's class-based `@custom-variant dark` KEPT 1:1;
     `bg-brand-gradient` / `bg-gradient-overlay` utilities 1:1; **12 test
     files, 37 tests**
-- **Spec:** `openspec/specs/template-summit/spec.md` — **12 requirements
+- **Previous spec (302):** `openspec/specs/template-summit/spec.md` — **12 requirements
   / 21 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 11-item
   verification checklist (all 11 checked)**; `npx openspec validate
 --specs` → **302 passed, 0 failed**; inherits the React prep's design
@@ -1150,6 +1207,73 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 303 — `meridian` (2027-01-01), all run for real:
+
+- Claim commit `2296ab3` (the `Consulting` TEMPLATES.md **Bootstrap** row,
+  line 368, flipped `[~]` early — NOTE: the name has **DUPLICATE rows at
+  Business line 1014 and Consulting line 1456** which stayed `[ ]` until
+  bookkeeping; all three flipped `[x]` together at ship — same
+  duplicate-row pattern as `summit`/`gambit`/`maverick`/`haulage`).
+  Spec commit `a8caf9f` · feature commit `7372661` (`apps/meridian` +
+  `package-lock.json` — the workspace was registered via `npm install`;
+  the lock diff is +28 lines of workspace/link entries only, no version
+  churn) · bookkeeping commit (this entry).
+- `npx openspec validate --specs` → **303 passed, 0 failed** (re-run
+  after the spec's Prettier pass and again at bookkeeping).
+- `bash scripts/verify-app.sh meridian` → exit 0 on run 1 and again on
+  the final tree after the Prettier pass (run 2), zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/meridian` (coverage gate) → **8 test files,
+    18/18 passed**; coverage **100%** — statements 52/52, branches 14/14,
+    functions 29/29, lines 47/47; 10 files fully covered, 0 with missing
+    coverage
+  - `next build` (meridian) → exit 0, Next.js 16.5.1 static export;
+    `apps/meridian/out/index.html` **26,791 B** — grep-verified:
+    Poppins `400;600;700;900` + Source Serif Pro `300;400` Google Fonts
+    stylesheet, `<title>Meridian — Business Consulting</title>`,
+    componentdock.com credit, **8 distinct picsum seeds** (team,
+    office-1..6, client-1), 0 `colorlib`
+- Repo-wide gates (run for real): full `npx vitest run` → exit 0,
+  **3244 test files, 8852/8852 passed**, coverage **100%**
+  (statements 22472/22472, branches 7495/7495, functions 11027/11027,
+  lines 21170/21170; 3520 files fully covered, 1 pre-existing empty file
+  skipped, 0 with missing coverage) · full `npm run build` →
+  `BUILD_EXIT=0`, **303/303** `apps/*/out/index.html` rebuilt, 0
+  `error`/`failed`/`ELIFECYCLE` lines (NOTE: the FIRST full-build attempt
+  exited 1 with `⨯ Another next build process is already running` on
+  `apps/meridian` — self-inflicted: this run's second
+  `verify-app.sh meridian` overlapped it; re-run alone → exit 0) · repo
+  `npx tsc --noEmit` → exit 0 · repo `npx eslint .` → exit 0 · openspec
+  303/0 · Prettier clean on every file this run touched (PIPELINE.md
+  included).
+- Strict `diff` vs the React twin: **13/15 shared files byte-identical**
+  (the other 2 — Navbar, Testimonials — differ only by the `'use client'`
+  directive and the `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` `cn` import swap; zero copy deltas).
+  Provenance: `grep -rin -e colorlib -e free-react-templates -e
+import.meta -e react-router apps/meridian/src` → 0 matches;
+  `grep -ic colorlib apps/meridian/out/index.html` → 0; no
+  `*colorlib*`/`*consulting*` filenames; `'use client'` on exactly 2
+  non-test files (Navbar, Testimonials).
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **715 [x], 0 [~]** (excluding the legend line), **2213 [ ]**, **310
+  unique checked names**; README **310 / 2928 (715 checked lines)** +
+  `Consulting` duplicate-category note (Bootstrap, Business, Consulting) +
+  `meridian` in the shipped-name list + ported bullet `apps/meridian`
+  (iteration 303); spec 9 req / 11 scenarios / 10-item checklist all
+  checked; client boundary 2 files; export title + credit + both fonts +
+  8 picsum seeds confirmed.
+- Template: `apps/meridian` ← ColorLib "Consulting" (Bootstrap line 368 +
+  Business line 1014 + Consulting line 1456) ← React ref
+  `/root/free-react-templates/apps/meridian`.
+- PIPELINE top-3 backlog: 1) Consultingbiz → `consilio`, 2) Courses →
+  `edify`, 3) Craft → `forge`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target (no
+  deploy config invented, per OUT OF SCOPE); (b) the `Design` TEMPLATES.md
+  row (line 2118) shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 302 — `summit` (2027-01-01), all run for real:
 
