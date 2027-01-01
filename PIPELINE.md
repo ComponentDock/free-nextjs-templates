@@ -3,8 +3,89 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 297
-- **Current template:** `altruist` — DONE (source ColorLib "Cause" — TWO
+- **Iteration:** 298
+- **Current template:** `maverick` — DONE (source ColorLib "Clark" — FOUR
+  duplicate checklist rows: **Bootstrap line 363** flipped `[~]` early
+  (`96772a3`); **Business line 2384**, **One Page line 2471** and
+  **Portfolio line 2797** stayed `[ ]` until bookkeeping; all four now
+  `[x]` — same duplicate-row pattern as `haulage`). Section-for-section
+  port of the React twin: transparent navbar over the black hero
+  (uppercase white "MAVERICK" wordmark, 8 links Home (active) / About /
+  Resume / Services / Skills / Projects / My Blog / Contact — white 16px,
+  amber `#ffbd39` 2px underline active/hover, scrolled → fixed `#000000`
+  - `0 0 10px 0 rgba(0,0,0,0.1)` shadow, mobile hamburger → black
+    slide-in menu with `aria-expanded` + Escape + link-click close) → black
+    750px hero rendered as TWO stacked slides (amber uppercase "Hello!",
+    60px weight-800 white h1 with amber span "I'm **Alex Maverick**" /
+    "I'm a **web designer**", 30px h2 "A Freelance Web Designer" / "based
+    in London", lorem, amber pill "Hire me" + white-ghost "My works" per
+    slide, picsum `maverick-1/-2` portraits right) → About (picsum
+    `maverick-1/500/620` portrait left, "About"/"About Me" + lorem,
+    personal-info list Name / Date of birth / Address / Zip code / Email /
+    Phone with 130px white label column, amber "120 Project complete"
+    counter, amber pill "Download CV") → Resume (7vw `rgba(255,255,255,0.1)`
+    watermark, 2-col grid of 6 `bg-card rgba(255,255,255,0.1)` cards —
+    education Master Degree of Design / Bachelor's Degree of C.A / Diploma
+    in Computer, experience Art & Creative Director / Wordpress Developer /
+    UI/UX Designer, amber 26px date + white 26px title + amber uppercase
+    institution + lorem; centered amber "Download CV" pill) → Services
+    (watermark heading, 6 cards 3-col — Web Design, Photography, Web
+    Developer, App Developing, Branding, Product Strategy; 60px amber
+    lucide icons (PenTool/Camera/Code2/Smartphone/FlaskConical/
+    Presentation), hover flips card bg `#ffbd39` / icon white / title
+    black) → Skills (6 `role="progressbar"` bars, 10px `#1a1a1a` track +
+    amber fill — Photoshop 90 / jQuery 85 / HTML5 95 / CSS3 90 / WordPress
+    70 / SEO 80, correct aria-valuenow/min/max + label) → Projects (4/8
+    masonry of 6 picsum `maverick-3..8` tiles, black overlay `opacity-0 →
+group-hover:opacity-90` with centered title + amber category) → Blog (3
+    picsum `maverick-9..11` 350px cards, meta "June 21, 2019 · Admin · 3"
+    with MessageSquare icon, 20px title link white → amber hover) → counter
+    band (picsum `maverick-12` bg + `bg-black/70`, four `#191919` boxes —
+    Awards 15 / Complete Projects 2500 / Happy Customers 980 / Cups of
+    coffee 250, amber 30px numbers count up 0 → target over 1500ms
+    `requestAnimationFrame` on IntersectionObserver (threshold .3),
+    instant final value when the observer is unavailable) → hire-me band
+    (`-mt-[70px]` overlap, `bg-brand` + `bg-brand/80` over the photo, white
+    40px weight-900 "I'm Available for freelancing" + lorem + black pill
+    "Hire me") → Contact ("Contact Me" heading, 4 info boxes with 100px
+    `bg-card` circular icons — Address 198 West 21th Street, Suite 721 New
+    York NY 10016 / Contact Number + 1235 2355 98 / Email Address
+    info@yoursite.com / Website yoursite.com; picsum `maverick-13` photo +
+    white form panel — Your Name / Your Email / Subject / rows=7 Message,
+    52px radius-5 inputs, amber pill "Send Message" zod form → per-field
+    `role="alert"` errors + `role="status"` success swap) → black 4-column
+    footer (About lorem + 3 circular inline-SVG socials Twitter/Facebook/
+    Instagram amber-hover, Links, Services, Have a Questions? with
+    map-pin/phone/envelope rows; copyright bar "…made with ❤ by Maverick" +
+    Component Dock credit); **`'use client'` on exactly 3 files** (Header —
+    scroll listener + mobile menu + Escape, CounterBand — IntersectionObserver
+  - count-up, Contact — form state); the other 9 components, `icons`,
+    `data`, `lib/forms`, `page` and `layout` stay server components (footer
+    year renders once at build); ZERO copy deltas — strict `diff`: **26/29
+    shared files byte-identical to the React twin** (the other 3 differ only
+    by the `'use client'` directive and/or the `cn` ui-import swap — no copy
+    changes); 14 components + 14 component tests + `icons.tsx` + `data.ts` +
+    `lib/forms.ts` (+ test) + `test/setup.ts` + `page.test.tsx` +
+    `layout.test.tsx`; `@theme` tokens 1:1 (brand `#ffbd39`, brand-dark
+    `#e6a91f`, ink `#000000`, card `rgba(255,255,255,0.1)`, counter
+    `#191919`, track `#1a1a1a`, watermark `rgba(255,255,255,0.1)`, muted
+    `rgba(255,255,255,0.7)`, faint `rgba(255,255,255,0.6)`, Poppins
+    `--font-sans`, `html { scroll-behavior: smooth }`); `globals.css` with
+    the conventions-required `@source` lines + the twin's class-based
+    `@custom-variant dark` KEPT 1:1; 16 test files, **43 tests**
+- **Spec:** `openspec/specs/template-maverick/spec.md` — **13 requirements
+  / 16 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked)**; `npx openspec validate
+--specs` → **298 passed, 0 failed**; inherits the React prep's design
+  reference findings (live preview `preview.colorlib.com/theme/clark/`
+  HTTP 200, 39.9KB + `css/style.css` 72.8KB, screenshot
+  `clark-free-template.jpg`) + the measured token table (amber `#ffbd39`
+  → hover `#e6a91f`, black `#000000`, card `rgba(255,255,255,0.1)`,
+  counter `#191919`, track `#1a1a1a`, watermark/body/faint
+  `rgba(255,255,255,.1/.7/.6)`, Poppins 300–900, 40px pill buttons,
+  7vw watermark headings) + the naming note (source name forbidden as app
+  name) and the 11-item "Next.js port deltas" section.
+- **Previous template (297):** `altruist` — DONE (source ColorLib "Cause" — TWO
   duplicate checklist rows: **Bootstrap line 362** flipped `[~]` early
   (`2c20968`); **Charity line 1333** stayed `[ ]` until bookkeeping; both
   now `[x]` — same duplicate-row pattern as `canvas`/`settle`/`atelier`).
@@ -70,7 +151,7 @@ free-nextjs-templates monorepo`** + its new `Footer.test.tsx`
     `globals.css` with the conventions-required `@source` lines + the
     twin's class-based `@custom-variant dark` KEPT 1:1 (light-only
     template, kept for shared-ui parity); 14 test files, **45 tests**
-- **Spec:** `openspec/specs/template-altruist/spec.md` — **12 requirements
+- **Previous spec (297):** `openspec/specs/template-altruist/spec.md` — **12 requirements
   / 17 `#### Scenario:` blocks / 11-item "Next.js port deltas" + 16-item
   verification checklist (all 16 checked)**; `npx openspec validate
 --specs` → **297 passed, 0 failed** (re-run after the spec's Prettier
@@ -810,6 +891,53 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 298 — `maverick` (2027-01-01), all run for real:
+
+- Claim commit `96772a3` (the `Clark` TEMPLATES.md **Bootstrap** row, line
+  363, flipped `[~]` early, `[x]` at bookkeeping — NOTE: the name has
+  **THREE duplicate rows at Business line 2384, One Page line 2471 and
+  Portfolio line 2797** which stayed `[ ]` until bookkeeping; all four
+  flipped together at ship — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`/`haulage`).
+- `bash scripts/verify-app.sh maverick` → exit 0 on run 1, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/maverick` (with the coverage gate) → 15 test
+    files, 43/43 passed; coverage **100%** — statements 137/137,
+    branches 42/42, functions 59/59, lines 129/129; 17 files fully
+    covered, 0 with missing coverage
+  - `next build` (maverick) → exit 0, `apps/maverick/out/index.html`
+    produced with the Poppins `300;400;500;600;700;800;900` Google Fonts
+    stylesheet (grep-verified), the title "Maverick — Freelance Web
+    Designer", the componentdock.com footer credit, the seeded
+    `maverick-*` picsum images and 0 `colorlib` matches
+- Full repo `npx vitest run` (after maverick) → exit 0: **3185 test
+  files, 8702/8702 passed**, coverage **100%** — statements 21999/21999,
+  branches 7345/7345, functions 10794/10794, lines 20732/20732; 3452
+  files fully covered, no files with missing coverage
+- Full `npm run build` → **BUILD_EXIT=0**, **298/298** `out/index.html`
+  rebuilt, 0 error lines
+- Repo-wide `npx tsc --noEmit` → exit 0; repo-wide `npx eslint .` →
+  exit 0
+- `npx openspec validate --specs` → **298 passed, 0 failed** (run after
+  the spec's Prettier reflow and again at bookkeeping)
+- `grep -ri colorlib apps/maverick/` (excluding `out/`, `.next/`,
+  `node_modules/`) → 0 matches; `grep -ci colorlib apps/maverick/out/index.html`
+  → 0
+- Strict `diff` vs the React twin: **26/29 shared files byte-identical**
+  (the other 3 — Header, CounterBand, Contact — differ only by the
+  `'use client'` directive and/or the `cn` `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` import swap; ZERO copy deltas — the twin's
+  footer already carries the Component Dock credit)
+- Note: `Clark` appears **four** times in `TEMPLATES.md` (Bootstrap,
+  Business, One Page, Portfolio) — all four lines were claimed/flipped
+  `[x]`, so the checklist shows 701 checked lines for 305 unique names,
+  0 `[~]`, 2227 `[ ]`, total 2928; README status + duplicate-name list +
+  ported-apps list updated to match.
+- Note: the three stateful components (Header, CounterBand, Contact) are
+  `'use client'`; everything else is a server component. `Footer` renders
+  `new Date().getFullYear()` (build-time year under static export).
 
 Iteration 297 — `altruist` (2027-01-01), all run for real:
 
@@ -22519,9 +22647,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Braxit → `machina`
-2. Capture 2 → `lensly`
-3. Cardboard → `kraft`
+1. Cloud83 → `stratus`
+2. Cloudtemplate → `nebuly`
+3. Comodo → `gambit`
 
 ## Open decisions
 
