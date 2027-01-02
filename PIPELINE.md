@@ -3,8 +3,62 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 308
-- **Current template:** `axiom` — DONE (source ColorLib "Creative
+- **Iteration:** 309
+- **Current template:** `barbell` — DONE (source ColorLib "Crossfit 2" —
+  TWO duplicate checklist rows: **Bootstrap line 374** flipped `[~]`
+  early (`7c2a706`); **Health Fitness line 1915** stayed `[ ]` until
+  bookkeeping — both now `[x]` — same duplicate-row pattern as
+  `imagine`/`forge`/`consilio`). Section-for-section port of the React
+  twin: transparent header over the hero (Dumbbell-icon + "Barbell"
+  wordmark left, uppercase Oswald nav Home (`aria-current=page`, lime
+  `#82D026` bg + white text) / About us / Classes / Blog / Contact,
+  `#F3F4FF` phone pill with lime circle phone icon + "+546 990221 123",
+  lime square search button → full-screen black search overlay
+  ("Search here....." input + close switch, body-overflow lock), mobile
+  hamburger → white panel with `aria-expanded` + link-close) →
+  3-slide hero (`#home`: picsum `barbell-training`/`barbell-lift`/
+  `barbell-summit` 1920×703 covers + `bg-ink/50`, 90px white uppercase
+  "What is Crossfit?" h1 + lorem + lime square "Read More" ButtonLink,
+  84×84 `#081624` prev/next arrows (hover lime), wrap-around) →
+  booking strip (left lime `#82D026` photo panel `barbell-box2/900/420`
+  opacity-60 + 48px white "Book Your First Class"; right `#F3F4FF`
+  form — 48px borderless Oswald inputs Your Name / Your Phone /
+  E-mail Address with `#858585` placeholders + lime Submit, manual
+  validation → 3 inline `role="alert"` errors / `role="status"`
+  "Thanks, <name>!" confirmation) → white "Join Our Gym Today"
+  (52×7 lime bar, 48px `#081624` h2, 4 lime tiles — Dumbbell /
+  Flame / Mountain / HeartPulse — Crossfit / Fitness / Climbing /
+  Cardio + Streching) → photo quote band (`barbell-training/1920/700`
+  - `bg-ink/60`, 48px white Annie Thorisdottir quote + "Crossfit
+    athlete" span) → Lifestyle & Diet split (lime bar + h2 + 2 lorem
+    paragraphs + lime "Read More" left `lg:mt-[88px]`,
+    `barbell-food/800/600` cyclist photo right) → 3 full-bleed boxes
+    (`barbell-lift` / `barbell-summit` / `barbell-box2` 700×600 +
+    `bg-ink/25`, giant 110px white h1 labels Crossfit / WOD / Kids &
+    Teens) → lime CTA band ("Come & Train With Us" + dark `#081624`
+    "Join Now" ButtonLink) → map (lazy Google Maps iframe 400/585px +
+    `bg-ink/75` address card — MapPin "Main Str, no 23, NY, New York PK
+    23589" / Phone "+546 990221 123" / Mail
+    "contact@industryalinc.com") → `#081624` footer (copyright left
+    (Oswald white/40) with the ♥ **Component Dock** link, 5 inline-SVG
+    socials Pinterest / Facebook / Twitter / Dribbble / Behance with the
+    48px lime hover disc); **`'use client'` on exactly 3 files**
+    (Header — mobile menu + search overlay + body-overflow effect, Hero
+    — carousel index, Booking — form state); component parity with the
+    twin — strict `diff`: **17/22 shared files byte-identical** (the
+    other 5 = `'use client'` directive (+blank line) in Header / Hero /
+    Booking and the `@free-react-templates/ui` →
+    `@free-nextjs-templates/ui` `ButtonLink` import swap in Hero /
+    Lifestyle / CallToAction; normalized re-diff = 0 copy deltas);
+    `page.tsx` keeps the twin's section order with the
+    `document.title` effect dropped for the `metadata` export,
+    `globals.css` = the twin's `index.css` + the conventions-required
+    `@source` lines; `@theme` tokens 1:1 (brand `#82D026` /
+    brand-dark `#6da81f`, ink `#081624` / `#050e17`, mist `#F3F4FF`,
+    muted `#858585`, primary-50..900 lime ramp, PT Sans `--font-sans`
+  - Oswald `--font-display` via the layout `<link>`); **12 test
+    files, 24 tests**
+- **Previous template (308):** `axiom` — DONE (source ColorLib "Creative
   Agency 2 2" — THREE duplicate checklist rows: **Bootstrap line 373**
   flipped `[~]` early (`a34c5dd`); **Business line 1024** and
   **Creative line 1539** stayed `[ ]` until bookkeeping; all three now
@@ -317,7 +371,23 @@ page`) / About / Services ▾ (dropdown — Branding / Web Design / App
     Roboto `--font-display`); `globals.css` with the conventions-required
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (this template HAS a dark-mode toggle); **19 test files, 46 tests**
-- **Spec:** `openspec/specs/template-axiom/spec.md` — **13 requirements
+- **Spec:** `openspec/specs/template-barbell/spec.md` — **13 requirements
+  / 17 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 12-item
+  verification checklist (all 12 checked)**; `npx openspec validate
+--specs` → **309 passed, 0 failed** (re-run after the spec's Prettier
+  reflow); inherits the React prep's design reference findings (canonical
+  preview `preview.colorlib.com/theme/crossfit-2/` 404s → the product
+  map lists `crossfit2` (no hyphen) which serves HTTP 200 — 25 KB HTML +
+  33 KB `css/style.css`; screenshot `crossfit2-free-template.jpg`
+  1200×946 matches the live render 1:1; sibling rows `Crossfit` →
+  `fitforge` and `Crossfits` → `gritbox` are DIFFERENT templates) + the
+  measured token table (lime `#82D026` → `#6da81f`, ink `#081624` /
+  `#050e17`, mist `#F3F4FF`, muted `#858585`, primary-50..900 lime ramp,
+  Oswald 400–700 + PT Sans 400/700, square buttons 22px×55px / Join Now
+  18px×45px, 90px hero h1, 110px box labels, 52×7 lime title bar, 48px
+  inputs, 364×385 address card @75%) + the naming note (source name
+  forbidden as app name) + the 10-item port-delta list.
+- **Previous spec (308):** `openspec/specs/template-axiom/spec.md` — **13 requirements
   / 19 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 16-item
   verification checklist (all 16 checked)**; `npx openspec validate
 --specs` → **308 passed, 0 failed**; inherits the React prep's design
@@ -1592,6 +1662,85 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 309 — `barbell` (2027-01-02), all run for real:
+
+- Claim commit `7c2a706` (the `Crossfit 2` TEMPLATES.md **Bootstrap**
+  row, line 374, flipped `[~]` early — NOTE: the name has a duplicate
+  row at **Health Fitness line 1915** which stayed `[ ]` until
+  bookkeeping; both flipped `[x]` together at ship — same
+  duplicate-row pattern as `imagine`/`forge`/`consilio`). Spec commit
+  `8de613b` · feature commit `f0b480b` (`apps/barbell` +
+  `package-lock.json` — the workspace was registered via `npm install`,
+  lock diff = workspace/link entries only) · bookkeeping commit (this
+  entry).
+- `npx openspec validate --specs` → **309 passed, 0 failed** (after the
+  spec's Prettier reflow; spec = 13 requirements / 17 scenarios / 12
+  checklist items, all checked).
+- `bash scripts/verify-app.sh barbell` → exit 0 on run 1 AND run 2 on
+  the final tree, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/barbell` (coverage gate) → **12 test files,
+    24/24 passed**; coverage **100%** — statements 71/71, branches
+    31/31, functions 33/33, lines 63/63; "No files with missing
+    coverage", 13 files fully covered
+  - `next build` (barbell) → exit 0, Next.js 16.5.1 (Turbopack) static
+    export; `apps/barbell/out/index.html` **50,739 B** — grep-verified:
+    Oswald `wght@400;500;600;700` + `PT+Sans:wght@400;700` Google Fonts
+    stylesheet, title "Barbell — Gym & CrossFit Template",
+    componentdock.com credit, 5 unique picsum `barbell-*` seeds
+    (training, lift, summit, box2, food), 0 `colorlib`
+- Repo-wide `npm run gate` → **GATE_EXIT=0** (run for real, log kept
+  this run): tsc 0 · eslint 0 · full-coverage vitest **3321 test files,
+  9041/9041 passed** (+12 files / +24 tests vs iteration 308 = exactly
+  `apps/barbell`), coverage 100% — statements 22920/22920, branches
+  7656/7656, functions 11287/11287, lines 21581/21581, "No files with
+  missing coverage" · `npm run build` exit 0, **309/309
+  `out/index.html` fresh** · openspec 309/0 · Prettier clean on every
+  touched file (spec, app, README, PIPELINE, TEMPLATES) · provenance
+  greps 0 matches in `apps/barbell/src` + `apps/barbell/out/index.html`,
+  0 filenames, `'use client'` on exactly 3 files (Header, Hero,
+  Booking).
+- Component parity vs the React twin (strict `diff`, `'use client'`
+  directives and the `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` swap normalized): **17/22 shared files
+  byte-identical** (6/11 components — Services, Quote, Boxes,
+  MapSection, Footer, BrandIcon — plus all 10 component tests +
+  `test/setup.ts`; the other 5 differ only by the directive (Header,
+  Hero, Booking) and/or the `ButtonLink` import swap (Hero, Lifestyle,
+  CallToAction); normalized re-diff = 0 copy deltas); `App.test` →
+  `page.test.tsx` (the `document.title` assertion moves out;
+  banner/main/contentinfo + the 5 section headings + the 3 giant h1
+  labels keep) + `layout.test.tsx` (title / description / Oswald + PT
+  Sans stylesheet / `lang`); `@theme` tokens 1:1 (brand `#82d026` /
+  brand-dark `#6da81f`, ink `#081624` / `#050e17`, mist `#f3f4ff`,
+  muted `#858585`, primary-50..900 lime ramp, PT Sans `--font-sans` +
+  Oswald `--font-display`); `globals.css` with the conventions-required
+  `@source` lines + the twin's class-based `@custom-variant dark` KEPT
+  1:1 (light-only template); **12 test files, 24 tests**
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **731 [x], 0 [~]** (excluding the legend line), **316 unique checked
+  names**; README **316 / 2928 (731 checked lines)** + the new
+  `Crossfit 2` clause ("is listed in the Bootstrap and Health Fitness
+  categories") + `barbell` appended to the apps parenthetical +
+  `apps/barbell (iteration 309)` in the ported bullet; spec checklist
+  12/12; spec 13 req / 17 scenarios; provenance 0; client boundary 3
+  files; export title + credit + Oswald/PT Sans + 5 seeds confirmed.
+- Template: `apps/barbell` ← ColorLib "Crossfit 2" (Bootstrap line 374
+  - Health Fitness line 1915) ← React ref
+    `/root/free-react-templates/apps/barbell`.
+- PIPELINE top-3 backlog: 1) Crypto Currency → `coinly`, 2) Deejee →
+  `decibel`, 3) Dentista → `enamel`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target
+  (no deploy config invented, per OUT OF SCOPE); (b) the `Design`
+  TEMPLATES.md row (line 2118) shares `componentdock-demo-atelier` with
+  the three Ashion rows — needs a new app-name decision when claimed;
+  (c) the three ColorLib "Imagine" slug rows (lines 1122 / 2139 / 2412)
+  are `[x]` in the React repo against the same `imagine` demo (React
+  stale-bookkeeping commit `94d746106`), but `apps/imagine` implements
+  "Creative Agency 2", not that design — left `[ ]` here pending an
+  app-name decision.
 
 Iteration 308 — `axiom` (2027-01-02), all run for real:
 

@@ -77,8 +77,8 @@ lucide-react icons).
      `#82D026`, white search icon).
   2. `.hero-slider` — 3 identical-structure slides (photo, height 703px,
      padding-top 220px): h1 "What is Crossfit?" (90px white, weight 700)
-     + lorem paragraph + `a.primary-btn` "Read More". Nav arrows: 84×84
-     `#081624` squares, white glyphs, hover `#82D026`.
+     - lorem paragraph + `a.primary-btn` "Read More". Nav arrows: 84×84
+       `#081624` squares, white glyphs, hover `#82D026`.
   3. `.booking-classes` — 2 columns: left lime photo panel (height
      280px) with h2 "Book Your First Class" (48px white) + p; right
      `#F3F4FF` form panel (height 265px, 48px-tall borderless Oswald
@@ -165,17 +165,17 @@ Barbell lives in `apps/barbell` and uses shared components from
 
 ## Design tokens (measured, as rendered by this app)
 
-| Token | Value | Where |
-| --- | --- | --- |
-| `--color-brand` | `#82d026` | buttons, active nav, tiles, CTA band, phone circle, hover discs |
-| `--color-brand-dark` | `#6da81f` | hover states |
-| `--color-ink` | `#081624` | headings, arrows, Join Now, address card, footer |
-| `--color-ink-dark` | `#050e17` | Join Now hover |
-| `--color-mist` | `#f3f4ff` | phone pill, booking form |
-| `--color-muted` | `#858585` | body/placeholder text |
-| primary scale 50–900 | lime ramp around `#82d026` | shared ui `primary` variants |
-| `--font-sans` | PT Sans | body |
-| `--font-display` | Oswald | headings, nav, buttons, inputs, footer |
+| Token                | Value                      | Where                                                           |
+| -------------------- | -------------------------- | --------------------------------------------------------------- |
+| `--color-brand`      | `#82d026`                  | buttons, active nav, tiles, CTA band, phone circle, hover discs |
+| `--color-brand-dark` | `#6da81f`                  | hover states                                                    |
+| `--color-ink`        | `#081624`                  | headings, arrows, Join Now, address card, footer                |
+| `--color-ink-dark`   | `#050e17`                  | Join Now hover                                                  |
+| `--color-mist`       | `#f3f4ff`                  | phone pill, booking form                                        |
+| `--color-muted`      | `#858585`                  | body/placeholder text                                           |
+| primary scale 50–900 | lime ramp around `#82d026` | shared ui `primary` variants                                    |
+| `--font-sans`        | PT Sans                    | body                                                            |
+| `--font-display`     | Oswald                     | headings, nav, buttons, inputs, footer                          |
 
 ## Requirements
 
