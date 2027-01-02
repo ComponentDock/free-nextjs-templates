@@ -3,8 +3,65 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 306
-- **Current template:** `forge` — DONE (source ColorLib "Craft" — THREE
+- **Iteration:** 307
+- **Current template:** `imagine` — DONE (source ColorLib "Creative
+  Agency 2" — THREE duplicate checklist rows: **Bootstrap line 372**
+  flipped `[~]` early (`1a7a850`); **Business line 1023** and
+  **Creative line 1538** stayed `[ ]` until bookkeeping; all three now
+  `[x]` — same duplicate-row pattern as `forge`/`consilio`/`edify`).
+  Section-for-section port of the React twin: sticky light header
+  (`bg-white/95 shadow-sm backdrop-blur` — "Imagine" wordmark left,
+  right-aligned links Home (`aria-current=page`) / Service / Project /
+  Blog / Team + Pages ▾ dropdown (Generic, Elements, white card) →
+  hamburger white slide-in panel with dismiss backdrop + close button,
+  `aria-expanded`, link-click close, Escape closes) → hero (`#home`:
+  cover picsum `imagine-grow/1920/1080` + `bg-black/40`, content
+  right-aligned `lg:text-right` / centered on narrow, thin 4.5rem
+  headline "We Provide **Solutions** that Brings **Joy**" with two bold
+  spans, lavender `#908ced → #b56fe8` "Hire Us Now!" pill → `#service`)
+  → Services (`#service`: centered "Latest News from all categories" +
+  4 lucide cards Rocket / Wand2 / Gift / Phone — Easy Flight Search /
+  Get Hotel Offers / Holiday Packages / Dedicated Support, `#777777`
+  icons with gradient-text hover, `#f4f4f4` outline "View Details"
+  pill) → About (`#about`: picsum `imagine-about-bg` cover +
+  `bg-black/50`; left h2 "We can be your digital Problems Solution
+  Partner" + paragraph + two white-outline circle buttons ("What we
+  offer", "Get a free quote"), right `imagine-about/600/700` photo,
+  `lg:grid-cols-2` stacks on narrow) → Projects (`#project`: centered
+  "Latest Project on the go", 4-card grid `imagine-project-1..4/800/600`
+  with uppercase labels + captions) → Skills (`#skills`: `bg-black`
+  split — "Our Fields of Expertness" + lorem left, 3 conic-gradient
+  rings Wireframing 83% / User Research 90% / User Experience 75% right)
+  → Team (`#team`: "About Creative Agency Team" + "Who are in extremely
+  love with eco friendly system.", 4 portrait cards
+  `imagine-team-1..4/400/500` with `bg-black/60` hover social overlay —
+  Facebook / Twitter / LinkedIn — Ethel Davis / Rodney Cooper / Dora
+  Walker / Lena Keller) → Testimonials (`#testimonials`: picsum
+  `imagine-testimonial-bg/1920/900` + `from-brand-start to-brand-end
+opacity-60` overlay, Quote icon, blockquote, "Mark Alviro Wiens" /
+  "CEO at Google") → Blog (`#blog`: "Latest From Our Blog", 4 cards
+  `imagine-blog-1..4/800/600` with black date badge, gradient-text
+  title hover, likes / comments meta) → `#222222` footer (Top Products
+  4 links hover `#8490ff`, Newsletter — trust line + email input +
+  gradient "Subscribe" pill with arrow, validation error + success
+  state, Instagram Feed 8 thumbs `imagine-insta-1..8/200/200`, bottom
+  bar with the ♥ **Component Dock** link + 4 `#111111` inline-SVG
+  social squares Facebook / Twitter / Dribbble / Behance); **`'use
+client'` on exactly 2 files** (Navbar, Footer); component parity with
+  the twin — strict `diff`: **9/11 shared component files
+  byte-identical** (Footer differs only by the `'use client'`
+  directive + blank line; Navbar by the directive + the
+  `@free-react-templates/ui` → `@free-nextjs-templates/ui` `cn` swap +
+  a 2-line client-component comment; normalized re-diff = 0 copy
+  deltas); `page.tsx` keeps the twin's section order with the
+  `document.title` effect dropped for the `metadata` export,
+  `globals.css` = the twin's `index.css` + the conventions-required
+  `@source` lines; `@theme` tokens 1:1 (brand-start `#908ced`,
+  brand-end `#b56fe8`, periwinkle `#8490ff`, ink `#000000`, footer
+  `#222222`, social `#111111`, icon `#777777`, outline `#f4f4f4`,
+  Poppins `--font-sans` 100–700 via the layout `<link>`); **12 test
+  files, 38 tests**
+- **Previous template (306):** `forge` — DONE (source ColorLib "Craft" — THREE
   duplicate checklist rows: **Bootstrap line 371** flipped `[~]` early
   (`4e3b59b`); **Business line 1020** and **Creative line 1536** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
@@ -207,7 +264,23 @@ page`) / About / Services ▾ (dropdown — Branding / Web Design / App
     Roboto `--font-display`); `globals.css` with the conventions-required
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (this template HAS a dark-mode toggle); **19 test files, 46 tests**
-- **Spec:** `openspec/specs/template-forge/spec.md` — **11 requirements
+- **Spec:** `openspec/specs/template-imagine/spec.md` — **11 requirements
+  / 14 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 15-item
+  verification checklist (all 15 checked)**; `npx openspec validate
+--specs` → **307 passed, 0 failed**; inherits the React prep's design
+  findings (the canonical preview `preview.colorlib.com/theme/
+creative-agency-2/` is HTTP 404 and the portal hash redirect lands on
+  an unrelated theme — cross-verified instead against the live
+  `preview.colorlib.com/theme/creativeagency/` + the TEMPLATES.md
+  screenshot `agency-free-agency-website-template.jpg`, with the
+  sibling-slug trap documented: `creative-agency-2-2` is a different
+  template claimed as `axiom`) + the measured token table (gradient
+  `#908ced → #b56fe8`, periwinkle `#8490ff`, footer `#222222`, social
+  `#111111`, icon `#777777`, outline `#f4f4f4`, Poppins 100–700, 72px /
+  weight-100 hero headline with weight-700 spans, 120px section rhythm)
+  - the naming note (source name forbidden as app name) + the 10-item
+    port-delta list.
+- **Previous spec (306):** `openspec/specs/template-forge/spec.md` — **11 requirements
   / 21 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 14-item
   verification checklist (all 14 checked)**; `npx openspec validate
 --specs` → **306 passed, 0 failed**; inherits the React prep's design
@@ -1452,6 +1525,68 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 307 — `imagine` (2027-01-02), all run for real:
+
+- Claim commit `1a7a850` (the `Creative Agency 2` TEMPLATES.md
+  **Bootstrap** row, line 372, flipped `[~]` early — NOTE: the name has
+  **duplicate rows at Business line 1023 and Creative line 1538** which
+  stayed `[ ]` until bookkeeping; all three flipped `[x]` together at
+  ship — same duplicate-row pattern as `forge`/`consilio`/`edify`). Spec
+  commit `d2b910e` · feature commit `6460fd3` (`apps/imagine` +
+  `package-lock.json` — the workspace was registered via `npm install`,
+  lock diff = workspace/link entries only) · bookkeeping commit (this
+  entry).
+- `npx openspec validate --specs` → **307 passed, 0 failed** (after the
+  spec's Prettier reflow; spec = 11 requirements / 14 scenarios / 15
+  checklist items, all checked).
+- `bash scripts/verify-app.sh imagine` → exit 0 on run 1 AND run 2 on
+  the final tree, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/imagine` (coverage gate) → **12 test files,
+    38/38 passed**; coverage **100%** — statements 81/81, branches 20/20,
+    functions 45/45, lines 75/75; "No files with missing coverage", 13
+    files fully covered
+  - `next build` (imagine) → exit 0, Next.js 16.5.1 (Turbopack) static
+    export; `apps/imagine/out/index.html` **90,753 B** — grep-verified:
+    Poppins Google Fonts stylesheet, title "Imagine — Creative Agency",
+    componentdock.com credit, 24 unique picsum `imagine-*` seeds (grow,
+    about-bg, about, project-1..4, team-1..4, testimonial-bg, blog-1..4,
+    insta-1..8), 0 `colorlib`
+- Repo-wide: full `npx vitest run --coverage.enabled=false` → **3297
+  files, 8985/8985 passed**; full `npx vitest run` (coverage, config
+  thresholds 100%) → **cov_rc=0, 3297 files / 8985 tests passed,
+  coverage 100%** — statements 22786/22786, branches 7611/7611,
+  functions 11212/11212, lines 21461/21461, "No files with missing
+  coverage", 3574 files fully covered · full `npm run build` →
+  **BUILD_EXIT=0, 307/307 `apps/*/out/index.html` present, 0 error
+  lines** · repo `npx tsc --noEmit` 0 · repo `npx eslint .` 0 · openspec
+  307/0 · Prettier clean on every touched file (README, PIPELINE,
+  TEMPLATES, spec, app) · provenance greps 0 matches in
+  `apps/imagine/src` + `apps/imagine/out/index.html`, 0 filenames,
+  `'use client'` on exactly 2 files (Navbar, Footer).
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **726 [x], 0 [~]** (excluding the legend line), **314 unique checked
+  names**; README **314 / 2928 (726 checked lines)** + the new
+  `Creative Agency 2` clause ("is listed in the Bootstrap, Business and
+  Creative categories") + `imagine` appended to the apps parenthetical +
+  `apps/imagine (iteration 307)` in the ported bullet; spec checklist
+  15/15; spec 11 req / 14 scenarios; provenance 0; client boundary 2
+  files; export title + credit + Poppins + 24 seeds confirmed.
+- Template: `apps/imagine` ← ColorLib "Creative Agency 2" (Bootstrap
+  line 372 + Business line 1023 + Creative line 1538) ← React ref
+  `/root/free-react-templates/apps/imagine`.
+- PIPELINE top-3 backlog: 1) Creative Agency 2 2 → `axiom`, 2) Crossfit
+  2 → `barbell`, 3) Crypto Currency → `coinly`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target
+  (no deploy config invented, per OUT OF SCOPE); (b) the `Design`
+  TEMPLATES.md row (line 2118) shares `componentdock-demo-atelier` with
+  the three Ashion rows — needs a new app-name decision when claimed;
+  (c) NEW — the three ColorLib "Imagine" slug rows (lines 1122 / 2139 / 2412) are `[x]` in the React repo against the same `imagine` demo
+  (React stale-bookkeeping commit `94d746106`), but `apps/imagine`
+  implements "Creative Agency 2", not that design — left `[ ]` here
+  pending an app-name decision.
 
 Iteration 306 — `forge` (2027-01-02), all run for real:
 
@@ -23670,9 +23805,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Creative Agency 2 → `imagine`
-2. Creative Agency 2 2 → `axiom`
-3. Crossfit 2 → `barbell`
+1. Creative Agency 2 2 → `axiom`
+2. Crossfit 2 → `barbell`
+3. Crypto Currency → `coinly`
 
 ## Open decisions
 
