@@ -3,8 +3,61 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 307
-- **Current template:** `imagine` — DONE (source ColorLib "Creative
+- **Iteration:** 308
+- **Current template:** `axiom` — DONE (source ColorLib "Creative
+  Agency 2 2" — THREE duplicate checklist rows: **Bootstrap line 373**
+  flipped `[~]` early (`a34c5dd`); **Business line 1024** and
+  **Creative line 1539** stayed `[ ]` until bookkeeping; all three now
+  `[x]` — same duplicate-row pattern as `imagine`/`forge`/`consilio`).
+  Section-for-section port of the React twin: transparent header
+  (blue-square "A" logo + "Axiom" wordmark left, centered nav links Home
+  (`aria-current=page`) / About / Work / Services / Blog / Contact with
+  4px `#00A7FF` underline on hover/active + Pages ▾ dropdown (Work
+  Details, Elements, white card), right "Say Hi" with 3px `#FFCB00`
+  underline, hamburger → white slide-in panel with dismiss backdrop +
+  close button, `aria-expanded`, link-click close, Escape closes) →
+  white hero (`#home`: 50px/500 headline "We are Design and Development
+  Agency based on California" with "Design and Development" underlined,
+  "Brows Our Products" typo kept 1:1 with yellow underline, soft purple
+  circle `#b79ced` upper-left + mint triangle `#8fe3c0` rotate-45
+  lower-right) → video band (picsum `axiom-video/1600/900` cover,
+  `lg:ml-[20%]` offset, 120px `#0181F5` play circle → YouTube
+  `BnTroF3vEqg`) → Works (`#work`: "Projects" eyebrow + "Our Works"
+  h2, staggered 2×2 grid `axiom-work-1..4/600/520` — Social App / iOS
+  Design System / Product Packaging / Uber App Design, blue
+  `bg-accent/20` hover overlay with plus link, 26px headings with 2×125px
+  `#FFCB00` bar, second column `lg:ml-[16.66%] lg:pt-20`, outline
+  "More Products" pill) → black Services (`#000`: white "Services" +
+  "We're a full-service UX design agency, We build digital products and
+  brands", 3 `#333`-bordered cards UX Research / UI Design /
+  Development, hover `#808080`, `p-[45px_40px_65px]`) → Brands (6
+  grayscale wordmarks Vertex / Nimbus / Polar / Hexa / Craftly / Lumen)
+  → Build (`#about`: `axiom-build/800/600` image left; right "We Help
+  you to Build your Product and Brand For Big or Small" + `#727272`
+  paragraph + yellow-underlined "Visit Our Profile") → Counters
+  (`#facts`: "Quick Fact" + 3 `#615CFD` 50px stats 220 / 7930 / 67
+  with `#1F1F1F` labels) → Instagram (5 × `w-1/5`
+  `axiom-insta-1..5/400/400` tiles with `bg-accent/20` hover overlay +
+  inline-SVG Instagram icon, capped by the full-width `#00A7FF`
+  "Visit Our Work" band) → `#000` footer (Follow Us — Facebook /
+  Twitter / Instagram / Youtube / Pinterest inline SVGs, hover
+  `#00A7FF`; Links — Services / Work / About; Address — 300, A-block,
+  Green lane, USA · support@creative.com · +10 672 367 3789; copyright
+  bar under `rgba(255,255,255,0.2)` border with the ♥ **Component
+  Dock** credit in `#919191`); **`'use client'` on exactly 1 file**
+  (Header); component parity with the twin — strict `diff`: **10/11
+  shared component files byte-identical** (Header = directive + `cn`
+  import swap + 3-line client comment; normalized re-diff = 0 copy
+  deltas), **10/10 component tests + `test/setup.ts` byte-identical**;
+  `page.tsx` keeps the twin's 10-section order with the
+  `document.title` effect dropped for the `metadata` export,
+  `globals.css` = the twin's `index.css` + the conventions-required
+  `@source` lines; `@theme` tokens 1:1 (accent `#00A7FF`, play
+  `#0181F5`, yellow `#FFCB00`, counter `#615CFD`, ink `#1F1F1F`, body
+  `#727272`, copyright `#919191`, card `#333333`/`#808080`, Poppins
+  `--font-sans` 100–700 via the layout `<link>`); **12 test files, 32
+  tests**
+- **Previous template (307):** `imagine` — DONE (source ColorLib "Creative
   Agency 2" — THREE duplicate checklist rows: **Bootstrap line 372**
   flipped `[~]` early (`1a7a850`); **Business line 1023** and
   **Creative line 1538** stayed `[ ]` until bookkeeping; all three now
@@ -264,7 +317,21 @@ page`) / About / Services ▾ (dropdown — Branding / Web Design / App
     Roboto `--font-display`); `globals.css` with the conventions-required
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (this template HAS a dark-mode toggle); **19 test files, 46 tests**
-- **Spec:** `openspec/specs/template-imagine/spec.md` — **11 requirements
+- **Spec:** `openspec/specs/template-axiom/spec.md` — **13 requirements
+  / 19 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 16-item
+  verification checklist (all 16 checked)**; `npx openspec validate
+--specs` → **308 passed, 0 failed**; inherits the React prep's design
+  reference findings (canonical preview
+  `preview.colorlib.com/theme/creative-agency-2-2/` 404s → portal serves
+  it at `/theme/creativeagency2/`; DOM 21.8 KB + `style.css` 55.4 KB
+  extracted there; sibling-slug trap: "Creative Agency 2" ≠ "Creative
+  Agency 2 2" — the former shipped as `imagine`) + the measured token
+  table (accent `#00A7FF`, play `#0181F5`, yellow `#FFCB00`, counter
+  `#615CFD`, ink `#1F1F1F`, body `#727272`, copyright `#919191`, card
+  `#333333`/`#808080`, Poppins 100–700, 46px/600 section titles, hero
+  pt 255 / pb 160, video 20% left offset) + the naming note (source name
+  forbidden as app name) + the 10-item port-delta list.
+- **Previous spec (307):** `openspec/specs/template-imagine/spec.md` — **11 requirements
   / 14 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 15-item
   verification checklist (all 15 checked)**; `npx openspec validate
 --specs` → **307 passed, 0 failed**; inherits the React prep's design
@@ -1525,6 +1592,69 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 308 — `axiom` (2027-01-02), all run for real:
+
+- Claim commit `a34c5dd` (the `Creative Agency 2 2` TEMPLATES.md
+  **Bootstrap** row, line 373, flipped `[~]` early — NOTE: the name has
+  **duplicate rows at Business line 1024 and Creative line 1539** which
+  stayed `[ ]` until bookkeeping; all three flipped `[x]` together at
+  ship — same duplicate-row pattern as `imagine`/`forge`/`consilio`). Spec
+  commit `b38b447` · feature commit `996ef30` (`apps/axiom` +
+  `package-lock.json` — the workspace was registered via `npm install`,
+  lock diff = workspace/link entries only) · bookkeeping commit (this
+  entry).
+- `npx openspec validate --specs` → **308 passed, 0 failed** (after the
+  spec's Prettier reflow; spec = 13 requirements / 19 scenarios / 16
+  checklist items, all checked).
+- `bash scripts/verify-app.sh axiom` → exit 0 on run 1 AND run 2 on
+  the final tree, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/axiom` (coverage gate) → **12 test files,
+    32/32 passed**; coverage **100%** — statements 63/63, branches 14/14,
+    functions 42/42, lines 57/57; "No files with missing coverage", 13
+    files fully covered
+  - `next build` (axiom) → exit 0, Next.js 16.5.1 (Turbopack) static
+    export; `apps/axiom/out/index.html` **68,298 B** — grep-verified:
+    Poppins `wght@100;300;400;500;600;700` stylesheet, title "Axiom —
+    Creative Agency", componentdock.com credit, "Brows Our Products"
+    typo copy, YouTube `BnTroF3vEqg` play link, 11 unique picsum
+    `axiom-*` seeds (video, work-1..4, build, insta-1..5), 0 `colorlib`
+- Repo-wide `npm run gate` (typecheck && lint && test:coverage && build)
+  → all four stages exit 0: repo `npx tsc --noEmit` 0, repo
+  `npx eslint .` 0, the full-coverage `vitest run` (config thresholds
+  100%) exit 0, `npm run build` exit 0 with **308/308
+  `apps/*/out/index.html` fresh** (re-counted by mtime after the run) ·
+  full `npx vitest run --coverage.enabled=false` → **3309 files,
+  9017/9017 passed, exit 0** (+12 files / +32 tests vs iteration 307 =
+  exactly `apps/axiom`) · openspec
+  308/0 · Prettier clean on every touched file (spec, app, README,
+  PIPELINE, TEMPLATES) · provenance greps 0 matches in `apps/axiom/src`
+  - `apps/axiom/out/index.html`, 0 filenames, `'use client'` on exactly
+    1 file (Header).
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **729 [x], 0 [~]** (excluding the legend line), **315 unique checked
+  names**; README **315 / 2928 (729 checked lines)** + the new
+  `Creative Agency 2 2` clause ("is listed in the Bootstrap, Business and
+  Creative categories") + `axiom` appended to the apps parenthetical +
+  `apps/axiom (iteration 308)` in the ported bullet; spec checklist
+  16/16; spec 13 req / 19 scenarios; provenance 0; client boundary 1
+  file; export title + credit + Poppins + 11 seeds confirmed.
+- Template: `apps/axiom` ← ColorLib "Creative Agency 2 2" (Bootstrap
+  line 373 + Business line 1024 + Creative line 1539) ← React ref
+  `/root/free-react-templates/apps/axiom`.
+- PIPELINE top-3 backlog: 1) Crossfit 2 → `barbell`, 2) Crypto Currency
+  → `coinly`, 3) Deejee → `decibel`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target
+  (no deploy config invented, per OUT OF SCOPE); (b) the `Design`
+  TEMPLATES.md row (line 2118) shares `componentdock-demo-atelier` with
+  the three Ashion rows — needs a new app-name decision when claimed;
+  (c) the three ColorLib "Imagine" slug rows (lines 1122 / 2139 / 2412)
+  are `[x]` in the React repo against the same `imagine` demo (React
+  stale-bookkeeping commit `94d746106`), but `apps/imagine` implements
+  "Creative Agency 2", not that design — left `[ ]` here pending an
+  app-name decision.
 
 Iteration 307 — `imagine` (2027-01-02), all run for real:
 
@@ -23805,9 +23935,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Creative Agency 2 2 → `axiom`
-2. Crossfit 2 → `barbell`
-3. Crypto Currency → `coinly`
+1. Crossfit 2 → `barbell`
+2. Crypto Currency → `coinly`
+3. Deejee → `decibel`
 
 ## Open decisions
 

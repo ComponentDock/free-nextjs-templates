@@ -113,28 +113,28 @@ which analyzed the live preview DOM + stylesheet and the screenshot:
     brands pt 170; build pt 200; counters pt 200 / pb 170; instagram
     tiles 20% × 5.
 - **Recreation decisions (carried from the React twin):** text wordmark
-  + square icon instead of the original logo image; brand logos are simple
-  grayscale text marks; the owl carousel becomes a static responsive grid;
-  the play button links the original promo video (no video asset copied);
-  social icons are inline SVGs; "Brows Our Products" typo kept 1:1;
-  footer credits Component Dock, never the source site.
+  - square icon instead of the original logo image; brand logos are simple
+    grayscale text marks; the owl carousel becomes a static responsive grid;
+    the play button links the original promo video (no video asset copied);
+    social icons are inline SVGs; "Brows Our Products" typo kept 1:1;
+    footer credits Component Dock, never the source site.
 
 Axiom lives in `apps/axiom` and uses shared components from `packages/ui`
 (`cn` — the twin's only ui import, in Header).
 
 ## Design tokens (measured, as rendered by this app)
 
-| Token | Value | Where |
-| --- | --- | --- |
-| `--color-accent` | `#00a7ff` | nav underline, work/instagram overlays, Visit Our Work band, footer hover, More Products pill |
-| `--color-play` | `#0181f5` | video play circle, logo square |
-| `--color-yellow` | `#ffcb00` | Say Hi / CTA / Visit Our Profile underlines, work heading bars |
-| `--color-counter` | `#615cfd` | Quick Fact numbers |
-| `--color-ink` | `#1f1f1f` | headings, nav, counter labels |
-| `--color-body` | `#727272` | build paragraph, eyebrows |
-| `--color-copyright` | `#919191` | copyright line |
-| `--color-card` / `--color-card-hover` | `#333333` / `#808080` | service card borders |
-| `--font-sans` | Poppins 100–700 | Google Fonts `<link>` in the root layout |
+| Token                                 | Value                 | Where                                                                                         |
+| ------------------------------------- | --------------------- | --------------------------------------------------------------------------------------------- |
+| `--color-accent`                      | `#00a7ff`             | nav underline, work/instagram overlays, Visit Our Work band, footer hover, More Products pill |
+| `--color-play`                        | `#0181f5`             | video play circle, logo square                                                                |
+| `--color-yellow`                      | `#ffcb00`             | Say Hi / CTA / Visit Our Profile underlines, work heading bars                                |
+| `--color-counter`                     | `#615cfd`             | Quick Fact numbers                                                                            |
+| `--color-ink`                         | `#1f1f1f`             | headings, nav, counter labels                                                                 |
+| `--color-body`                        | `#727272`             | build paragraph, eyebrows                                                                     |
+| `--color-copyright`                   | `#919191`             | copyright line                                                                                |
+| `--color-card` / `--color-card-hover` | `#333333` / `#808080` | service card borders                                                                          |
+| `--font-sans`                         | Poppins 100–700       | Google Fonts `<link>` in the root layout                                                      |
 
 ## Requirements
 
@@ -470,6 +470,5 @@ recreation SHALL credit Component Dock
 - [x] No references to the source site (name, domain or URL) in any app
       file or filename — provenance stays in this spec, TEMPLATES.md and
       the commit text
-- [x] ALL THREE TEMPLATES.md "Creative Agency 2 2" rows (lines 373, 1024,
-      1539) marked `[x]` at bookkeeping time (one recreation covers all
+- [x] ALL THREE TEMPLATES.md "Creative Agency 2 2" rows (lines 373, 1024, 1539) marked `[x]` at bookkeeping time (one recreation covers all
       dup rows)
