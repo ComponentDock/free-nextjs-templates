@@ -8,9 +8,10 @@ ColorLib free "Courses" website design (see TEMPLATES.md — the slug repeats
 twice: **Bootstrap line 370** (claimed `[~]` this run) and **Education line
 1709** — one recreation covers both checklist rows), built under a different
 name with the monorepo stack: Next.js (App Router, static export) + React 19
-+ Tailwind CSS 4 + TypeScript. The design was first ported faithfully in the
-React pipeline (`/root/free-react-templates/apps/edify`); that app is the
-PRIMARY reference for this port, section for section.
+
+- Tailwind CSS 4 + TypeScript. The design was first ported faithfully in the
+  React pipeline (`/root/free-react-templates/apps/edify`); that app is the
+  PRIMARY reference for this port, section for section.
 
 The original is an online-learning platform landing page: a **transparent
 header over a violet-gradient hero** (open-book logo + "Edify" wordmark,
@@ -370,7 +371,7 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
    anchors, no `import.meta`, no `injectUiSource`) — nothing to convert
    beyond dropping `main.tsx`/`index.html`/`vite.config.ts`;
    `vitest.config.ts` keeps the app-level `oxc: { jsx: { runtime:
-   'automatic' } }` override (the tsconfig `jsx: preserve`).
+'automatic' } }` override (the tsconfig `jsx: preserve`).
 7. `App.test.tsx` → `page.test.tsx` (the `document.title` assertion moves
    out; the 6 h2 assertions, the h1 check and the footer-column checks
    keep) + `layout.test.tsx` (title / description / Josefin Sans + Mulish
@@ -378,7 +379,7 @@ SHALL credit Component Dock (`https://www.componentdock.com/`) instead.
 8. `test/setup.ts` is the Next-minimal jest-dom line (the twin's `setup.ts`
    is the same single line).
 9. Plain `<img>` (no `next/image`, static export keeps `images: {
-   unoptimized: true }`).
+unoptimized: true }`).
 10. No deploy config (open decision carried in PIPELINE.md); package name
     `@free-nextjs-templates/edify`, workspace registered in
     `package-lock.json`.

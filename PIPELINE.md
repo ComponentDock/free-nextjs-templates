@@ -3,8 +3,69 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 304
-- **Current template:** `consilio` — DONE (source ColorLib "Consultingbiz" — THREE
+- **Iteration:** 305
+- **Current template:** `edify` — DONE (source ColorLib "Courses" — TWO
+  duplicate checklist rows: **Bootstrap line 370** flipped `[~]` early
+  (`a9dfbe5`); **Education line 1709** stayed `[ ]` until bookkeeping;
+  both now `[x]` — same duplicate-row pattern as `canvas`/`settle`/
+  `atelier`). Section-for-section port of the React twin: transparent
+  header over the hero (lucide BookOpen + "Edify" wordmark left,
+  centered links Home (`aria-current=page`) / Courses / About / Blog /
+  Contact, orange "Join Now" + outlined "Log in", scroll >50px → fixed
+  violet→indigo gradient `#c054ff → #5274ff` bar with shadow, mobile
+  hamburger → white slide-in panel with dismiss backdrop + close button,
+  `aria-expanded`, link-click close) → violet→indigo gradient hero
+  (`#home`: white Josefin h1 "Online learning platform", subtext "Build
+  skills with courses, certificates, and degrees online…", orange "Join
+  for Free", picsum `edify-hero/640/520` rounded photo right, stacks
+  below lg) → 3 white service cards (radius 20px, lavender shadow:
+  BookOpen "60+ UX courses" / Users "Expert instructors" / Clock "Life
+  time access", distinct blurbs) → "Our featured courses" (4 cards
+  `edify-course-1..4` — categories User Experience / Design /
+  Development / Data Science, titles, distinct blurbs, 5 orange
+  `#ff7b2e` stars + "(4.5) based on 120"-style ratings, prices $135 /
+  $95 / $149 / $120, outlined "Find out more" link → orange hover) →
+  LearnNewSkills split (`#about`: 80px rounded gradient icon block
+  `#eae2fe → #ec7dfe` with lucide Rocket, h2 "Learn new skills online
+  with top educators", 3 bullet rows — Courses for every step / Learn
+  from the best / Achieve your goals —, picsum `edify-educator/640/480`
+  with a 64px orange circular Play link labeled "Watch how learning
+  works") → Topics (`#topics`: centered h2 "Explore top subjects", 8
+  image cards `edify-topic-1..8` — Programing / Design / Marketing /
+  Photography / Music / Data Science / Language / Business — white
+  uppercase title overlay, `bg-black/25` → `group-hover:bg-indigo/70`
+  indigo wash, full-width outlined "View More Subjects" button) →
+  LearnerOutcomes flipped split (picsum `edify-outcomes` image left via
+  `order-*` swap, right: h2 "Learner outcomes on courses you will take"
+  - 3 bullet rows — Certified learning / Track your progress /
+    Recognized results) → Team ("Community experts": 5 cards
+    `edify-team-1..5` round avatars — Mr. Urela / Mr. Uttom / Mr. Shakil /
+    Mr. Arafat / Mr. Saiful, distinct blurbs) → CtaBanner split (h2 "Take
+    the next step toward your personal and professional goals with us." +
+    paragraph + orange "Join now for Free", picsum `edify-next-step/560/420`
+    right) → indigo `#4255a4` footer (wordmark + blurb "The automated
+    process starts as soon as your clothes go into the machine." + 4
+    inline-SVG socials Facebook/Twitter/LinkedIn/Instagram; Our solutions
+    5 links / Support 4 / Company 4; © bar "© <year> Edify. Made with ♥ by
+    the Edify team." + **the Component Dock credit**); **`'use client'` on
+    exactly 1 file** (Header — scroll listener + mobile-menu state); the
+    other 9 components, `page` and `layout` stay server components (footer
+    year renders once at build); ZERO copy deltas — strict `diff`:
+    **20/21 shared files byte-identical to the React twin** (Header differs
+    only by the `'use client'` directive + the `@free-react-templates/ui`
+    → `@free-nextjs-templates/ui` `cn` import swap; normalized re-diff = 0
+    copy deltas); 10 components + 10 component tests + `test/setup.ts` (the
+    Next-minimal jest-dom line) + `page.test.tsx` + `layout.test.tsx`;
+    `@theme` tokens 1:1 (brand `#c86fff`, brand-deep `#ae59ff`, indigo
+    `#4255a4`, indigo-deep `#415094`, navy `#1f2b7b`, accent `#ff9f67`,
+    star `#ff7b2e`, lavender `#f9f9ff`, lavender-line `#f0e9ff`, widget
+    `#fbf9ff`, body `#10285d`, muted `#6e7697`, team-muted `#57667e`,
+    grad-a `#c054ff`, grad-b `#5274ff`, Mulish `--font-sans` + Josefin
+    Sans `--font-display`); `globals.css` with the conventions-required
+    `@source` lines + the twin's class-based `@custom-variant dark` KEPT
+    1:1 (light-only template, kept for shared-ui parity); **12 test files,
+    19 tests**
+- **Previous template (304):** `consilio` — DONE (source ColorLib "Consultingbiz" — THREE
   duplicate checklist rows: **Bootstrap line 369** flipped `[~]` early
   (`5c66435`); **Business line 1015** and **Consulting line 1457** stayed
   `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
@@ -88,7 +149,21 @@ run; update this file at the end of every run.
     Roboto `--font-display`); `globals.css` with the conventions-required
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (this template HAS a dark-mode toggle); **19 test files, 46 tests**
-- **Spec:** `openspec/specs/template-consilio/spec.md` — **19 requirements
+- **Spec:** `openspec/specs/template-edify/spec.md` — **12 requirements
+  / 15 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 13-item
+  verification checklist (all 13 checked)**; `npx openspec validate
+--specs` → **305 passed, 0 failed**; inherits the React prep's design
+  reference findings (live preview `preview.colorlib.com/theme/courses/`
+  HTTP 200 ~40KB + `assets/css/style.css` 65KB, screenshot
+  `courses-free-template.jpg` 1200×946) + the measured token table
+  (violet `#c86fff` / `#ae59ff`, sticky gradient `#c054ff → #5274ff`,
+  indigo `#4255a4` / `#415094`, orange `#ff9f67`, star `#ff7b2e`,
+  lavenders `#f9f9ff` / `#f0e9ff` / `#fbf9ff`, body `#10285d`, muted
+  `#6e7697`, team-muted `#57667e`, navy `#1f2b7b`, Josefin Sans +
+  Mulish 300–700, radius-5 buttons, radius-20 service cards /
+  radius-10 course cards) + the naming note (source name forbidden as
+  app name) + the 10-item port-delta list.
+- **Previous spec (304):** `openspec/specs/template-consilio/spec.md` — **19 requirements
   / 26 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 13-item
   verification checklist (all 13 checked)**; `npx openspec validate
 --specs` → **304 passed, 0 failed**; live preview re-probed for this run
@@ -1307,6 +1382,59 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 305 — `edify` (2027-01-02), all run for real:
+
+- Claim commit `a9dfbe5` (the `Courses` TEMPLATES.md **Bootstrap** row,
+  line 370, flipped `[~]` early — NOTE: the name has a DUPLICATE row at
+  **Education line 1709** which stayed `[ ]` until bookkeeping; both
+  flipped `[x]` together at ship — same duplicate-row pattern as
+  `canvas`/`settle`/`atelier`). Spec commit `21b8a92` · feature commit
+  `46cc725` (`apps/edify` + `package-lock.json` — the workspace was
+  registered via `npm install`; the lock diff is +28 lines of
+  workspace/link entries only, no version churn) · bookkeeping commit
+  (this entry).
+- `npx openspec validate --specs` → **305 passed, 0 failed** (re-run
+  after the spec's Prettier reflow and again at bookkeeping).
+- `bash scripts/verify-app.sh edify` → exit 0 on run 1 AND run 2 on the
+  final tree, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/edify` (coverage gate) → **12 test files,
+    19/19 passed**; coverage **100%** — statements 54/54, branches 8/8,
+    functions 36/36, lines 51/51; 12 files fully covered, 0 with
+    missing coverage
+  - `next build` (edify) → exit 0, Next.js 16.5.1 static export;
+    `apps/edify/out/index.html` **94,656 B** — grep-verified: Josefin
+    Sans + Mulish Google Fonts stylesheet, page title "Edify — Online
+    Learning Platform", componentdock.com credit, **21 of the 21 picsum
+    seeds in the HTML** (`edify-hero`, `edify-course-1..4`,
+    `edify-educator`, `edify-topic-1..8`, `edify-outcomes`,
+    `edify-team-1..5`, `edify-next-step` — no client-only slides here),
+    0 `colorlib`
+- Repo-wide gates (run for real): full `npx vitest run` → exit 0,
+  **3275 test files, 8917/8917 passed**, coverage **100%**
+  (statements 22644/22644, branches 7569/7569, functions 11130/11130,
+  lines 21330/21330; 3551 files fully covered, 1 pre-existing empty file
+  skipped, 0 with missing coverage) · full `npm run build` →
+  `BUILD_EXIT=0`, **305/305** `apps/*/out/index.html` rebuilt (305
+  "Compiled successfully" lines), 0 `error`/`failed`/`ELIFECYCLE` lines ·
+  repo `npx tsc --noEmit` → exit 0 · repo `npx eslint .` → exit 0 ·
+  openspec 305/0 · Prettier clean on every file this run touched
+  (PIPELINE.md, README.md, TEMPLATES.md, the spec, all app files).
+- Strict `diff` vs the React twin: **20/21 shared files byte-identical**
+  (the other one — Header — differs only by the `'use client'`
+  directive and the `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` `cn` import swap; a normalized re-diff
+  confirms ZERO copy deltas). Provenance:
+  `grep -rin -e colorlib -e free-react-templates -e import.meta -e
+react-router apps/edify/src` → 0 matches; `grep -ic colorlib
+apps/edify/out/index.html` → 0; `find apps/edify -iname '*colorlib*'`
+  → 0 filenames; `'use client'` on exactly 1 non-test file (Header).
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **720 [x], 0 [~]** (excluding the legend line), **2208 [ ]**,
+  **312 unique checked names**; README **312 / 2928 (720 checked
+  lines)** + `Courses` duplicate-category note (Bootstrap, Education).
 
 Iteration 304 — `consilio` (2027-01-01), all run for real:
 
