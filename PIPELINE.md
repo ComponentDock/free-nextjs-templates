@@ -3,8 +3,66 @@
 Single-writer pipeline for the Next.js template recreation. One template per
 run; update this file at the end of every run.
 
-- **Iteration:** 305
-- **Current template:** `edify` — DONE (source ColorLib "Courses" — TWO
+- **Iteration:** 306
+- **Current template:** `forge` — DONE (source ColorLib "Craft" — THREE
+  duplicate checklist rows: **Bootstrap line 371** flipped `[~]` early
+  (`4e3b59b`); **Business line 1020** and **Creative line 1536** stayed
+  `[ ]` until bookkeeping; all three now `[x]` — same duplicate-row
+  pattern as `consilio`/`gambit`/`edify`). Section-for-section port of
+  the React twin: transparent header over the hero (uppercase letter-
+  spaced "Forge" wordmark left, centered links Home (`aria-current=
+page`) / About / Services ▾ (dropdown — Branding / Web Design / App
+  Design / Start Up, white card, teal hover) / Portfolio / Contact,
+  dimmed white/50 links with solid-white active, right search form
+  (Search icon + "Search..." input), mobile hamburger → white slide-in
+  panel with dismiss backdrop + close button, `aria-expanded`, link-
+  click close, Escape closes) → full-screen hero (`#home`: cover picsum
+  `forge-1/1920/1080`, `bg-black/40` overlay, white uppercase h1 "We
+  Are **Creative** Agency" 5rem/700 with the teal `#20c997`
+  highlighter span (`bg-brand` + double box-shadow), 60px white
+  circular Play button → YouTube lightbox `_VnYSoMI-9Q` with X close,
+  "Watch Video" caption) → About (`#about`: eyebrow "Who We Are" +
+  70×6px black divider + h2 "We Are **Design Agency** That Bring Your
+  Ideas Alive" + 2 lorem paragraphs + outline-black "Learn More" →
+  `#services`; right: picsum `forge-2/800/600` figure with
+  `shadow-[10px_10px_0_#eee]`) → Portfolio (`#portfolio`: blue-gray
+  `#90a8af`, centered h2 "Latest Work", 2×2 grid `forge-3..6/900/650`
+  with `bg-black/50` hover reveal "Work Name Here" / "Category Here",
+  outline-white "More Portfolio") → Services (`#services`: eyebrow
+  "Featured Services" + divider + h2 "The **Services** That We Are
+  Providing" + 2 lorem paragraphs left; 2×2 lucide cards Shield /
+  Monitor / Smartphone / Rocket — Branding / Web Design / App Design /
+  Start Up, h3 + one-line lorem) → Testimonials (`#testimonials`:
+  `bg-surface` `#f8f9fa`, centered h2 "Testimonial", white card with
+  60px round avatar `forge-7..10/120/120` — John Smith / Joshua
+  Darren / Megan Ruiz / Sofia Alvarez, "XYZ Inc. Client" role,
+  blockquote; prev/next wrap-around controls + 4 dots with
+  `aria-current`) → teal `#20c997` CTA band (h3 "Do You Have An
+  Awesome Project In Mind?", lorem line, outline-white "Get In Touch!"
+  → `#contact`) → dark `#333` footer (About Forge blurb + 4 inline-SVG
+  socials Twitter/Facebook/LinkedIn/Instagram; Contact Info Address /
+  Telephone / Email; Quick Links About / Terms of Use / Disclaimers /
+  Contact; © bar "Copyright © <year> All Rights Reserved | Made with ♥
+  by Forge — More templates at" + **the Component Dock credit**);
+  **`'use client'` on exactly 3 files** (Header — dropdown + mobile
+  menu + Escape listener; Hero — video lightbox; Testimonials —
+  carousel); the other 5 components, `page` and `layout` stay server
+  components (footer year renders once at build); strict `diff` vs the
+  React twin: **14/17 shared files byte-identical** (5/8 components —
+  About, Portfolio, Services, CtaBanner, Footer — plus all 8 component
+  tests and `test/setup.ts`; the 3 client components differ only by
+  the `'use client'` directive + the `@free-react-templates/ui` →
+  `@free-nextjs-templates/ui` `cn` import swap in Header/Testimonials;
+  normalized re-diff = 0 copy deltas); 8 components + 8 component
+  tests + `test/setup.ts` (the Next-minimal jest-dom line) +
+  `page.test.tsx` + `layout.test.tsx`; `@theme` tokens 1:1 (brand
+  `#20c997`, brand-deep `#1ba87e`, brand-light `#3ce0af`, portfolio
+  `#90a8af`, footer `#333333`, surface `#f8f9fa`, secondary `#6c757d`,
+  body `#212529`, Raleway `--font-sans` 300/400/700); `globals.css`
+  with the conventions-required `@source` lines + the twin's
+  class-based `@custom-variant dark` KEPT 1:1 (light-only template,
+  kept for shared-ui parity); **10 test files, 30 tests**
+- **Previous template (305):** `edify` — DONE (source ColorLib "Courses" — TWO
   duplicate checklist rows: **Bootstrap line 370** flipped `[~]` early
   (`a9dfbe5`); **Education line 1709** stayed `[ ]` until bookkeeping;
   both now `[x]` — same duplicate-row pattern as `canvas`/`settle`/
@@ -149,7 +207,19 @@ run; update this file at the end of every run.
     Roboto `--font-display`); `globals.css` with the conventions-required
     `@source` lines + the twin's class-based `@custom-variant dark` KEPT
     1:1 (this template HAS a dark-mode toggle); **19 test files, 46 tests**
-- **Spec:** `openspec/specs/template-edify/spec.md` — **12 requirements
+- **Spec:** `openspec/specs/template-forge/spec.md` — **11 requirements
+  / 21 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 14-item
+  verification checklist (all 14 checked)**; `npx openspec validate
+--specs` → **306 passed, 0 failed**; inherits the React prep's design
+  reference findings (live preview `preview.colorlib.com/theme/craft/`
+  HTTP 200, 55KB Bootstrap stylesheet, screenshot
+  `craft-free-template.jpg` 1200×946) + the measured token table (teal
+  `#20c997` / `#1ba87e` / `#3ce0af`, portfolio `#90a8af`, footer `#333`,
+  surface `#f8f9fa`, secondary `#6c757d`, body `#212529`, hero overlay
+  `#000` @ .4, offset shadow `#eee`, Raleway 300/400/700, 70×6px
+  divider, 60px play circle, `py-28` section rhythm) + the naming note
+  (source name forbidden as app name) + the 10-item port-delta list.
+- **Previous spec (305):** `openspec/specs/template-edify/spec.md` — **12 requirements
   / 15 `#### Scenario:` blocks / 10-item "Next.js port deltas" + 13-item
   verification checklist (all 13 checked)**; `npx openspec validate
 --specs` → **305 passed, 0 failed**; inherits the React prep's design
@@ -1382,6 +1452,72 @@ validate --specs` → **286 passed, 0 failed**; inherits the React prep's
   specific).
 
 ## Gate results
+
+Iteration 306 — `forge` (2027-01-02), all run for real:
+
+- Claim commit `4e3b59b` (the `Craft` TEMPLATES.md **Bootstrap** row,
+  line 371, flipped `[~]` early — NOTE: the name has **DUPLICATE rows at
+  Business line 1020 and Creative line 1536** which stayed `[ ]` until
+  bookkeeping; all three flipped `[x]` together at ship — same
+  duplicate-row pattern as `consilio`/`edify`). Spec commit `da23610` ·
+  feature commit `b6e0026` (`apps/forge` + `package-lock.json` — the
+  workspace was registered via `npm install`; the lock diff is +28 lines
+  of workspace/link entries only, no version churn) · bookkeeping commit
+  (this entry).
+- `npx openspec validate --specs` → **306 passed, 0 failed** (re-run
+  after the spec's Prettier reflow and again at bookkeeping).
+- `bash scripts/verify-app.sh forge` → exit 0 on run 1 AND run 2 on the
+  final tree, zero gate fixes:
+  - `npx tsc --noEmit` → exit 0, 0 errors
+  - `npx eslint .` → exit 0, 0 errors
+  - `npx vitest run apps/forge` (coverage gate) → **10 test files,
+    30/30 passed**; coverage **100%** — statements 61/61, branches
+    22/22, functions 37/37, lines 56/56; 10 files fully covered, 0
+    with missing coverage
+  - `next build` (forge) → exit 0, Next.js 16.5.1 static export;
+    `apps/forge/out/index.html` **46,828 B** — grep-verified: Raleway
+    Google Fonts stylesheet (×4), page title "Forge — Creative
+    Agency", componentdock.com credit (×2), picsum seeds `forge-1`
+    (hero), `forge-2` (about), `forge-3..6` (work) and `forge-7`
+    (first testimonial) in the HTML — `forge-8..10` live only in the
+    client bundle (rotating carousel quotes render one card at a
+    time), 0 `colorlib`
+- Repo-wide gates (run for real): full `npx vitest run` → exit 0,
+  **3285 test files, 8947/8947 passed**, coverage **100%**
+  (statements 22705/22705, branches 7591/7591, functions 11167/11167,
+  lines 21386/21386) · full `npm run build` → `BUILD_EXIT=0`,
+  **306/306** `apps/*/out/index.html` present, 0 `error`/`failed`
+  lines · repo `npx tsc --noEmit` → exit 0 · repo `npx eslint .` →
+  exit 0 · openspec 306/0 · Prettier clean on every file this run
+  touched (the spec, all app files).
+- Strict `diff` vs the React twin: **14/17 shared files byte-identical**
+  (5/8 components — About, Portfolio, Services, CtaBanner, Footer —
+  plus all 8 component tests and `test/setup.ts`; the other 3 — Header,
+  Hero, Testimonials — differ only by the `'use client'` directive
+  and/or the `@free-react-templates/ui` → `@free-nextjs-templates/ui`
+  `cn` import swap; a normalized re-diff confirms ZERO copy deltas).
+  Provenance: `grep -rin -e colorlib -e free-react-templates -e
+import.meta -e react-router apps/forge/src` → 0 matches; `grep -ic
+colorlib apps/forge/out/index.html` → 0; `find apps/forge -iname
+'*colorlib*'` → 0 filenames; `'use client'` on exactly 3 non-test
+  files (Header, Hero, Testimonials).
+- Bookkeeping (counts measured after the flip): TEMPLATES.md 2928 rows,
+  **723 [x], 0 [~]** (excluding the legend line), **2205 [ ]**,
+  **313 unique checked names**; README **313 / 2928 (723 checked
+  lines)** + `Craft` duplicate-category note (Bootstrap, Business,
+  Creative) + `forge` in the shipped-name list + ported bullet
+  `apps/forge` (iteration 306); spec 11 req / 21 scenarios / 14-item
+  checklist all checked; client boundary 3 files; export title, credit
+  and Raleway confirmed.
+- Template: `apps/forge` ← ColorLib "Craft" (Bootstrap line 371 +
+  Business line 1020 + Creative line 1536) ← React ref
+  `/root/free-react-templates/apps/forge`.
+- PIPELINE top-3 backlog: 1) Creative Agency 2 → `imagine`, 2)
+  Creative Agency 2 2 → `axiom`, 3) Crossfit 2 → `barbell`
+- Blockers: none. Open decisions carried: (a) Next-demo deploy target
+  (no deploy config invented, per OUT OF SCOPE); (b) the `Design`
+  TEMPLATES.md row shares `componentdock-demo-atelier` with the three
+  Ashion rows — needs a new app-name decision when claimed.
 
 Iteration 305 — `edify` (2027-01-02), all run for real:
 
@@ -23534,9 +23670,9 @@ Bootstrap run (2026-12-10), all run for real:
 
 ## Top backlog (first `- [ ]` items in TEMPLATES.md)
 
-1. Cloudtemplate → `nebuly`
-2. Comodo → `gambit`
-3. Confer → `summit`
+1. Creative Agency 2 → `imagine`
+2. Creative Agency 2 2 → `axiom`
+3. Crossfit 2 → `barbell`
 
 ## Open decisions
 
